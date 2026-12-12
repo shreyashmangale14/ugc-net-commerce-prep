@@ -7,7 +7,7 @@
 Simple notes · audio teacher in English & हिंदी · 3,058 real PYQs with solutions · mocks · master revision lists · installable on phone & tablet
 
 [![Live app](https://img.shields.io/badge/Open%20the%20app-net--commerce--prep.netlify.app-4f46e5?style=for-the-badge&logo=netlify&logoColor=white)](https://net-commerce-prep.netlify.app)
-[![GitHub Pages](https://img.shields.io/badge/Mirror-GitHub%20Pages-24292f?style=for-the-badge&logo=github)](PAGES_URL)
+[![GitHub Pages](https://img.shields.io/badge/Mirror-GitHub%20Pages-24292f?style=for-the-badge&logo=github)](https://shreyashmangale14.github.io/ugc-net-commerce-prep/)
 
 ![PYQs](https://img.shields.io/badge/real%20PYQs-3%2C058-7c3aed)
 ![Topics](https://img.shields.io/badge/topics-320%2B-0d8277)
@@ -55,7 +55,7 @@ Simple notes · audio teacher in English & हिंदी · 3,058 real PYQs wi
 No build step, no dependencies.
 
 ```bash
-git clone https://github.com/GITHUB_USER/ugc-net-commerce-prep.git
+git clone https://github.com/shreyashmangale14/ugc-net-commerce-prep.git
 cd ugc-net-commerce-prep
 python3 -m http.server 8765 --directory app
 ```
