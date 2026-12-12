@@ -1,0 +1,831 @@
+UNIT p2u3 — 166 PYQs. Formats: {"DIRECT":95,"NUMERIC":10,"MATCH":31,"ORDER":11,"MULTI-STATEMENT":3,"TWO-STATEMENT":3,"A-R":13}
+
+[ORDER] (Dec 2025) Arrange the following in descending order on the basis of number of sellers in the Market. / A. Duopoly / B. Oligopoly / C. Monopolistic Competition / D. Perfect Competition / Choose the correct answer from the options given below :
+   OPTIONS: 1) D, C, B, A  2) B, A, C, D  3) A, B, C, D  4) B, D, A, C
+   ANSWER: (1) D, C, B, A
+   WHY: Number of sellers: perfect competition (very many) > monopolistic competition (many) > oligopoly (few) > duopoly (two) > monopoly (one).
+
+[ORDER] (Jun 2025) Arrange the following examples of business cycles in chronological order (Old to New): / A. Dot Com bubble burst / B. Great Depression / C. Covid Pandemic / D. Global Financial Crisis / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D  2) B, A, D, C  3) D, B, A, C  4) C, D, A, B
+   ANSWER: (2) B, A, D, C
+   WHY: Great Depression (1929) → Dot-com bubble burst (2000) → Global Financial Crisis (2008) → Covid pandemic (2020). B, A, D, C.
+
+[ORDER] (Jun 2024) Arrange the following theories of Profit in order of time when these were propounded from oldest to latest - / A. Hawley's Risk Theory of profit / B. Walker's Theory of Profit: Profit as Rent of Ability / C. Clerk's Dynamic Theory of Profit / D. Schumpeter's Innovation Theory of Profit / E. Knight's Theory of Profit / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, C, D, B, E  2) B, C, A, D, E  3) E, B, C, D, A  4) B, C, A, E, D
+   ANSWER: (2) B, C, A, D, E
+   WHY: Walker — rent of ability (1887) → J.B. Clark — dynamic theory (1900) → Hawley — risk theory (1907) → Schumpeter — innovation theory (1911/1934) → Knight — uncertainty-bearing (1921). B, C, A, D, E.
+
+[ORDER] (Jun 2024) Arrange the following steps of decision making process in application of Economics in Business decision making from starting to end - / A. Selection and Implementation of the Decision / B. Inventing, developing possible Course of Action / C. Collection and Analysis of Relevant Data / D. Identifying Business Related Issues / E. Determining and defining objective / Choose the correct answer from the options given below:
+   OPTIONS: 1) D, C, E, B, A  2) C, D, B, E, A  3) B, C, D, E, A  4) E, D, C, B, A
+   ANSWER: (4) E, D, C, B, A
+   WHY: Managerial-economics decision process: define objective → identify the business problem → collect & analyse data → develop alternative courses of action → select & implement. E, D, C, B, A.
+
+[ORDER] (Dec 2023) Arrange the following in a sequence with regard to price leadership sustainability: / a. Small firms in the industry are allowed to sell all they want at that price / b. Dominant firm acts as the residual supplier of the commodity / c. The dominant firm sets the price for the commodity that maximizes its profits / d. Small firms in the industry behave as price takers / e. Dominant firm then comes into fill the market / Choose the correct answer from the option given below:
+   OPTIONS: 1) A, B, C, D, E  2) E, D, C, B, A  3) A, C, B, D, E  4) C, A, E, B, D
+   ANSWER: (4) C, A, E, B, D
+   WHY: Dominant-firm price leadership: the dominant firm sets the price that maximises its profit → small firms can sell all they want at that price → dominant firm fills the rest of the market → it acts as the residual supplier → small firms behave as price takers. 
+
+[ORDER] (Jun 2023) Arrange the following goods and services in the increasing order of the underlying income elasticity of demand. / a) Normal consumption goods / b) Necessities / c) Luxuries / d) Inferior goods / e) Services / Choose the correct answer from the options given below:
+   OPTIONS: 1) d, b, a, e, c  2) d, c, b, a, e  3) c, e, b, a, d  4) b, a, d, c, e
+   ANSWER: (1) d, b, a, e, c
+   WHY: Income elasticity: inferior (< 0) < necessities (0–1) < normal goods ≈ 1 < services (> 1) < luxuries (highest). d, b, a, e, c.
+
+[ORDER] (Dec 2019) In the case consumers’ equilibrium to be explained through an ordinal approach, when there are two commodities with their prices given and with limited income of the consume, the following information is required: / (a) Price line/ budget line / (b) Indifference map / (c) Point of tangency between IC and budget line / (d) Equality of the slops of IC and budget line Arrange the information required in the correct sequence and choose the right option from those below:
+   OPTIONS: 1) b→ d→ a→ c  2) b→ a→ d→ c  3) a→ d→ b→ c  4) a→ b→ c→ d
+   ANSWER: (2) b→ a→ d→ c
+   WHY: Ordinal equilibrium: draw the indifference map → draw the budget line → condition MRS = price ratio (equal slopes) → equilibrium at the point of tangency. b, a, d, c.
+
+[ORDER] (Dec 2024) Arrange the following actions of a manager in the increasing degree of control. / A. Manager defines limits and asks for group decisions / B. Manager offers tentative decisions to change / C. Manager sells decisions / D. Manager lets subordinates function within limits defined by him / E. Manager presents problems, invites suggestions, and makes decisions / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, D, B, E, C  2) C, B, E, A, D  3) D, A, E, B, C  4) D, A, B, E, C
+   ANSWER: (3) D, A, E, B, C
+   WHY: Tannenbaum–Schmidt continuum (from most subordinate freedom to most manager control): manager lets subordinates function within limits → defines limits, group decides → presents problem, gets suggestions, decides → offers tentative decision subject to change →
+
+[ORDER] (Jun 2026) Arrange the Following in a Proper Sequence; / A. Determine the objective / B. Define the Problem / C. Select the Best Possible Solution / D. Implement the Decision / E. Identify Possible Solutions / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, E, C, D  2) B, E, C, D, A  3) A, B, C, D, E  4) B, A, E, C, D
+   ANSWER: (4) B, A, E, C, D
+   WHY: Managerial decision-making runs B, A, E, C, D. First define the problem, then set the objective, then list possible solutions, then choose the best one, and finally implement the decision. For example, if sales are falling (problem), the goal may be 10% growth
+
+[ORDER] (Jun 2026) Arrange the Architecture of an Ideal Firm in a Proper Sequence; / A. The ideal firm will operate extremely efficient factories or plants / B. The ideal firm is a learning organization / C. The ideal firm concentrates on its core competencies and outsources all other activities / D. The ideal firm seamlessly combines the physical with the virtual / E. The ideal firm is a real-time enterprise / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D, E  2) B, D, A, E, C  3) C, A, B, E, D  4) C, B, A, D, E
+   ANSWER: (4) C, B, A, D, E
+   WHY: Salvatore (Managerial Economics) lists the ideal firm's architecture in this order. It concentrates on core competencies and outsources the rest. It is a learning organisation. It runs highly efficient plants. It blends the physical with the virtual ("clicks a
+
+[ORDER] (Sep 2026 RE) Arrange the following in descending order on the basis of the degree (value) of price elasticity of demand (from highest elasticity to lowest elasticity): / A. Perfectly Elastic Demand / B. Relatively Elastic Demand / C. Unitary Elastic Demand / D. Relatively Inelastic Demand / E. Perfectly Inelastic Demand / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D, E  2) E, D, C, B, A  3) A, C, B, D, E  4) B, A, C, E, D
+   ANSWER: (1) A, B, C, D, E
+   WHY: Elasticity values: perfectly elastic = infinite (A); relatively elastic > 1 (B); unitary = 1 (C); relatively inelastic < 1 (D); perfectly inelastic = 0 (E). Highest to lowest: A, B, C, D, E.
+
+[MATCH] (Dec 2025) Match List - I with List - II. / List - I (Theories of Profit) / A. Risk theory of Profit / B. Dynamic theory of Profit / C. Innovation theory of Profit / D. Profit as rent of ability / List - II (Propounders) / I. Joseph A Schumpeter / II. F. / A. Waker / III. F. / B. Hawley / IV. J. / B. Clark / Choose the correct answer from the options given below :
+   OPTIONS: 1) A-III, B-II, C-I, D-IV  2) A-III, B-IV, C-I, D-II  3) A-II, B-III, C-I, D-IV  4) A-IV, B-II, C-I, D-III
+   ANSWER: (2) A-III, B-IV, C-I, D-II
+   WHY: Risk theory → F.B. Hawley; Dynamic theory → J.B. Clark; Innovation theory → Joseph Schumpeter; Profit as rent of ability → F.A. Walker.
+
+[MATCH] (Jun 2025) Match the List–I with / List–II: / List–I (Concept) / A. Production Function / B. Average Product / C. Marginal Product / D. Constant Return to scale / List–II (Formula) / I. K (K, L) / II. 𝑇𝑃𝑛−𝑇𝑃𝑛−1 / III. Total Product / No. of units of variable factor / IV. Q = f (a, b, c, …n) / Choose the correct answer from the options given below:
+   OPTIONS: 1) A–I, B–II, C–III, D–IV  2) A–II, B–I, C–IV, D–III  3) A–I, B–II, C–IV, D–III  4) A–IV, B–III, C–II, D–I
+   ANSWER: (4) A–IV, B–III, C–II, D–I
+   WHY: Production function Q = f(a, b, c … n) (IV); AP = TP/units of variable factor (III); MP = TPₙ − TPₙ₋₁ (II); constant returns to scale relates to K(K, L) i.e., scaling all inputs by K scales output by K (I).
+
+[MATCH] (Jun 2025) Match the List–I with / List–II: / List–I (Concept) / A. Total Utility / B. Marginal Utility / C. Average Fixed Cost / D. Marginal Cost / List–II (Formula) / I. 𝑀𝑈₁ + 𝑀𝑈₂ + … + 𝑀𝑈𝑛 / II. 𝑇𝑈𝑛 − 𝑇𝑈𝑛 − 1 / III. 𝛥𝑇𝐶 / 𝛥𝑄 / IV. 𝑇𝐹𝐶 / 𝑄 / Choose the correct answer from the options given below:
+   OPTIONS: 1) A–IV, B–III, C–II, D–I  2) A–II, B–I, C–III, D–IV  3) A–I, B–II, C–IV, D–III  4) A–III, B–II, C–I, D–IV
+   ANSWER: (3) A–I, B–II, C–IV, D–III
+   WHY: TU = MU₁ + MU₂ + … + MUₙ (I); MU = TUₙ − TUₙ₋₁ (II); AFC = TFC/Q (IV); MC = ΔTC/ΔQ (III).
+
+[MATCH] (Dec 2023) Match List I with / List II: / List I (Types of Effect) / a. Veblen effect / b. Snob effect / c. Bandwagon effect / d. Substitution effect / List II (Description) / i. Conspicuous consumption / ii. Reduction in relative price of commodity / iii. Negative network externality / iv. Positive network externality / Choose the correct answer from the option given below:
+   OPTIONS: 1) a-i, b-ii, c-iii, d-iv  2) a-iv, b-iii, c-ii, d-i  3) a-ii, b-iii, c-iv, d-i  4) a-i, b-iii, c-iv, d-ii
+   ANSWER: (4) a-i, b-iii, c-iv, d-ii
+   WHY: Veblen effect → conspicuous consumption (i); snob effect → negative network externality (iii); bandwagon effect → positive network externality (iv); substitution effect → change in relative price (ii).
+
+[MATCH] (Dec 2023) Match List I with List / ii. / List - I (Phenomenon) / a. Economics defines / b. Learning of Great Depression / c. Macro-economic variables / d. Pitfalls of Micro economics / List - II (Reasons) / i. Better understanding of aggregate variables / ii. GDP, Employment, and Inflation / iii. Human beings are rational and information is free / iv. How markets discover the most efficient prices / Choose the correct answer from the options given below:
+   OPTIONS: 1) a-i, b-ii, c-iii, d-iv  2) a-ii, b-iii, c-i, d-iv  3) a-iii, b-iv, c-ii, d-i  4) a-iv, b-i, c-ii, d-iii
+   ANSWER: (4) a-iv, b-i, c-ii, d-iii
+   WHY: Passage-based: economics defines how markets discover efficient prices (iv); the Great Depression taught better understanding of aggregate variables (i); macro variables = GDP, employment, inflation (ii); micro's pitfall = assuming rational humans and free inf
+
+[MATCH] (Jun 2023) Match List I with the List II. / List I (Herfindahl Index Value) / A. Zero / B. 0-1,000 / C. 1,000-1,800 / D. 1,800-10,000 / List II (Market Type) / I. Oligopoly with high risk of Cartels / II. Oligopoly / III. Monopolistic competition / IV. Extremely competitive market / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-IV, B-III, C-II, D-I  3) A-II, B-I, C-III, D-IV  4) A-I, B-III, C-II, D-IV
+   ANSWER: (2) A-IV, B-III, C-II, D-I
+   WHY: Herfindahl–Hirschman Index: ~0 = extremely competitive; < 1,000 = monopolistic competition; 1,000–1,800 = oligopoly; > 1,800 = highly concentrated oligopoly with cartel risk; 10,000 = monopoly.
+
+[MATCH] (Dec 2019) Match the following theories of profit with their propounders: / List I (Theory) / (a) Profit as Rent of Ability / (b) Dynamic Theory of Profit / (c) Risk Theory of profit / (d) Innovation Theory of Profit / List II (Propounder) / (i) F.B. Hawley / (ii) Joseph A Schumpeter / (iii) J.B. Clark / (iv) F.A. Walker / Choose the correct option from those given below: Codes
+   OPTIONS: 1) (a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)  2) (a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)  3) (a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)  4) (a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)
+   ANSWER: (3) (a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)
+   WHY: Rent of ability → F.A. Walker; dynamic theory → J.B. Clark; risk theory → F.B. Hawley; innovation theory → Schumpeter.
+
+[MATCH] (Dec 2024) Match the LIST-I with / LIST-II / LIST-I (Concept) / A. Higher Indifference Curve / B. Converse Indifference Curve / C. Price Line / D. Indifference Curve / LIST-II (Explanation) / I. Higher Satisfaction / II. Diminishing Marginal Rate of Substitution / III. Same satisfaction on the curve / IV. Constant Price Ratio / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-III, C-II, D-IV  2) A-I, B-II, C-IV, D-III  3) A-I, B-III, C-IV, D-II  4) A-IV, B-II, C-III, D-I
+   ANSWER: (2) A-I, B-II, C-IV, D-III
+   WHY: Higher IC → higher satisfaction (I); convex IC → diminishing MRS (II); price line → constant price ratio (IV); IC → same satisfaction along the curve (III).
+
+[MATCH] (Dec 2024) Match the LIST-I with / LIST-II / LIST-I (Economists) / A. Adam Smith / B. / A. Marshall / C. J.R. Hicks / D. Wassily Leontief / LIST-II (Contribution) / I. Principles of Economics / II. Value and Capital / III. The Wealth of Nations / IV. Input Output Economics / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-III, C-II, D-IV  2) A-I, B-II, C-IV, D-III  3) A-III, B-I, C-II, D-IV  4) A-III, B-II, C-I, D-IV
+   ANSWER: (3) A-III, B-I, C-II, D-IV
+   WHY: Adam Smith — The Wealth of Nations (1776); Alfred Marshall — Principles of Economics (1890); J.R. Hicks — Value and Capital (1939); Leontief — Input-Output Economics.
+
+[MATCH] (Jun 2026) Match the LIST-I with / LIST-II / LIST-I / A. Normal Goods / B. Giffen Goods / C. Inferior Goods / D. Goods with perfectly price-inelastic demand / LIST-II / I. Income Effect is Negative / II. Price effect is Negative / III. Price Effect is Positive / IV. Price Effect is Zero / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-II, B-III, C-I, D-IV  3) A-II, B-I, C-IV, D-III  4) A-I, B-III, C-IV, D-II
+   ANSWER: (2) A-II, B-III, C-I, D-IV
+   WHY: A-II: for a normal good, price and quantity demanded move in opposite directions, so the price effect is negative. B-III: for a Giffen good, a price rise increases demand, so the price effect is positive. C-I: for an inferior good, the income effect is negativ
+
+[MATCH] (Jun 2026) Match the LIST-I with / LIST-II / LIST-I / A. Oligopoly / B. Perfect Competition / C. Monopoly / D. Monopolistic Competition / LIST-II / I. Large Number of Sellers / II. A Few Sellers / III. Differentiated Product / IV. Single Seller / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-III, C-II, D-IV  2) A-IV, B-I, C-III, D-II  3) A-II, B-I, C-IV, D-III  4) A-II, B-III, C-IV, D-I
+   ANSWER: (3) A-II, B-I, C-IV, D-III
+   WHY: A-II: oligopoly has a few sellers. B-I: perfect competition has a large number of sellers of a homogeneous product. C-IV: monopoly has a single seller. D-III: the key feature of monopolistic competition is product differentiation.
+
+[MATCH] (Dec 2014 · Paper II) Match List-I with / List-II: / List I: / (a) Zero Income Elasticity | / (b) Unit Cross Elasticity | / (c) Positive Cross Elasticity | / (d) Negative Cross Elasticity / List II: / (i) Substitute goods | / (ii) Complementary goods | / (iii) Indifferent goods | / (iv) Independent goods
+   OPTIONS: 1) a–iii, b–ii, c–i, d–iv  2) a–ii, b–iii, c–iv, d–i  3) a–iii, b–iv, c–i, d–ii  4) a–iv, b–i, c–ii, d–iii
+   ANSWER: (3) a–iii, b–iv, c–i, d–ii
+   WHY: Positive cross elasticity means substitutes (c–i) and negative cross elasticity means complements (d–ii). Zero income elasticity means demand doesn't respond to income, which the paper calls 'indifferent' goods (a–iii). That leaves b–iv, and only code (C) fits
+
+[MATCH] (Dec 2014 · Paper II) Match List-I with / List-II: / List I: / (a) Constant average cost over a range of output | / (b) Average cost becomes constant momentarily | / (c) Normal average cost is a U-shaped curve | / (d) Modern long-run average cost is L-shaped / List II: / (i) Economic capacity | / (ii) Reserve capacity | / (iii) Production and managerial costs effects | / (iv) Economies and diseconomies
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–ii, b–iii, c–iv, d–i  3) a–iii, b–iv, c–ii, d–i  4) a–ii, b–i, c–iv, d–iii
+   ANSWER: (4) a–ii, b–i, c–iv, d–iii
+   WHY: In modern cost theory, a flat stretch of the SAC is built-in reserve capacity (a–ii), and AC being constant only at its lowest point marks economic capacity (b–i). The traditional U-shaped LAC comes from economies and then diseconomies of scale (c–iv). The mod
+
+[MATCH] (Dec 2015 · Paper II) Match the items of the List-I with those of the / List-II and indicate the correct code: / List-I: / (a) Convexity of the indifference curve to origin | / (b) Quantity of certain goods sacrificed for a large quantity of other goods | / (c) Equality of the ratio of the marginal utilities of the two goods with that of the prices of the two goods | / (d) Separation of substitution and income effects from the total price effect / List-II: / (i) Indifference curve analysis | / (ii) Consumer's equilibrium | / (iii) Substitutability/complementarity of the two goods | / (iv) Marginal rate substitution
+   OPTIONS: 1) a–iv, b–ii, c–i, d–iii  2) a–iii, b–iv, c–ii, d–i  3) a–iii, b–i, c–iv, d–ii  4) a–i, b–iii, c–ii, d–iv
+   ANSWER: (2) a–iii, b–iv, c–ii, d–i
+   WHY: The shape (convexity) of an IC shows how well the goods substitute for each other (iii). Giving up some of one good for more of another is the MRS (iv). MUx/MUy = Px/Py is the consumer's equilibrium condition (ii). Splitting the price effect into substitution 
+
+[MATCH] (Dec 2015 · Paper II) Match the items of List-I with those of / List-II and indicate the correct code: / List-I: / (a) Substitute Goods | / (b) Complementary Goods | / (c) Giffen Goods | / (d) High Income Group Consumption Goods / List-II: / (i) Negative Cross Elasticity | / (ii) Low Price Elasticity | / (iii) Positive Cross Elasticity | / (iv) Positive Price Elasticity
+   OPTIONS: 1) a–iii, b–iv, c–ii, d–i  2) a–iii, b–i, c–iv, d–ii  3) a–ii, b–iii, c–i, d–iv  4) a–i, b–ii, c–iii, d–iv
+   ANSWER: (2) a–iii, b–i, c–iv, d–ii
+   WHY: Substitutes: when one gets dearer, demand for the other rises, so cross elasticity is positive (iii). Complements: negative cross elasticity (i). Giffen goods: demand rises with price, so price elasticity is positive (iv). Goods bought by rich people barely re
+
+[MATCH] (Dec 2015 · Paper III) Match the items of List-I with those of the / List-II and indicate the correct code: / List-I: / (a) Excess capacity of the plant | / (b) Resorting to New Technology | / (c) Setting up of the Training Institutions | / (d) Reserve capacity of the plant / List-II: / (i) Cost reduction with output expansion | / (ii) Constant cost with output expansion | / (iii) Internal economies | / (iv) External economies
+   OPTIONS: 1) a–i, b–iii, c–iv, d–ii  2) a–iii, b–i, c–iv, d–ii  3) a–ii, b–iii, c–i, d–iv  4) a–iv, b–ii, c–iii, d–i
+   ANSWER: (1) a–i, b–iii, c–iv, d–ii
+   WHY: With excess capacity, more output spreads fixed costs, so unit cost falls (i). New technology adopted by a firm is an internal economy (iii). Training institutions in the industry benefit all firms, so they are an external economy (iv). Reserve capacity lets o
+
+[MATCH] (Dec 2015 · Paper III) Match the items of the List-I with those of the / List-II and indicate the correct code: / List-I: / (a) Trade Channel Discount | / (b) Loss Leadership | / (c) Pricing being non-responsive to changes in the demand and the cost | / (d) Basing Point Pricing / List-II: / (i) Oligopoly Pricing | / (ii) Locational Price Differentials | / (iii) Differential Pricing | / (iv) Product-Line Pricing
+   OPTIONS: 1) a–iv, b–iii, c–ii, d–i  2) a–iii, b–iv, c–i, d–ii  3) a–ii, b–iii, c–iv, d–i  4) a–i, b–ii, c–iii, d–iv
+   ANSWER: (2) a–iii, b–iv, c–i, d–ii
+   WHY: Different discounts for different trade channels are differential pricing (iii). Selling one item at a loss to boost sales of others is product-line pricing (iv). Sticky prices that ignore changes in cost and demand are typical of oligopoly (kinked demand) (i)
+
+[MATCH] (Dec 2018) Match List I with List II. / List I: / (a) Income elasticity less than unity | / (b) Cross elasticity less than unity | / (c) Cross elasticity less than zero | / (d) Income elasticity less than zero / List II: / (i) Competitive goods | / (ii) Inferior goods | / (iii) Superior goods | / (iv) Complementary goods
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iv, b–i, c–ii, d–iii  3) a–iii, b–i, c–iv, d–ii  4) a–iv, b–iii, c–i, d–ii
+   ANSWER: (3) a–iii, b–i, c–iv, d–ii
+   WHY: The decisive pairs are negative income elasticity for inferior goods and negative cross elasticity for complements. Only option (3) has both. The key then pairs positive income elasticity below one with normal (superior) goods, and positive cross elasticity wi
+
+[MATCH] (Jan 2017 · Paper II) Match List-I with List-II. / List I: / (a) Hypothesis of Sales Revenue Maximization | / (b) Hypothesis of Maximization of Firm's Growth Rate | / (c) Hypothesis of Maximization of Managerial Utility Function | / (d) Hypothesis of Satisficing Behaviour / List II: / (i) W.J. Baumol | / (ii) Robin Marris | / (iii) O.E. Williamson | / (iv) Cyert and March
+   OPTIONS: 1) a–ii, b–i, c–iii, d–iv  2) a–ii, b–iii, c–i, d–iv  3) a–i, b–ii, c–iii, d–iv  4) a–i, b–iv, c–ii, d–iii
+   ANSWER: (3) a–i, b–ii, c–iii, d–iv
+   WHY: Baumol – sales revenue maximisation; Marris – growth maximisation; Williamson – managerial utility (discretion); Cyert & March – satisficing (behavioural theory).
+
+[MATCH] (Jan 2017 · Paper II) Which of the following is not a correct matching with regard to price elasticity coefficient, change in price and change in total revenue?
+   OPTIONS: 1) Zero: price increase → TR increase; price decrease → TR decrease  2) Less than one: price increase → TR decrease; price decrease → TR increase  3) Equal to one: price increase → no change; price decrease → no change  4) More than one: price increase → TR decrease; price decrease → TR increase
+   ANSWER: (2) Less than one: price increase → TR decrease; price decrease → TR increase
+   WHY: When demand is inelastic (e < 1), quantity falls proportionately less than price rises, so a price rise increases total revenue and a price cut reduces it. Option (2) states the opposite, so it is the wrong match.
+
+[MATCH] (Jan 2017 · Paper III) Match List-I with List-II. / List I: / (a) Non-price quantity relationships of demand | / (b) Income effect of a price rise greater than its substitution effect | / (c) Transitivity and consistency of choices | / (d) Price-quantity relationships of demand / List II: / (i) Extension and contraction of demand | / (ii) Ordinal utility approach | / (iii) Increase and decrease in demand | / (iv) Giffen goods
+   OPTIONS: 1) a–iv, b–ii, c–iii, d–i  2) a–ii, b–i, c–iv, d–iii  3) a–iii, b–iv, c–ii, d–i  4) a–i, b–ii, c–iii, d–iv
+   ANSWER: (3) a–iii, b–iv, c–ii, d–i
+   WHY: Non-price factors shift demand (increase/decrease); price changes move along the curve (extension/contraction); income effect stronger than substitution effect = Giffen good; transitivity and consistency are axioms of the ordinal (indifference curve) approach.
+
+[MATCH] (Jul 2016 · Paper III) Match the items of List I with / List II and indicate the correct code: / List I: / (a) Postage stamp pricing | / (b) Loss leader | / (c) Economic capacity | / (d) Reserve capacity / List II: / (i) Equality of marginal and average cost | / (ii) Constant average and marginal cost | / (iii) Product line pricing | / (iv) Differential pricing
+   OPTIONS: 1) a–iii, b–iv, c–ii, d–i  2) a–iv, b–iii, c–i, d–ii  3) a–ii, b–i, c–iii, d–iv  4) a–i, b–ii, c–iv, d–iii
+   ANSWER: (2) a–iv, b–iii, c–i, d–ii
+   WHY: Postage-stamp pricing (one price regardless of distance) is a form of differential pricing (iv); a loss leader is a product-line tactic (iii); economic (optimum) capacity is where MC = AC at minimum AC (i); over the reserve capacity range AC and MC stay consta
+
+[MATCH] (Jul 2018) Match the items of List-II with the items of List-I. The items relate to economies of scale/scope. / List I: / (a) Economies of scale | / (b) Internal economies | / (c) External economies | / (d) Economies of scope / List II: / (i) Arise with lower average costs of manufacturing a product when two complementary products are produced by a single firm | / (ii) Mean lowering of costs of production by producing in bulk | / (iii) Arise when cost per unit depends on size of the firm | / (iv) Arise when cost per unit depends on the size of the industry, not the firm
+   OPTIONS: 1) a–ii, b–iv, c–i, d–iii  2) a–i, b–ii, c–iii, d–iv  3) a–ii, b–iii, c–iv, d–i  4) a–iv, b–iii, c–ii, d–i
+   ANSWER: (3) a–ii, b–iii, c–iv, d–i
+   WHY: Economies of scale = cost saving from bulk output (ii); internal economies depend on the firm's own size (iii); external economies depend on the industry's size (iv); economies of scope come from producing related products together (i).
+
+[MATCH] (Jun 2014 · Paper II) Match the items of List-I with the items of List-II. / List I: / (a) A market having high price elasticity | / (b) A market having high price inelasticity | / (c) A market having several segments differing prominently with regard to price elasticities of their demand / List II: / I. Skimming pricing | / II. Differential pricing | / III. Penetrating pricing
+   OPTIONS: 1) I–b, II–c, III–a  2) I–a, II–b, III–c  3) I–b, II–a, III–c  4) I–a, II–c, III–b
+   ANSWER: (1) I–b, II–c, III–a
+   WHY: Skimming (high price) works where demand is inelastic (I–b); different prices for segments with different elasticities is differential pricing (II–c); a low penetration price works where demand is highly elastic (III–a).
+
+[MATCH] (Jun 2014 · Paper III) Find the correct matching of the items of List-I with the items of List-II. / List I: / (a) Normal profit | / (b) Economic profit | / (c) Accounting profit / List II: (I) Excess of total revenue over total explicit cost | (II) Total revenue equals total economic cost | (III) Excess of total revenue over total of explicit and implicit costs and a normal rate of return
+   OPTIONS: 1) I–c, II–a, III–b  2) I–b, II–a, III–c  3) I–a, II–b, III–c  4) I–a, II–c, III–b
+   ANSWER: (1) I–c, II–a, III–b
+   WHY: Accounting profit = TR – explicit costs (I–c). Normal profit is earned when TR just covers all economic costs including implicit costs (II–a). Economic (supernormal) profit is TR above explicit + implicit costs and normal return (III–b).
+
+[MATCH] (Jun 2014 · Paper III) Match the following: / List I: / (i) Dumping | / (ii) Kinked revenue curve | / (iii) Horizontal straight-line revenue curve | / (iv) Large number of buyers and sellers with differentiated products / List II: / (a) Monopolistic competitive firm | / (b) Oligopoly firm | / (c) Perfectly competitive firm | / (d) Discriminatory monopoly
+   OPTIONS: 1) i–a, ii–d, iii–c, iv–b  2) i–b, ii–d, iii–a, iv–c  3) i–d, ii–b, iii–c, iv–a  4) i–a, ii–b, iii–c, iv–d
+   ANSWER: (3) i–d, ii–b, iii–c, iv–a
+   WHY: Dumping (lower price abroad than at home) is international price discrimination (i–d); the kinked demand curve is Sweezy's oligopoly model (ii–b); a horizontal AR = MR line belongs to perfect competition (iii–c); many sellers with differentiated products is mo
+
+[MATCH] (Jun 2015 · Paper II) Match the items of List-I with the items of / List-II: / List I: / (a) Law of diminishing marginal utility | / (b) Relationship between price of one commodity and demand for other commodity | / (c) Skimming the cream policy | / (d) Price rigidity / List II: / (i) Cross demand | / (ii) Oligopoly | / (iii) Cardinal approach | / (iv) Pioneer pricing
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iii, b–i, c–ii, d–iv  3) a–ii, b–iv, c–i, d–iii  4) a–iv, b–iii, c–ii, d–i
+   ANSWER: (3) a–ii, b–iv, c–i, d–iii
+   WHY: Correct pairs: diminishing marginal utility – cardinal approach (a–iii); price of one good vs demand for another – cross demand (b–i); skimming – pioneer pricing for a new product (c–iv); price rigidity – oligopoly kinked demand (d–ii). Note: no option gives t
+
+[MATCH] (Jun 2015 · Paper III) Match the production functions in List-I with the type of returns to scale in / List-II: / List I: / (a) Q = 10.2 K^0.19 L^0.88 | / (b) Q = 1.01 L^0.75 K^0.25 | / (c) Q = 0.84 L^0.63 K^0.3 / List II: / (i) Constant returns to scale | / (ii) Diminishing returns to scale | / (iii) Increasing returns to scale
+   OPTIONS: 1) a–i, b–ii, c–iii  2) a–ii, b–i, c–iii  3) a–ii, b–iii, c–i  4) a–i, b–iii, c–ii
+   ANSWER: (3) a–ii, b–iii, c–i
+   WHY: In a Cobb-Douglas function add the exponents: (a) 0.19 + 0.88 = 1.07 > 1, increasing; (b) 0.75 + 0.25 = 1, constant; (c) 0.63 + 0.3 = 0.93 < 1, diminishing. So a–iii, b–i, c–ii. Note: none of the options gives this set; the printed key says (3).
+
+[MATCH] (Jun 2019) Match / List-I (Objectives of business firms) with / List-II (Hypothesis): / List I: / (a) Maximization of firm's growth rate | / (b) Managerial utility function | / (c) Satisficing behaviour | / (d) Sales maximization / List II: / (i) Baumol's hypothesis | / (ii) Marris hypothesis | / (iii) Williamson hypothesis | / (iv) Cyert-March hypothesis
+   OPTIONS: 1) a–ii, b–iii, c–iv, d–i  2) a–iii, b–iv, c–i, d–ii  3) a–iv, b–i, c–ii, d–iii  4) a–i, b–i, c–iii, d–iv
+   ANSWER: (1) a–ii, b–iii, c–iv, d–i
+   WHY: Marris – balanced growth maximisation; Williamson – managerial utility (staff, perks); Cyert and March – behavioural theory with satisficing; Baumol – sales revenue maximisation subject to a profit constraint.
+
+[MATCH] (Jun 2019) Match / List-I (Theories of profit) with / List-II (Economists): / List I: / (a) Risk theory of profit | / (b) Innovation theory of profit | / (c) Rent theory of profit | / (d) Dynamic theory of profit / List II: / (i) Schumpeter | / (ii) Walker | / (iii) Hawley | / (iv) Clark
+   OPTIONS: 1) a–iii, b–iv, c–ii, d–i  2) a–iv, b–ii, c–iii, d–i  3) a–iii, b–i, c–ii, d–iv  4) a–iv, b–i, c–ii, d–iii
+   ANSWER: (3) a–iii, b–i, c–ii, d–iv
+   WHY: Hawley – profit is the reward for risk-bearing; Schumpeter – reward for innovation; Walker – profit as rent of ability; J.B. Clark – profit arises from dynamic changes.
+
+[MATCH] (Nov 2017 · Paper III) Match the items of List-I with / List-II: / List I: / (a) Technological advantages | / (b) Large scale purchase of material | / (c) Specialized departments under specialized personnel | / (d) Oil companies having their own fleet of tankers / List II: / (i) Managerial economies | / (ii) Economies in transport and storage | / (iii) Economies in marketing | / (iv) Economies in production
+   OPTIONS: 1) a–iv, b–iii, c–i, d–ii  2) a–iii, b–iv, c–ii, d–i  3) a–iii, b–i, c–ii, d–iv  4) a–iv, b–ii, c–iii, d–i
+   ANSWER: (1) a–iv, b–iii, c–i, d–ii
+   WHY: Technology gives production economies; bulk buying of inputs is treated here as a marketing (buying) economy; specialist departments give managerial economies; own tanker fleets give transport and storage economies.
+
+[NUMERIC] (Dec 2025) If demand equation is given by D = 10,000 − P and the supply equation is given by S = 1000 + 4P, the equilibrium price would be
+   OPTIONS: 1) 1600  2) 1800  3) 1700  4) 2000
+   ANSWER: (2) 1800
+   WHY: At equilibrium D = S: 10,000 − P = 1000 + 4P → 5P = 9000 → P = 1800.
+
+[NUMERIC] (Dec 2025) What will be the value of AR, if elasticity of demand is 2 and the value of MR is 5 ?
+   OPTIONS: 1) 2.5  2) 5  3) 1  4) 10
+   ANSWER: (4) 10
+   WHY: AR = MR × e/(e − 1) = 5 × 2/(2 − 1) = 10.
+
+[NUMERIC] (Jun 2025) The cross price elasticity between two goods ‘A’ and ‘B’ is (–) 0.8. If the price of good ‘B’ rise by 20%, how will the demand for ‘A’ change?
+   OPTIONS: 1) (-) 16%  2) 6%  3) (-) 8%  4) (-) 12%
+   ANSWER: (1) (-) 16%
+   WHY: % change in demand for A = cross elasticity × % change in price of B = −0.8 × 20% = −16% (negative → complements).
+
+[NUMERIC] (Jun 2025) The price of a product decreases from ₹100 to ₹60 per unit. If the price elasticity of demand is 1.5 and the original quantity demanded is 30 units, what will be the new quantity demanded?
+   OPTIONS: 1) 38  2) 48  3) 56  4) 62
+   ANSWER: (2) 48
+   WHY: % change in price = −40%. % change in quantity = 1.5 × 40% = +60%. New quantity = 30 × 1.6 = 48 units.
+
+[NUMERIC] (Jun 2024) Which among the following is the correct value of Income Elasticity of Petrol consumption from the following information? The Government announces a 10 per cent dearness allowance to its employees. As a result, average monthly salary of Government employees increases from 20,000 to 22,000. Following the pay hike, monthly petrol consumption of government employees increased from 150 litres per month to 165 litres per month:
+   OPTIONS: 1) 0.5  2) 1  3) 2  4) 0.1
+   ANSWER: (2) 1
+   WHY: % change in income = (22,000 − 20,000)/20,000 = 10%. % change in petrol consumption = 15/150 = 10%. Income elasticity = 10%/10% = 1 (unitary).
+
+[NUMERIC] (Jun 2026) Which of the following is known as increasing return to scale, if 1L and 1K produce 200Q
+   OPTIONS: 1) 2L and 2K produce 400Q  2) 2L and 2K produce 300Q  3) 3L and 3K produce 500 Q  4) 4L and 4K produce 1000Q
+   ANSWER: (4) 4L and 4K produce 1000Q
+   WHY: Increasing returns to scale means output rises by a larger proportion than inputs. With 1L + 1K giving 200Q, multiplying the inputs by 4 gives 1000Q, which is more than 4 x 200 = 800, so returns are increasing. 2L, 2K giving 400 is constant returns (exactly do
+
+[NUMERIC] (Jan 2017 · Paper III) The short-run cost function of a firm is TC = 200 + 5Q + 2Q², where Q is physical units of output. What would be the level of optimum output?
+   OPTIONS: 1) 5  2) 10  3) 12  4) 15
+   ANSWER: (2) 10
+   WHY: Optimum output is where ATC is lowest. ATC = 200/Q + 5 + 2Q; setting dATC/dQ = –200/Q² + 2 = 0 gives Q² = 100, so Q = 10 (there MC = 5 + 4Q = 45 = ATC).
+
+[NUMERIC] (Jan 2017 · Paper III) For a monopoly firm: Demand Q = 100 – 0.2P; Price function P = 500 – 5Q; Cost TC = 50 + 20Q + Q². What is the profit maximizing output?
+   OPTIONS: 1) 20  2) 35  3) 40  4) 50
+   ANSWER: (3) 40
+   WHY: TR = 500Q – 5Q², so MR = 500 – 10Q. MC = 20 + 2Q. Set MR = MC: 500 – 10Q = 20 + 2Q, so 12Q = 480 and Q = 40.
+
+[NUMERIC] (Jun 2015 · Paper II) The following are the demand and supply equations in a perfectly competitive market: P = 12 + 0.3 Qs P = 40 − 0.4 Qd The equilibrium market price would be:
+   OPTIONS: 1) 24  2) 10  3) 40  4) 20
+   ANSWER: (1) 24
+   WHY: Set supply price = demand price: 12 + 0.3Q = 40 − 0.4Q, so 0.7Q = 28 and Q = 40. P = 12 + 0.3 × 40 = 24.
+
+[NUMERIC] (Jun 2019) Find the marginal revenue of a firm that sells a product at a price of Rs. 10 when the price elasticity of demand for the product is (–) 2.
+   OPTIONS: 1) Rs. 5  2) Rs. 10  3) Rs. 30  4) Rs. 15
+   ANSWER: (1) Rs. 5
+   WHY: MR = AR × (1 − 1/e) = 10 × (1 − 1/2) = Rs. 5.
+
+[A-R] (Dec 2019) Given below are two statements – one is labelled as Assertion A and the other is labelled as Reason R. / Assertion A: In the case of short run cost behaviour, MC curve intersects AC curve at its minimum. / Reasons R: While AC continues to decrease, MC begins to rise. Also, when AC is at its minimum, it is neither increasing nor decreasing. It is constant when AC is constant, it is equal to MC at the point of intersection. / In the light of the above stated two statements, choose the correct option from the choices given below:
+   OPTIONS: 1) Both A and R are true and R is the correct explanation of A  2) Both A and R are true but R is not the correct explanation of A  3) A is true, but R is false  4) A is false, but R is true
+   ANSWER: (1) Both A and R are true and R is the correct explanation of A
+   WHY: MC cuts AC at its minimum because when MC < AC, AC falls and when MC > AC, AC rises. R explains A.
+
+[A-R] (Dec 2014 · Paper III) Assertion (A): In long run under Perfect Competition all firms invariably get only normal profit. / Reason (R): All firms incur minimum average cost and incur no selling cost due to absence of product differentiation.
+   OPTIONS: 1) Assertion (A) and Reason (R) both are correct.  2) Assertion (A) is correct, but Reason (R) is incorrect.  3) Assertion (A) is incorrect, but Reason (R) is correct.  4) Assertion (A) and Reason (R) both are incorrect.
+   ANSWER: (3) Assertion (A) is incorrect, but Reason (R) is correct.
+   WHY: R is true: in long-run equilibrium firms produce at minimum LAC, and with a homogeneous product there is no selling cost. The key rejects A because of 'invariably': firms with superior (scarce) factors can earn rents above normal profit. Note: most textbooks s
+
+[A-R] (Dec 2014 · Paper III) Assertion (A): Differential pricing structure is designed to accommodate the various categories of buyers. / Reason (R): It aims at increasing sales and revenues and driving the competitors out from the market.
+   OPTIONS: 1) Assertion (A) and Reasoning (R) both are correct.  2) Assertion (A) is correct, but Reasoning (R) is incorrect.  3) Assertion (A) is incorrect, but Reasoning (R) is correct.  4) Assertion (A) and Reasoning (R) both are incorrect.
+   ANSWER: (2) Assertion (A) is correct, but Reasoning (R) is incorrect.
+   WHY: Differential pricing charges different buyer groups different prices to match their willingness to pay, which raises revenue. Pushing competitors out of the market is predatory pricing, not its aim, so R is wrong.
+
+[A-R] (Dec 2015 · Paper II) For the following two statements of Assertion (A) and Reasoning (R) indicate the correct code: / Assertion (A): All firms under perfect competition in long run earn only normal profit. Reasoning (R): All firms under perfect competition in long run operate at the minimum average cost level.
+   OPTIONS: 1) (A) and (R) both are correct.  2) (A) is correct but (R) is not correct.  3) (A) is not correct but (R) is correct.  4) (A) and (R) both are incorrect.
+   ANSWER: (1) (A) and (R) both are correct.
+   WHY: Free entry and exit wipe out super-normal profit or losses, so in the long run P = AR = MR = MC = minimum LAC. Firms earn only normal profit and produce at the lowest point of the average cost curve. Both statements are correct.
+
+[A-R] (Dec 2015 · Paper III) For the following two statements of Assertion (A) and Reasoning (R), indicate the correct code: / Assertion (A): The quantity of a commodity demanded invariably changes inversely to changes in its price. Reasoning (R): The price effect is the net result of the positive substitution effect and negative income effect.
+   OPTIONS: 1) (A) and (R) both are correct.  2) (A) is correct but (R) is incorrect.  3) (A) is incorrect but (R) is correct.  4) (A) and (R) both are incorrect.
+   ANSWER: (3) (A) is incorrect but (R) is correct.
+   WHY: (A) is wrong because demand does not "invariably" move against price: Giffen goods and Veblen goods are exceptions. (R) is accepted: the price effect = substitution effect + income effect, and for inferior goods the income effect works against the substitution
+
+[A-R] (Dec 2018) Assertion (A): There exists excess capacity of the production for the firms if these incur losses. / Reason (R): Their production level has to remain below their economic capacity level.
+   OPTIONS: 1) (A) is incorrect but (R) is correct  2) Both (A) and (R) are correct but (R) is not the right explanation of (A)  3) (A) is correct but (R) is incorrect  4) Both (A) and (R) are correct and (R) is the right explanation of (A)
+   ANSWER: (4) Both (A) and (R) are correct and (R) is the right explanation of (A)
+   WHY: A firm making losses produces below the output where average cost is lowest (its economic or optimum capacity), so some capacity lies idle. R says exactly why the excess capacity exists, so it explains A.
+
+[A-R] (Jul 2016 · Paper II) For the following statements of Assertion (A) and Reason (R), indicate the correct code: / Assertion (A): Price reduction normally leads to an increase in the demand for a commodity. / Reason (R): Price reduction leads to the entry of new buyers of the commodity in the market.
+   OPTIONS: 1) (A) is correct but (R) is not correct.  2) (A) is not correct but (R) is correct.  3) Both (A) and (R) are correct and (R) offers full explanation of (A).  4) Both (A) and (R) are correct but (R) does not offer full explanation of (A).
+   ANSWER: (4) Both (A) and (R) are correct but (R) does not offer full explanation of (A).
+   WHY: Both are true: a lower price brings in new buyers. But quantity demanded also rises because existing buyers buy more due to the income and substitution effects, so (R) is only a partial explanation.
+
+[A-R] (Jul 2016 · Paper III) For the following statements of Assertion (A) and Reasoning (R), indicate the correct code: / Assertion (A): Low initial pricing for new products is regarded as the principal instrument for entering into mass markets. Reasoning (R): Firms generally go for production of new products with excess capacity initially.
+   OPTIONS: 1) Assertion (A) and Reasoning (R) both are correct but (R) does not offer full explanation for (A).  2) Assertion (A) and Reasoning (R) both are wrong.  3) Assertion (A) is correct but Reasoning (R) is wrong.  4) Assertion (A) and Reasoning (R) both are correct and (R) offers full explanation for (A).
+   ANSWER: (1) Assertion (A) and Reasoning (R) both are correct but (R) does not offer full explanation for (A).
+   WHY: Penetration (low) pricing is the main tool to enter mass markets, and new plants often start with spare capacity. But low pricing is chosen mainly for elastic demand, economies of scale and to deter rivals, so excess capacity is only part of the reason.
+
+[A-R] (Jul 2016 · Paper III) For the following statements of Assertion (A) and Reasoning (R), indicate the correct code: / Assertion (A): Gossen's first law of consumption is invariably applicable in case of individuals' consumption behaviour. Reasoning (R): It serves as an important determinant of demand for the goods and services in the market.
+   OPTIONS: 1) Assertion (A) and Reasoning (R) both are correct.  2) Assertion (A) and Reasoning (R) both are incorrect.  3) Assertion (A) is correct but Reasoning (R) is incorrect.  4) Assertion (A) is incorrect but Reasoning (R) is correct.
+   ANSWER: (4) Assertion (A) is incorrect but Reasoning (R) is correct.
+   WHY: Gossen's first law (diminishing marginal utility) has exceptions, such as hobbies, collections, money and addictive goods, so it is not 'invariably' true. It does explain the downward-sloping demand curve, so (R) is correct.
+
+[A-R] (Jun 2014 · Paper II) Assertion (A): A perfectly competitive firm is not a price-maker but is a price-taker. / Reason (R): The firm is interested in deciding the level of output only.
+   OPTIONS: 1) Both (A) and (R) are true.  2) Both (A) and (R) are false.  3) (A) is false, while (R) is true.  4) (A) is true, but (R) is not a correct explanation of (A).
+   ANSWER: (4) (A) is true, but (R) is not a correct explanation of (A).
+   WHY: The firm is a price-taker because it is tiny relative to the market and sells a homogeneous product, so price is set by industry demand and supply. Deciding only output is a result of being a price-taker, not the reason for it.
+
+[A-R] (Jun 2014 · Paper III) Assertion (A): A monopoly firm's revenue curve is downward sloping from left to right. / Reason (R): The monopoly firm does not simultaneously enjoy the freedom to determine both price and quantity to be sold according to its whims and fancy.
+   OPTIONS: 1) Both (A) and (R) are true.  2) Both (A) and (R) are false.  3) (A) is true, but (R) is false.  4) (A) is false, but (R) is true.
+   ANSWER: (1) Both (A) and (R) are true.
+   WHY: The monopolist faces the downward-sloping market demand curve, so its AR curve slopes down. Because of that curve it can fix either price or quantity, not both — demand decides the other. Both statements are true.
+
+[A-R] (Jun 2019) Assertion (A): At times, a business may face the situation where it has to shut down its operations. / Reason (R): If the revenue is less than its variable cost, the operation should be closed down.
+   OPTIONS: 1) (A) is correct but (R) is not correct  2) (A) and (R) both are correct and (R) is the right explanation of (A)  3) (A) and (R) both are correct and (R) is not the right explanation of (A)  4) Both (A) and (R) are incorrect
+   ANSWER: (1) (A) is correct but (R) is not correct
+   WHY: A is clearly true. The standard short-run shut-down rule is: close when price falls below average variable cost, i.e. total revenue does not even cover total variable cost. Note: by that textbook rule R looks correct and explains A, which points to option (2);
+
+[A-R] (Jun 2019) Assertion (A): The U-shaped long-run average cost curve is based on the assumption that economies of scale prevail at small levels of production and diseconomies of scale prevail at larger levels of production. / Reason (R): Decreasing returns to scale arise primarily because as the scale of operation increases, it becomes ever more difficult to manage the firm effectively.
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the right explanation of (A)  2) Both (A) and (R) are correct but (R) is not the right explanation of (A)  3) (A) is correct and (R) is not correct  4) Both (A) and (R) are incorrect
+   ANSWER: (2) Both (A) and (R) are correct but (R) is not the right explanation of (A)
+   WHY: A is the standard explanation of the U-shaped LAC. R (managerial difficulty) is a true cause of diseconomies, but it explains only the rising part of the curve, not the whole U shape, so it is not the explanation of A.
+
+[TWO-STATEMENT] (Dec 2023) Given below are two statements: / Statement I: Macroeconomists can only back-test their models against data that may be of questionable provenance. / Statement II: Macroeconomic variables elude the scientific method of testing hypotheses with repeated experiments. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is true but Statement II is false  4) Statement I is false but Statement II is true
+   ANSWER: (1) Both Statement I and Statement II are true
+   WHY: Passage-based: both statements reflect the passage — macro models can only be back-tested on questionable data and macro variables cannot be tested by repeated experiments.
+
+[TWO-STATEMENT] (Dec 2019) The following are the two statements regarding elasticity of demand and its measurement: / Statement I: On every point on the straight-line demand curve, the point elasticities are all equal. / Statement II: On every point on the rectangular hyperbola shaped demand curve, the point elasticities are not equal. Select the correct option for those below:
+   OPTIONS: 1) Both the statements are correct  2) Both the statements are not correct  3) Statement I is correct while statement II is incorrect  4) Statement I is incorrect while statement II is correct
+   ANSWER: (2) Both the statements are not correct
+   WHY: Both statements are wrong: on a straight-line demand curve, elasticity differs at every point (∞ at the top, 0 at the bottom); on a rectangular hyperbola, elasticity is equal (unity) at every point.
+
+[TWO-STATEMENT] (Jan 2017 · Paper II) The short-run production function for a firm is Q = –L³ + 15L² + 10L, where Q is output and L is units of labour which are homogeneous but not perfectly divisible (change in labour does not tend to zero). / Statement I: The marginal product of the 5th unit of labour is 85. / Statement II: The average product of the 5th unit of labour is 60.
+   OPTIONS: 1) Both the Statements are true  2) Both the Statements are false  3) Statement I is true, while Statement II is false  4) Statement I is false, but Statement II is true
+   ANSWER: (4) Statement I is false, but Statement II is true
+   WHY: Labour is not divisible, so use discrete MP: Q(5) = –125 + 375 + 50 = 300; Q(4) = –64 + 240 + 40 = 216; MP = 300 – 216 = 84, not 85. AP = 300 ÷ 5 = 60. Trap: the derivative –3L² + 30L + 10 gives 85, but that assumes tiny changes in L.
+
+[MULTI-STATEMENT] (Jun 2024) Which of the following are true about the equilibrium of the Industry in long run under perfect competition? / A. The long-run supply and demand for the product of the industry should be in equilibrium / B. All firms in the industry should be in long run equilibrium by equating price with long-run marginal cost (P=LMC) / C. There should be tendency for the new firms to enter the industry, or for the existing firms to leave it / D. The firms are earning zero economic profits with price being equal to long-run minimum average cost (P=min. LAC) E The firms would not have adjusted their size of plants when there is long-run equilibrium (P=LMC) / Choose the correct answer from the options given b
+   OPTIONS: 1) A, B & C only  2) C, D & E only  3) A, B & D only  4) B, C & D only
+   ANSWER: (3) A, B & D only
+   WHY: Long-run industry equilibrium under perfect competition: industry demand = supply (A), every firm has P = LMC (B), and P = minimum LAC with zero economic profit, so there is NO tendency to enter or exit (D). C and E are wrong.
+
+[MULTI-STATEMENT] (Jun 2026) Which of the Following is True for Monopoly? / A. Monopoly firm is a price taker / B. Monopoly firm is a price maker / C. Monopoly firm can either decide on price or quantity / D. Monopoly firm has a constant marginal cost curve / E. Monopoly firm can produce even when average cost is increasing / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) A, D and E Only  2) B, C and E only  3) A, C and E only  4) B, D and E only
+   ANSWER: (2) B, C and E only
+   WHY: A monopolist is a price maker (B), but because it faces a downward-sloping demand curve it can fix either price or quantity, not both (C). It can produce where AC is rising (E), as long as MR = MC and price covers cost. A is wrong because price-taking is perfe
+
+[MULTI-STATEMENT] (Jun 2026) Which of the Following are True for the Cardinal Utility Theory / A. The utility of each commodity is measurable / B. The utility of each commodity is not measurable / C. The utility gained from successive units of a commodity diminishes / D. There is consistency and transitivity of choice / E. There is constant marginal utility of money / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) A, D, and E only  2) A, C, and D only  3) B, D, and E only  4) A, C, and E only
+   ANSWER: (4) A, C, and E only
+   WHY: The cardinal (Marshallian) utility approach assumes utility can be measured in units ("utils") (A), marginal utility diminishes (C), and the marginal utility of money is constant (E). Consistency and transitivity of choice (D) belong to the ordinal or indiffer
+
+[DIRECT] (Dec 2025) Identify the correct equation of Cobb-Douglas production function :
+   OPTIONS: 1) Q = A + LᵅKᵝ  2) Q = A × LᵅKᵝ  3) Q = A ÷ LᵅKᵝ  4) Q = A − LᵅKᵝ
+   ANSWER: (2) Q = A × LᵅKᵝ
+   WHY: Cobb–Douglas production function: Q = A·Lᵅ·Kᵝ, where A = technology/efficiency, α and β = output elasticities of labour and capital. If α + β = 1 → constant returns to scale.
+
+[DIRECT] (Dec 2025) Which of the followings are the properties of Indifference Curve ? / A. Indifference curve slopes downward to right / B. Indifference curve is concave to origin / C. Indifference curve is convex to origin / D. Indifference curves cannot intersect each other but can be tangent to each other / E. Higher indifference curve represents higher level of satisfaction / Choose the correct answer from the options given below :
+   OPTIONS: 1) A, B, D and E Only  2) A, C, D and E Only  3) A, C and E Only  4) A, B, C and D Only
+   ANSWER: (3) A, C and E Only
+   WHY: Indifference curves slope downward (A), are convex to the origin due to diminishing MRS (C), and a higher IC = higher satisfaction (E). They can neither intersect nor be tangent to each other.
+
+[DIRECT] (Dec 2025) Which of the followings is not valid for ordinal school of consumer preferences ?
+   OPTIONS: 1) Consumer preferences can be plotted on an indifference curve  2) Ranking of Utility is important  3) Magnitude of Utility is important  4) Utility is not additive
+   ANSWER: (3) Magnitude of Utility is important
+   WHY: Ordinal utility (Hicks–Allen) ranks preferences; magnitude is not measurable. Measuring magnitude of utility is the CARDINAL (Marshall) approach.
+
+[DIRECT] (Dec 2025) Under which of the following, a firm well publicized changes in price and price changes are generally followed by the rival firms. This kind of price leadership may not necessarily come from the largest firm of the industry.
+   OPTIONS: 1) Biometric Price Leadership  2) Barometric Price Leadership  3) Price Leadership by low cost firm  4) Price Leadership by dominant firm
+   ANSWER: (2) Barometric Price Leadership
+   WHY: Barometric price leadership: a firm (not necessarily the largest) that reads market conditions well announces price changes, and others follow. Dominant-firm and low-cost-firm leadership are the other types.
+
+[DIRECT] (Dec 2025) Suppose a production function is given as Q = − L³ + 5L² + 10L Which law of production is revealed by this production function :
+   OPTIONS: 1) Law of diminishing return  2) Law of increasing return  3) Law of constant return  4) Law of return to scale
+   ANSWER: (1) Law of diminishing return
+   WHY: MP = dQ/dL = −3L² + 10L + 10, which eventually falls as L increases (negative L³ term) — the law of diminishing returns (law of variable proportions).
+
+[DIRECT] (Jun 2025) The type of market where few sellers are selling competing products to many buyers is known as:
+   OPTIONS: 1) Monopoly  2) Monopolistic Competition  3) Oligopoly  4) Perfect Competition
+   ANSWER: (3) Oligopoly
+   WHY: Oligopoly = few sellers, interdependent decisions, competing products (homogeneous or differentiated).
+
+[DIRECT] (Jun 2025) Which of the following formula correctly show the relationship between Average Revenue (AR), Marginal Revenue (MR) and Price elasticity of demand?
+   OPTIONS: 1) 𝑀𝑅 = 𝐴𝑅 + 𝑒 − 1  2) 𝐴𝑅 = 𝑀𝑅 × 𝑒−1 𝑒  3) 𝑀𝑅 = 𝐴𝑅 × 𝑒−1 𝑒  4) 𝑀𝑅 = 𝐴𝑅 + 𝑒−1 𝑒 + 1
+   ANSWER: (3) 𝑀𝑅 = 𝐴𝑅 × 𝑒−1 𝑒
+   WHY: MR = AR × (e − 1)/e. If e = 1, MR = 0; if e > 1, MR > 0.
+
+[DIRECT] (Jun 2025) Identify the factors that determine the demand. / A. Price of the Commodity / B. Income of the Consumer / C. Taste and Preferences of Consumer / D. Size of Population / Choose the correct answer from the options given below:
+   OPTIONS: 1) A and B Only  2) A, B and C Only  3) B, C and D Only  4) A, B, C and D
+   ANSWER: (4) A, B, C and D
+   WHY: Demand depends on own price, consumer income, tastes & preferences, prices of related goods, population size, expectations etc. All four.
+
+[DIRECT] (Jun 2025) Which of the following are part of microeconomics? / A. Product pricing / B. Consumer behaviour / C. Interest rate / D. Factor pricing / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C Only  2) A, B and D Only  3) A and D Only  4) A, B, C and D
+   ANSWER: (2) A, B and D Only
+   WHY: Microeconomics: product pricing, consumer behaviour, factor pricing (rent, wages), theory of the firm. Interest rate level and national income are macro (as per key).
+
+[DIRECT] (Jun 2025) Identify the areas of macroeconomics: / A. National Income / B. Balance of Payments / C. Level of savings and investment / D. Location of industry / E. Behaviour of firms / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C Only  2) B, C and E Only  3) B, C and D Only  4) A, B, C, D and E
+   ANSWER: (1) A, B and C Only
+   WHY: Macroeconomics: national income, BoP, aggregate savings & investment, employment, inflation. Location of industry and behaviour of firms are micro.
+
+[DIRECT] (Jun 2024) Which one of the following is a correct assumption of Law of Diminishing Returns to a variable Input?
+   OPTIONS: 1) Labour and Capital are the only variable inputs  2) The units of Labour and Capital are homogeneous  3) The state and technology is not given  4) Input prices are given
+   ANSWER: (4) Input prices are given
+   WHY: Law of diminishing returns assumes: only one input varies (others fixed), units of the variable input are homogeneous, technology is given and input prices are given.
+
+[DIRECT] (Jun 2024) Which one of the following is NOT true about the relationship between Average Cost (AC) and Marginal Cost (MC)?
+   OPTIONS: 1) When MC is falling, the rate of fall in MC is greater than that of AC  2) When MC increases, AC also increase but at a lower rate. However, there is a range of output where MC begins to increase while AC continue to decrease  3) When AC is constant, AC<MC  4) MC curve intersects AC curve at its minimum
+   ANSWER: (3) When AC is constant, AC<MC
+   WHY: When AC is constant, MC = AC (not AC < MC). MC falls faster than AC, rises before AC starts rising, and cuts AC at its minimum.
+
+[DIRECT] (Jun 2024) Which among the following are the key aspects/ determinants for an equilibrium under monopolistic competition? / A. The mobility of factors of production / B. The Price / C. Imperfect knowledge about the market / D. The Nature of the Product / E. The amount of advertising outlay / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, D & E only  2) A, B & C only  3) B, C & D only  4) C, D & E only
+   ANSWER: (1) B, D & E only
+   WHY: Chamberlin: equilibrium under monopolistic competition has three dimensions — price, nature of product (product variation) and selling (advertising) costs.
+
+[DIRECT] (Jun 2024) Which one of the following is not a basic property of Indifference curve?
+   OPTIONS: 1) Indifference curve slope downwards to right  2) Indifference curve of imperfect substitutes are convex to the origin  3) Indifference curve either intersect or are tangent to one another  4) Upper indifference curves indicate a higher level of satisfaction
+   ANSWER: (3) Indifference curve either intersect or are tangent to one another
+   WHY: Indifference curves can NEVER intersect or be tangent to each other (it would mean the same combination gives two satisfaction levels). The other three are basic properties.
+
+[DIRECT] (Dec 2023) Which one of the following statements is the most relevant to the substitution effect?
+   OPTIONS: 1) In the real world, substitution effect is much larger than the income effect  2) Most of the goods are not reasonable substitutes  3) In reality, the income effect represents its predominance over the substitution effect  4) Substitution and income effects cannot be separated easily
+   ANSWER: (1) In the real world, substitution effect is much larger than the income effect
+   WHY: Empirical studies show that in the real world the substitution effect is usually much larger than the income effect (because most goods form a small part of the budget), which is why demand curves slope downward.
+
+[DIRECT] (Dec 2023) Identify the source of oligopoly which is also applicable to monopoly firms:
+   OPTIONS: 1) Economies of scale may operate over a small range of outputs  2) Huge capital investments and specialized inputs are required to enter the market  3) Large firms may own a patent for the exclusive right to produce a commodity  4) New firms have chances to win customer loyalty
+   ANSWER: (2) Huge capital investments and specialized inputs are required to enter the market
+   WHY: High capital investment and specialised inputs are an entry barrier that creates both oligopoly and monopoly.
+
+[DIRECT] (Dec 2023) Which one of the following statements does not support the concept of third degree price discrimination?
+   OPTIONS: 1) The firm must have monopoly power  2) This type of price discrimination is most likely to occur in the manufacturing industries  3) The firm must be able to keep the two markets separate  4) The price elasticity and demand for the commodity must be different in the two markets
+   ANSWER: (2) This type of price discrimination is most likely to occur in the manufacturing industries
+   WHY: Third-degree price discrimination needs monopoly power, separable markets and different elasticities. It is common in services (cinema, railways, electricity), not mainly in manufacturing.
+
+[DIRECT] (Dec 2023) Which one of the following concepts measures the amount of capital that the firm can give up by using one additional unit of labour and still remain on the same isoquant?
+   OPTIONS: 1) Diminishing Marginal Rate of Substitution  2) Economic Trade-off Region  3) Diminishing Marginal Rate of Technical Substitution  4) Diminishing Marginal Utility
+   ANSWER: (3) Diminishing Marginal Rate of Technical Substitution
+   WHY: MRTS of labour for capital = amount of capital the firm can give up for one more unit of labour while staying on the same isoquant; it diminishes along a convex isoquant.
+
+[DIRECT] (Dec 2023) Which of the following are relevant in technological innovations? / a. Most innovations are incremental / b. Most innovations involve the commercial utilization of ideas / c. Innovations cannot be explained with isoquants / d. Introduction of innovations is not stimulated by strong domestic rivalry and geographic concentrations / e. The risk in introducing innovations is usually high / Choose the correct answer from the options given below:
+   OPTIONS: 1) b, d and e only  2) a, c and e only  3) a, b and e only  4) a, b and c only
+   ANSWER: (3) a, b and e only
+   WHY: Most innovations are incremental, involve commercial use of ideas, and carry high risk. Innovation is stimulated by strong domestic rivalry and clusters (Porter) — so d is false; innovations can be shown by isoquant shifts.
+
+[DIRECT] (Dec 2023) Which of the following are relevant in deciding among different courses of action, the manager needs to consider the differential revenue and costs of alternatives? / a. Opportunity costs and economic profits / b. Fixed and Sunk Costs / c. Marginal Revenue and Marginal Cost / d. Incremental and marginal costs / e. Economies and dis-economies of scale / Choose the correct answer from the options given below:
+   OPTIONS: 1) A and D Only  2) B and C Only  3) D and E Only  4) A and B Only
+   ANSWER: (1) A and D Only
+   WHY: Differential (incremental) analysis considers opportunity costs/economic profit and incremental & marginal costs. Sunk costs are irrelevant to decisions.
+
+[DIRECT] (Dec 2023) Which one of the following is the reason, as per the given passage, for crises in economic modelling?
+   OPTIONS: 1) Aggregating billions of micro truths into one macro truth  2) Only equalization factors are considered in economic models  3) Economic activities are not sufficient to study the macro environment  4) Human beings behave irrationally
+   ANSWER: (1) Aggregating billions of micro truths into one macro truth
+   WHY: Passage-based: crises in economic modelling arise from aggregating billions of micro truths into one macro truth.
+
+[DIRECT] (Dec 2023) Which of the following, as per the passage, are the major contribution of economics? / a. Buyers behavior towards the products / b. Firm's behaviors for maximising profit / c. Retailers behavior to maximize sale / d. Market behavior to the most efficient prices / e. Stakeholder's behaviors to maximise wealth / Choose the correct answer from the options given below:
+   OPTIONS: 1) a, b and d only  2) a, b and c only  3) b, d and e only  4) a, b and e only
+   ANSWER: (1) a, b and d only
+   WHY: Passage-based: the major contributions of economics are explaining buyers' behaviour, firms' profit-maximisation and markets' discovery of efficient prices.
+
+[DIRECT] (Dec 2023) Which of the following is the reason, as per the passage, for driving more effective macro policies?
+   OPTIONS: 1) Assumption that markets return to equilibrium after shocks  2) Improved economic models are capable to understand qualitative and quantitative factors  3) Economics has fared reasonably well during financial crises  4) Every small measure is not capable to predict economic outcomes
+   ANSWER: (2) Improved economic models are capable to understand qualitative and quantitative factors
+   WHY: Passage-based: improved models that capture both qualitative and quantitative factors drive more effective macro policy.
+
+[DIRECT] (Jun 2023) Which of the following form of market organization is the most prevalent in the manufacturing sector?
+   OPTIONS: 1) Perfect competition  2) Monopolistic competition  3) Oligopoly  4) Duopoly
+   ANSWER: (3) Oligopoly
+   WHY: Oligopoly is the most prevalent market form in manufacturing (cars, steel, cement, telecom) because of large scale and entry barriers.
+
+[DIRECT] (Jun 2023) Empirical studies that Long-run Average Cost (LAC) curve is:
+   OPTIONS: 1) L-shaped  2) U-shaped  3) S-shaped  4) V-shaped
+   ANSWER: (1) L-shaped
+   WHY: Empirical studies (e.g., Johnston) show that the long-run average cost curve is L-shaped — costs fall and then remain nearly constant.
+
+[DIRECT] (Jun 2023) Under which of the following market structures, products are differentiated and close substitutes? / a) Perfect competition / b) Monopolistic competition / c) Oligopoly / d) Duopoly / e) Monopoly / Choose the correct answer from the options given below:
+   OPTIONS: 1) a, b and c only  2) b, c and d only  3) c, d and e only  4) a, c and d only
+   ANSWER: (2) b, c and d only
+   WHY: Differentiated products that are close substitutes exist under monopolistic competition, and under differentiated oligopoly/duopoly.
+
+[DIRECT] (Jun 2023) Which of the following cause demand of a product to increase? / a) An increase in consumer's income. / b) An increase in the prices of substitutes. / c) An increase in the price of complements. / d) An increase in the number of substitutes. / e) An increased taste for the commodity. / Choose the correct answer from the options given below:
+   OPTIONS: 1) a, b and c only  2) c, d and e only  3) b, d and e only  4) a, b and e only
+   ANSWER: (4) a, b and e only
+   WHY: Demand increases (curve shifts right) with higher income (normal goods), higher price of substitutes and increased taste. Higher price of complements and more substitutes reduce demand.
+
+[DIRECT] (Jun 2023) According to the theory of contestable markets, vigorous competition can take place even among few sellers if ______ and _______. / a) Product is differentiated / b) Demand is infinitely elastic / c) Entry into the market is absolutely free / d) There are strong entry-exit barriers / e) Exit from the market is entirely costless. / Choose the correct answer from the options given below:
+   OPTIONS: 1) a and d only  2) b and e only  3) a and c only  4) c and e only
+   ANSWER: (4) c and e only
+   WHY: Contestable markets theory (Baumol, Panzar, Willig): even a few firms behave competitively if entry is absolutely free and exit is costless ("hit-and-run" entry).
+
+[DIRECT] (Dec 2019) ‘Maximization of firm’s growth rate subject to managerial and financial constraints’ as one of the important alternative objectives of especially large business corporation was pleaded by:
+   OPTIONS: 1) Milton Friedman  2) Robin Marris  3) Cyert and March  4) H.A. Simon
+   ANSWER: (2) Robin Marris
+   WHY: Robin Marris (1964) proposed maximisation of the firm's balanced growth rate subject to managerial and financial constraints. Baumol = sales maximisation; Williamson = managerial utility; Cyert & March = behavioural theory.
+
+[DIRECT] (Dec 2019) Which two of the following statements are true? / (a) A simple monopoly firm always earns super normal profit. / (b) Sweezy’s kinked demand curve model is the best known model explaining relatively more satisfactory behaviour of oligopoly firm for price rigidity. / (c) A perfectly competitive firm is price-taker. / (d) Firms under monopolistic competition earn only normal profits / Choose the correct option from those below:
+   OPTIONS: 1) (a) and (d)  2) (b) and (d)  3) (b) and (c)  4) (a) and (c)
+   ANSWER: (3) (b) and (c)
+   WHY: Sweezy's kinked demand curve explains price rigidity in oligopoly (b), and a perfectly competitive firm is a price taker (c). A monopolist may earn losses in the short run; monopolistic firms earn super-normal profits in the short run.
+
+[DIRECT] (Dec 2019) On which of the following assumptions, the theory of consumer behaviour or cardinal utility approach is NOT based?
+   OPTIONS: 1) Consumer is rational  2) Limited money income of the consumer  3) Maximisation of total satisfaction  4) Diminishing marginal utility of money
+   ANSWER: (4) Diminishing marginal utility of money
+   WHY: The cardinal utility approach assumes MU of MONEY is constant. Diminishing MU of money is therefore not its assumption.
+
+[DIRECT] (Dec 2024) Which of the following curves cannot be U-shaped?
+   OPTIONS: 1) A.V.C Curve  2) A.F.C Curve  3) A.C Curve  4) M.C Curve
+   ANSWER: (2) A.F.C Curve
+   WHY: AFC = TFC/Q keeps falling as output rises (rectangular hyperbola) — it can never be U-shaped. AVC, AC and MC are U-shaped.
+
+[DIRECT] (Dec 2024) Total production is maximum when
+   OPTIONS: 1) Average production is maximum  2) Marginal production is maximum  3) Marginal production is zero  4) Average production is zero
+   ANSWER: (3) Marginal production is zero
+   WHY: TP is maximum when MP = 0. When MP is maximum, TP rises at its fastest rate (point of inflexion). AP is maximum where MP = AP.
+
+[DIRECT] (Dec 2024) Which of the following are the assumptions of oligopoly? / A. One seller and large number of buyers / B. A few sellers and a large number of buyers / C. Large number of sellers and large number of buyers / D. Entry of a new seller is restricted / E. Firms' interdependence / Choose the correct answer from the options given below:
+   OPTIONS: 1) C, D, E Only  2) A, B, C Only  3) B, D, C Only  4) B, D, E Only
+   ANSWER: (4) B, D, E Only
+   WHY: Oligopoly: few sellers with many buyers (B), barriers to entry (D), interdependence of firms (E), price rigidity (kinked demand).
+
+[DIRECT] (Dec 2024) Which of the following is correct?
+   OPTIONS: 1) A firm under perfect competition is in equilibrium where AR = MR.  2) A firm under monopoly is in equilibrium where TR = MR.  3) A firm under monopolistic competition is in equilibrium where AC = MC.  4) A firm under oligopoly is in equilibrium where MR = MC.
+   ANSWER: (4) A firm under oligopoly is in equilibrium where MR = MC.
+   WHY: Under every market form the profit-maximising equilibrium condition is MR = MC (with MC cutting MR from below). Options 1–3 are wrong conditions.
+
+[DIRECT] (Dec 2024) When all the factors of production are changed in the same proportion, it is called:
+   OPTIONS: 1) Law of unequal proportion  2) Law of return to scale  3) Law of return to a factor  4) Law of variable proportion
+   ANSWER: (2) Law of return to scale
+   WHY: Returns to scale = all factors changed in the same proportion (long run). Law of variable proportions = only one factor varied (short run).
+
+[DIRECT] (Dec 2024) When the price of good X rises, the demand for substitute good Y will:
+   OPTIONS: 1) Rise  2) Fall  3) Remain unchanged  4) Falls initially and then rises
+   ANSWER: (1) Rise
+   WHY: For substitutes, cross elasticity is positive: if price of X rises, demand for its substitute Y rises (e.g., tea and coffee).
+
+[DIRECT] (Jun 2026) A pricing practice in which setting of a price target by a firm and then developing a product that would allow the firm to maximize total profit at that price is known as;
+   OPTIONS: 1) Peak load pricing  2) Tying pricing  3) Price lining  4) Target costing (target pricing)
+   ANSWER: (4) Target costing (target pricing)
+   WHY: Target pricing or target costing starts from the price the market will pay. The firm takes off its target profit to get the allowable cost and then designs the product to meet that cost (price - profit = cost). Price lining means offering goods at a few set pr
+
+[DIRECT] (Jun 2026) Which of the following is correct for perfectly elastic demand curve
+   OPTIONS: 1) E >1  2) E < 1  3) E = 0  4) E = ∞
+   ANSWER: (4) E = ∞
+   WHY: A perfectly elastic demand curve is horizontal: even a tiny price rise makes quantity demanded fall to zero, so Ed = infinity. E = 0 is perfectly inelastic (a vertical curve), E > 1 is elastic and E < 1 is inelastic.
+
+[DIRECT] (Jun 2026) Which one of the following is a condition of market equilibrium ?
+   OPTIONS: 1) Slope of marginal cost curve is less than the slope of marginal revenue curve  2) Slope of marginal revenue curve is more than and equal to the slope of marginal cost curve  3) Slope of marginal cost curve is equal to the slope of average cost curve  4) Slope of marginal cost curve is more than the slope of marginal revenue curve
+   ANSWER: (4) Slope of marginal cost curve is more than the slope of marginal revenue curve
+   WHY: For a firm's equilibrium, the first-order condition is MR = MC. The second-order condition is that MC must cut MR from below, so at the equilibrium point the slope of MC is greater than the slope of MR. This condition is what tells a profit maximum apart from 
+
+[DIRECT] (Sep 2026 RE) Which of the following are the types of Oligopoly ? / A. Pure Oligopoly or Perfect Oligopoly / B. Strategic Oligopoly / C. Open and Closed Oligopoly / D. Collusive and Competitive Oligopoly / E. Partial or Full Oligopoly / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, E Only  2) A, C, D, E Only  3) B, C, D, E Only  4) A, B, D, E Only
+   ANSWER: (2) A, C, D, E Only
+   WHY: Standard types of oligopoly: pure/perfect vs differentiated/imperfect (A), open vs closed (C), collusive vs competitive (D), partial vs full (E), plus organised/syndicated. 'Strategic oligopoly' is not a recognised type — strategy is a feature of all oligopoli
+
+[DIRECT] (Sep 2026 RE) Which of the following statements about the relationship between Average Cost (AC) and Marginal Cost (MC) is incorrect?
+   OPTIONS: 1) When AC is falling, MC is below AC.  2) When AC is rising, MC is above AC.  3) The MC curve cuts the AC curve at its maximum point.  4) Both AC and MC curves are U-shaped due to the law of variable proportions.
+   ANSWER: (3) The MC curve cuts the AC curve at its maximum point.
+   WHY: MC cuts AC at AC's MINIMUM point, not its maximum, so statement 3 is incorrect. The others are true: when MC < AC, AC falls; when MC > AC, AC rises; both are U-shaped because of the law of variable proportions. Example: if your new test score is below your ave
+
+[DIRECT] (Dec 2014 · Paper II) The inverse relationship between variations in the price and quantity demanded is not due to
+   OPTIONS: 1) Income Effects  2) Substitution Effects  3) Future Expectations  4) Law of Diminishing Marginal Utility
+   ANSWER: (3) Future Expectations
+   WHY: The law of demand is explained by the income effect, the substitution effect and diminishing marginal utility. Expectations of future price changes are an exception to the law: if people expect prices to rise, they buy more even at a higher price.
+
+[DIRECT] (Dec 2014 · Paper II) Consumer is said to be in equilibrium, maximizing his total utility, when
+   OPTIONS: 1) the marginal utilities of the two goods consumed are equal.  2) the proportions of the marginal utilities and respective prices are equal.  3) the consumer gets full satisfaction from the consumption.  4) the consumer feels satisfied with his expenditure on the various goods.
+   ANSWER: (2) the proportions of the marginal utilities and respective prices are equal.
+   WHY: Under the law of equi-marginal utility, the consumer is in equilibrium when MUx/Px = MUy/Py, so marginal utility per rupee is the same for every good. Equal marginal utilities alone (A) is enough only when the prices are equal.
+
+[DIRECT] (Dec 2014 · Paper II) Statement (A): The isoquant curves are drawn convex to the origin due to diminishing technical rate of substitution. Statement (B): The lesser the convexity of the isoquant curve the greater the possibility of the complementarity of the two inputs.
+   OPTIONS: 1) Statements (A) and (B) both are correct.  2) Statement (A) is correct but (B) is incorrect.  3) Statement (A) is incorrect but (B) is correct.  4) Statements (A) and (B) both are incorrect.
+   ANSWER: (2) Statement (A) is correct but (B) is incorrect.
+   WHY: A is right: a diminishing MRTS makes isoquants convex. B has it backwards. A flatter, less convex isoquant means the inputs substitute easily (a straight line means perfect substitutes). Strong convexity, up to an L-shape, means the inputs are complements.
+
+[DIRECT] (Dec 2014 · Paper III) Monopolists prefer to sell the products in the markets with
+   OPTIONS: 1) Elastic demand  2) Unitary elastic demand  3) Inelastic demand  4) Absence of elasticity of demand
+   ANSWER: (1) Elastic demand
+   WHY: A profit-maximising monopolist sets MR = MC, and MC is positive, so MR must be positive. MR = P(1 − 1/e) is positive only when e > 1. So the monopolist always operates where demand is elastic and never on the inelastic part.
+
+[DIRECT] (Dec 2014 · Paper III) Cost-plus pricing is considered appropriate for: / I. Product Tailoring / II. Public Utility Pricing / III. Refusal Pricing / IV. Monopoly Pricing
+   OPTIONS: 1) I and II only  2) I, II and III only  3) II, III and IV only  4) III and IV only
+   ANSWER: (2) I, II and III only
+   WHY: Joel Dean lists the uses of cost-plus pricing as product tailoring (designing a product to fit a price), regulated public-utility pricing ('fair return' on cost) and refusal pricing (a floor below which an order is refused). A monopolist prices by demand (MR =
+
+[DIRECT] (Dec 2015 · Paper II) The Marshallian utility analysis is based on a less valid assumption of:
+   OPTIONS: 1) cardinal measurability of the utility  2) given marginal utility of money  3) diminishing marginal utility of the goods  4) additivity of the utility
+   ANSWER: (2) given marginal utility of money
+   WHY: Marshall assumed the marginal utility of money stays constant, so money can be used to measure utility. This is the least realistic assumption: when a consumer spends money, the money left becomes more valuable to them, so its marginal utility changes.
+
+[DIRECT] (Dec 2015 · Paper II) Firms producing and selling a large variety of goods will generally follow:
+   OPTIONS: 1) Cost plus pricing  2) Marginal pricing  3) Skimming pricing  4) Product line pricing
+   ANSWER: (4) Product line pricing
+   WHY: When a firm sells many related products, it sets prices for the whole line together, taking account of cost, demand and competition between its own items. This is product line pricing.
+
+[DIRECT] (Dec 2015 · Paper III) Economic capacity of a plant represents its:
+   OPTIONS: 1) maximum physical output level  2) average output level over a period  3) break-even output and sales level  4) output level that equates the average and the marginal costs
+   ANSWER: (4) output level that equates the average and the marginal costs
+   WHY: Economic (optimum) capacity is the output at which average cost is lowest. That is where MC cuts AC, so AC = MC. Maximum physical output is the technical capacity, which is a different idea.
+
+[DIRECT] (Dec 2015 · Paper III) In case the elasticity of demand on an average revenue curve is equal to unity, the marginal revenue will be:
+   OPTIONS: 1) more than unity  2) equal to unity  3) equal to a fraction of unity  4) equal to zero
+   ANSWER: (4) equal to zero
+   WHY: MR = AR × (e − 1)/e. When e = 1, MR = AR × 0 = 0. That is why total revenue is at its maximum at unit elasticity.
+
+[DIRECT] (Dec 2018) The monopoly involves a social cost mainly due to its emphasis on which one of the following?
+   OPTIONS: 1) Earning net profit in all possible situations  2) Charging different prices from different categories of buyers of the same product  3) Attempting to stall entry of other firms in the market  4) Lower output at a higher cost in a normal profit situation
+   ANSWER: (4) Lower output at a higher cost in a normal profit situation
+   WHY: A monopolist sets MR = MC and produces less than the competitive output, at a point above the minimum of average cost. Society gets less output at a higher cost and price. This deadweight loss is the social cost of monopoly.
+
+[DIRECT] (Dec 2018) The inverse relationship between the variation in the price and the variation in the quantity demanded is not due to
+   OPTIONS: 1) Price effect  2) Gossen's laws of consumption  3) Entry and exit of buyers  4) Law of substitution
+   ANSWER: (4) Law of substitution
+   WHY: Demand curves slope down because of the price effect (income plus substitution effects), diminishing marginal utility (Gossen's first law) and buyers entering or leaving the market as price changes. The key treats the "law of substitution", meaning the equi-ma
+
+[DIRECT] (Dec 2018) Production function is based on which combination of the main characteristics of the inputs from the following? / (i) Substitutability / (ii) Complementarity / (iii) Flexibility / (iv) Specificity
+   OPTIONS: 1) Only (iii) and (iv)  2) Only (i), (ii) and (iv)  3) Only (i) and (ii)  4) Only (ii), (iii) and (iv)
+   ANSWER: (2) Only (i), (ii) and (iv)
+   WHY: Inputs in a production function can substitute for one another to some extent, must be used together (complementarity) and are partly specialised to particular uses (specificity). Flexibility is not one of the standard features.
+
+[DIRECT] (Dec 2018) Cardinal utility analysis of consumer's behaviour is based on which combination of the following assumptions? / (i) Utility is measurable in terms of cardinal numbers. / (ii) Constancy of the marginal utility of money. / (iii) Utilities of different goods are interdependent. / (iv) Gossen's first law of consumption.
+   OPTIONS: 1) Only (iii) and (iv)  2) Only (i), (ii) and (iv)  3) Only (ii), (iii) and (iv)  4) Only (i) and (ii)
+   ANSWER: (2) Only (i), (ii) and (iv)
+   WHY: Marshall's cardinal approach assumes utility can be measured in numbers (utils), the marginal utility of money is constant, and marginal utility diminishes (Gossen's first law). It assumes the utilities of different goods are independent, not interdependent.
+
+[DIRECT] (Jan 2017 · Paper II) The Kinked demand curve model of oligopoly was developed by:
+   OPTIONS: 1) Augustin Cournot  2) Stackelberg  3) Edgeworth  4) Sweezy
+   ANSWER: (4) Sweezy
+   WHY: Paul Sweezy (1939) gave the kinked demand curve to explain price rigidity in oligopoly (Hall and Hitch gave a similar idea in the UK).
+
+[DIRECT] (Jan 2017 · Paper II) For the success of the penetration price policy, which one of the following is not desirable?
+   OPTIONS: 1) Short-run demand for the product to have elasticity greater than unity  2) Availability of economies of large scale production  3) Product to have very low cross-elasticity of demand  4) Easy acceptance and adoption of the product by the consumers
+   ANSWER: (3) Product to have very low cross-elasticity of demand
+   WHY: Penetration pricing works by pulling buyers away from rival products with a low price, which needs high cross-elasticity of demand. Low cross-elasticity means customers won't switch, so it is not desirable.
+
+[DIRECT] (Jan 2017 · Paper III) In which one of the following market situations is pricing above the prevailing market price used as a more common practice?
+   OPTIONS: 1) Markets where the selling firms face perfect competitive situations  2) Markets where the selling firms want to gain popularity of products having high cross elasticity of demand  3) Markets where sellers rely on their customers' high propensity to consume a prestigious commodity  4) Markets where the selling firms have entered into the stages of maturity and saturation
+   ANSWER: (3) Markets where sellers rely on their customers' high propensity to consume a prestigious commodity
+   WHY: Prestige pricing: for status goods, a higher price signals quality and buyers are willing to pay it. Under perfect competition, high cross-elasticity or maturity, pricing above market would lose sales.
+
+[DIRECT] (Jul 2016 · Paper II) Out of the following, which is not a major component of Gross Domestic Product (GDP)?
+   OPTIONS: 1) Personal Consumption Expenditure  2) Gross Private Domestic Investment  3) Net Personal Income  4) Net Exports
+   ANSWER: (3) Net Personal Income
+   WHY: By the expenditure method, GDP = C + I + G + (X − M): consumption, gross investment, government purchases and net exports. Personal income is a different (income-side, after transfers) aggregate, not a component of GDP.
+
+[DIRECT] (Jul 2016 · Paper II) Ordinal utility analysis of the consumer's behaviour is considered superior to the cardinal utility analysis mainly due to:
+   OPTIONS: 1) assumption of the rationality of the consumer's behaviour.  2) possibility of the derivation of the consumer's demand.  3) bifurcation of price effects into income and substitution effects.  4) consideration of the available limited resources for satisfying consumer's demand.
+   ANSWER: (3) bifurcation of price effects into income and substitution effects.
+   WHY: The indifference-curve (ordinal) approach splits the price effect into substitution and income effects, which explains Giffen goods and the demand curve more fully. Rationality and limited income are assumed in both approaches, and demand can be derived in bot
+
+[DIRECT] (Jul 2016 · Paper II) The minimum Long Run Average Cost (LAC) can be determined on a: / I. LAC curve for a normal production function / II. LAC curve for a linear production function / III. Planning curve / IV. Envelope curve
+   OPTIONS: 1) I, II, III  2) II, III, IV  3) I, III, IV  4) I, II, IV
+   ANSWER: (3) I, III, IV
+   WHY: With a normal production function the LAC is U-shaped (also called the planning or envelope curve), so it has a clear minimum point. A linear (constant returns) production function gives a flat LAC with no unique minimum, so II is excluded.
+
+[DIRECT] (Jul 2016 · Paper II) Monopoly is not considered desirable from the point of view of the society mainly because the monopolist endeavours to:
+   OPTIONS: 1) earn net revenue on sale of all goods including those involving no cost of production.  2) earn net revenue on sale of goods in short run as well as long run.  3) charge different prices for the same product from the different categories of buyers.  4) produce below economic capacity level when he exhibits satisfaction with normal profit only.
+   ANSWER: (4) produce below economic capacity level when he exhibits satisfaction with normal profit only.
+   WHY: A monopolist restricts output and operates below the optimum (minimum-cost) capacity, leaving excess capacity and charging a higher price, which wastes society's resources. Price discrimination is possible but is not the main social objection.
+
+[DIRECT] (Jul 2016 · Paper II) Product-line pricing strategy includes which combination of the following? / I. Public utility pricing / II. Complementary goods pricing / III. Spare parts pricing / IV. Load factor pricing
+   OPTIONS: 1) I, II, III  2) II, III, IV  3) I, II, IV  4) I, III, IV
+   ANSWER: (2) II, III, IV
+   WHY: Product-line pricing sets prices for related products together: complementary goods, spare parts and load-factor (peak/off-peak) pricing are all decided as a set. Public utility pricing is a regulated pricing problem, not a product-line strategy.
+
+[DIRECT] (Jul 2016 · Paper III) Production function for a product is based on certain assumptions. Indicate the correct code from the following: / (a) Complementarity / (b) Substitutability / (c) Product elasticity / (d) Specificity
+   OPTIONS: 1) (a) (b) (c)  2) (b) (c) (d)  3) (a) (c) (d)  4) (a) (b) (d)
+   ANSWER: (4) (a) (b) (d)
+   WHY: A production function assumes inputs work together (complementarity), can replace each other to some degree (substitutability), and some inputs are specialised for certain uses (specificity). 'Product elasticity' is not one of these properties.
+
+[DIRECT] (Jul 2018) The following are the two statements regarding concept of profit. Indicate the correct code of the statements being correct or incorrect. Statement (I): Accounting profit is a surplus of total revenue over and above all paid-out costs, including both manufacturing and overhead expenses. Statement (II): Economic or pure profit is a residual left after all contractual costs have been met, including the transfer costs of management, insurable risks, depreciation and payments to shareholders sufficient to maintain investment at its current level.
+   OPTIONS: 1) Both the statements are correct.  2) Both the statements are incorrect.  3) Statement (I) is correct while Statement (II) is incorrect.  4) Statement (I) is incorrect while Statement (II) is correct.
+   ANSWER: (1) Both the statements are correct.
+   WHY: Accounting profit = revenue minus explicit (paid-out) costs. Economic profit also deducts implicit costs such as normal return to owners, management and risk, so it is the residual after all such costs. Both are standard definitions.
+
+[DIRECT] (Jul 2018) Which one of the following sets is incorrect to show the inter-relationships among price elasticity coefficient, change in price and change in total revenue? (Price elasticity coefficient / Change in price / Change in Total Revenue)
+   OPTIONS: 1) Zero: Increase -> Increase; Decrease -> Decrease  2) Less than 1: Increase -> Decrease; Decrease -> Increase  3) Equal to 1: Increase -> No change; Decrease -> No change  4) More than 1: Increase -> Decrease; Decrease -> Increase
+   ANSWER: (2) Less than 1: Increase -> Decrease; Decrease -> Increase
+   WHY: When demand is inelastic (e < 1), price and total revenue move in the same direction: a price rise raises TR. Set (2) shows the elastic pattern instead, so it is wrong. Zero elasticity also gives same-direction moves, unitary gives no change, elastic gives opp
+
+[DIRECT] (Jul 2018) Which one of the following is not the basic property of indifference curves?
+   OPTIONS: 1) Indifference curves have a negative slope.  2) Indifference curves of imperfect substitutes are concave to the origin.  3) Indifference curves do not intersect nor are they tangent to one another.  4) Upper indifference curves indicate higher level of satisfaction.
+   ANSWER: (2) Indifference curves of imperfect substitutes are concave to the origin.
+   WHY: Because of diminishing MRS, indifference curves for imperfect substitutes are convex to the origin, not concave. The other three are standard properties.
+
+[DIRECT] (Jul 2018) When labour is plotted on X-axis and capital is plotted on Y-axis and an iso-quant is prepared, then which of the following statements is/are false? / (a) Marginal rate of technical substitution of labour for capital is equal to the slope of the iso-quant. / (b) Marginal rate of technical substitution of labour for capital is equal to change in the units of capital divided by the change in the units of labour. / (c) Marginal rate of technical substitution of labour for capital is the ratio of marginal productivity of capital to marginal productivity of labour.
+   OPTIONS: 1) (a) and (b) statements  2) Only (c) statement  3) Only (a) statement  4) Only (b) statement
+   ANSWER: (3) Only (a) statement
+   WHY: MRTS(L,K) = -dK/dL = MPL/MPK, i.e. the (absolute) slope of the isoquant. The key treats (a) as false because the slope is negative while MRTS is stated as a positive number. Note: (c) inverts the ratio (it should be MPL/MPK), so 'only (c)' is arguably the bett
+
+[DIRECT] (Jul 2018) A firm that produces highly substitute goods can adopt which one of the following pricing strategies?
+   OPTIONS: 1) Transfer pricing  2) Going Rate pricing  3) Product bundling  4) Full cost pricing
+   ANSWER: (4) Full cost pricing
+   WHY: The key's reasoning: with many close substitutes the firm cannot charge above rivals, so it sets price to cover full cost plus a normal margin. Note: textbooks usually link highly substitutable/homogeneous products with going-rate pricing (following the market
+
+[DIRECT] (Jul 2018) In a perfectly competitive market, a firm in the long run operates at the level of output where:
+   OPTIONS: 1) AC = MC when MC is lowest  2) MC = AR = MR when MC is lowest  3) MR = MC  4) AR = MR = AC = MC
+   ANSWER: (2) MC = AR = MR when MC is lowest
+   WHY: In long-run equilibrium price = MR = AR, MR = MC, and price equals minimum average cost, so only normal profit is earned. Note: the full standard condition is AR = MR = AC = MC (at minimum AC, not minimum MC), so option (4) is the textbook answer; the printed 
+
+[DIRECT] (Jun 2014 · Paper II) Which one of the following does not explain the basic nature of Business Economics?
+   OPTIONS: 1) Behaviour of firms in theory and practice.  2) Distribution theories like rent, wages and interest along with the theory of profit.  3) Use of the tools of economic analysis in clarifying problems in organising and evaluating information and in comparing alternative courses of action.  4) Integration of economic theory with business practices for the purpose of facilitating decision-making.
+   ANSWER: (2) Distribution theories like rent, wages and interest along with the theory of profit.
+   WHY: Business (managerial) economics is applied, decision-oriented micro-economics: firm behaviour, demand, cost, pricing and investment choices. Macro distribution theories (rent, wages, interest) belong to general economic theory, not to its basic nature.
+
+[DIRECT] (Jun 2014 · Paper II) At a point of satiety for a commodity the marginal utility is
+   OPTIONS: 1) Negative  2) Positive  3) Zero  4) Highly positive
+   ANSWER: (3) Zero
+   WHY: Satiety is the point where total utility is at its maximum; one more unit adds nothing, so marginal utility = 0. Beyond it MU becomes negative.
+
+[DIRECT] (Jun 2014 · Paper II) A rectangular hyperbola shaped demand curve on all its points has
+   OPTIONS: 1) Equal slopes and equal point elasticities.  2) Unequal slopes and unequal point elasticities.  3) Unequal slopes and equal point elasticities.  4) Equal slopes and unequal point elasticities.
+   ANSWER: (3) Unequal slopes and equal point elasticities.
+   WHY: On a rectangular hyperbola P × Q is constant, so total spending never changes and elasticity is 1 at every point. But it is a curve, so its slope changes from point to point. Trap: equal slope means a straight line, where elasticity varies.
+
+[DIRECT] (Jun 2014 · Paper III) The equilibrium level of output for a perfectly competitive firm is given by the point where
+   OPTIONS: 1) MR = MC  2) MR < MC  3) MR > MC  4) MR = MC, and MC starts rising
+   ANSWER: (4) MR = MC, and MC starts rising
+   WHY: Profit is maximised where MR = MC (first-order condition) and MC cuts MR from below, i.e. MC is rising (second-order condition). MR = MC alone could be a point of maximum loss.
+
+[DIRECT] (Jun 2014 · Paper III) Penetration pricing strategy is appropriate when
+   OPTIONS: 1) price elasticity of demand in the market is highly inelastic.  2) price elasticity of demand in the market is uncertain.  3) price elasticity of demand in the market is highly elastic.  4) income elasticity of demand in the market is negatively elastic.
+   ANSWER: (3) price elasticity of demand in the market is highly elastic.
+   WHY: A low entry price gains a large market share only when buyers are very price-sensitive, i.e. demand is highly elastic. With inelastic demand, skimming is preferred.
+
+[DIRECT] (Jun 2015 · Paper II) A rectangular hyperbola shaped demand curve on all its points has:
+   OPTIONS: 1) Equal slopes of the price demand curve  2) Price elasticity equal to unity  3) Varying price elasticity  4) Both slope and price elasticity equal
+   ANSWER: (2) Price elasticity equal to unity
+   WHY: On a rectangular hyperbola P × Q is constant, so total spending does not change when price changes. That means price elasticity is exactly 1 at every point, even though the slope keeps changing.
+
+[DIRECT] (Jun 2015 · Paper II) In case of short-run equilibrium, a perfectly competitive firm while earning abnormal profits operates at an output level where
+   OPTIONS: 1) Marginal cost is the minimum  2) Average cost is the minimum  3) Both marginal cost and average cost are equal  4) Marginal cost is higher than average cost
+   ANSWER: (4) Marginal cost is higher than average cost
+   WHY: The firm produces where P = MC on the rising part of MC. Abnormal profit means P > AC, so at that output MC (= P) is above AC. MC = AC (minimum AC) gives only normal profit.
+
+[DIRECT] (Jun 2015 · Paper II) Which one of the following statements is false?
+   OPTIONS: 1) Normally, a price demand curve slopes downward from left to right.  2) Economies of scale and economies of scope are the same.  3) For optimization, equality between marginal cost and marginal revenue is a necessary condition but it is not a sufficient one.  4) Law of variable proportions denotes input-output relationship during short-run.
+   ANSWER: (2) Economies of scale and economies of scope are the same.
+   WHY: Economies of scale come from producing MORE of one product (lower average cost with size); economies of scope come from producing SEVERAL products together using shared resources. They are different ideas, so (2) is false.
+
+[DIRECT] (Jun 2015 · Paper III) GNP at market prices − Indirect taxes + Subsidies is referred to as
+   OPTIONS: 1) GNP at factor cost  2) GDP at factor cost  3) NNP at factor cost  4) NDP at factor cost
+   ANSWER: (1) GNP at factor cost
+   WHY: Market price includes indirect taxes and is lowered by subsidies; removing taxes and adding back subsidies converts GNP at market prices to GNP at factor cost. Depreciation is not deducted, so it is not NNP.
+
+[DIRECT] (Jun 2015 · Paper III) When a consumer increases units of X-commodity by giving up some units of Y-commodity to attain the same level of satisfaction, the marginal rate of substitution will be calculated by
+   OPTIONS: 1) Change in X-commodity divided by change in Y-commodity  2) Change in X-commodity divided by marginal utility of Y-commodity  3) Change in Y-commodity divided by change in X-commodity  4) Change in Y-commodity divided by marginal utility of X-commodity
+   ANSWER: (3) Change in Y-commodity divided by change in X-commodity
+   WHY: MRS of X for Y = ΔY/ΔX: the units of Y given up for one more unit of X while staying on the same indifference curve. It also equals MUx/MUy.
+
+[DIRECT] (Jun 2015 · Paper III) The following is the demand function in a small market: Q = 50 − 5P, where Q denotes quantity in physical units and P denotes price of the commodity. At price Rs. 5, the point price elasticity of demand would be:
+   OPTIONS: 1) Zero  2) Equal to unity  3) Highly elastic  4) Highly inelastic
+   ANSWER: (2) Equal to unity
+   WHY: At P = 5, Q = 50 − 25 = 25. Elasticity = (dQ/dP) × P/Q = 5 × 5/25 = 1 (ignoring the minus sign). This is the midpoint of the linear demand curve, where elasticity is always unity.
+
+[DIRECT] (Jun 2015 · Paper III) In the short-run, when a simple monopoly firm attains equilibrium and earns only normal profit, its level of output will correspond to
+   OPTIONS: 1) Lowest average cost  2) Average cost above optimum level of output  3) Average cost equals marginal cost  4) Marginal cost much below average cost
+   ANSWER: (4) Marginal cost much below average cost
+   WHY: With only normal profit, the monopolist’s downward-sloping AR curve just touches AC, which happens on the FALLING part of AC (left of the minimum). Where AC is falling, MC lies below AC, so output is below the optimum and MC < AC.
+
+[DIRECT] (Jun 2015 · Paper III) Which one of the following is a false statement?
+   OPTIONS: 1) Ramsey pricing relates to the methodology of pricing in situations where firms are regulated and the maximization of allocative efficiency is the objective of pricing together with the objective of profit-maximization.  2) Peak-load pricing is a pricing practice where price varies with time of the day.  3) Value-pricing is the practice of pricing where the price is set based on its value to the customer.  4) Two-part tariff refers to a price structure which has two parts – a lump sum charge and a variable charge.
+   ANSWER: (1) Ramsey pricing relates to the methodology of pricing in situations where firms are regulated and the maximization of allocative efficiency is the objective of pricing together with the objective of profit-maximization.
+   WHY: Ramsey pricing is used for regulated utilities to maximise welfare (allocative efficiency) subject to the firm just breaking even, by marking up more on inelastic-demand customers. It does not aim at profit maximisation, so (1) is false; the others are correct
+
+[DIRECT] (Jun 2019) Excess capacity is NOT noticed in which of the following market conditions?
+   OPTIONS: 1) Monopoly  2) Monopolistic competition  3) Oligopoly  4) Perfect competition
+   ANSWER: (2) Monopolistic competition
+   WHY: In long-run equilibrium a perfectly competitive firm produces at the minimum of LAC, so it has no excess capacity; monopolistic competition is the classic case of excess capacity (tangency on the falling part of LAC). Note: the correct answer by theory is perf
+
+[DIRECT] (Jun 2019) Which one of the following is NOT a prerequisite of price discrimination?
+   OPTIONS: 1) Firm must have monopoly power  2) Product has multiple close substitutes and different uses  3) Markets are separated and segmented  4) Price elasticity of the product must differ in different markets
+   ANSWER: (2) Product has multiple close substitutes and different uses
+   WHY: Price discrimination needs market power, separable markets (no resale) and different elasticities. If the product has many close substitutes, buyers would switch and the firm could not charge different prices.
+
+[DIRECT] (Jun 2019) The essence of the law of diminishing returns is:
+   OPTIONS: 1) Inelastic production  2) Negative marginal production  3) Declining total production  4) Declining average production
+   ANSWER: (2) Negative marginal production
+   WHY: The law says that as more of a variable input is added to fixed inputs, marginal product eventually falls; the key's option is the marginal-product one. Strictly, diminishing returns means falling (not necessarily negative) MP; negative MP is the stage where t
+
+[DIRECT] (Jun 2019) Under which of the following situations do economies of scale exist and persist?
+   OPTIONS: 1) When the firm is too small and too specialized  2) When the firm's decision to hire inputs does not result in an increase in input costs  3) When the firm is too large and over-diversified  4) When the long-run cost of producing a unit falls as output increases
+   ANSWER: (4) When the long-run cost of producing a unit falls as output increases
+   WHY: Economies of scale are defined by falling long-run average cost as output rises. Being too large and over-diversified leads to diseconomies.
+
+[DIRECT] (Jun 2019) In which of the following commodities, when a consumer spends so much on it, does the negative income effect overwhelm the positive substitution effect so that the demand curve is positively sloped?
+   OPTIONS: 1) Inferior goods  2) Superior goods  3) Giffen goods  4) Normal goods
+   ANSWER: (3) Giffen goods
+   WHY: A Giffen good is a strongly inferior good taking a large share of the budget, so its negative income effect is bigger than the substitution effect and quantity demanded rises with price. All Giffen goods are inferior, but not all inferior goods are Giffen.
+
+[DIRECT] (Nov 2017 · Paper II) Statement (I): Business decision makers deal with the complex, rather chaotic, business conditions of the real world and have to find the way to their destination, i.e., achieving the goal that they set for themselves. Statement (II): Even without application of economic logic and tools of analysis, business decisions are always rational and real and are not counter productive.
+   OPTIONS: 1) Both the statements are correct.  2) Both the statements are incorrect.  3) Statement (I) is correct while statement (II) is incorrect.  4) Statement (I) is incorrect while statement (II) is correct.
+   ANSWER: (3) Statement (I) is correct while statement (II) is incorrect.
+   WHY: (I) describes the real decision environment, which is why managerial economics exists. (II) is wrong: without economic logic and tools, decisions can easily be irrational or counter-productive.
+
+[DIRECT] (Nov 2017 · Paper II) Which one of the following statements is true?
+   OPTIONS: 1) Pure profit is the return in excess of the opportunity cost  2) Accounting profit is the excess of total revenue over and above the explicit and implicit costs  3) Profit maximization is the sole objective of the modern firms  4) Profit is maximum when the difference between marginal revenue and marginal cost is maximum
+   ANSWER: (1) Pure profit is the return in excess of the opportunity cost
+   WHY: Pure (economic) profit is what remains after covering all opportunity costs. Accounting profit deducts only explicit costs; modern firms have several objectives; and profit is maximised where MR = MC, not where the gap is largest.
+
+[DIRECT] (Nov 2017 · Paper II) Which one of the following is not the assumption on which the theory of consumer behaviour is based on the cardinal utility approach?
+   OPTIONS: 1) Rationality  2) Constant marginal utility from successive units  3) Constant marginal utility of money  4) Utility is measurable
+   ANSWER: (2) Constant marginal utility from successive units
+   WHY: Cardinal analysis assumes rationality, measurable utility and constant MU of money, but diminishing (not constant) marginal utility from successive units of a good.
+
+[DIRECT] (Nov 2017 · Paper II) Statement (I): Point price elasticity of demand in terms of marginal and average revenues can be measured with the formula: e = AR / (AR − MR). Statement (II): The point price elasticity of demand is the product of the slope of the demand function and the ratio between corresponding price and quantity.
+   OPTIONS: 1) Both the statements are correct.  2) Both the statements are incorrect.  3) Statement (I) is correct while statement (II) is incorrect.  4) Statement (I) is incorrect while statement (II) is correct.
+   ANSWER: (1) Both the statements are correct.
+   WHY: e = AR/(AR − MR) is the standard link between elasticity and revenues. Point elasticity is also (dQ/dP) × (P/Q), i.e. the slope of the demand function times the price-quantity ratio, so both are correct.
+
+[DIRECT] (Nov 2017 · Paper III) Statement-I: The least-cost or optimal input combination of labour and capital requires that the marginal revenue productivity ratio of the two inputs should be equal to their price ratio. Statement-II: In a hypothetical production function Q = −L³ + 15L² + 10L (Q = quantity, L = units of labour), the marginal physical productivity of labour is −L² + 15L + 10.
+   OPTIONS: 1) Both the statements are true.  2) Both the statements are false.  3) Statement-I is true while statement-II is false.  4) Statement-I is false while statement-II is true.
+   ANSWER: (3) Statement-I is true while statement-II is false.
+   WHY: Least cost needs MRP_L/MRP_K = w/r, so I is true. MPP_L = dQ/dL = −3L² + 30L + 10; −L² + 15L + 10 is the average product (Q/L), so II is false.
+
+[DIRECT] (Nov 2017 · Paper III) Manufacturing of T.V. sets and refrigerators and their pricing in India belong to which one of the following market structures?
+   OPTIONS: 1) Monopolistic competition  2) Perfect competition  3) Monopoly  4) Oligopoly
+   ANSWER: (1) Monopolistic competition
+   WHY: Many brands sell differentiated but close-substitute products and use branding and advertising, which the key treats as monopolistic competition. Trap: with only a few big brands, one could argue oligopoly, but the printed key says monopolistic competition.
+
+[DIRECT] (Nov 2017 · Paper III) Statement-I: Pricing at par with the market price of the existing brands is considered to be the most reasonable pricing strategy for a product which is being sold in a strongly competitive market. Statement-II: Pricing below the market price has been found to be more successful when a seller intends to achieve a prestigious position among the sellers in the locality for selling prestigious goods of much superior quality.
+   OPTIONS: 1) Both the statements are correct  2) Both the statements are incorrect  3) Statement-I is correct while Statement-II is incorrect  4) Statement-I is incorrect while Statement-II is correct
+   ANSWER: (3) Statement-I is correct while Statement-II is incorrect
+   WHY: In a strongly competitive market, going-rate (par) pricing is safest. Prestige goods of superior quality are priced above, not below, the market, so II is wrong.

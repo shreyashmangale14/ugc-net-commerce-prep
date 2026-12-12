@@ -1,0 +1,546 @@
+UNIT p1u2 — 109 PYQs. Formats: {"DIRECT":67,"MULTI-STATEMENT":3,"ORDER":11,"MATCH":8,"A-R":9,"TWO-STATEMENT":11}
+
+[ORDER] (Jun 2025) For different sets of datasets X and Y, correlation coefficient between X and Y, that is R, and standard deviation of X and Y, that is S(X) and S(Y) are given in A–D below. Estimate the covariance between X and Y for each dataset and arrange in ascending order. / A. R = 0.5, S(X) = 8, S(Y) = 10 / B. R = 4/7, S(X) = 7, S(Y) = 9 / C. R = 0.7, S(X) = 12, S(Y) = 5 / D. R = 19/42, S(X) = 14, S(Y) = 6 / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, A, D, C  2) C, B, A, D  3) B, D, A, C  4) A, C, D, B
+   ANSWER: (3) B, D, A, C
+   WHY: Covariance = r × S(X) × S(Y). A = 0.5×8×10 = 40; B = 4/7×7×9 = 36; C = 0.7×12×5 = 42; D = 19/42×14×6 = 38. Ascending: B (36), D (38), A (40), C (42).
+
+[ORDER] (Dec 2025) Arrange the following p-values from lower level to higher level of significance: / A. 0.0001 / B. 0.01 / C. 0.05 / D. 0.001 / E. 0.5
+   OPTIONS: 1) A, B, D, C, E  2) A, D, B, C, E  3) E, C, B, D, A  4) E, C, D, B, A
+   ANSWER: (3) E, C, B, D, A
+   WHY: Smaller p-value = stronger (higher) significance. From LOWER to higher significance means from largest p to smallest: 0.5, 0.05, 0.01, 0.001, 0.0001 → E, C, B, D, A.
+
+[ORDER] (Jun 2026) Mean and mean of squares of numerical values for four different populations P, Q, R and S are given in A-D below. Compute the coefficient of variation (expressed as a percentage) of these four populations and arrange them in the ascending order. / A. Population P : Mean = 20; Mean of Squares = 500 / B. Population Q : Mean = 10; Mean of Squares = 181 / C. Population R : Mean = 25; Mean of Squares = 1025 / D. Population S : Mean = 25; Mean of Squares = 1066 / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, C, D, A  2) C, A, B, D  3) A, C, D, B  4) D, C, A, B
+   ANSWER: (3) A, C, D, B
+   WHY: Variance = mean of squares − (mean)²; CV = SD/mean × 100. P: 500 − 400 = 100, SD 10, CV = 10/20 = 50%. Q: 181 − 100 = 81, SD 9, CV = 9/10 = 90%. R: 1025 − 625 = 400, SD 20, CV = 20/25 = 80%. S: 1066 − 625 = 441, SD 21, CV = 21/25 = 84%. Ascending: P(50) < R(80
+
+[ORDER] (Jun 2026) In APA (7th Ed) style of referencing, identify the correct order of the following key elements (A-E) used to cite a research journal article. / A. Volume Number (Issue Number) / B. Author(s). (year of publication) / C. DOI / D. Title of Article. Name of Journal / E. Page range / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, A, D, C, E  2) D, A, B, C, E  3) C, D, A, E, B  4) B, D, A, E, C
+   ANSWER: (4) B, D, A, E, C
+   WHY: APA 7 journal format: Author, A. A. (Year). Title of article. Journal Name, Volume(Issue), page range. DOI. So B (author, year) → D (title, journal) → A (volume/issue) → E (pages) → C (DOI).
+
+[ORDER] (Sep 2026) Standard deviation (S) and Mean of Squares (MS) of positive numerical values for four different populations P, Q, R and S are given in A–D below. Compute the coefficient of variation (expressed as a percentage) of these four populations and arrange them in ascending order : / A. Population P : S=12 ; MS=1044 / B. Population Q : S=9 ; MS=981 / C. Population R : S=20 ; MS=2000 / D. Population R : S=10 ; MS=2600 / Choose the correct answer from the options given below :
+   OPTIONS: 1) B, D, C, A  2) D, B, A, C  3) C, A, B, D  4) D, C, A, B
+   ANSWER: (2) D, B, A, C
+   WHY: Mean of squares = S² + mean², so mean = √(MS − S²); CV = S/mean × 100. P: √(1044 − 144) = 30, CV = 12/30 = 40%. Q: √(981 − 81) = 30, CV = 9/30 = 30%. R: √(2000 − 400) = 40, CV = 20/40 = 50%. D (second R): √(2600 − 100) = 50, CV = 10/50 = 20%. Ascending: D (20)
+
+[ORDER] (2026) Population standard deviation (σ) and (1/N)Σxᵢ² of different datasets are given in A–D below. Compute the population mean (μ) of each dataset and arrange in descending order. / A. σ = 5, (1/N)Σxᵢ² = 61 / B. σ = 7, (1/N)Σxᵢ² = 113 / C. σ = 8, (1/N)Σxᵢ² = 145 / D. σ = 6, (1/N)Σxᵢ² = 85
+   OPTIONS: 1) C, B, D, A  2) A, B, D, C  3) D, C, A, B  4) B, A, C, D
+   ANSWER: (1) C, B, D, A
+   WHY: σ² = (1/N)Σx² − μ², so μ = √((1/N)Σx² − σ²). A: √(61−25) = 6. B: √(113−49) = 8. C: √(145−64) = 9. D: √(85−36) = 7. In descending order that is C, B, D, A.
+
+[ORDER] (2026) Arrange the following in terms of increasing order of the minimum number of variables required for their computation: / A. Mean / B. First order correlation / C. Correlation coefficient / D. Second order correlation / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D  2) B, A, C, D  3) A, C, B, D  4) B, D, C, A
+   ANSWER: (3) A, C, B, D
+   WHY: A mean needs 1 variable, a simple correlation coefficient needs 2, a first-order partial correlation needs 3 (one variable held constant), and a second-order partial correlation needs 4. The increasing order is A, C, B, D.
+
+[ORDER] (Dec 2024) Arrange the following measures for a given data set in ascending order: / A. 7th Decile / B. Median / C. 3rd Quartile / D. 78th Percentile / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D  2) B, A, C, D  3) C, A, D, B  4) D, B, C, A
+   ANSWER: (2) B, A, C, D
+   WHY: Convert everything to percentiles: median = P50, 7th decile = P70, 3rd quartile = P75, and then P78. The ascending order is B, A, C, D.
+
+[ORDER] (2024 · Shift 2) Identify the correct order of the following information about a research article, according to the APA style of writing journal article references. / (A) Volume number / (B) Year of publication / (C) DOI / (D) Title of article / (E) Name of journal / Choose the correct answer from the options given below:
+   OPTIONS: 1) (C), (D), (B), (A), (E)  2) (B), (D), (E), (A), (C)  3) (D), (E), (A), (B), (C)  4) (D), (E), (C), (A), (B)
+   ANSWER: (2) (B), (D), (E), (A), (C)
+   WHY: An APA journal reference runs Author (Year). Title of article. Journal Name, Volume(issue), pages. DOI. The order of the given items is therefore B, D, E, A, C.
+
+[ORDER] (Jun 2024 · Shift 2) The reference section of a research article in written in APA style. Arrange the information pertaining to a reference in the correct order / A. Page number / B. Year of publication / C. Name of author / D. Title of the article / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C and D  2) C, A, B and D  3) D, C, B and A  4) C, B, D, A
+   ANSWER: (4) C, B, D, A
+   WHY: An APA reference begins with the author's name, then the year in brackets, then the title, and ends with source details such as page numbers. The order is C, B, D, A.
+
+[ORDER] (Dec 2021) According to one paradigm of research, following sequence is followed by the researchers Theory ➔ Generation of hypotheses ➔ Data collection ➔ Data analysis and results ➔ Hypotheses confirmed or rejected ➔ Revision of theory This way of conceptualizing research is based on which of the following :
+   OPTIONS: 1) Inductive approach  2) Deductive approach  3) Qualitative approach  4) Interpretative approach
+   ANSWER: (2) Deductive approach
+   WHY: Going from theory to hypotheses, data, confirmation or rejection, and then revising the theory is the deductive approach. The inductive approach moves from data to theory.
+
+[MATCH] (Jun 2025) Match the List-I with / List-II / List-I (Concept) / A. Theory / B. Model / C. Survey / D. Modeling / List-II (Meaning) / I. Generalized representations of a system or an object, that is constructed to some aspects of that system or the system as a whole. / II. Research problem is represented by a mathematical model. / III. It is a set of systematically interrelated propositions that explain and predict a phenomenon or a fact. / IV. It is a data collection technique using a questionnaire or a fact. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A–I, B–II, C–III, D–IV  2) A–IV, B–III, C–II, D–I  3) A–II, B–III, C–IV, D–I  4) A–III, B–I, C–IV, D–II
+   ANSWER: (4) A–III, B–I, C–IV, D–II
+   WHY: Theory = systematically interrelated propositions that explain and predict (III). Model = generalised representation of a system (I). Survey = data collection via questionnaire (IV). Modelling = representing the problem as a mathematical model (II).
+
+[MATCH] (Dec 2025) Match the LIST-I with / LIST-II: / LIST-I (Scales of Measurement) / A. Nominal / B. Ordinal / C. Ratio / D. Interval / LIST-II (Characteristics) / I. Place items from least to most or lowest to highest / II. Precisely how far apart the items are / III. Denotes the categories only / IV. Enables researcher to determine the proportions easily / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-III, B-I, C-IV, D-II  2) A-IV, B-II, C-III, D-I  3) A-I, B-II, C-IV, D-III  4) A-III, B-II, C-I, D-IV
+   ANSWER: (1) A-III, B-I, C-IV, D-II
+   WHY: Nominal = categories only (III); Ordinal = ranks low→high (I); Ratio = true zero, so proportions/ratios possible (IV); Interval = exact distance between items (II). Trick: NOIR.
+
+[MATCH] (Jun 2026) Match the LIST-I with / LIST-II / LIST-I – (Research Type) / A. Experimental / B. Exploratory / C. Qualitative / D. Action / LIST-II – (Description) / I. Delves into a new topic to develop initial understanding and hypothesis / II. Focuses on solving immediate local problems within a specific setting (e.g., a classroom) / III. Establishes cause-and-effect relationships by manipulating variables / IV. Aims to gain an in-depth understanding of human behaviour and the reasons guiding it. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-II, B-I, C-IV, D-III  2) A-III, B-I, C-IV, D-II  3) A-IV, B-I, C-III, D-II  4) A-I, B-III, C-II, D-IV
+   ANSWER: (2) A-III, B-I, C-IV, D-II
+   WHY: Experimental = manipulates variables to find cause and effect (III). Exploratory = studies a new topic to build initial understanding and hypotheses (I). Qualitative = in-depth understanding of human behaviour and its reasons (IV). Action = solves an immediate
+
+[MATCH] (Sep 2026) Match the LIST-I with / LIST-II / LIST-I – (Researcher Type) / A. Ethnographic / B. Fundamental / C. Action / D. Quantitative / LIST-II – (Description) / I. Solves immediate problems in a specific setting, often collaboratively (e.g., improving classroom management) / II. Seeks to understand cultures and communities in their natural setting through immersion, often employing qualitative methods. / III. Focuses on collecting and analyzing numerical data to describe, predict, or control variables of interest / IV. Primarily aims to test existing theories or build new ones / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-III, B-IV, C-I, D-II  2) A-IV, B-I, C-II, D-III  3) A-II, B-IV, C-I, D-III  4) A-III, B-I, C-IV, D-II
+   ANSWER: (3) A-II, B-IV, C-I, D-III
+   WHY: Ethnographic research studies cultures through immersion in their natural setting (II); fundamental research tests or builds theory (IV); action research solves an immediate local problem, often collaboratively (I); quantitative research collects and analyses 
+
+[MATCH] (2026) Match List I with / List II: / List I (Research method): / (a) Case Study / (b) Correlational Research / (c) Observation / (d) Survey Research / List II (Difficulty): / (i) Respondents may distort their responses to make them socially acceptable / (ii) Difficulties in generalising to the population at large / (iii) The behaviour of the persons may change, when they are aware of the process of data collection / (iv) The findings show the nature of association, but not cause-and-effect relationship / Choose the correct answer from the options given below:
+   OPTIONS: 1) a–ii, b–iv, c–iii, d–i  2) a–i, b–iv, c–iii, d–ii  3) a–iv, b–i, c–ii, d–iii  4) a–ii, b–iv, c–iii, d–i
+   ANSWER: (1) a–ii, b–iv, c–iii, d–i
+   WHY: Case studies are hard to generalise (ii). Correlational research shows association but not cause (iv). In observation, people change behaviour when watched (iii). In surveys, respondents may give socially desirable answers (i). Note: options 1 and 4 are printe
+
+[MATCH] (Dec 2024) Match List I with / List II (population mean μ and mean of squared scores (1/N)ΣX² are given; / List II gives the population standard deviation σ): / List I: / (a) μ = 5, (1/N)ΣX² = 61 / (b) μ = 6, (1/N)ΣX² = 85 / (c) μ = 7, (1/N)ΣX² = 113 / (d) μ = 8, (1/N)ΣX² = 145 / List II: / (i) 7 / (ii) 9 / (iii) 8 / (iv) 6 / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-II, B-I, C-IV, D-III  3) A-III, B-II, C-IV, D-I  4) A-IV, B-I, C-III, D-II
+   ANSWER: (4) A-IV, B-I, C-III, D-II
+   WHY: σ = √((1/N)ΣX² − μ²). (a) √(61−25) = 6, so (iv). (b) √(85−36) = 7, so (i). (c) √(113−49) = 8, so (iii). (d) √(145−64) = 9, so (ii).
+
+[MATCH] (2021 · Shift 1) Match List I with / List II: / List I: / (a) Simple Random Sampling / (b) Stratified Random Sampling / (c) Cluster Sampling / (d) Snowball sampling / List II: / (i) The first member is used as an informant to identify other. The process goes on like this / (ii) The units are chosen intact on the basis of their settings / (iii) The units are chosen from defined groups/levels randomly / (iv) The units are chosen by giving equal and independent chance to each / Choose the correct answer from the options given below:
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iv, b–iii, c–ii, d–i  3) a–iii, b–iv, c–i, d–ii  4) a–ii, b–i, c–iv, d–iii
+   ANSWER: (2) a–iv, b–iii, c–ii, d–i
+   WHY: Simple random sampling gives every unit an equal and independent chance (iv). Stratified sampling draws randomly from defined strata (iii). Cluster sampling picks intact groups (ii). Snowball sampling uses each member to find the next (i).
+
+[MATCH] (2021 · Shift 2) Match List I with / List II: / List I: / (a) Problem formulation / (b) Hypothesis making / (c) Research design / (d) Data analysis / List II: / (i) Appropriation of techniques used / (ii) Ensuring internal validity optimally / (iii) Unambiguous labelling of variables being related / (iv) Focused issues in terms evidences / Choose the correct answer from the options given below:
+   OPTIONS: 1) a–ii, b–i, c–iv, d–iii  2) a–i, b–ii, c–iii, d–iv  3) a–iv, b–iii, c–ii, d–i  4) a–iii, b–iv, c–i, d–ii
+   ANSWER: (3) a–iv, b–iii, c–ii, d–i
+   WHY: Problem formulation sets the focused issue in terms of evidence (iv). Hypothesis-making labels the related variables unambiguously (iii). Research design aims to secure internal validity (ii). Data analysis applies the appropriate techniques (i).
+
+[A-R] (Dec 2025) Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R. / Assertion A: Probability sampling is appropriate for quantitative research. / Reason R: Probability sampling helps in reducing bias in the selection of samples. / In the light of the above statements, choose the most appropriate answer from the options given below
+   OPTIONS: 1) Both A and R are correct and R is the correct explanation of A  2) Both A and R are correct but R is NOT the correct explanation of A  3) A is correct but R is not correct  4) A is not correct but R is correct
+   ANSWER: (1) Both A and R are correct and R is the correct explanation of A
+   WHY: Probability sampling gives each unit a known chance of selection, which reduces selection bias and permits generalisation — exactly what quantitative research needs. R explains A.
+
+[A-R] (2026) Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). / Assertion (A): Quantitative research has been subjected to many criticisms by qualitative researchers. / Reason (R): A natural science model is not appropriate for studying the social world. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A)  2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)  3) (A) is correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (1) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+   WHY: Qualitative researchers criticise quantitative research mainly because they see the natural-science model as unsuitable for people, who interpret their own world. R therefore explains A.
+
+[A-R] (2026) Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R. / Assertion A: Online survey tools have made the surveying and data analysis easier. / Reason R: Online surveys do not present challenges like selection bias.
+   OPTIONS: 1) Both A and R are correct and R is the correct explanation of A  2) Both A and R are correct but R is NOT the correct explanation of A  3) A is correct but R is not correct  4) A is not correct but R is correct
+   ANSWER: (3) A is correct but R is not correct
+   WHY: Online survey tools do make data collection and analysis easier, so A is true. They do suffer from selection or coverage bias, because only internet users who choose to respond are reached, so R is false.
+
+[A-R] (2022) Given below are two statements, one is labelled as Assertion A and the other is labelled as Reason R. / Assertion A: The effects of history in a social research study can be fatal. / Reason R: Various events that occur during a study may not affect the opinions and attitudes of respondents. In light of the above Statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both A and R are correct and R is the correct explanation at A.  2) Both A and R are correct and R is NOT the correct explanation at A.  3) A is correct but R is not correct  4) A is not correct but R is correct
+   ANSWER: (3) A is correct but R is not correct
+   WHY: Outside events during a study (history) can seriously distort results, so A is true. R says such events may not affect respondents, which contradicts the very idea of a history threat, so R is false.
+
+[A-R] (2022 · Shift 1) Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason (R). / Assertion (A): Qualitative research is guided by positivistic epistemology / Reason (R): The aim of quantitative research is only to test hypothesis. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A).  2) Both (A) and (R) are correct and (R) is NOT the correct explanation of (A).  3) (A) is correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (4) (A) is not correct but (R) is correct
+   WHY: Qualitative research follows an interpretivist epistemology, not positivism, so (A) is false. (R) is accepted as true because quantitative research is mainly about testing hypotheses deductively, though the word 'only' overstates it.
+
+[A-R] (2021 · Shift 1) Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason R. / Assertion (A): A research thesis has to follow a prescribed format and style of referencing. / Reason (R): This ensures the observance of research ethics. / In the light of the above statements, choose the correct answer from the options given below:
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A).  2) Both (A) and (R) are correct but (R) is NOT the correct explanation of (A).  3) (A) is correct but (R) is not correct.  4) (A) is not correct but (R) is correct.
+   ANSWER: (3) (A) is correct but (R) is not correct.
+   WHY: A thesis must follow a prescribed format and referencing style, so A is true. The purpose of the format is uniformity and easy tracing of sources, not observance of ethics as such, so R is not correct.
+
+[A-R] (2021 · Shift 2) Given below are two statements: One is labelled as Assertion (A) and the other is labelled as / Reason (R): / Assertion (A): Format and styles of referencing in a research thesis are formal requirements. / Reason (R): Formal requirements and their observance help promote standardization and objectivity. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both (A) and (R) are true and (R) is the correct explanation of (A)  2) Both (A) and (R) are true and (R) is NOT the correct explanation of (A)  3) (A) is true but (R) is false  4) (A) is false but (R) is true
+   ANSWER: (1) Both (A) and (R) are true and (R) is the correct explanation of (A)
+   WHY: Formatting and referencing styles are formal requirements of a thesis, and their purpose is standardisation and objectivity. R therefore explains A.
+
+[A-R] (Oct 2021) Given below are two statements : One is labelled as Assertion (A) and the other is labelled as / Reason (R): / Assertion (A): Use of Ict in research facilitates access and accuracy of research findings. / Reason (R): A researcher has to follow various styles of referencing and format while writing a thesis with an intent for deriving support from ICT. / In the light of the above statements, choose the most appropriate answer from the options given below :
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the connect explanation of A)  2) Both (A) and (R) are correct but (R) is NOT the correct explanation of (A)  3) (A) is correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (3) (A) is correct but (R) is not correct
+   WHY: ICT does improve access to sources and the accuracy of research, so (A) is true. (R) is false because referencing styles and formats are followed for standardisation and acknowledgement, not to get support from ICT.
+
+[A-R] (Dec 2021) Given below are two statements - one is labelled as Assertion (A) and the other is labelled as / Reason (R): / Assertion (A): A researcher can draw a definitive conclusion even if there is a little evidence to support it. Reason (R.): Statistical test of significances helps a researcher in drawing logically correct inferences from the data. / In the light of the above statements choose the correct option:
+   OPTIONS: 1) Both (A) and (R) are correct, and (R) is the correct explanation of (A)  2) Both (A) and (R) are correct, and (R) is not correct explanation of (A)  3) (A) is true, but (R) is false  4) (A) is false, but (R) is true
+   ANSWER: (4) (A) is false, but (R) is true
+   WHY: A definitive conclusion needs adequate evidence, so (A) is false. (R) is true because significance tests help a researcher draw logically sound inferences from data.
+
+[TWO-STATEMENT] (Jun 2024 · Shift 2) Given below are two statements. / Statement I: Coding is a crucial stage in the process of doing a content analysis. / Statement II: a coding schedule includes all the dimensions that would be employed in the coding process and indications of the guidance for coders. / In the light of the above statements, choose the correct answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both statement I and statement II are false  3) Statement I is true but statement II is false  4) Statement I is false but statement II is true
+   ANSWER: (3) Statement I is true but statement II is false
+   WHY: Coding is indeed the crucial stage of content analysis, so Statement I is true. Statement II is false because the dimensions and the guidance for coders are set out in the coding manual; the coding schedule is only the form on which data are entered.
+
+[TWO-STATEMENT] (Jun 2023 · Shift 1) Given below are two statements / Statement I: Content analysis is an approach to the analysis of documents and texts that seeks to analyze them in qualitative terms. / Statement II: Content analysis is a very transparent research method. / In the light of the above statements, choose the correct answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is true but Statement II is false  4) Statement I is false but Statement II is true
+   ANSWER: (4) Statement I is false but Statement II is true
+   WHY: Content analysis quantifies content systematically in predetermined categories (Bryman), so it is not a qualitative approach and Statement I is false. It is very transparent because its coding procedures are explicit, so Statement II is true.
+
+[TWO-STATEMENT] (Jun 2023 · Shift 1) Given below are two statements: / Statement I: Review of literature helps the researcher with the interpretation of his/her findings. / Statement II: Review of literature is not of any help in learning different theoretical and methodological approaches to your research area. / In the light of the above statements, choose the correct answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is true but Statement II is false  4) Statement I is false but Statement II is true
+   ANSWER: (3) Statement I is true but Statement II is false
+   WHY: A literature review helps the researcher interpret findings against earlier work, so Statement I is true. It is also a main way to learn theoretical and methodological approaches in the field, so Statement II is false.
+
+[TWO-STATEMENT] (Mar 2023 · Shift 2) Given below are two statements: / Statement I: Middle range theories are the focus of empirical enquiry. / Statement II: unlike grand theories, middle range theories function in a restricted domain. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct and Statement II is incorrect  4) Statement I is incorrect and Statement II is correct
+   ANSWER: (1) Both Statement I and Statement II are correct
+   WHY: Merton's middle-range theories are close enough to data to guide empirical enquiry, and unlike grand theories they apply to a limited domain. Both statements are correct.
+
+[TWO-STATEMENT] (Mar 2023 · Shift 2) Given below are two statements: / Statement I: in the systematic sampling, one can choose units directly from the sampling frame, without opting for a table of random numbers. / Statement II: The simple random sample is the most primary form of non- probability sample. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct and Statement II is incorrect  4) Statement I is incorrect and Statement II is correct
+   ANSWER: (3) Statement I is correct and Statement II is incorrect
+   WHY: In systematic sampling, after a random start every k-th unit is taken straight from the frame without random-number tables, so Statement I is true. Simple random sampling is the basic probability sample, not a non-probability one, so Statement II is false.
+
+[TWO-STATEMENT] (2022) Given below are two statements / Statement I: Research questions are used more in studies that do not focus on the statistical significance of results. / Statement II: Research questions normally dominate the exploratory studies. In light of the above statements, choose the correct answer from the options given below
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is true but Statement II is false  4) Statement I is false but Statement II is true
+   ANSWER: (1) Both Statement I and Statement II are true
+   WHY: Research questions, rather than hypotheses, are typical of studies that do not test statistical significance, and they dominate exploratory studies. Both statements are true.
+
+[TWO-STATEMENT] (2022 · Shift 1) Given below are two statements: / Statement I: In present time, researchers prefer to write research papers over writing a monograph. / Statement II: Monographs and books are not included in the data base of research. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct and Statement II is incorrect  4) Statement I is incorrect and Statement II is correct
+   ANSWER: (1) Both Statement I and Statement II are correct
+   WHY: Researchers today do favour journal papers over monographs (I). The printed key also accepts II, because many research databases mainly index journal literature. Note: databases like Scopus also index books, so II is debatable; the printed key says (1).
+
+[TWO-STATEMENT] (2022 · Shift 1) Given below are two statements: / Statement I: Field notes are important for prompting the ethnographer’s memory and form much of the data for subsequent analysis. / Statement II: Research methods such as qualitative interviewing are flexible and are less disruptive of-the work and personal lives of both researchers and research participants. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct and Statement II is incorrect  4) Statement I is incorrect and Statement II is correct
+   ANSWER: (1) Both Statement I and Statement II are correct
+   WHY: Field notes jog the ethnographer's memory and make up much of the data (Bryman). Qualitative interviewing is flexible and less intrusive than long participant observation. Both statements are correct.
+
+[TWO-STATEMENT] (2021 · Shift 1) Given below are two statements: / Statement I: Action Research is used primarily to improve a given situation by a practitioner. / Statement II: Applied research is directed at exploring applicability of principles already established. / In the light of the above statements, choose the correct answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are correct.  2) Both Statement I and Statement II are incorrect.  3) Statement I is correct but Statement II is incorrect.  4) Statement I is incorrect but Statement II is correct.
+   ANSWER: (1) Both Statement I and Statement II are correct.
+   WHY: Action research is done by practitioners to improve their own situation, and applied research tests how well established principles apply to practical problems. Both statements are correct.
+
+[TWO-STATEMENT] (2021 · Shift 2) Given below are two statements : / Statement I: Use of ICT in research is a super imposition which should be discouraged. / Statement II : Research ethics and its observance has to be a mandatory requirement. / In the light of the above statements, choose the correct answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is true but Statement II is false  4) Statement I is false but Statement II is true
+   ANSWER: (4) Statement I is false but Statement II is true
+   WHY: ICT is a useful aid to research and should be encouraged, not dismissed as an imposition, so Statement I is false. Observing research ethics is mandatory, so Statement II is true.
+
+[TWO-STATEMENT] (Oct 2021) Given below are two statements: / Statement I: In Order to ensure authenticity a researcher has to indicate original sources from which data are culled. / Statement II : In data analysis and interpretation the researcher has to evince necessary rigour and appropriateness of procedures. / In the light of the above -statements, choose the most appropriate answer from the options given below ;
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct but Statement II is incorrect  4) Statement I is incorrect but Statement II is correct
+   ANSWER: (1) Both Statement I and Statement II are correct
+   WHY: Citing original sources ensures authenticity, and rigorous, appropriate procedures in analysis ensure valid conclusions. Both statements are correct.
+
+[MULTI-STATEMENT] (Dec 2023) Identify the correct reasons for writing a literature review: / A. You need to know what is already known in connection with your research area. / B. It may help you to develop an analytic framework. / C. It will help with the interpretation of your findings. / D. It may suggest further research questions for you. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A and B only  2) B, C and D only  3) A, C and D only  4) A, B, C and D
+   ANSWER: (4) A, B, C and D
+   WHY: A literature review tells you what is already known, helps build an analytic/theoretical framework, helps interpret findings and suggests further questions/gaps. All four reasons are correct.
+
+[MULTI-STATEMENT] (Dec 2024) Identify the correct statements regarding content analysis: / A. It is a highly transparent research method. / B. Replication and follow-up studies are not feasible in content analysis. / C. It can allow for some amount of longitudinal analysis with relative ease. / D. It can be applied to a wide variety of different types of unstructured textual information. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C Only  2) A, C and D Only  3) B, C and D Only  4) A, B and D Only
+   ANSWER: (2) A, C and D Only
+   WHY: Content analysis is transparent (A), allows longitudinal analysis fairly easily (C), and works with many kinds of unstructured text (D). Because its coding scheme is explicit, replication and follow-up studies are easy, so B is false.
+
+[MULTI-STATEMENT] (2021 · Shift 2) Which of the following belong to the category of true experimental design? / (A) One group pre-test post-test design / (B) Two groups randomized subject’s post-test only design / (C) Two groups static designs / (D) Randomised groups pre-test post-test design / (E) One group time series design / Choose the correct answer from the options given below:
+   OPTIONS: 1) (A) and (B) only  2) (B and (C) only  3) (B) and (D) only  4) D) and (E) only
+   ANSWER: (3) (B) and (D) only
+   WHY: True experiments need random assignment and a control group: the randomised two-group post-test-only design (B) and the randomised pre-test-post-test design (D). One-group and static-group designs are pre-experimental, and the one-group time series is quasi-ex
+
+[DIRECT] (Jun 2024) Which of the following research approaches suggests that theory is an outcome of research?
+   OPTIONS: 1) deductive approach  2) inductive approach  3) quantitative approach  4) cross-sectional approach
+   ANSWER: (2) inductive approach
+   WHY: Inductive approach: observation → pattern → THEORY (theory is the outcome). Deductive approach starts from theory → hypothesis → testing (theory is the input).
+
+[DIRECT] (Jun 2024) When the sample has been randomly selected, which among the following may be expected in cross- sectional research designs? a. strong external validity b. weak external validity c. weak internal validity d. strong internal validity / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Only a and c  2) Only a and d  3) Only b and c  4) Only b and d
+   ANSWER: (1) Only a and c
+   WHY: With random sampling, cross-sectional designs have strong EXTERNAL validity (results generalise). But they have weak INTERNAL validity, because data at one point in time cannot establish cause–effect (time order).
+
+[DIRECT] (Jun 2024) If you want to understand the theoretical reasons that led researchers to conduct a study that appeared as a research article in a journal, you would read which of the following sections of the research article?
+   OPTIONS: 1) discussion  2) abstract  3) introduction  4) results
+   ANSWER: (3) introduction
+   WHY: The Introduction of a research article presents the background, theoretical framework, review and rationale — i.e., why the study was done. Results give findings; Discussion interprets them.
+
+[DIRECT] (Jun 2024) The students' t-test would be useful for? a. comparing two groups to see whether their means differ. b. comparing multiple groups (more than two) to see whether their means differ. c. testing the significance of correlation coefficient. d. testing the significance of regression coefficient. / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Only a, b and c  2) Only b and d  3) Only a, c and d  4) Only a, b, c and d
+   ANSWER: (3) Only a, c and d
+   WHY: The t-test compares two means and also tests the significance of a correlation coefficient and of a regression coefficient. For more than two groups we use ANOVA (F-test), so b is wrong.
+
+[DIRECT] (Jun 2024) Identify the probability sampling techniques? a. simple random sampling b. snowball sampling c. stratified random sampling d. convenience sampling / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Only a and b  2) Only b and c  3) Only a and d  4) Only b and d
+   ANSWER: (3) Only a and d
+   WHY: Probability sampling = every unit has a known, non-zero chance: simple random, stratified, systematic, cluster. Snowball and convenience sampling are non-probability methods.
+
+[DIRECT] (Dec 2023) An epistemological position that advocates the application of the methods of the natural sciences to the study of social reality and beyond refers to:
+   OPTIONS: 1) Positivism  2) Interpretivism  3) Objectivism  4) Constructivism
+   ANSWER: (1) Positivism
+   WHY: Positivism (Auguste Comte) says social reality should be studied with the methods of natural science — observation, measurement, objectivity. Interpretivism opposes this and seeks subjective meaning (Verstehen).
+
+[DIRECT] (Dec 2023) Identify the similarities between quantitative and qualitative research: / A. Both are concerned with data reduction. / B. Both are concerned with variation in data. / C. Both lay emphasis on contextual understanding. / D. Both lay emphasis on generalization. / E. Both are concerned with answering research questions. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A and D only  2) A, B, D and E only  3) B, D and E only  4) A, B and E only
+   ANSWER: (4) A, B and E only
+   WHY: Both quantitative and qualitative research reduce data (A), study variation (B) and answer research questions (E). Contextual understanding is a qualitative feature; generalisation is a quantitative feature — so C and D are not common.
+
+[DIRECT] (Dec 2023) Identify the sampling issues that are problematic in online survey: / A. Many people use more than one internet service provider. / B. Every person has only one (unique) email address. / C. A household may have one computer, but several users. / D. Internet users are a biased sample of the population. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C only  2) B, C and D only  3) A, B and D only  4) A, C and D only
+   ANSWER: (4) A, C and D only
+   WHY: Online survey sampling problems: people may use several ISPs/emails (A), one computer may have many users (C), and internet users are a biased sample (D). B is false — people often have more than one email ID.
+
+[DIRECT] (Dec 2023) Which among the following is an open-source software for data analysis?
+   OPTIONS: 1) SPSS  2) MATLAB  3) R  4) MINITAB
+   ANSWER: (3) R
+   WHY: R is free, open-source software for statistics. SPSS (IBM), MATLAB (MathWorks) and MINITAB are licensed commercial packages. Other open-source tools: Python, PSPP, Gretl, JASP.
+
+[DIRECT] (Jun 2025) What is not a Research?
+   OPTIONS: 1) Research is a careful and exhaustive investigation of a phenomenon with an objective of advancing knowledge.  2) It is a systematic and objective attempt to study a problem for the purpose of deriving general principles.  3) Research is based on common sense knowledge, based on the accumulated experiences and beliefs of the people.  4) It is a systematic investigation to find solutions to a problem.
+   ANSWER: (3) Research is based on common sense knowledge, based on the accumulated experiences and beliefs of the people.
+   WHY: Research is systematic, objective, evidence-based inquiry. Knowledge based on common sense, experience and beliefs is NOT research — it is non-scientific knowledge.
+
+[DIRECT] (Jun 2025) Scientific Observations are based on _______.
+   OPTIONS: 1) Verifiable evidence or systematic body of proof that can be cited.  2) Accumulated experiences.  3) Prejudices.  4) Beliefs of the people.
+   ANSWER: (1) Verifiable evidence or systematic body of proof that can be cited.
+   WHY: Scientific observation rests on verifiable evidence — a systematic body of proof that others can check and replicate. Experience, prejudice and belief are non-scientific.
+
+[DIRECT] (Jun 2025) Criteria for Hypotheses construction are / (A) It should describe one issue only. / (B) It should describe many issues. / (C) It should specify variables between which the relationship is to be established. / (D) It should be specific and precise / (E) It should be empirically testable, whether it is right or wrong. / Choose the correct answer from the options given below:
+   OPTIONS: 1) B Only  2) A, B and C Only  3) A, C, D and E Only  4) A, B, C and D Only
+   ANSWER: (3) A, C, D and E Only
+   WHY: A good hypothesis deals with ONE issue, specifies the variables and their relationship, is specific/precise and is empirically testable. Describing many issues is not a criterion.
+
+[DIRECT] (Dec 2025) Qualitative research can be construed as a research strategy that:
+   OPTIONS: 1) entails a deductive approach to the relationship between theory and research  2) has incorporated the practices and norms of the natural scientific model  3) embodies a view of social reality as a constantly shifting emergent property of individuals' creation  4) (D)embodies a view of social reality as an external objective reality
+   ANSWER: (3) embodies a view of social reality as a constantly shifting emergent property of individuals' creation
+   WHY: Qualitative research is inductive and interpretivist/constructionist — it sees social reality as constantly shifting and created by individuals. Options 1, 2 and 4 describe quantitative research.
+
+[DIRECT] (Dec 2025) Survey research on a sample at a single point in time, pertains to which of the following research designs?
+   OPTIONS: 1) cross-sectional  2) experimental  3) longitudinal  4) case study
+   ANSWER: (1) cross-sectional
+   WHY: A survey of a sample at one point in time = cross-sectional design. Longitudinal studies observe the same units repeatedly over time.
+
+[DIRECT] (Jun 2026) The primary goal of a formal study in research is to _____.
+   OPTIONS: 1) develop hypothesis  2) test hypothesis  3) rely on common sense or personal beliefs  4) provide only personal insight
+   ANSWER: (2) test hypothesis
+   WHY: In research methods (Cooper & Schindler), an exploratory study develops hypotheses, while a formal study begins with hypotheses and its main goal is to test them.
+
+[DIRECT] (Jun 2026) A review of relevant literature is an integral part of the research process. In this regard, which of the following are arguments in favour of reviewing the literature? / A. It avoids duplication of the work that has been carried out in the past. / B. It helps the researcher to find out what others have learnt and reported on the problem / C. It helps the researcher to become familiar with the type of methodology followed by others. / D. It helps the researcher to understand what concepts and theories are relevant to her area of investigation. / E. It helps the researcher to find out the direct answers to unknown research questions. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C and D only  2) C, D and E only  3) A, B and E only  4) A, B, C, D and E
+   ANSWER: (1) A, B, C and D only
+   WHY: A literature review avoids repeating past work, shows what others found, shows the methods others used and identifies relevant concepts and theories (A, B, C, D). It cannot give direct answers to unknown research questions (E) — that is the job of your own stu
+
+[DIRECT] (Sep 2026) A researcher divided subjects (participants) into two groups according to gender and then selected members from each group for her sample. What sampling method was the researcher using ?
+   OPTIONS: 1) Cluster  2) Stratified  3) Random  4) Systematic
+   ANSWER: (2) Stratified
+   WHY: Dividing the population into sub-groups (strata) by a characteristic such as gender and then selecting members from each group is stratified sampling. Cluster sampling picks whole groups; systematic picks every k-th unit.
+
+[DIRECT] (Sep 2026) In IQ Test measure, what are the different aspects of intelligence? / A. Verbal Intelligence / B. Emotional Intelligence / C. Numerical Intelligence / D. Linguistic Intelligence / E. Spatial Intelligence / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, D and E only  2) A and C only  3) B, C and D only  4) A, C and E only
+   ANSWER: (4) A, C and E only
+   WHY: Standard IQ tests measure verbal, numerical (quantitative) and spatial abilities. Emotional intelligence is measured separately (EQ), and "linguistic intelligence" belongs to Gardner's multiple-intelligence theory, not the IQ test. So A, C and E.
+
+[DIRECT] (Sep 2026) Which of the following are key features of positivist approach to research ? / A. Reliance on qualitative techniques / B. Hypothetico–Deductive Model / C. Replicability / D. Subjective Analysis/Interpretation / Choose the correct answer from the options given below :
+   OPTIONS: 1) B and C Only  2) C and D Only  3) A and D Only  4) A and B Only
+   ANSWER: (1) B and C Only
+   WHY: Positivism treats research like natural science: it uses the hypothetico-deductive model (form a hypothesis, test it) and demands replicability so others can repeat the study. Qualitative techniques and subjective interpretation belong to the interpretivist ap
+
+[DIRECT] (2026) The h-index is used to gauge a researcher's productivity. Which statement accurately defines the h-index?
+   OPTIONS: 1) The number of publications an author has authored.  2) The average number of citations a publication receives.  3) The maximum number h such that an author has h papers each cited at least h times.  4) The maximum number h such that an author has h papers each cited at most h times.
+   ANSWER: (3) The maximum number h such that an author has h papers each cited at least h times.
+   WHY: Hirsch's h-index (2005) is the largest h such that the author has h papers each cited at least h times. For example, h = 10 means 10 papers with 10 or more citations each, which captures both productivity and impact.
+
+[DIRECT] (2026) Which of the following are included in major research designs? / A. Experimental / B. Cross-sectional / C. Longitudinal / D. Case-study / Choose the correct answer from the options given below:
+   OPTIONS: 1) A and D Only  2) B and C Only  3) A, B and D Only  4) A, B, C and D
+   ANSWER: (4) A, B, C and D
+   WHY: Standard texts (Bryman) list experimental, cross-sectional, longitudinal, case study and comparative designs as the major research designs. All four given are included.
+
+[DIRECT] (2026) Which of the following are characteristics of qualitative research? / A. Researcher as key instrument / B. Research tool as key instrument / C. Context-free generalization / D. Context-specific generalization / E. Inductive data analysis / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and E Only  2) B, C and D Only  3) A, D and E Only  4) A and E Only
+   ANSWER: (3) A, D and E Only
+   WHY: Qualitative research treats the researcher as the key instrument (A), makes context-specific generalisations (D), and analyses data inductively (E). A research tool as the key instrument and context-free generalisation are traits of quantitative research.
+
+[DIRECT] (2026) Quantitative research can be characterised as exhibiting certain preoccupations, the most central of which are: / A. Causality / B. Replication / C. Generalisation / D. Measurement
+   OPTIONS: 1) C and D Only  2) A and B Only  3) A, B and C Only  4) A, B, C and D
+   ANSWER: (4) A, B, C and D
+   WHY: Bryman names four preoccupations of quantitative research: measurement, causality, generalisation and replication. All four are included.
+
+[DIRECT] (2026) Which of the following statements best describes the p-value in statistical hypothesis testing?
+   OPTIONS: 1) The probability of failing to reject the null hypothesis, given the observed results.  2) The probability that the null hypothesis is true, given the observed results.  3) The probability that the observed results are statistically significant, given that the null hypothesis is true.  4) The probability of observing results as extreme or more extreme than currently observed, given that the null hypothesis is true.
+   ANSWER: (4) The probability of observing results as extreme or more extreme than currently observed, given that the null hypothesis is true.
+   WHY: The p-value is the probability of getting results as extreme as, or more extreme than, those observed if H0 is true. It is not the probability that H0 itself is true, which is the common trap.
+
+[DIRECT] (2026) Identify the variables that pertain to the interval scale of measurement: / A. Gender / B. Date of birth of a person / C. Religion / D. Time of the day / Choose the correct answer from the options given below:
+   OPTIONS: 1) A and B only  2) B only  3) B, C and D only  4) B and D only
+   ANSWER: (4) B and D only
+   WHY: An interval scale has equal units but an arbitrary zero. Calendar dates (B) and clock time (D) fit this. Gender and religion are nominal categories.
+
+[DIRECT] (2026) In qualitative research, the criterion that parallels "internal validity" in quantitative research is:
+   OPTIONS: 1) Credibility  2) Transferability  3) Dependability  4) Confirmability
+   ANSWER: (1) Credibility
+   WHY: In Lincoln and Guba's trustworthiness criteria, credibility parallels internal validity, transferability parallels external validity, dependability parallels reliability, and confirmability parallels objectivity.
+
+[DIRECT] (2026) Quantitative research can be represented as a research strategy that:
+   OPTIONS: 1) Embodies a view of social reality as an external, objective reality.  2) Emphasizes an inductive approach to the relationship between theory and research.  3) Has rejected the practices and norms of natural scientific model.  4) Embodies a view of social reality as a constantly shifting emergent property of individuals' creation.
+   ANSWER: (1) Embodies a view of social reality as an external, objective reality.
+   WHY: Quantitative research is deductive, follows the natural-science (positivist) model, and treats social reality as external and objective (objectivism). Options 2, 3 and 4 describe qualitative research.
+
+[DIRECT] (Dec 2024) Research participants are evaluated with a specific questionnaire at the beginning of a study, but the researcher changes the questions for subsequent evaluations to prevent participants from repeating the same answers. What potential threat to the internal validity of the study might arise?
+   OPTIONS: 1) Instrumentation  2) Maturation  3) Attrition/Mortality  4) History
+   ANSWER: (1) Instrumentation
+   WHY: Changing the measuring instrument between observations creates an instrumentation threat. Maturation is natural change in participants, attrition is participants dropping out, and history is outside events.
+
+[DIRECT] (Dec 2024) An investigation conducted at a specific time and place, focusing on a single question that does not generalize to broader questions, is called:
+   OPTIONS: 1) Ubiquitous research  2) Ethnographic research  3) Idiographic research  4) Qualitative research
+   ANSWER: (3) Idiographic research
+   WHY: Idiographic research studies a particular case, time or place in depth without seeking general laws. Nomothetic research is the opposite and seeks generalisations.
+
+[DIRECT] (2024 · Shift 2) Identify the continuous variables. / (A) Number of tails obtained in hundred tosses of a coin / (B) Weight of students in a school / (C) Marks scored by students in an objective type examination / (D) Height of plants in an agricultural field / Choose the correct answer from the options given below:
+   OPTIONS: 1) (A) and (B) Only  2) (C) and (D) Only  3) (A) and (C) Only  4) (B) and (D) Only
+   ANSWER: (4) (B) and (D) Only
+   WHY: Continuous variables can take any value in a range, such as weight (B) and plant height (D). Number of tails and objective-test marks are counts, so they are discrete.
+
+[DIRECT] (2024 · Shift 2) Which of the following represents the epistemological orientation of qualitative research?
+   OPTIONS: 1) Deductivism  2) Positivism  3) Objectivism  4) Interpretivism
+   ANSWER: (4) Interpretivism
+   WHY: Qualitative research is interpretivist in its epistemology, aiming to understand meanings. Positivism belongs to quantitative research, objectivism is an ontological position, and deductivism is about how theory relates to research.
+
+[DIRECT] (2024 · Shift 2) In many studies that span a long period of time, participants in the study may leave. This constitutes which of the following threats to internal validity?
+   OPTIONS: 1) Testing  2) Instrumentation  3) Mortality  4) Maturation
+   ANSWER: (3) Mortality
+   WHY: Participants dropping out of a long study is mortality, also called attrition, and it can bias the remaining sample.
+
+[DIRECT] (Jun 2024 · Shift 2) When researchers use designs that call for multiple groups, the most commonly employed test is
+   OPTIONS: 1) Z-test  2) T-test for difference of means  3) Paired t-test  4) F-test
+   ANSWER: (4) F-test
+   WHY: Comparing more than two groups calls for ANOVA, which uses the F-test. Z and t tests compare only two means, and a paired t-test compares two related measures.
+
+[DIRECT] (Jun 2024 · Shift 2) Which among the following is not an advantage of open ended questions in survey research?
+   OPTIONS: 1) They are useful for explaining areas in which researcher has limited knowledge.  2) Respondents can Answer in their own terms  3) They allow unusual responses to be derived.  4) They are easy for the interviewers and or respondents to complete.
+   ANSWER: (4) They are easy for the interviewers and or respondents to complete.
+   WHY: Open-ended questions take longer to answer and are harder to record and code, so being easy to complete is not one of their advantages. Their real strengths are statements 1 to 3.
+
+[DIRECT] (Jun 2023 · Shift 1) If you want to conclude that a given variable has a causal relation with a second variable, you have to be able to rule out other possible causal variables. The principal of causation involved here is the -
+   OPTIONS: 1) Causal ambiguity rule  2) Temporal precedence rule  3) Convariance rule  4) Internal validity rule
+   ANSWER: (4) Internal validity rule
+   WHY: To infer causation you need covariation, temporal precedence, and the ruling out of rival explanations. That last condition is the internal validity rule.
+
+[DIRECT] (Jun 2023 · Shift 1) Identify the disadvantages of closed ended questions in survey research / A. It is difficult to make forced choice answers exhaustive. / B. There is loss of spontaneity in respondent's answers. / C. They are time consuming for interviewers to administer. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A and B only  2) B and C only  3) A and C only  4) A, B and C
+   ANSWER: (1) A and B only
+   WHY: Closed questions make it hard to offer an exhaustive set of fixed answers (A), and respondents lose spontaneity (B). They are quick to administer, so C is not a disadvantage.
+
+[DIRECT] (Mar 2023 · Shift 2) A researcher wants the research question to be
+   OPTIONS: 1) Secretive  2) Implicit  3) Explicit  4) Ambiguous
+   ANSWER: (3) Explicit
+   WHY: A good research question is stated explicitly, meaning clearly and unambiguously, so that it can guide the design and the data collection.
+
+[DIRECT] (Mar 2023 · Shift 2) Symbolic interactionism is a
+   OPTIONS: 1) Theory  2) Hypothesis  3) Research question  4) Review
+   ANSWER: (1) Theory
+   WHY: Symbolic interactionism, associated with Mead and Blumer, is a theoretical perspective about how people create meaning through interaction. It is not a hypothesis or a research question.
+
+[DIRECT] (Mar 2023 · Shift 2) The process of deduction in research has the following steps. Which are they? / A. Photo-copying the research material / B. Theory / C. Hypothesis and data collection / D. Data analysis, findings, confirmation or rejection of the hypothesis / E. Preparing the index / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C  2) B, C, D  3) C, D, E  4) A, C, E
+   ANSWER: (2) B, C, D
+   WHY: Deductive research starts from theory (B), derives hypotheses and collects data (C), and then analyses the data and confirms or rejects the hypothesis (D). Photocopying and indexing are not steps of deduction.
+
+[DIRECT] (Mar 2023 · Shift 2) Which of the following are categories of participants in research? / A. Good participants / B. Negative participants / C. Faithful participants / D. Apprehensive participants / E. Traditional participants / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D  2) B, C, E  3) A, B, E  4) A, C, D, E
+   ANSWER: (1) A, B, C, D
+   WHY: The classic participant roles (Weber and Cook) are the good, negative, faithful and apprehensive participant. 'Traditional participant' is not one of these categories.
+
+[DIRECT] (Mar 2023 · Shift 2) Use of scientific research to promote one's own cause inappropriately is described as?
+   OPTIONS: 1) Improper science  2) Unscience  3) Routine science  4) Junk science
+   ANSWER: (4) Junk science
+   WHY: Using or twisting scientific research to push one's own cause is called 'junk science'.
+
+[DIRECT] (Mar 2023 · Shift 2) Value assigned to nominal scale of measurements are?
+   OPTIONS: 1) Permanent  2) Orderly  3) Arbitrary  4) Meaningful
+   ANSWER: (3) Arbitrary
+   WHY: Nominal-scale numbers are only labels, such as jersey numbers, so their values are arbitrary and carry no order or magnitude.
+
+[DIRECT] (Mar 2023 · Shift 2) The approach of accepting knowledge because people have agreed upon, following a reasonable argument is known as?
+   OPTIONS: 1) Authoritarian  2) A-Priori  3) Scientific  4) Experiential
+   ANSWER: (2) A-Priori
+   WHY: Among Peirce's methods of knowing (tenacity, authority, a priori, science), the a priori method accepts beliefs that seem agreeable to reason and that people agree on through argument.
+
+[DIRECT] (2022) An empirical counterpart of a concept is called
+   OPTIONS: 1) Construct  2) Definition  3) Hypothesis  4) Variable
+   ANSWER: (4) Variable
+   WHY: A variable is the empirical, measurable counterpart of a concept or construct. For example, the concept 'intelligence' is measured as the variable 'IQ score'.
+
+[DIRECT] (2022) The notion of categorical imperatives is a
+   OPTIONS: 1) Fragmented norm  2) Social distinction  3) Moral law  4) Situational ethic
+   ANSWER: (3) Moral law
+   WHY: Kant's categorical imperative is an unconditional moral law that binds everyone whatever their goals or the situation.
+
+[DIRECT] (2022) Which of the following are the means of control in experimental research? / A. Controlling physical settings / B. Choice of participants / C. Statistical analysis / D. Focussing on Short-term effects / E. Side tracking the causal factors / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C only  2) B, C and D only  3) C, D and E only  4) A, D and E only
+   ANSWER: (1) A, B and C only
+   WHY: Experiments control extraneous variables through the physical setting (A), the choice and assignment of participants (B), and statistical control such as ANCOVA (C). Focusing on short-term effects or sidetracking causal factors are not means of control.
+
+[DIRECT] (2022 · Shift 1) What is the full form of MLA as a referencing style?
+   OPTIONS: 1) Machine Language Adaptation  2) Modern Language Association  3) Management Language Authority  4) Mainstream Language Association
+   ANSWER: (2) Modern Language Association
+   WHY: MLA stands for Modern Language Association, a citation style common in the humanities.
+
+[DIRECT] (2022 · Shift 1) Which among the following are examples of personal documents, for the purpose of sources of data? / A. Diaries / B. Mass media outputs / C. Letters / D. Autobiographies / E. Company documents / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C  2) A, C, E  3) A, C, D  4) B, C, D
+   ANSWER: (3) A, C, D
+   WHY: Personal documents are private writings such as diaries, letters and autobiographies. Mass-media outputs and company documents are public or organisational documents.
+
+[DIRECT] (2021 · Shift 1) In which method of research an independent variable is manipulated with an intent to observe concomitant changes in dependent variable?
+   OPTIONS: 1) Ex Post Facto method  2) Case study method  3) Descriptive survey method  4) Experimental method
+   ANSWER: (4) Experimental method
+   WHY: The experimental method deliberately manipulates the independent variable and observes the resulting change in the dependent variable.
+
+[DIRECT] (2021 · Shift 1) Identify the features of empirico‐ inductive paradigm of research / (A) Research is concerned with the process rather than simply with outcomes or products / (B) Based on logical positivist philosophy which assumes a single objective reality / (C) Researchers are concerned with what are called ‘participant perspectives’ / (D) Attempts to establish universal context free generalizations / Choose the correct answer from the options given below:
+   OPTIONS: 1) (A) and (B) only  2) (B) and (C) only  3) (C) and (D) only  4) (A) and (C) only
+   ANSWER: (4) (A) and (C) only
+   WHY: The empirico-inductive (qualitative, naturalistic) paradigm focuses on process (A) and participants' perspectives (C). A single objective reality and context-free generalisations (B, D) belong to the positivist, hypothetico-deductive paradigm.
+
+[DIRECT] (2021 · Shift 2) In which of the following research methods, process of hypothesis testing optimally safeguards the role of extraneous variables?
+   OPTIONS: 1) Expost Facto method  2) Experimental method  3) Historical method  4) Descriptive survey method
+   ANSWER: (2) Experimental method
+   WHY: The experimental method controls extraneous variables best, through randomisation, control groups and manipulation, so hypothesis testing there is most secure.
+
+[DIRECT] (Oct 2021) A teacher consistently makes an effort improve the quality of learning through use of various interventions. The approach adopted by him/her can be in the ambit of which type of research ?
+   OPTIONS: 1) Fundamental research  2) Applied research  3) Action research  4) Evaluative research
+   ANSWER: (3) Action research
+   WHY: A teacher who repeatedly tries out interventions to improve learning in their own class is doing action research: practitioner research aimed at improving a local situation.
+
+[DIRECT] (Oct 2021) Through which of the following methods of research 'cause and effect relationship' is focused?
+   OPTIONS: 1) Historical method  2) Experimental method  3) Ex Post facto method  4) Case study method
+   ANSWER: (2) Experimental method
+   WHY: Establishing cause and effect is the main aim of the experimental method. Ex post facto designs can only suggest causes after the fact.
+
+[DIRECT] (Oct 2021) The scope for 'creativity' and 'imagination' 1s largest in which of the following steps of research?
+   OPTIONS: 1) Defining and deciding the procedures for sampling  2) Identifying and defining the research problem  3) Data analysis using quantitative methods and interpretation  4) Hypothesis making and hypothesis testing
+   ANSWER: (4) Hypothesis making and hypothesis testing
+   WHY: Forming hypotheses means proposing tentative, imaginative explanations, which is where creativity matters most; the printed key pairs it with hypothesis testing. Sampling procedures and statistical analysis are largely procedural steps.
+
+[DIRECT] (Dec 2021) Which of the following statements fails to indicate the intent of purposive sampling?
+   OPTIONS: 1) Purposive sampling is not the fundamental principle for selecting cases and individuals in qualitative research  2) Purposive sampling places the investigator’s research questions at the forefront Of sampling considerations  3) Theoretical saturation is a useful principle for making decision about sample size  4) There is considerable disagreement about what is an acceptable minimum sample size in qualitative research
+   ANSWER: (1) Purposive sampling is not the fundamental principle for selecting cases and individuals in qualitative research
+   WHY: Purposive sampling is the fundamental sampling principle in qualitative research, so statement 1 is false. The other three statements (research questions drive sampling, theoretical saturation sets sample size, and minimum size is disputed) are true.
+
+[DIRECT] (Dec 2021) Spotting gaps in the research literature is the chief way of identifying research questions. In this context ‘spotting gaps’ in the research literature refers to: / (a) Identifying under-researched areas / (b) Recognizing the gap between two researchers background / (c) Identifying inconsistent findings in an area of research / (d) Recognizing gap in the characteristics of sample and population / Choose the correct answer from the options given below:
+   OPTIONS: 1) (a) and (c) only  2) (b) and (d) only  3) (a) and (b) only  4) (c) and (d) only
+   ANSWER: (1) (a) and (c) only
+   WHY: Gap-spotting means finding under-researched areas (a) and inconsistent or conflicting findings (c) in the literature. It does not refer to differences between researchers or between sample and population.
+
+[DIRECT] (Jun 2021) Which of the following research types has a potential for enhancing teaching competencies?
+   OPTIONS: 1) Fundamental research  2) Applied research  3) Impact assessment research  4) Action research
+   ANSWER: (4) Action research
+   WHY: Action research is done by teachers on their own practice, so it directly builds teaching competence.
+
+[DIRECT] (Jun 2021) A pilot study is also called a
+   OPTIONS: 1) descriptive study  2) feasibility study  3) correlational study  4) explanatory study
+   ANSWER: (2) feasibility study
+   WHY: A pilot study is a small trial run before the main study to check whether the design and tools work, so it is also called a feasibility study.
+
+[DIRECT] (Jun 2021) In research, reliability is that quality of a measurement procedure which provides
+   OPTIONS: 1) repeatability and accuracy  2) punctuality and accuracy  3) accuracy and speed  4) speed and repeatability
+   ANSWER: (1) repeatability and accuracy
+   WHY: Reliability is the consistency of a measure: it gives the same, precise results when repeated, so the key is repeatability and accuracy. Punctuality and speed are irrelevant.
+
+[DIRECT] (Jun 2021) The fish bowl draw is a method of drawing a/an
+   OPTIONS: 1) independent sample  2) structured sample  3) non-random sample  4) random sample
+   ANSWER: (4) random sample
+   WHY: In a fish-bowl (lottery) draw, every unit's slip has an equal chance of being picked, so the result is a random sample.
+
+[DIRECT] (Jun 2021) A questionnaire that offers no scope for any respondent’s own view is called
+   OPTIONS: 1) closed-ended  2) schedule  3) open-ended  4) unstructured
+   ANSWER: (1) closed-ended
+   WHY: A closed-ended questionnaire offers only fixed answer choices, so respondents cannot add their own views.
+
+[DIRECT] (Jun 2021) In experimental research-based studies the observations derived from which of the following variables are considered for statistical analysis?
+   OPTIONS: 1) Independent variable  2) Dependent variable  3) Moderator variable  4) Control variable
+   ANSWER: (2) Dependent variable
+   WHY: In experiments, the dependent variable is the measured outcome, and those observations are what get analysed statistically. The independent variable is manipulated, and control variables are held constant.
+
+[DIRECT] (2021) The originality of a research topic will depend upon factors of: / (a) Uniqueness of the topic / (b) utilitarian dimensions / (c) Support system / (d) Non-requirement of supervision / (e) Feasibility of the study Code:
+   OPTIONS: 1) (a), (b), (c) and (e)  2) (b), (c), (d) and (e)  3) (a), (b), (c) and (d)  4) (a) (b) (d) and (e)
+   ANSWER: (1) (a), (b), (c) and (e)
+   WHY: A topic's originality and viability depend on its uniqueness, its usefulness, the support available, and its feasibility. Research still needs supervision, so (d) is wrong.
+
+[DIRECT] (2021) Which among the following provides the strongest evidence of cause-and- effect Relationship between independent and dependent variables?
+   OPTIONS: 1) Correlational approach  2) Non-experimental approach  3) Experimental approach  4) Descriptive statistics
+   ANSWER: (3) Experimental approach
+   WHY: Only experiments, which manipulate the independent variable under control, give strong evidence of cause and effect. Correlation and descriptive approaches show association only.
+
+[DIRECT] (2021) With what name an attribute like height, weight or happiness that is measurable and that is assigned with changing values be called?
+   OPTIONS: 1) Heuristic  2) Statistics  3) Variable  4) Sample
+   ANSWER: (3) Variable
+   WHY: A measurable attribute that can take different values, such as height, weight or happiness, is a variable.
+
+[DIRECT] (2021) A research report will contain : / (a) Financial accounts / (b) Prefatory parts / (c) Utilisation certificates / (d) Title page / (e) Table of contents (f) Terminal chapters Code:
+   OPTIONS: 1) (a), (b), (c) and (e)  2) (b), (d), (e) and (f)  3) (c), (d), (e) and (f)  4) (a), (c), (d) and (e)
+   ANSWER: (2) (b), (d), (e) and (f)
+   WHY: A research report contains prefatory parts, a title page, a table of contents, and terminal chapters such as conclusions and recommendations. Financial accounts and utilisation certificates are grant-administration documents, not report contents.
+
+[DIRECT] (2026) The 'h-index' is used to gauge:
+   OPTIONS: 1) Researcher productivity  2) University funding  3) Teaching quality  4) Student performance
+   ANSWER: (1) Researcher productivity
+   WHY: The h-index (Hirsch) measures a researcher's productivity and citation impact together. An h-index of h means h papers each cited at least h times.

@@ -1,0 +1,2332 @@
+{
+"paper": 1,
+"source": "pyq10.pdf (Paper 1 unit-wise PYQ book) — Unit V Mathematical Reasoning & Unit VI Logical Reasoning, pp. 247–359",
+"passages": {},
+"q": [
+{
+"n": 5001,
+"label": "2026",
+"q": "If the length and breadth of a rectangle are changed by +20% and by −10% respectively, then what shall be the percentage change in the area of the rectangle?",
+"o": [
+"4% decrease",
+"4% increase",
+"8% decrease",
+"8% increase"
+],
+"a": 3,
+"u": 5,
+"e": "New area = 1.2L × 0.9B = 1.08 LB, so the area rises by 8%. Shortcut: 20 − 10 + (20 × −10)/100 = 8%. Trap: simply adding gives 10%.",
+"pid": null
+},
+{
+"n": 5002,
+"label": "2026",
+"q": "Mean and variance for four different Binomial distributions with parameters n (number of trials) and p (probability of success) are given in A–D below. Compute the number of trials (n) for each Binomial distribution and arrange in ascending order.\nA. Mean = 2.1, Variance = 1.47\nB. Mean = 2.0, Variance = 1.20\nC. Mean = 4.0, Variance = 2.00\nD. Mean = 3.6, Variance = 1.44",
+"o": [
+"C, D, A, B",
+"A, C, B, D",
+"D, A, C, B",
+"B, D, A, C"
+],
+"a": 3,
+"u": 5,
+"e": "Variance/mean = q, then p = 1 − q and n = mean/p. A: q = 0.7, p = 0.3, n = 7. B: q = 0.6, n = 2/0.4 = 5. C: q = 0.5, n = 8. D: q = 0.4, n = 3.6/0.6 = 6. Ascending: B (5), D (6), A (7), C (8).",
+"pid": null
+},
+{
+"n": 5003,
+"label": "2026",
+"q": "If in a certain code language \"SCHOOL\" is coded as 'HCSLOO' and \"MEDIUM\" is coded as 'DEMMUT', then how shall \"TABLES\" be coded in that language?",
+"o": [
+"BTAELS",
+"BATSEL",
+"ATBLES",
+"ABTELS"
+],
+"a": 1,
+"u": 5,
+"e": "Split the word into two halves and reverse each: SCH|OOL → HCS|LOO. TAB|LES → BAT|SEL = BATSEL. (The MEDIUM code as printed has a typo, but the rule is clear.)",
+"pid": null
+},
+{
+"n": 5004,
+"label": "2026",
+"q": "Match List I with List II:\nList I: (A) The average of the first 50 natural numbers | (B) The average of all odd numbers up to 100 | (C) The mean of 1², 2², 3², 4², 5², 6² and 7² | (D) The average of all prime numbers between 30 and 50\nList II: (I) 20 | (II) 39.8 | (III) 25.5 | (IV) 50",
+"o": [
+"A–IV, B–III, C–II, D–I",
+"A–II, B–I, C–III, D–IV",
+"A–III, B–IV, C–I, D–II",
+"A–I, B–II, C–III, D–IV"
+],
+"a": 2,
+"u": 5,
+"e": "A: (50 + 1)/2 = 25.5 (III). B: the 50 odd numbers 1–99 average 50 (IV). C: 140/7 = 20 (I). D: (31 + 37 + 41 + 43 + 47)/5 = 199/5 = 39.8 (II).",
+"pid": null
+},
+{
+"n": 5005,
+"label": "2026",
+"q": "Find the missing term in the series given below:\n26, 62, 78, 87, 35, 53, ?, 47",
+"o": [
+"88",
+"67",
+"74",
+"112"
+],
+"a": 2,
+"u": 5,
+"e": "The terms come in pairs where the second reverses the first's digits: (26, 62), (78, 87), (35, 53), so (?, 47) gives ? = 74.",
+"pid": null
+},
+{
+"n": 5006,
+"label": "2026",
+"q": "One dozen pairs of gloves quoted at Rs 120 are sold at a discount of 20%. Find how many pairs of gloves can be bought for Rs 16.",
+"o": [
+"4",
+"3",
+"2",
+"5"
+],
+"a": 2,
+"u": 5,
+"e": "Price after discount = 120 × 0.8 = 96 per dozen, i.e. Rs 8 a pair. Rs 16 buys 16/8 = 2 pairs.",
+"pid": null
+},
+{
+"n": 5007,
+"label": "2026",
+"q": "Select the correct statements:\nA. If a shopkeeper incurs a loss of 20% by selling an item for Rs 560, the cost price of the item is Rs 750.\nB. 10% of 20% of 25% of 200 is equal to 1 (one).\nC. If 25% of x = 30% of y, then the value of x for y = 5000 is 6000.\nD. If a person gains 6.25% by selling an item for Rs 29.75, the cost price of the item is Rs 26.",
+"o": [
+"A and D only",
+"A and C only",
+"B and C only",
+"B, C and D only"
+],
+"a": 2,
+"u": 5,
+"e": "A: CP = 560/0.8 = 700, so false. B: 0.1 × 0.2 × 0.25 × 200 = 1, so true. C: 0.25x = 1500 gives x = 6000, so true. D: CP = 29.75/1.0625 = 28, so false.",
+"pid": null
+},
+{
+"n": 5008,
+"label": "2026",
+"q": "If the difference between Simple Interest and Compound Interest on a certain amount of money deposited at the rate of 12% per annum for two years is Rs 72, then find the amount of money deposited (i.e. the principal amount).",
+"o": [
+"5700",
+"5500",
+"5200",
+"5000"
+],
+"a": 3,
+"u": 5,
+"e": "For 2 years, CI − SI = P(R/100)². So 72 = P × 0.0144, giving P = Rs 5000.",
+"pid": null
+},
+{
+"n": 5009,
+"label": "2026",
+"q": "If in a certain code language \"EARTH\" is coded as '102364016' and \"HEART\" is coded as '161023640', then how shall \"BIRTH\" be coded in that language?",
+"o": [
+"418364016",
+"184364016",
+"814361640",
+"418346016"
+],
+"a": 0,
+"u": 5,
+"e": "Each letter is written as twice its alphabet position: E 5→10, A 1→2, R 18→36, T 20→40, H 8→16. BIRTH → 4, 18, 36, 40, 16 = 418364016.",
+"pid": null
+},
+{
+"n": 5010,
+"label": "2026",
+"q": "The average marks of a group of 30 students in a class reduce by 2 when a good student who scored 90 marks leaves the class and a new student joins the class. Find the marks of the new student.",
+"o": [
+"50 marks",
+"30 marks",
+"35 marks",
+"60 marks"
+],
+"a": 1,
+"u": 5,
+"e": "The total falls by 30 × 2 = 60, so the newcomer scored 90 − 60 = 30.",
+"pid": null
+},
+{
+"n": 5011,
+"label": "2026",
+"q": "Find the missing term in the series below:\n2, 6, 12, 20, ___, 42",
+"o": [
+"26",
+"32",
+"28",
+"30"
+],
+"a": 3,
+"u": 5,
+"e": "Differences are 4, 6, 8, 10, 12 (the terms are n(n+1)). 20 + 10 = 30, and 30 + 12 = 42 checks.",
+"pid": null
+},
+{
+"n": 5012,
+"label": "2026",
+"q": "Match List I (profit/loss scenarios) with List II (values in Rs):\nList I: (A) CP = 600, Profit = 25%, then SP? | (B) SP = 1680, Loss = 20%, then CP? | (C) MP = 1500, discounts 20% & 10%, then SP? | (D) Difference of CP & SP = 240, Profit = 20%, then CP?\nList II: (I) Rs 1080 | (II) Rs 750 | (III) Rs 1200 | (IV) Rs 2100",
+"o": [
+"A–I, B–III, C–IV, D–II",
+"A–III, B–II, C–I, D–IV",
+"A–II, B–IV, C–I, D–III",
+"A–IV, B–I, C–III, D–II"
+],
+"a": 2,
+"u": 5,
+"e": "A: 600 × 1.25 = 750 (II). B: 1680/0.8 = 2100 (IV). C: 1500 × 0.8 × 0.9 = 1080 (I). D: 20% of CP = 240, so CP = 1200 (III).",
+"pid": null
+},
+{
+"n": 5013,
+"label": "2026",
+"q": "Identify the correct mathematical statement(s):\nA. 3/4 + 5/36 = 0.09\nB. x/(x−1) + 1/(x+1) + 2x/(1−x²) = 1\nC. 3.8 − (4.2/0.7 × 3) + 5 × 2/0.5 = 5.6\nD. (3.63² − 2.37²)/(3.63 + 2.37) = 6",
+"o": [
+"A and C only",
+"B only",
+"B and D only",
+"C and D only"
+],
+"a": 1,
+"u": 5,
+"e": "A: 27/36 + 5/36 = 8/9 ≈ 0.89, so false. B: over x² − 1 the numerator is x² + x + x − 1 − 2x = x² − 1, so it equals 1 (true). C: 3.8 − 18 + 20 = 5.8, so false. D: (a² − b²)/(a + b) = a − b = 1.26, so false.",
+"pid": null
+},
+{
+"n": 5014,
+"label": "2026",
+"q": "Arrange the following fractions in ascending order:\nA. 7/16  B. 13/25  C. 2/3  D. 11/23  E. 5/19",
+"o": [
+"B, E, D, C, A",
+"E, A, D, B, C",
+"E, D, B, A, C",
+"B, A, D, C, E"
+],
+"a": 1,
+"u": 5,
+"e": "As decimals: E 0.263, A 0.4375, D 0.478, B 0.52, C 0.667. So the order is E, A, D, B, C.",
+"pid": null
+},
+{
+"n": 5015,
+"label": "2026",
+"q": "If 28% of a number is 75 less than 43% of the same number, then 30% of that number is:",
+"o": [
+"175",
+"145",
+"150",
+"120"
+],
+"a": 2,
+"u": 5,
+"e": "43% − 28% = 15% of the number = 75, so the number is 500. 30% of 500 = 150 (simply double 75).",
+"pid": null
+},
+{
+"n": 5016,
+"label": "2026",
+"q": "Complete the series:\nI2Z, K4X, M7V, O11T, ___",
+"o": [
+"Q16R",
+"Q16P",
+"R15P",
+"R15T"
+],
+"a": 0,
+"u": 5,
+"e": "First letters go up by 2 (I, K, M, O → Q). Numbers rise by +2, +3, +4 → +5 = 16. Last letters go back by 2 (Z, X, V, T → R). So Q16R.",
+"pid": null
+},
+{
+"n": 5101,
+"label": "Dec 2024",
+"q": "Four persons A, B, C and D are playing cards. A says to B, \"If I give you 8 cards, you will have as many as C has and I shall have 3 less than C has. Also, if I take 6 cards from C, I shall have twice as many as D has.\" If B and D together have 50 cards, how many cards has A got?",
+"o": [
+"32",
+"35",
+"27",
+"40"
+],
+"a": 3,
+"u": 5,
+"e": "After A gives 8: B+8 = C and A−8 = C−3, so A = B+13. Taking 6 from C: A+6 = 2D, and D = 50−B, so A+6 = 100−2B. Substituting A = B+13: 3B = 81, B = 27, so A = 40.",
+"pid": null
+},
+{
+"n": 5102,
+"label": "Dec 2024",
+"q": "A person is facing North. He turns 90 degrees in the anti-clockwise direction and then turns 135 degrees in the same direction. Then he turns 270 degrees in the clockwise direction. Which direction is the person facing now?",
+"o": [
+"North-East",
+"North-West",
+"South-East",
+"South-West"
+],
+"a": 0,
+"u": 5,
+"e": "Net turn = 90 + 135 anti-clockwise = 225 anti-clockwise, then 270 clockwise: net 45 clockwise from North = North-East. Note: the book's printed key says (4) South-West; working it out gives (1) North-East (South-West only comes out if the last turn is also anti-clockwise).",
+"pid": null
+},
+{
+"n": 5103,
+"label": "Dec 2024",
+"q": "The cost price of an article is 95% of its selling price. Find the profit or loss percentage.",
+"o": [
+"5% loss",
+"5% profit",
+"5.26% profit",
+"5.5% loss"
+],
+"a": 2,
+"u": 5,
+"e": "Take SP = 100, so CP = 95. Profit = 5 on a cost of 95 = 5/95 × 100 ≈ 5.26%. Trap: profit % is on CP, not SP, so it is not 5%.",
+"pid": null
+},
+{
+"n": 5104,
+"label": "Dec 2024",
+"q": "Find the number that can replace the question mark (?) in the series: 3, 8, 15, 24, 35, 48, ?",
+"o": [
+"58",
+"63",
+"60",
+"61"
+],
+"a": 1,
+"u": 5,
+"e": "Terms are n² − 1 for n = 2, 3, 4 … (differences 5, 7, 9, 11, 13). Next: 8² − 1 = 63 (48 + 15).",
+"pid": null
+},
+{
+"n": 5105,
+"label": "Dec 2024",
+"q": "In a coded language \"KASHMIR\" is coded as \"JZRGLHQ\". How will \"LUCKNOW\" be coded in that language?",
+"o": [
+"KTBJMNV",
+"MVDLOPX",
+"WONKCUL",
+"KCULWON"
+],
+"a": 0,
+"u": 5,
+"e": "Each letter moves one step back (K→J, A→Z, S→R …). LUCKNOW → K T B J M N V.",
+"pid": null
+},
+{
+"n": 5106,
+"label": "2024 · Shift 2",
+"q": "15 men working 8 hours per day complete a piece of work in 18 days. To complete the same work in 6 days, working 12 hours a day, the number of men required will be:",
+"o": [
+"24 men",
+"26 men",
+"28 men",
+"30 men"
+],
+"a": 3,
+"u": 5,
+"e": "Work = 15 × 8 × 18 = 2160 man-hours. Men needed = 2160 ÷ (6 × 12) = 2160 ÷ 72 = 30.",
+"pid": null
+},
+{
+"n": 5107,
+"label": "2024 · Shift 2",
+"q": "Find the next term in the series: 2Z5, 7Y7, 14X9, 23W11, 34V13, (?)",
+"o": [
+"27U24",
+"45U15",
+"47U15",
+"47U14"
+],
+"a": 2,
+"u": 5,
+"e": "First numbers 2, 7, 14, 23, 34 rise by 5, 7, 9, 11 → +13 = 47. Letters go back Z, Y, X, W, V → U. Last numbers rise by 2 → 15. So 47U15.",
+"pid": null
+},
+{
+"n": 5108,
+"label": "2024 · Shift 2",
+"q": "Three successive discounts of 15%, 20% and 40% on the marked price of an item are equivalent to a single discount of:",
+"o": [
+"75%",
+"40.8%",
+"59.2%",
+"67.5%"
+],
+"a": 2,
+"u": 5,
+"e": "100 × 0.85 × 0.80 × 0.60 = 40.8, so the buyer pays 40.8 and the single discount is 59.2%. Trap: discounts are not added (15+20+40 = 75%).",
+"pid": null
+},
+{
+"n": 5109,
+"label": "2024 · Shift 2",
+"q": "In a certain coding language, if the word 'TREND' is coded as 'QUBQA', then the word 'STRAY' will be coded as:",
+"o": [
+"PVPDV",
+"PWPDW",
+"PWODV",
+"QWPEW"
+],
+"a": 2,
+"u": 5,
+"e": "Pattern is −3, +3, −3, +3, −3 (T→Q, R→U, E→B, N→Q, D→A). STRAY: S→P, T→W, R→O, A→D, Y→V = PWODV.",
+"pid": null
+},
+{
+"n": 5110,
+"label": "2024 · Shift 2",
+"q": "A person travels from X to Y at a speed of 30 km/hr and returns from Y to X by increasing his speed by 50%. His average speed during the journey is:",
+"o": [
+"37.5 km/hr",
+"37 km/hr",
+"36 km/hr",
+"38 km/hr"
+],
+"a": 2,
+"u": 5,
+"e": "Return speed = 45 km/h. For equal distances, average speed = 2ab/(a+b) = 2 × 30 × 45 / 75 = 36 km/h. Trap: the simple average 37.5 is wrong.",
+"pid": null
+},
+{
+"n": 5111,
+"label": "Jun 2023 · Shift 2",
+"q": "Find the number that can replace the question mark (?) in the series: 5.5, 11, 18.5, 30, 49.5, 85, ?",
+"o": [
+"134.5",
+"152.5",
+"101.5",
+"141.5"
+],
+"a": 1,
+"u": 5,
+"e": "Differences: 5.5, 7.5, 11.5, 19.5, 35.5 — these grow by 2, 4, 8, 16. Next growth 32, so the next difference is 67.5 and the term is 85 + 67.5 = 152.5.",
+"pid": null
+},
+{
+"n": 5112,
+"label": "Jun 2023 · Shift 2",
+"q": "There are six persons in a room namely A, B, C, D, E and F. A and E are brothers, B and D are daughters of the brother of C's father. F is the sister of E and C is the only son of A's uncle. How many male and female members, respectively, are there in the room?",
+"o": [
+"3 and 3",
+"4 and 2",
+"2 and 4",
+"5 and 1"
+],
+"a": 0,
+"u": 6,
+"e": "Males: A and E (brothers) and C (son of A's uncle). Females: F (sister) and B, D (daughters). So 3 males and 3 females.",
+"pid": null
+},
+{
+"n": 5113,
+"label": "Jun 2023 · Shift 2",
+"q": "In a certain coding language:\nA. RED is coded as 360\nB. BLACK is coded as 792\nHow will BLUE be coded in that language?",
+"o": [
+"2475",
+"1575",
+"1825",
+"2520"
+],
+"a": 3,
+"u": 5,
+"e": "The code is the product of letter positions: R×E×D = 18×5×4 = 360; B×L×A×C×K = 2×12×1×3×11 = 792. BLUE = 2×12×21×5 = 2520.",
+"pid": null
+},
+{
+"n": 5114,
+"label": "Jun 2023 · Shift 2",
+"q": "Identify the measures of central tendency:\nA. Arithmetic mean\nB. Median\nC. Range\nD. Mode\nE. Second Decile",
+"o": [
+"A, B and C",
+"A, B and D",
+"A, B, D and E",
+"A, B, C, D and E"
+],
+"a": 1,
+"u": 5,
+"e": "Mean, median and mode are the averages (central tendency). Range is a measure of spread, and deciles are measures of position, not central tendency.",
+"pid": null
+},
+{
+"n": 5115,
+"label": "Jun 2023 · Shift 2",
+"q": "If an article is sold for Rs. 2220, the percentage of profit earned by the shopkeeper is the same as the percentage of loss incurred on that article if it is sold for Rs. 1580. At what price should the article be sold so as to make a profit of 25%?",
+"o": [
+"Rs. 2175",
+"Rs. 2275",
+"Rs. 2375",
+"Rs. 2300"
+],
+"a": 2,
+"u": 5,
+"e": "Equal profit % and loss % means CP is the midpoint: CP = (2220 + 1580)/2 = 1900. For 25% profit: 1900 × 1.25 = Rs. 2375.",
+"pid": null
+},
+{
+"n": 5116,
+"label": "Jun 2023 · Shift 1",
+"q": "Find the number that can replace the question mark (?) in the series: 20, 62, 189, 571, 1718, ?",
+"o": [
+"5160",
+"2160",
+"3160",
+"4660"
+],
+"a": 0,
+"u": 5,
+"e": "Each term = previous × 3 + an increasing number: 20×3+2 = 62, 62×3+3 = 189, 189×3+4 = 571, 571×3+5 = 1718, so 1718×3+6 = 5160.",
+"pid": null
+},
+{
+"n": 5117,
+"label": "Jun 2023 · Shift 1",
+"q": "The selling price of 30 articles is equal to the purchase price of 25 articles. Find the percentage of profit or loss.",
+"o": [
+"18% profit",
+"16 2/3% loss",
+"18% loss",
+"16 2/3% profit"
+],
+"a": 1,
+"u": 5,
+"e": "30 SP = 25 CP, so SP/CP = 5/6. SP is below CP, so it is a loss of 1/6 = 16 2/3%.",
+"pid": null
+},
+{
+"n": 5118,
+"label": "Jun 2023 · Shift 1",
+"q": "Given below are two statements:\nStatement I: (11001000)₂ = (C8)₁₆ = (200)₁₀\nStatement II: (123)₁₀ = (011111011)₂ = (7B)₁₆\nIn the light of the above statements, choose the correct answer from the options given below:",
+"o": [
+"Both Statement I and Statement II are true",
+"Both Statement I and Statement II are false",
+"Statement I is true but Statement II is false",
+"Statement I is false but Statement II is true"
+],
+"a": 0,
+"u": 5,
+"e": "Statement I: 11001000 = 128+64+8 = 200, and 1100|1000 = C8, so it is true. In Statement II, 123 = 7B in hex and 1111011 in binary. The binary as printed (011111011) equals 251, so strictly it is false. Note: by strict reading the answer is (3); the printed key says (1), apparently treating the binary as a typo.",
+"pid": null
+},
+{
+"n": 5119,
+"label": "Jun 2023 · Shift 1",
+"q": "In a certain coding language, 'KANPUR' is coded as 'JZMOTQ'. How will 'MUMBAI' be coded in that language?",
+"o": [
+"LTLAZH",
+"NVNZBH",
+"NVNCBH",
+"LTLZBH"
+],
+"a": 0,
+"u": 5,
+"e": "Each letter moves one step back (K→J, A→Z …). MUMBAI → L T L A Z H.",
+"pid": null
+},
+{
+"n": 5120,
+"label": "Mar 2023 · Shift 2",
+"q": "A person invested ₹5000 in each of the years 2005, 2010, 2015 and 2020. The investment of the person doubles every five years. What will be the total amount the person will receive in 2025?",
+"o": [
+"1,35,000",
+"1,30,000",
+"1,50,000",
+"1,20,000"
+],
+"a": 2,
+"u": 5,
+"e": "By 2025 the 2005 money has doubled 4 times (80,000), 2010 money 3 times (40,000), 2015 money twice (20,000) and 2020 money once (10,000). Total = ₹1,50,000.",
+"pid": null
+},
+{
+"n": 5121,
+"label": "Mar 2023 · Shift 2",
+"q": "In a certain coding language:\n'Ot fao sa ty' means 'Hot food is tasty'\n'ty fao sa digo' means 'tasty food is good'\n'tubo sa digo' means 'mushroom is good'\nWhich of the following means 'hot' and 'mushroom', respectively, in that language?",
+"o": [
+"Tubo & ty",
+"Ra & sa",
+"Ot & tubo",
+"Fao & ty"
+],
+"a": 2,
+"u": 6,
+"e": "Sentences 1 and 2 share 'fao sa ty' = 'food is tasty', so 'Ot' = hot. Sentences 2 and 3 share 'sa digo' = 'is good', so 'tubo' = mushroom.",
+"pid": null
+},
+{
+"n": 5122,
+"label": "Mar 2023 · Shift 2",
+"q": "What number should replace the question mark (?) in the series: 5, 9, 15, 23, 33, ?",
+"o": [
+"43",
+"45",
+"56",
+"66"
+],
+"a": 1,
+"u": 5,
+"e": "Differences are 4, 6, 8, 10, so the next is 12: 33 + 12 = 45.",
+"pid": null
+},
+{
+"n": 5123,
+"label": "Mar 2023 · Shift 1",
+"q": "What number should replace the question mark in the series? 11, 13, 29, 91, 369, ?",
+"o": [
+"1845",
+"1850",
+"1851",
+"3291"
+],
+"a": 2,
+"u": 5,
+"e": "Pattern ×1+2, ×2+3, ×3+4, ×4+5: 11→13→29→91→369. Next: 369×5+6 = 1851.",
+"pid": null
+},
+{
+"n": 5124,
+"label": "Mar 2023 · Shift 1",
+"q": "A girl starts walking in the south direction from a point U. She walks 50 metres and then turns to her right and walks 30 metres. She again turns right and walks for 40 metres. Finally, she moves eastwards and goes 40 metres, stopping at point W. Find how far the girl is from her starting point U.",
+"o": [
+"5√10 m",
+"2√10 m",
+"10 m",
+"10√2 m"
+],
+"a": 3,
+"u": 5,
+"e": "South 50, west 30, north 40, east 40 leaves her 10 m south and 10 m east of U. Distance = √(10² + 10²) = 10√2 m.",
+"pid": null
+},
+{
+"n": 5125,
+"label": "Mar 2023 · Shift 1",
+"q": "If in a certain code language PROFESSOR is written as RTQHGUUQT, then in that language how will the word SCIENTIST be written?",
+"o": [
+"TDJFOUJTU",
+"UEKGOVKUV",
+"UEKGPVLUV",
+"UEKGPVKUV"
+],
+"a": 3,
+"u": 5,
+"e": "Each letter moves 2 steps forward (P→R, R→T …). SCIENTIST → U E K G P V K U V.",
+"pid": null
+},
+{
+"n": 5126,
+"label": "Mar 2023 · Shift 1",
+"q": "If simple interest on a certain principal amount at 5% per annum for 5 years is Rs 900 more than the simple interest on the same principal amount for 4 years at 4% per annum, then find out the principal amount.",
+"o": [
+"Rs. 900",
+"Rs. 10,500",
+"Rs. 10,000",
+"Rs. 12,000"
+],
+"a": 2,
+"u": 5,
+"e": "SI₁ = 25% of P and SI₂ = 16% of P. The difference, 9% of P, is 900, so P = Rs. 10,000.",
+"pid": null
+},
+{
+"n": 5127,
+"label": "2022 · Shift 2",
+"q": "If A's income is 40% less than B's income, then by how much percent is B's income more than A's income?",
+"o": [
+"65.66",
+"64.66",
+"66.66",
+"55.66"
+],
+"a": 2,
+"u": 5,
+"e": "B = 100 makes A = 60. B is 40 more than A, and 40/60 = 66.66%. Trap: the base is now A, so the answer is not 40%.",
+"pid": null
+},
+{
+"n": 5128,
+"label": "2022 · Shift 2",
+"q": "Consider the numbers a, b, c and d with values 54, 71, 75 and 99 respectively. Find a number which may be subtracted from each of them such that a/b = c/d.",
+"o": [
+"5",
+"2",
+"3",
+"4"
+],
+"a": 2,
+"u": 5,
+"e": "(54−x)(99−x) = (75−x)(71−x) gives 5346 − 153x = 5325 − 146x, so x = 3. Check: 51/68 = 72/96 = 3/4.",
+"pid": null
+},
+{
+"n": 5129,
+"label": "2022 · Shift 2",
+"q": "Find the next term in the series: 6, 13, 27, 55, 111, ?",
+"o": [
+"333",
+"166",
+"223",
+"222"
+],
+"a": 2,
+"u": 5,
+"e": "Each term = previous × 2 + 1. So 111 × 2 + 1 = 223.",
+"pid": null
+},
+{
+"n": 5130,
+"label": "2022 · Shift 2",
+"q": "The average weight of 15 men is decreased by 2 kg when one of them whose weight is 70 kg is replaced by a new man. What is the weight of the new man?",
+"o": [
+"35",
+"45",
+"38",
+"40"
+],
+"a": 3,
+"u": 5,
+"e": "Total weight falls by 15 × 2 = 30 kg, so the new man weighs 70 − 30 = 40 kg.",
+"pid": null
+},
+{
+"n": 5131,
+"label": "2022 · Shift 2",
+"q": "Simple interest on a certain sum of money at the rate of 5% per annum for 4 years is Rs. 800. What will be the compound interest on the same sum for the same period and at the same rate of interest?",
+"o": [
+"850",
+"840",
+"855",
+"862"
+],
+"a": 3,
+"u": 5,
+"e": "P = 800 × 100/(5×4) = 4000. Amount = 4000 × 1.05⁴ = 4000 × 1.21550625 ≈ 4862, so CI ≈ Rs. 862.",
+"pid": null
+},
+{
+"n": 5132,
+"label": "2022 · Shift 1",
+"q": "If 7461 is coded as 135, then what will be the code for 6893?",
+"o": [
+"151",
+"161",
+"179",
+"152"
+],
+"a": 1,
+"u": 5,
+"e": "Split the number into two 2-digit parts and add them: 74 + 61 = 135. So 68 + 93 = 161.",
+"pid": null
+},
+{
+"n": 5133,
+"label": "2022 · Shift 1",
+"q": "A clock is set right at 5 A.M. The clock loses 16 minutes in 24 hours. What will be the true time when the clock indicates 10 P.M. on the 4th day?",
+"o": [
+"11 AM",
+"11 PM",
+"9 PM",
+"10 PM"
+],
+"a": 1,
+"u": 5,
+"e": "In 24 true hours the clock shows 23 h 44 min = 356/15 h, a ratio of 89/90. From 5 A.M. day 1 to 10 P.M. day 4 the clock shows 89 h, so the true time is 89 × 90/89 = 90 h. 5 A.M. + 90 h = 11 P.M. on the 4th day.",
+"pid": null
+},
+{
+"n": 5134,
+"label": "2022 · Shift 1",
+"q": "Given below are two statements:\nStatement I: If you know the length of any one side of a right-angled triangle, the area of the triangle can be found.\nStatement II: If you know the length of two sides of a right-angled triangle, the length of the third side can be found.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+"o": [
+"Both Statement I and Statement II are correct",
+"Both Statement I and Statement II are incorrect",
+"Statement I is correct and Statement II is incorrect",
+"Statement I is incorrect and Statement II is correct"
+],
+"a": 3,
+"u": 5,
+"e": "One side cannot fix both legs, so the area is unknown (Statement I is wrong). With any two sides, Pythagoras (a² + b² = c²) gives the third side (Statement II is right).",
+"pid": null
+},
+{
+"n": 5135,
+"label": "2022 · Shift 1",
+"q": "What will be the diameter of a circle having area equal to that of a square of side 2.0 m?",
+"o": [
+"~1.256 m",
+"~2.257 m",
+"~0.88 m",
+"~2.718 m"
+],
+"a": 1,
+"u": 5,
+"e": "Area = 4 m², so πr² = 4, r² = 1.273 and r ≈ 1.128 m. Diameter ≈ 2.257 m.",
+"pid": null
+},
+{
+"n": 5136,
+"label": "2021 · Shift 2",
+"q": "A sum of money at compound interest doubles itself in 15 years. It will become eight times of itself in:",
+"o": [
+"45 years",
+"48 years",
+"54 years",
+"60 years"
+],
+"a": 0,
+"u": 5,
+"e": "8 = 2³, so it needs three doubling periods: 3 × 15 = 45 years.",
+"pid": null
+},
+{
+"n": 5137,
+"label": "2021 · Shift 2",
+"q": "The average age of three boys is 25 years and their ages are in the proportion 3 : 5 : 7. The age of the youngest boy is:",
+"o": [
+"9 years",
+"15 years",
+"18 years",
+"21 years"
+],
+"a": 1,
+"u": 5,
+"e": "Total = 75, and 3x + 5x + 7x = 15x = 75, so x = 5. The youngest is 3x = 15 years.",
+"pid": null
+},
+{
+"n": 5138,
+"label": "2021 · Shift 2",
+"q": "With an average speed of 50 km/hr, a train reaches its destination in time. If it goes with an average speed of 40 km/hr, it is late by 24 minutes. The total distance travelled is:",
+"o": [
+"30 km",
+"40 km",
+"60 km",
+"80 km"
+],
+"a": 3,
+"u": 5,
+"e": "D/40 − D/50 = 24/60 h gives D/200 = 0.4, so D = 80 km.",
+"pid": null
+},
+{
+"n": 5139,
+"label": "2021 · Shift 2",
+"q": "If the word EARTH is written as QPMZS in coded form, how can HEART be written following the same coding?",
+"o": [
+"SQPZM",
+"SQMPZ",
+"SPQZM",
+"SQPMZ"
+],
+"a": 3,
+"u": 5,
+"e": "Letter-for-letter: E→Q, A→P, R→M, T→Z, H→S. HEART → S Q P M Z.",
+"pid": null
+},
+{
+"n": 5140,
+"label": "2021 · Shift 2",
+"q": "Complete the number series: 0, 6, 24, 60, 120, ......",
+"o": [
+"180",
+"300",
+"210",
+"240"
+],
+"a": 2,
+"u": 5,
+"e": "Terms are n³ − n for n = 1 to 5 (0, 6, 24, 60, 120). Next: 6³ − 6 = 210.",
+"pid": null
+},
+{
+"n": 5141,
+"label": "2021 · Shift 1",
+"q": "Smita rode her scooty northwards, then turned left and then again rode to her left 4 km. She found herself exactly 2 km west of her starting point. How far did she ride northward initially?",
+"o": [
+"2 km",
+"4 km",
+"5 km",
+"6 km"
+],
+"a": 1,
+"u": 5,
+"e": "North x, then west, then left again means south 4 km. Ending exactly west of the start means the south leg cancels the north leg, so x = 4 km.",
+"pid": null
+},
+{
+"n": 5142,
+"label": "2021 · Shift 1",
+"q": "A 108-metre-long train moving at a speed of 50 km/hr crosses a 112-metre-long train coming from the opposite direction in 6 seconds. The speed of the second train is:",
+"o": [
+"48 km/hr",
+"54 km/hr",
+"66 km/hr",
+"82 km/hr"
+],
+"a": 3,
+"u": 5,
+"e": "Relative speed = (108 + 112)/6 = 110/3 m/s = 132 km/h. Moving in opposite directions, the speeds add: 132 − 50 = 82 km/h.",
+"pid": null
+},
+{
+"n": 5143,
+"label": "2021 · Shift 1",
+"q": "The profit earned by selling a chair for Rs. 752 is 1.2 times the loss incurred when the same chair was sold for Rs. 400. What is the cost price of the chair?",
+"o": [
+"Rs. 540",
+"Rs. 592",
+"Rs. 560",
+"Rs. 640"
+],
+"a": 2,
+"u": 5,
+"e": "752 − CP = 1.2(CP − 400) gives 1232 = 2.2 CP, so CP = Rs. 560 (profit 192 = 1.2 × loss 160).",
+"pid": null
+},
+{
+"n": 5144,
+"label": "2021 · Shift 1",
+"q": "Three men, four women and six children can complete a work in seven days. A woman does double the work a man does and a child does half the work a man does. How many women alone can complete this work in 7 days?",
+"o": [
+"7",
+"8",
+"9",
+"12"
+],
+"a": 0,
+"u": 5,
+"e": "In man-units: 3 + 4×2 + 6×½ = 14 men = 7 women (a woman = 2 men). The same daily output finishes in the same 7 days, so 7 women.",
+"pid": null
+},
+{
+"n": 5145,
+"label": "Oct 2021",
+"q": "In an examination it is required to get 36% of maximum marks to pass. A student got 90 marks and was declared fail by 9 marks. Calculate the maximum marks.",
+"o": [
+"200",
+"275",
+"300",
+"225"
+],
+"a": 1,
+"u": 5,
+"e": "Pass mark = 90 + 9 = 99 = 36% of the maximum. Maximum = 99/0.36 = 275.",
+"pid": null
+},
+{
+"n": 5146,
+"label": "Oct 2021",
+"q": "The simple interest on a certain sum of money for 2 years at the rate of 6% per annum comes to ₹300. The compound interest at the same rate for the same time and on the same sum of money would be:",
+"o": [
+"₹310",
+"₹308",
+"₹307",
+"₹309"
+],
+"a": 3,
+"u": 5,
+"e": "P = 300/0.12 = 2500. For 2 years, CI = SI + interest on the first year's interest = 300 + 6% of 150 = 309.",
+"pid": null
+},
+{
+"n": 5147,
+"label": "Oct 2021",
+"q": "The next two terms of the progression 60, 30, 20, 15 are:",
+"o": [
+"10 and 5",
+"4 and 2",
+"10 and 8",
+"12 and 10"
+],
+"a": 3,
+"u": 5,
+"e": "Terms are 60/1, 60/2, 60/3, 60/4 (a harmonic progression). The next two are 60/5 = 12 and 60/6 = 10.",
+"pid": null
+},
+{
+"n": 5148,
+"label": "Oct 2021",
+"q": "If 5472 → 9, 6342 → 6, 7584 → 6 and 9237 → P, then P is (→ means implies):",
+"o": [
+"2",
+"3",
+"4",
+"5"
+],
+"a": 1,
+"u": 5,
+"e": "Add the digits until one digit is left: 5+4+7+2 = 18 → 9; 6+3+4+2 = 15 → 6; 7+5+8+4 = 24 → 6. For 9237: 9+2+3+7 = 21 → 3.",
+"pid": null
+},
+{
+"n": 5149,
+"label": "Dec 2021",
+"q": "If the income of X is 20% more than that of Y and the income of Y is 25% less than that of Z, then the incomes of X, Y and Z are in which of the following ratios?",
+"o": [
+"18 : 15 : 20",
+"18 : 15 : 10",
+"18 : 10 : 15",
+"18 : 12 : 15"
+],
+"a": 0,
+"u": 5,
+"e": "Z = 100 makes Y = 75 and X = 90. 90 : 75 : 100 = 18 : 15 : 20.",
+"pid": null
+},
+{
+"n": 5150,
+"label": "Dec 2021",
+"q": "In a class, 60% are female students and the remaining are male. 40% of the female students and 70% of the male students have opted for the research methodology course. If in all 60 students have not opted for the course, what is the total number of students in the class?",
+"o": [
+"120",
+"125",
+"130",
+"140"
+],
+"a": 1,
+"u": 5,
+"e": "Opted = 0.4×0.6 + 0.7×0.4 = 0.52 of the class, so 0.48 did not opt. 0.48T = 60 gives T = 125.",
+"pid": null
+},
+{
+"n": 5151,
+"label": "Dec 2021",
+"q": "Three taps A, B and C can fill a tank in 8, 10 and 12 hours respectively. Tap A is open all the time continuously, but taps B and C are open for one hour each alternately. How long will it take the tank to be full?",
+"o": [
+"4 hours",
+"4 16/27 hours",
+"4 2/3 hours",
+"4 1/3 hours"
+],
+"a": 1,
+"u": 5,
+"e": "Hour with A+B: 1/8 + 1/10 = 9/40. Hour with A+C: 1/8 + 1/12 = 5/24. Each 2-hour pair fills 13/30, so 4 hours fill 26/30 and 2/15 is left. That needs (2/15)/(9/40) = 16/27 h of A+B, so the total is 4 16/27 h.",
+"pid": null
+},
+{
+"n": 5152,
+"label": "Dec 2021",
+"q": "Given below is a question followed by three statements. Identify the statements which are necessary to answer the question: What is the speed of the train?\n(a) The train crosses another train running in the opposite direction in 20 seconds\n(b) The train crosses a platform of length 300 m in 30 seconds\n(c) The train crosses a pole in 10 seconds",
+"o": [
+"(a) and (b) only",
+"(a) and (c) only",
+"(b) and (c) only",
+"(a), (b) and (c)"
+],
+"a": 2,
+"u": 5,
+"e": "From (c), L = 10S. From (b), L + 300 = 30S. Together 20S = 300, so S = 15 m/s. Statement (a) brings in the other train's unknown length and speed, so it is not needed.",
+"pid": null
+},
+{
+"n": 5153,
+"label": "Jun 2021",
+"q": "If E = 5, how will you code BALM?",
+"o": [
+"28",
+"26",
+"16",
+"7"
+],
+"a": 0,
+"u": 5,
+"e": "E = 5 shows letters take their alphabet positions. BALM = 2 + 1 + 12 + 13 = 28.",
+"pid": null
+},
+{
+"n": 5154,
+"label": "Jun 2021",
+"q": "Rohan gave three-fifths of the amount he had to Sahil. Rohan now has 2000 rupees. How much did he give to Sahil?",
+"o": [
+"1200 rupees",
+"2000 rupees",
+"3000 rupees",
+"5000 rupees"
+],
+"a": 2,
+"u": 5,
+"e": "2/5 of the original = 2000, so the original was 5000. He gave 3/5 × 5000 = 3000. Trap: 5000 is the original amount, not the gift.",
+"pid": null
+},
+{
+"n": 5155,
+"label": "Jun 2021",
+"q": "40% of the employees in a factory are workers. All the remaining employees are executives. The annual income of each worker is Rs. 39,000 and of each executive Rs. 42,000. What is the average annual income of all employees in the factory together?",
+"o": [
+"Rs. 40,500",
+"Rs. 40,800",
+"Rs. 41,000",
+"Rs. 41,500"
+],
+"a": 1,
+"u": 5,
+"e": "Weighted mean = 0.4 × 39,000 + 0.6 × 42,000 = 15,600 + 25,200 = Rs. 40,800.",
+"pid": null
+},
+{
+"n": 5156,
+"label": "Jun 2021",
+"q": "Sameer walks a certain distance and rides back, taking a total time of 40 minutes. He could walk both ways in 60 minutes. How long would it take for him to ride both ways?",
+"o": [
+"15 min",
+"20 min",
+"28 min",
+"30 min"
+],
+"a": 1,
+"u": 5,
+"e": "Walking one way = 30 min, so riding one way = 40 − 30 = 10 min. Riding both ways = 20 min.",
+"pid": null
+},
+{
+"n": 5157,
+"label": "Jun 2021",
+"q": "At what percentage above the cost price must an article be marked so as to gain 8% after allowing a customer a discount of 10%?",
+"o": [
+"18%",
+"20%",
+"28%",
+"10.8%"
+],
+"a": 1,
+"u": 5,
+"e": "CP 100 needs SP 108. SP = 0.9 × MP, so MP = 120, which is 20% above cost.",
+"pid": null
+},
+{
+"n": 5158,
+"label": "2021",
+"q": "If FIST is coded as JMWX, then the code for BOAT will be:",
+"o": [
+"ESFX",
+"BCFX",
+"CDEX",
+"FSEX"
+],
+"a": 3,
+"u": 5,
+"e": "Each letter moves 4 steps forward (F→J, I→M …). BOAT → F S E X.",
+"pid": null
+},
+{
+"n": 5159,
+"label": "2021",
+"q": "The next term in the number series 41, 27, 16, 8, ___ is:",
+"o": [
+"4",
+"3",
+"2",
+"1"
+],
+"a": 1,
+"u": 5,
+"e": "Differences are 14, 11, 8, falling by 3 each time, so the next difference is 5: 8 − 5 = 3.",
+"pid": null
+},
+{
+"n": 5160,
+"label": "2021",
+"q": "The next term in the letter series IN, HL, GJ, FH, EF, ___ is:",
+"o": [
+"DD",
+"BD",
+"BC",
+"DE"
+],
+"a": 0,
+"u": 5,
+"e": "First letters go back 1 (I, H, G, F, E → D). Second letters go back 2 (N, L, J, H, F → D). So DD.",
+"pid": null
+},
+{
+"n": 5161,
+"label": "2021",
+"q": "Pointing to the photograph of a girl Sukanya said, \"She is the daughter of the only daughter of my mother\". How is Sukanya related to the girl in the photograph?",
+"o": [
+"Sister",
+"Aunt",
+"Mother",
+"Information incomplete"
+],
+"a": 2,
+"u": 6,
+"e": "'The only daughter of my mother' is Sukanya herself, so the girl is Sukanya's daughter and Sukanya is her mother.",
+"pid": null
+},
+{
+"n": 6001,
+"label": "2026",
+"q": "If the statement \"No lotuses are roses\" is given as false, then which of the following statements can be inferred to be true?",
+"o": [
+"Some lotuses are not roses",
+"All lotuses are roses",
+"Some roses are not lotuses",
+"Some lotuses are roses"
+],
+"a": 3,
+"u": 6,
+"e": "E and I are contradictories, so a false E ('No lotuses are roses') makes I ('Some lotuses are roses') true. A and O remain undetermined.",
+"pid": null
+},
+{
+"n": 6002,
+"label": "2026",
+"q": "Arrange the following in order of decreasing denotation:\nA. Periodicals\nB. Library\nC. Footnote\nD. Article",
+"o": [
+"B, A, D, C",
+"A, B, D, C",
+"D, C, A, B",
+"C, D, A, B"
+],
+"a": 0,
+"u": 6,
+"e": "Each item contains the next: a library holds periodicals, a periodical holds articles, and an article holds footnotes. From widest to narrowest: B, A, D, C.",
+"pid": null
+},
+{
+"n": 6003,
+"label": "2026",
+"q": "Which of the following statements are logically equivalent?\nA. Some non-sedans are cars\nB. Some cars are not non-sedans\nC. Some cars are sedans\nD. Some sedans are cars",
+"o": [
+"B, C and D only",
+"A and B only",
+"A, B and C only",
+"A, C and D only"
+],
+"a": 0,
+"u": 6,
+"e": "C converts validly to D (I propositions convert simply), and B is the obverse of C. A talks about non-sedans, a different class, so it is not equivalent.",
+"pid": null
+},
+{
+"n": 6004,
+"label": "2026",
+"q": "Assertion (A): The argument that sound is eternal because it is produced is fallacious according to the classical Indian school of logic.\nReason (R): In the above argument, the middle term is too narrow.",
+"o": [
+"Both (A) and (R) are true and (R) is the correct explanation of (A)",
+"Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+"(A) is true but (R) is false",
+"(A) is false but (R) is true"
+],
+"a": 2,
+"u": 6,
+"e": "The argument is fallacious, but the defect is Viruddha: 'produced' proves non-eternality. A 'too narrow' middle (Asadharana) is a different fallacy, e.g. 'sound is eternal because it is audible'. So A is correct and R is not.",
+"pid": null
+},
+{
+"n": 6005,
+"label": "2026",
+"q": "Which of the following propositions are so related that they cannot both be false though they can both be true?\nA. All pitcher-plants are carnivores\nB. No pitcher-plants are carnivores\nC. Some pitcher-plants are carnivores\nD. Some pitcher-plants are not carnivores",
+"o": [
+"A and C only",
+"A and D only",
+"B and C only",
+"C and D only"
+],
+"a": 3,
+"u": 6,
+"e": "These are subcontraries, the I form (C) and the O form (D).",
+"pid": null
+},
+{
+"n": 6006,
+"label": "2026",
+"q": "Assertion (A): As per the classical Indian school of logic, the argument \"wherever there is fire, there is smoke\" is fallacious.\nReason (R): In the above argument the middle term is non-exclusive.",
+"o": [
+"Both (A) and (R) are true and (R) is the correct explanation of (A)",
+"Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+"(A) is true but (R) is false",
+"(A) is false but (R) is true"
+],
+"a": 2,
+"u": 6,
+"e": "The claim is fallacious: fire without smoke exists (a red-hot iron ball), because fire yields smoke only with wet fuel, a condition (upadhi). The defect is this conditional concomitance, not a non-exclusive (Anupasamhari) middle, so R is wrong.",
+"pid": null
+},
+{
+"n": 6007,
+"label": "2026",
+"q": "Arrange the following in terms of increasing connotation:\nA. Prime number\nB. Positive integer\nC. Real number\nD. Integer",
+"o": [
+"A, B, D, C",
+"B, A, D, C",
+"D, C, B, A",
+"C, D, B, A"
+],
+"a": 3,
+"u": 6,
+"e": "Connotation (attributes) rises as denotation shrinks. Real number is the widest class with the fewest attributes, then integer, positive integer and prime number: C, D, B, A.",
+"pid": null
+},
+{
+"n": 6008,
+"label": "2026",
+"q": "Which of the following statements are logically equivalent?\nA. All pens are non-pencils.\nB. All non-pencils are pens.\nC. No pencils are pens.\nD. No pens are pencils.",
+"o": [
+"B and D only",
+"A and B only",
+"B, C and D only",
+"A, C and D only"
+],
+"a": 3,
+"u": 6,
+"e": "D converts simply to C (an E proposition), and A is the obverse of D. B says everything that is not a pencil is a pen, which is a different claim.",
+"pid": null
+},
+{
+"n": 6009,
+"label": "2026",
+"q": "Which of the following propositions are such that the truth of one entails the falsity of the other but not vice versa?\nA. All bananas are fruits.\nB. No bananas are fruits.\nC. Some bananas are fruits.\nD. Some bananas are not fruits.",
+"o": [
+"A and D only",
+"C and D only",
+"A and B only",
+"C and D only"
+],
+"a": 2,
+"u": 6,
+"e": "For contraries (A and E), if one is true the other must be false, but both can be false. Here those are A and B. (Contradictories would run both ways.) Note: the printed options 2 and 4 both read 'C and D only'.",
+"pid": null
+},
+{
+"n": 6010,
+"label": "2026",
+"q": "If the statement \"All whales are mammals\" is given as false, which of the following statements can be immediately inferred to be true?",
+"o": [
+"All mammals are whales",
+"Some whales are not mammals",
+"Some whales are mammals",
+"All mammals are non-whales"
+],
+"a": 1,
+"u": 6,
+"e": "A and O are contradictories, so a false A makes O ('Some whales are not mammals') true.",
+"pid": null
+},
+{
+"n": 6011,
+"label": "2026",
+"q": "\"The sky-lotus is fragrant, because it has lotusness in it like a natural lotus\" commits the fallacy (hetvabhasa) of:",
+"o": [
+"Asiddha",
+"Satpratipaksa",
+"Savyabhicara",
+"Viruddha"
+],
+"a": 0,
+"u": 6,
+"e": "The subject, a sky-lotus, does not exist, so the hetu has no locus. That is Asiddha (asrayasiddha, the unproved middle).",
+"pid": null
+},
+{
+"n": 6012,
+"label": "2026",
+"q": "Assertion (A): The terms validity and invalidity apply only to deductive arguments.\nReason (R): In a deductive argument, the conclusion follows from its premises with absolute necessity.",
+"o": [
+"Both (A) and (R) are true and (R) is the correct explanation of (A)",
+"Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+"(A) is true but (R) is false",
+"(A) is false but (R) is true"
+],
+"a": 0,
+"u": 6,
+"e": "Validity means the conclusion follows necessarily, and only deductive arguments claim that. Inductive arguments are judged as strong or weak instead. So R explains A.",
+"pid": null
+},
+{
+"n": 6013,
+"label": "2026",
+"q": "Which of the following is/are NOT true?\nA. The presence of the middle term in the minor term is paksadharmata.\nB. The knowledge of paksadharmata as qualified by vyapti is upamiti.\nC. Indian logic does not separate deduction from induction.\nD. Paksata is the nature of the subject.",
+"o": [
+"D only",
+"A and B only",
+"A and C only",
+"B only"
+],
+"a": 3,
+"u": 6,
+"e": "The knowledge of paksadharmata as qualified by vyapti is paramarsa (consideration), not upamiti (the result of comparison). So only B is false, and A, C and D are standard Nyaya positions.",
+"pid": null
+},
+{
+"n": 6014,
+"label": "2026",
+"q": "Which of the following is/are TRUE?\nA. Appeal to Populace is a formal fallacy.\nB. Red Herring uses distraction.\nC. Appeal to Force uses personalized criticism.\nD. Strawman uses force.",
+"o": [
+"A and B only",
+"B only",
+"A, C and D only",
+"B and D only"
+],
+"a": 1,
+"u": 6,
+"e": "Only B is right. Appeal to the populace is an informal fallacy of relevance. Appeal to force uses threats (personal attack is ad hominem), and a straw man distorts the opponent's view rather than using force.",
+"pid": null
+},
+{
+"n": 6015,
+"label": "2026",
+"q": "Match List I (relation between propositions) with List II (propositions) based on the traditional Square of Opposition:\nList I: (A) Contradictories | (B) Contraries | (C) Subcontraries | (D) Subalternation\nList II: (I) A and E | (II) A and I | (III) E and I | (IV) I and O",
+"o": [
+"A–I, B–II, C–III, D–IV",
+"A–II, B–I, C–IV, D–III",
+"A–III, B–I, C–IV, D–II",
+"A–IV, B–III, C–II, D–I"
+],
+"a": 2,
+"u": 6,
+"e": "E and I are contradictories (III), A and E are contraries (I), I and O are subcontraries (IV), and A and I are a subalternation pair (II).",
+"pid": null
+},
+{
+"n": 6101,
+"label": "Dec 2024",
+"q": "Which of the following is an example of an empty term?",
+"o": [
+"Pen",
+"Book",
+"God",
+"Bag"
+],
+"a": 2,
+"u": 6,
+"e": "An empty term is one whose class has no members that can be empirically found. Pens, books and bags plainly exist. 'God' is the textbook example used for a term with no empirically verifiable members.",
+"pid": null
+},
+{
+"n": 6102,
+"label": "Dec 2024",
+"q": "Select the correct code based on the following argument:\nAll actors are players.\nSome actors are clowns.\nTherefore, some clowns are players.",
+"o": [
+"AII; First Figure",
+"AIA; Second Figure",
+"AII; Third Figure",
+"IAI; Fourth Figure"
+],
+"a": 2,
+"u": 6,
+"e": "The premises are A (All M are P) and I (Some M are S), and the conclusion is I, so the mood is AII. The middle term 'actors' is the subject of both premises, which is the Third Figure (the valid mood Datisi).",
+"pid": null
+},
+{
+"n": 6103,
+"label": "Dec 2024",
+"q": "Read this passage and select the correct claims:\n\"Therefore its name was called Babel; because the Lord confused the language of all the earth\"\nA. This is an argument\nB. This is an explanation\nC. \"Therefore\" in this context is a conclusion indicator\nD. 'because' in this context indicates that what follows will explain the naming of Babel\nE. The phrases in this statement are not premises",
+"o": [
+"A, B and C only",
+"B, D and E only",
+"B, C and D only",
+"A, C and E only"
+],
+"a": 1,
+"u": 6,
+"e": "The passage does not try to prove that the place was called Babel. It accepts the name and gives the reason for it, so it is an explanation. 'Because' introduces that reason, and in an explanation the parts are not premises. So B, D and E are correct, and 'therefore' is not a conclusion indicator here.",
+"pid": null
+},
+{
+"n": 6104,
+"label": "Dec 2024",
+"q": "Which of the following are not forms of the fallacy of defective induction?\nA. Argument from Ignorance\nB. Complex Question\nC. False Cause\nD. Hasty Generalization\nE. Begging the Question",
+"o": [
+"A and C only",
+"B and E only",
+"D and E only",
+"A and B only"
+],
+"a": 1,
+"u": 6,
+"e": "In Copi's classification, defective induction covers appeal to ignorance, appeal to inappropriate authority, false cause and hasty generalization. Complex question and begging the question are fallacies of presumption, so B and E are the ones that are not defective induction.",
+"pid": null
+},
+{
+"n": 6105,
+"label": "Dec 2024",
+"q": "Which of the following is incorrect?",
+"o": [
+"For Jainism, Sabda (verbal testimony) is reduced to Anumana (inference)",
+"For Buddhism, Sabda is not an independent Pramana",
+"For Mimamsa, Sabda is an independent Pramana",
+"For Vedantins, Sabda is a source of valid knowledge"
+],
+"a": 0,
+"u": 6,
+"e": "Jainism accepts Agama/Sabda (testimony of reliable persons) as a pramana of its own, so statement 1 is incorrect. Buddhists accept only perception and inference. Mimamsa and Vedanta both treat Sabda (the Veda) as independent. (It is Vaisesika that reduces Sabda to inference.)",
+"pid": null
+},
+{
+"n": 6106,
+"label": "2024 · Shift 2",
+"q": "Identify the fallacy committed in the statement given below:\n\"People who lack arrogance are intelligent because intelligent people do not have arrogance\"",
+"o": [
+"Equivocation",
+"Fallacy of division",
+"Begging the question",
+"Fallacy of composition"
+],
+"a": 2,
+"u": 6,
+"e": "The 'reason' only restates the conclusion in other words, so it assumes what it should prove. That is begging the question (circular reasoning).",
+"pid": null
+},
+{
+"n": 6107,
+"label": "2024 · Shift 2",
+"q": "Which of the following statements are logically equivalent?\n(A) All cows are herbivores.\n(B) All herbivores are cows.\n(C) Some herbivores are cows.\n(D) No cows are non-herbivores.",
+"o": [
+"(A) and (B) only",
+"(B) and (D) only",
+"(B) and (C) only",
+"(A) and (D) only"
+],
+"a": 3,
+"u": 6,
+"e": "(D) is the obverse of (A): change the quality and negate the predicate. An obverse is always equivalent. (B) is an illegitimate simple converse of an A proposition, and (C) is only implied by A (conversion by limitation), not equivalent to it.",
+"pid": null
+},
+{
+"n": 6108,
+"label": "2024 · Shift 2",
+"q": "Which of the following propositions is contrary to the proposition \"All cows are herbivores\"?",
+"o": [
+"All herbivores are cows",
+"Some cows are herbivores",
+"Some cows are not herbivores",
+"No cows are herbivores"
+],
+"a": 3,
+"u": 6,
+"e": "Contraries are the A and E forms with the same terms: 'All S are P' and 'No S are P'. 'Some cows are not herbivores' is the contradictory, not the contrary.",
+"pid": null
+},
+{
+"n": 6109,
+"label": "2024 · Shift 2",
+"q": "Which of the following propositions cannot both be false, though they can both be true?\n(A) All cows are herbivores.\n(B) No cows are herbivores.\n(C) Some cows are herbivores.\n(D) Some cows are not herbivores.",
+"o": [
+"(A) and (D) only",
+"(C) and (D) only",
+"(B) and (C) only",
+"(A) and (C) only"
+],
+"a": 1,
+"u": 6,
+"e": "'Cannot both be false but can both be true' describes subcontraries, the I and O forms. Here those are (C) and (D).",
+"pid": null
+},
+{
+"n": 6110,
+"label": "2024 · Shift 2",
+"q": "According to classical Indian philosophy, the source of knowledge based on cognition of an object similar to another one which is already known to the cognizer is known as:",
+"o": [
+"Sabda",
+"Pratyaksa",
+"Anumana",
+"Upamana"
+],
+"a": 3,
+"u": 6,
+"e": "Upamana (comparison) gives knowledge of a thing through its similarity to something already known. The classic example is recognising a gavaya (wild ox) because it resembles a cow.",
+"pid": null
+},
+{
+"n": 6111,
+"label": "Jun 2023 · Shift 2",
+"q": "Which of the following statements are so related that they cannot both be false, although they can both be true?\nA. Some professors are spiritualists.\nB. All professors are spiritualists.\nC. No professors are spiritualists.\nD. Some professors are not spiritualists.",
+"o": [
+"B and C",
+"B and D",
+"A and D",
+"A and C"
+],
+"a": 2,
+"u": 6,
+"e": "These are subcontraries: the I form (A, 'Some are') and the O form (D, 'Some are not'). At least one of them must be true.",
+"pid": null
+},
+{
+"n": 6112,
+"label": "Jun 2023 · Shift 2",
+"q": "According to the classical Indian school of logic, which fallacy is committed in the following statement: \"Fire is eternal because it is produced\"?",
+"o": [
+"Viruddha",
+"Sadharana",
+"Badhita",
+"Anupasamhari"
+],
+"a": 0,
+"u": 6,
+"e": "Whatever is produced is non-eternal, so the reason proves the opposite of the conclusion. That is Viruddha (contradictory hetu).",
+"pid": null
+},
+{
+"n": 6113,
+"label": "Jun 2023 · Shift 2",
+"q": "If the statement \"Some professors are spiritualists\" is given as true, which of the following statements could be immediately inferred to be false?",
+"o": [
+"All professors are spiritualists",
+"Some professors are not spiritualists",
+"Some spiritualists are not professors",
+"No professors are spiritualists"
+],
+"a": 3,
+"u": 6,
+"e": "A true I proposition makes its contradictory E ('No professors are spiritualists') false. The truth values of A and O stay undetermined.",
+"pid": null
+},
+{
+"n": 6114,
+"label": "Jun 2023 · Shift 1",
+"q": "\"All things are visible because they are knowable\" — which fallacy is committed according to the classical Indian school of logic (Nyaya)?",
+"o": [
+"Sadharana",
+"Anupasamhari",
+"Asadharana",
+"Viruddha"
+],
+"a": 1,
+"u": 6,
+"e": "When the paksha is 'all things', no example outside it (for or against) is left, so the vyapti cannot be tested. That is Anupasamhari (non-exclusive hetu).",
+"pid": null
+},
+{
+"n": 6115,
+"label": "Jun 2023 · Shift 1",
+"q": "If the statement \"All saints are materialists\" is given as true, which of the following statements could be inferred to be true?",
+"o": [
+"No saints are materialists",
+"Some saints are materialists",
+"Some saints are not materialists",
+"Some materialists are not saints"
+],
+"a": 1,
+"u": 6,
+"e": "By subalternation, a true A ('All S are P') makes its I ('Some S are P') true. E and O become false, and 'Some materialists are not saints' is undetermined.",
+"pid": null
+},
+{
+"n": 6116,
+"label": "Jun 2023 · Shift 1",
+"q": "\"Of course, XYZ political party is going to sweep the polls in the coming elections. Everybody is saying so.\" Which informal fallacy is committed in the above statement?",
+"o": [
+"Appeal to Emotion",
+"Begging the Question",
+"Slippery slope",
+"Appeal to Majority"
+],
+"a": 3,
+"u": 6,
+"e": "The claim rests only on how many people believe it. That is appeal to the majority (ad populum, bandwagon).",
+"pid": null
+},
+{
+"n": 6117,
+"label": "Jun 2023 · Shift 1",
+"q": "Which of the following statements are logically equivalent?\nA. All saints are materialists.\nB. No saints are non-materialists.\nC. All non-materialists are non-saints.\nD. No materialists are saints.",
+"o": [
+"B, C and D",
+"A and C",
+"A and B",
+"A, B and C"
+],
+"a": 3,
+"u": 6,
+"e": "B is the obverse of A and C is its contrapositive, and both are equivalent to an A proposition. D is an E proposition that contradicts the spirit of A, so it is not equivalent.",
+"pid": null
+},
+{
+"n": 6118,
+"label": "Jun 2023 · Shift 1",
+"q": "Which of the following statements are so related that they cannot both be false, though they can both be true?\nA. Some saints are materialists.\nB. All saints are materialists.\nC. No saints are materialists.\nD. Some saints are not materialists.",
+"o": [
+"A and C only",
+"A and D only",
+"C and D only",
+"B and D only"
+],
+"a": 1,
+"u": 6,
+"e": "Subcontraries are the I and O forms: A ('Some are') and D ('Some are not').",
+"pid": null
+},
+{
+"n": 6119,
+"label": "Mar 2023 · Shift 2",
+"q": "Which fallacy is committed in the following argument?\n\"Grades awarded to a student are not truly reflective of the subtle nuances of the student's performance. Therefore, students' work should not be graded at all.\"",
+"o": [
+"Equivocation",
+"Slippery slope",
+"Hasty generalisation",
+"Begging the question"
+],
+"a": 0,
+"u": 6,
+"e": "The key treats this as equivocation: 'grading' shifts from 'grading that captures every nuance' in the premise to 'any grading at all' in the conclusion. (It also has the feel of a non sequitur, but among the options the key picks equivocation.)",
+"pid": null
+},
+{
+"n": 6120,
+"label": "Mar 2023 · Shift 2",
+"q": "Which of the following statements are so related that they both cannot be false, although they may both be true?\nA. All animals are birds.\nB. Some animals are birds.\nC. No animals are birds.\nD. Some animals are not birds.",
+"o": [
+"A and C only",
+"A and B only",
+"C and D only",
+"B and D only"
+],
+"a": 3,
+"u": 6,
+"e": "Subcontraries are the I form (B) and the O form (D). They can both be true, but they cannot both be false.",
+"pid": null
+},
+{
+"n": 6121,
+"label": "Mar 2023 · Shift 2",
+"q": "According to Nyaya (classical Indian school of logic), which of the following arguments involves the fallacy of Viruddha?",
+"o": [
+"The hill has smoke because it has fire",
+"Sound is eternal because it is produced",
+"The hill has fire because it is knowable",
+"Sound is eternal because it is audible"
+],
+"a": 1,
+"u": 6,
+"e": "'Produced' goes with non-eternality, so the hetu proves the opposite of 'eternal'. That is Viruddha. 'Knowable' is too wide (Sadharana), and 'audible' belongs only to sound (Asadharana).",
+"pid": null
+},
+{
+"n": 6122,
+"label": "Mar 2023 · Shift 1",
+"q": "According to the classical Indian school of logic (Nyaya), which of the following arguments involves the fallacy of Sadharana (middle term being too wide)?",
+"o": [
+"The hill has smoke because it has fire",
+"Sound is eternal because it is audible",
+"The hill has fire because it is knowable",
+"All things are non-eternal because they are knowable"
+],
+"a": 2,
+"u": 6,
+"e": "'Knowable' is found both where there is fire and where there is none (a lake), so it is too wide to prove fire. That is Sadharana. 'Audible' is Asadharana, and 'all things … knowable' is Anupasamhari.",
+"pid": null
+},
+{
+"n": 6123,
+"label": "Mar 2023 · Shift 1",
+"q": "Which of the following statements are so related that one is the denial or negation of the other?\nA. All aeroplanes are polluting vehicles\nB. No aeroplanes are polluting vehicles\nC. Some aeroplanes are polluting vehicles\nD. Some aeroplanes are not polluting vehicles",
+"o": [
+"C and D",
+"B and D",
+"A and D",
+"A and B"
+],
+"a": 2,
+"u": 6,
+"e": "Contradictories (one is exactly the denial of the other) are A–O and E–I. The A–O pair, A and D, is among the options. (B and C would also be contradictories.)",
+"pid": null
+},
+{
+"n": 6124,
+"label": "Mar 2023 · Shift 1",
+"q": "If the statement 'No aeroplanes are electric vehicles' is given as true, then which of the following statements can be immediately inferred to be true?",
+"o": [
+"All aeroplanes are electric vehicles",
+"Some aeroplanes are electric vehicles",
+"Some aeroplanes are not electric vehicles",
+"Some aeroplanes are non-polluting vehicles"
+],
+"a": 2,
+"u": 6,
+"e": "By subalternation, a true E makes its O ('Some S are not P') true. A and I become false, and option 4 brings in a new term.",
+"pid": null
+},
+{
+"n": 6125,
+"label": "Mar 2023 · Shift 1",
+"q": "The soft drinks sector has shown good growth in profit over the past few years; therefore we can conclude that each individual soft drinks company is making good profits. The above argument is an example of which of the following fallacies?",
+"o": [
+"Hasty generalization",
+"Slippery slope",
+"Begging the question",
+"The fallacy of division"
+],
+"a": 3,
+"u": 6,
+"e": "The argument assumes that what is true of the whole sector is true of each company in it. Reasoning from whole to parts is the fallacy of division.",
+"pid": null
+},
+{
+"n": 6126,
+"label": "2022 · Shift 2",
+"q": "Which of the following statements are sub-contraries?\nA. All nurses are caring human beings\nB. No nurses are caring human beings\nC. Some nurses are caring human beings\nD. Some nurses are not caring human beings",
+"o": [
+"A and B only",
+"A and D only",
+"B and C only",
+"C and D only"
+],
+"a": 3,
+"u": 6,
+"e": "Subcontraries are the two particular forms, I (C) and O (D).",
+"pid": null
+},
+{
+"n": 6127,
+"label": "2022 · Shift 2",
+"q": "Which of the following steps of inference states the reason for the establishment of the proposition according to the classical Indian school of logic?\nA. The hill has fire\nB. Because it has smoke\nC. Whatever has smoke has fire, e.g. oven\nD. This hill has smoke which is invariably associated with fire\nE. Therefore, this hill has fire",
+"o": [
+"C only",
+"D and E only",
+"B only",
+"C and D only"
+],
+"a": 2,
+"u": 6,
+"e": "In the five-membered Nyaya syllogism, A is pratijna, B is hetu (the reason), C is udaharana, D is upanaya and E is nigamana. The reason is the hetu, B.",
+"pid": null
+},
+{
+"n": 6128,
+"label": "2022 · Shift 2",
+"q": "Given below are two statements:\nStatement I: Indian Logic makes a distinction between deduction and induction.\nStatement II: Indian Logic studies thought as such and not the forms of thought.",
+"o": [
+"Both Statement I and Statement II are correct",
+"Both Statement I and Statement II are incorrect",
+"Statement I is correct but Statement II is incorrect",
+"Statement I is incorrect but Statement II is correct"
+],
+"a": 3,
+"u": 6,
+"e": "Indian logic (anumana) blends deduction and induction in one process and does not separate them sharply, so I is false. It is concerned with the content and validity of knowledge rather than bare formal structure, so II is true.",
+"pid": null
+},
+{
+"n": 6129,
+"label": "2022 · Shift 1",
+"q": "The secretaries have asked us to provide lounge areas where they can spend their office breaks. This request will have to be refused. If we give them lounge areas, next they will ask for spas and swimming pools. Then it will be yoga centres and fitness gyms. Expenditures for these facilities will drive us into bankruptcy. Which fallacy is committed in the above argument?",
+"o": [
+"Strawman",
+"Hasty generalization",
+"Red herring",
+"Slippery slope"
+],
+"a": 3,
+"u": 6,
+"e": "The argument rejects a modest step by claiming, without evidence, that it will set off a chain ending in disaster. That is the slippery slope.",
+"pid": null
+},
+{
+"n": 6130,
+"label": "2022 · Shift 1",
+"q": "Given below are two statements:\nStatement I: The intensional meaning consists of the qualities or attributes that the term denotes.\nStatement II: The extensional meaning consists of the members of the class that the term denotes.",
+"o": [
+"Both Statement I and Statement II are correct",
+"Both Statement I and Statement II are incorrect",
+"Statement I is correct but Statement II is incorrect",
+"Statement I is incorrect but Statement II is correct"
+],
+"a": 3,
+"u": 6,
+"e": "Intension is the set of attributes a term connotes, not denotes, so Statement I is wrong as worded. Extension (denotation) is the members of the class the term applies to, so Statement II is right.",
+"pid": null
+},
+{
+"n": 6131,
+"label": "2022 · Shift 1",
+"q": "Which of the following is true regarding the Nyaya view of invariable concomitance?\nA. It is determined by an inductive process of reasoning which corresponds to Mill's method of agreement and method of difference.\nB. It is based on concomitance of affirmatives — wherever a product exists the material cause thereof exists.\nC. It is based on the concomitance of negatives — wherever a material cause does not exist the product thereof does not exist.\nD. The Nyaya view of the inductive process does not correspond to Mill's method of agreement and method of difference.",
+"o": [
+"A, C, D",
+"B, C, D",
+"B, C",
+"A, B, C"
+],
+"a": 3,
+"u": 6,
+"e": "Nyaya establishes vyapti through anvaya (agreement in presence) and vyatireka (agreement in absence), which parallel Mill's methods of agreement and difference. So A, B and C hold and D contradicts A.",
+"pid": null
+},
+{
+"n": 6132,
+"label": "2022 · Shift 1",
+"q": "If Sneha tampered with the examination script, then she is guilty of a crime. Sneha did not tamper with the examination script. Therefore, Sneha is not guilty of a crime. Which fallacy is committed in the above argument?",
+"o": [
+"Fallacy of affirming the antecedent",
+"Fallacy of composition",
+"Fallacy of denying the antecedent",
+"Fallacy of affirming the consequent"
+],
+"a": 2,
+"u": 6,
+"e": "The form is 'If P then Q; not P; so not Q', which is denying the antecedent. She could be guilty for some other reason. (Affirming the antecedent is valid modus ponens.)",
+"pid": null
+},
+{
+"n": 6133,
+"label": "2022 · Shift 1",
+"q": "Given below are two statements:\nStatement I: According to Nyaya philosophy an argument does not proceed on issues that are well established.\nStatement II: According to Nyaya philosophy an argument can proceed only on those issues that are completely and absolutely unknown.",
+"o": [
+"Both Statement I and Statement II are correct",
+"Both Statement I and Statement II are incorrect",
+"Statement I is correct but Statement II is incorrect",
+"Statement I is incorrect but Statement II is correct"
+],
+"a": 2,
+"u": 6,
+"e": "Nyaya says inference and debate start from doubt (samsaya). They cannot start on what is already settled, nor on what is wholly unknown. So I is correct and II is wrong.",
+"pid": null
+},
+{
+"n": 6134,
+"label": "2021 · Shift 2",
+"q": "Sagarika is never seen reading any Mathematics book during the day time. Yet she scored 98% marks in Mathematics. Therefore, she must be studying during the night. Which of the following means of knowledge is used in this argument?",
+"o": [
+"Upamana (analogy)",
+"Pratyaksa (perception)",
+"Anumana (inference)",
+"Arthapatti (implication)"
+],
+"a": 3,
+"u": 6,
+"e": "Two facts seem to clash (no daytime study, top marks), and we postulate the only thing that reconciles them (night study). That is arthapatti (postulation), like the classic 'fat Devadatta does not eat by day'.",
+"pid": null
+},
+{
+"n": 6135,
+"label": "2021 · Shift 2",
+"q": "Which of the following Indian thought systems holds that the universal relation in the case of inference (anumana) cannot be determined because there is always room for doubt about the unobserved cases?",
+"o": [
+"Buddhists",
+"Naiyayikas",
+"Mimamsa",
+"Lokayata"
+],
+"a": 3,
+"u": 6,
+"e": "The Lokayata/Carvaka school accepts only perception. It argues that vyapti can never be established because unobserved cases may differ, so it rejects inference.",
+"pid": null
+},
+{
+"n": 6136,
+"label": "2021 · Shift 2",
+"q": "The statement 'a sense organ that perceives a property also perceives the propertyness as well as the absence of that property' can be attributed to which of the following schools of classical Indian philosophy?",
+"o": [
+"Lokayata / Carvaka",
+"Nyaya",
+"Buddhism",
+"Uttara Mimamsa"
+],
+"a": 1,
+"u": 6,
+"e": "Nyaya holds that the sense organ that grasps a quality also grasps its universal (jati) and its absence (abhava). That is why Nyaya does not need a separate pramana for absence.",
+"pid": null
+},
+{
+"n": 6137,
+"label": "2021 · Shift 2",
+"q": "Which fallacy is committed in the following statement?\nNobody has ever proved that immoral behaviour by elected officials erodes public morality. Therefore, we must conclude that such behaviour does not erode public morality.",
+"o": [
+"Appeal to Force",
+"Appeal to Pity",
+"Appeal to Ignorance",
+"Appeal to the People"
+],
+"a": 2,
+"u": 6,
+"e": "Treating 'not proved true' as 'proved false' is the appeal to ignorance (ad ignorantiam).",
+"pid": null
+},
+{
+"n": 6138,
+"label": "2021 · Shift 2",
+"q": "Given below are two statements:\nStatement A: All physicians whose licenses have been revoked are physicians ineligible to practise.\nStatement B: All physicians eligible to practise are physicians whose licenses are intact.\nWhich of the following is true with regard to the above two statements?",
+"o": [
+"Statement B is the contrapositive of statement A and these statements are not logically equivalent",
+"Statement B is the contrapositive of statement A and these two statements are logically equivalent",
+"Statement B is the converse of statement A and these two statements are not logically equivalent",
+"Statement B is the obverse of statement A and these two statements are not logically equivalent"
+],
+"a": 1,
+"u": 6,
+"e": "A is 'All revoked are ineligible'. B is 'All non-ineligible (eligible) are non-revoked (intact)', which swaps the terms and negates both. That is the contrapositive, and for an A proposition it is equivalent.",
+"pid": null
+},
+{
+"n": 6139,
+"label": "2021 · Shift 1",
+"q": "Given below are two statements:\nStatement I: According to Nyaya philosophy an argument proceeds only on those issues that are completely unknown.\nStatement II: According to Nyaya philosophy an argument does not proceed on those issues that are well established.",
+"o": [
+"Both Statement I and Statement II are correct",
+"Both Statement I and Statement II are incorrect",
+"Statement I is correct but Statement II is incorrect",
+"Statement I is incorrect but Statement II is correct"
+],
+"a": 3,
+"u": 6,
+"e": "Nyaya says argument starts from doubt, so it does not proceed on issues that are completely unknown (I is wrong) or on issues already well established (II is right).",
+"pid": null
+},
+{
+"n": 6140,
+"label": "2021 · Shift 1",
+"q": "With reference to Nyaya philosophy, which of the following statements is true?",
+"o": [
+"The linga or the middle term is not the karana or operative cause of inference",
+"The middle term may be a thing of the present but not of the past or the future",
+"The middle term can function in an inference when past or future",
+"The middle term can lead to the conclusion apart from the knowledge of vyapti or the universal relation between it and the major term"
+],
+"a": 0,
+"u": 6,
+"e": "For the Naiyayikas, the karana of inference is the knowledge of the linga as pervaded by the sadhya (vyapti-jnana/paramarsa), not the linga itself. An inference can never work without vyapti.",
+"pid": null
+},
+{
+"n": 6141,
+"label": "2021 · Shift 1",
+"q": "Given below are two statements:\nStatement I: Mimamsakas and Vedantins agree with the Naiyayikas that the syllogism consists of five members or propositions.\nStatement II: Mimamsakas and Vedantins agree with the Naiyayikas that the syllogism is necessary only for pararthanumana (demonstrative inference) and not for svarthanumana (inference for oneself).",
+"o": [
+"Both Statement I and Statement II are correct",
+"Both Statement I and Statement II are incorrect",
+"Statement I is correct but Statement II is incorrect",
+"Statement I is incorrect but Statement II is correct"
+],
+"a": 3,
+"u": 6,
+"e": "Mimamsakas and Vedantins hold that three members are enough (either the first three or the last three), so I is wrong. All of them agree that the formal syllogism is needed only when proving to others (pararthanumana), so II is right.",
+"pid": null
+},
+{
+"n": 6142,
+"label": "2021 · Shift 1",
+"q": "Given below are two statements:\nStatement I: A formal fallacy is one that may be identified through mere inspection of the form or structure of an argument.\nStatement II: Formal fallacies are found only in deductive arguments that have identifiable forms.",
+"o": [
+"Both Statement I and Statement II are true",
+"Both Statement I and Statement II are false",
+"Statement I is true but Statement II is false",
+"Statement I is false but Statement II is true"
+],
+"a": 0,
+"u": 6,
+"e": "Both are Copi's definitions: a formal fallacy can be spotted from the argument's form alone, and it occurs only in deductive arguments with identifiable forms (e.g. affirming the consequent).",
+"pid": null
+},
+{
+"n": 6143,
+"label": "2021 · Shift 1",
+"q": "\"Whoever thrusts a knife into another person should be arrested. Surgeons thrust a knife into another person when operating. Therefore, surgeons should be arrested.\" Which fallacy is committed in the argument given above?",
+"o": [
+"Hasty generalization",
+"Fallacy of accident",
+"Red Herring",
+"Appeal to unqualified authority"
+],
+"a": 1,
+"u": 6,
+"e": "A general rule is applied to a special case that its intent clearly excludes (surgery). That is the fallacy of accident. Reasoning from a special case to a rule would be hasty generalization.",
+"pid": null
+},
+{
+"n": 6144,
+"label": "Oct 2021",
+"q": "List I gives the four valid means of knowledge as given by Gautama while List II gives their description. Match List I with List II:\nList I: (A) Perception | (B) Inference | (C) Comparison | (D) Verbal testimony\nList II: (I) Cognition which presupposes some other cognition | (II) Knowledge of the relation between a word and its denotation | (III) Statement of a trustworthy person and consists in understanding its meaning | (IV) Non-erroneous cognition produced by the interaction of sense organs with the objects",
+"o": [
+"A–I, B–IV, C–III, D–II",
+"A–IV, B–I, C–II, D–III",
+"A–III, B–II, C–I, D–IV",
+"A–II, B–III, C–IV, D–I"
+],
+"a": 1,
+"u": 6,
+"e": "Perception comes from sense–object contact (IV). Inference depends on prior knowledge such as vyapti (I). Comparison (upamana) gives the word–object relation, e.g. 'gavaya' (II). Testimony is the word of a trustworthy person (III).",
+"pid": null
+},
+{
+"n": 6145,
+"label": "Oct 2021",
+"q": "The inherent cause (Samavayi) of Indian philosophy corresponds to which of the causes given by Aristotle?",
+"o": [
+"Material Cause",
+"Formal Cause",
+"Efficient Cause",
+"Final Cause"
+],
+"a": 0,
+"u": 6,
+"e": "The samavayi karana is the cause in which the effect inheres, as threads are for cloth. That is Aristotle's material cause.",
+"pid": null
+},
+{
+"n": 6146,
+"label": "Oct 2021",
+"q": "Consider the following syllogism:\n(A) This hill has fire\n(B) Because it has smoke\n(C) Whatever has smoke has fire\n(D) This hill has smoke which is invariably associated with fire\n(E) Therefore, this has fire\nWhich will be designated as 'Upanaya' in this syllogism?",
+"o": [
+"(A) and (B) only",
+"(B) and (C) only",
+"(D) only",
+"(E) only"
+],
+"a": 2,
+"u": 6,
+"e": "Upanaya is the application step, which applies the universal rule to the case at hand ('this hill has smoke, which is pervaded by fire'). That is (D).",
+"pid": null
+},
+{
+"n": 6147,
+"label": "Oct 2021",
+"q": "In Indian logic, the presence of the middle term in the minor term is called:",
+"o": [
+"Vyapti",
+"Paksha-dharmata",
+"Linga",
+"Paramarsha"
+],
+"a": 1,
+"u": 6,
+"e": "Paksha-dharmata means that the hetu (smoke) is present in the paksha (hill). Vyapti is the hetu–sadhya relation, and paramarsha combines the two.",
+"pid": null
+},
+{
+"n": 6148,
+"label": "Oct 2021",
+"q": "Alive Devadatta is either in his house or elsewhere. Alive Devadatta is not in his house. Therefore alive Devadatta is elsewhere. The above is an example of which kind of pramana?",
+"o": [
+"Perception and inference (Pratyaksha and Anumana)",
+"Comparison (Upamana)",
+"Verbal testimony (Shabda)",
+"Implication (Arthapatti)"
+],
+"a": 3,
+"u": 6,
+"e": "He is known to be alive and is not found at home. Only 'he is elsewhere' reconciles the two facts, which is the classic Mimamsa example of arthapatti (postulation).",
+"pid": null
+},
+{
+"n": 6149,
+"label": "Dec 2021",
+"q": "Consider the example of anumana given below:\n(a) The mountain is fiery\n(b) Because it has smoke\n(c) Wherever there is smoke, there is fire\nWhich one of the following expresses Vyapti (relation of invariable concomitance)?",
+"o": [
+"The relation of invariable concomitance between mountain and fire",
+"The relation of invariable concomitance between mountain and smoke",
+"The relation of invariable concomitance between fire and smoke",
+"The relation of invariable concomitance between perceiver and the smoke"
+],
+"a": 2,
+"u": 6,
+"e": "Vyapti is the universal relation between the hetu (smoke) and the sadhya (fire), as stated in (c). The mountain is only the paksha.",
+"pid": null
+},
+{
+"n": 6150,
+"label": "Dec 2021",
+"q": "'Fire is cold, because it is a substance' is an instance of which one of the hetvabhasas (fallacies of inference)?",
+"o": [
+"Asiddha (unproved middle term)",
+"Badhita (non-inferential contradicted middle)",
+"Viruddha (contradictory middle)",
+"Savyabhicara (irregular middle)"
+],
+"a": 1,
+"u": 6,
+"e": "Perception directly shows that fire is hot, so the conclusion is overturned by a stronger pramana. That is Badhita (kalatita).",
+"pid": null
+},
+{
+"n": 6151,
+"label": "Dec 2021",
+"q": "Which one of the following statements is correct with reference to a deductive argument?",
+"o": [
+"The relation between premises and conclusion is one of matter of fact",
+"The relation between premises and conclusion is one of logical necessity",
+"The relation between premises and conclusion is that of empirical necessity",
+"The relation between premises and conclusion is a matter of ascertainment of probability"
+],
+"a": 1,
+"u": 6,
+"e": "A deductive argument claims that its conclusion follows necessarily from its premises. Probability and matters of fact belong to induction.",
+"pid": null
+},
+{
+"n": 6152,
+"label": "Dec 2021",
+"q": "If two propositions are related in such a way that they cannot both be true together, although both may be false together, then such a relation is considered to be:",
+"o": [
+"Contrary",
+"Contradictory",
+"Subaltern",
+"Sub-contrary"
+],
+"a": 0,
+"u": 6,
+"e": "Contraries (A and E) cannot both be true but can both be false. Contradictories cannot be both true or both false, and subcontraries cannot both be false.",
+"pid": null
+},
+{
+"n": 6153,
+"label": "Dec 2021",
+"q": "Which one of the following is true with respect to the first figure of categorical syllogism?",
+"o": [
+"The middle term is the subject of the major premise and the predicate of the minor premise",
+"The middle term is the predicate of the major premise and the subject of the minor premise",
+"The middle term is the subject of the major premise and the predicate of the conclusion",
+"The middle term is the subject of the minor premise and the predicate of the conclusion"
+],
+"a": 0,
+"u": 6,
+"e": "Figure 1 is M–P, S–M: the middle term is the subject of the major premise and the predicate of the minor premise. (Option 2 describes Figure 4, and the middle term never appears in the conclusion.)",
+"pid": null
+},
+{
+"n": 6154,
+"label": "2021",
+"q": "If the proposition 'Students are serious' is taken to be false, then which of the following propositions can be true?\n(a) All students are serious\n(b) All students are not serious\n(c) Some students are not serious\n(d) Some serious ones are not students",
+"o": [
+"(a) only",
+"(b) and (d)",
+"(d) only",
+"(b) and (c)"
+],
+"a": 3,
+"u": 6,
+"e": "If no student is serious, then 'All students are not serious' (E) and 'Some students are not serious' (O) can be true, while 'All students are serious' must be false. (d) has different terms, so it cannot be inferred.",
+"pid": null
+},
+{
+"n": 6155,
+"label": "2021",
+"q": "Given below are two premises with four conclusions drawn from them. Which of the following conclusions could be validly drawn from the premises?\nPremises: (a) Some rings are bells; (b) No ring is ornament",
+"o": [
+"All bells are ornaments",
+"Some ornaments are not bells",
+"No ring is bell",
+"All bells are not ornaments"
+],
+"a": 3,
+"u": 6,
+"e": "The rings that are bells are not ornaments, so some bells are not ornaments (EIO, Ferison). Option 4 must be read as 'not all bells are ornaments', which is that O proposition. The others do not follow.",
+"pid": null
+},
+{
+"n": 6156,
+"label": "2021",
+"q": "When the subject and predicate of both propositions are the same but they differ in quality as well as quantity, it is known as:",
+"o": [
+"Superaltern",
+"Contraries",
+"Contradictories",
+"Subaltern"
+],
+"a": 2,
+"u": 6,
+"e": "A–O and E–I differ in both quantity and quality, and these pairs are contradictories. Contraries and subcontraries differ only in quality, and subalterns only in quantity.",
+"pid": null
+},
+{
+"n": 6157,
+"label": "2021",
+"q": "Identify the reasoning in the following argument:\nMethod of teaching in the classroom can be compared to the architectural plan of a building.",
+"o": [
+"Analogical",
+"Hypothetical",
+"Inductive",
+"Deductive"
+],
+"a": 0,
+"u": 6,
+"e": "It explains one thing by its likeness to another (teaching method ~ building plan), which is reasoning by analogy.",
+"pid": null
+},
+{
+"n": 6158,
+"label": "2021",
+"q": "The proposition 'All birds are cows' is equivalent to which of the following propositions?\n(a) Some cows are birds\n(b) Some cows are not non-birds\n(c) Some birds are cows\n(d) Many birds are cows",
+"o": [
+"(a) only",
+"(c) and (d)",
+"(a), (b), (c) and (d)",
+"(d) only"
+],
+"a": 2,
+"u": 6,
+"e": "In traditional logic (with existential import), 'All birds are cows' implies 'Some birds are cows' (subalternation), 'Some cows are birds' (conversion by limitation) and its obverse 'Some cows are not non-birds'. 'Many' is read as 'some'. Note: strictly these are implied, not equivalent; the printed key accepts all four.",
+"pid": null
+},
+{
+"n": 6159,
+"label": "2021",
+"q": "Given below are two premises (a and b). Four conclusions are drawn from them. Select the code that states validly drawn conclusion(s), taking the premises individually or jointly.\nPremises: (a) All mammals are warm-blooded animals. (b) No lizards are warm-blooded animals.\nConclusions: (i) No lizards are mammals. (ii) Some lizards are not mammals. (iii) No warm-blooded animals are lizards. (iv) All warm-blooded animals are mammals.",
+"o": [
+"(i) and (ii)",
+"(ii) and (iii)",
+"(i) and (iii)",
+"(iii) and (iv)"
+],
+"a": 2,
+"u": 6,
+"e": "Jointly, the premises give (i) 'No lizards are mammals' (Camestres). (iii) is the simple converse of premise (b). (iv) is an illegal converse of an A proposition. The key takes (i) and (iii) as the intended pair.",
+"pid": null
+},
+{
+"n": 6160,
+"label": "2021",
+"q": "Among the following, there are two statements which can't be true together but can be false together. Select the code that represents them:\n(a) All bats are mammals.\n(b) Some bats are mammals.\n(c) Some bats are not mammals.\n(d) No bats are mammals.",
+"o": [
+"(a) and (b)",
+"(a) and (d)",
+"(a) and (c)",
+"(b) and (c)"
+],
+"a": 1,
+"u": 6,
+"e": "That description fits contraries, the A form (a) and the E form (d).",
+"pid": null
+},
+{
+"n": 6161,
+"label": "2021",
+"q": "Which of the following statements are correct with regard to truth and validity in logical reasoning?\n(a) Truth and falsity are attributes of individual propositions.\n(b) Validity and invalidity are attributes of individual propositions.\n(c) Truth and falsity are attributes of arguments.\n(d) Validity and invalidity are attributes of arguments.",
+"o": [
+"(a) and (b)",
+"(b) and (d)",
+"(a) and (c)",
+"(a) and (d)"
+],
+"a": 3,
+"u": 6,
+"e": "Propositions are true or false, and arguments are valid or invalid. A single proposition is never 'valid', and an argument is never 'true'.",
+"pid": null
+},
+{
+"n": 6162,
+"label": "2021",
+"q": "Among the following, which one of the arguments is rooted in empirical investigation?",
+"o": [
+"Hypothetical",
+"Deductive",
+"Inductive",
+"Implicative"
+],
+"a": 2,
+"u": 6,
+"e": "Induction moves from observed cases to general conclusions, so it rests on empirical observation. Deduction rests on logical form.",
+"pid": null
+},
+{
+"n": 6163,
+"label": "2021",
+"q": "Identify the correct reasoning in the following argument: An English woman lecturing Americans on semicolons is a little like an American lecturing the French on sauces.",
+"o": [
+"Analogical",
+"Deductive",
+"Inductive",
+"Hypothetical"
+],
+"a": 0,
+"u": 6,
+"e": "It compares two situations ('is a little like') to say something about one through the other, which is an analogy.",
+"pid": null
+}
+]
+}

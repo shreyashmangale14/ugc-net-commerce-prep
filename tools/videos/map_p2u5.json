@@ -1,0 +1,50 @@
+{
+ "unit": "p2u5",
+ "video": "ZJ3_DadKgAQ",
+ "title": "UGC NET Commerce | Business Statistics UGC NET Commerce Marathon | Complete UGC NET Commerce Unit  5",
+ "teacher": "Bushra Ma'am",
+ "duration": 8782,
+ "map": {
+  "p2u5:0": {
+   "t": 300,
+   "note": "starts: central tendency, mean median mode"
+  },
+  "p2u5:1": {
+   "t": 1450,
+   "note": "starts: skewness, then kurtosis curves"
+  },
+  "p2u5:2": {
+   "t": 2155,
+   "note": "starts: correlation meaning, then regression"
+  },
+  "p2u5:3": {
+   "t": 4983,
+   "note": "starts: probability, events, distributions"
+  },
+  "p2u5:4": {
+   "t": 7644,
+   "note": "starts: hypothesis testing, null vs alternate"
+  },
+  "p2u5:5": {
+   "t": 5790,
+   "note": "starts: research meaning, types, process, design"
+  },
+  "p2u5:6": {
+   "t": 6640,
+   "note": "starts: census vs sampling, sampling methods"
+  },
+  "p2u5:7": {
+   "t": 6481,
+   "note": "starts: primary vs secondary data sources"
+  },
+  "p2u5:8": null,
+  "p2u5:9": {
+   "t": 2742,
+   "note": "starts: Spearman rank correlation formula"
+  },
+  "p2u5:10": {
+   "t": 5585,
+   "note": "starts: normal curve properties, 68-95-99.7 areas"
+  }
+ }
+}

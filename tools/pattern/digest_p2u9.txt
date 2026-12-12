@@ -1,0 +1,546 @@
+UNIT p2u9 — 109 PYQs. Formats: {"A-R":4,"MATCH":12,"ORDER":15,"DIRECT":67,"NUMERIC":3,"MULTI-STATEMENT":4,"TWO-STATEMENT":4}
+
+[ORDER] (Dec 2025) Arrange the following Acts in ascending order as per their year of enactment : / A. RTI (Rights to Information Act) / B. Competitions Act / C. Information Technology Act / D. Negotiable Instrument Act / E. Indian Contract Act / Choose the correct answer from the options given below :
+   OPTIONS: 1) E, D, C, B, A  2) A, B, C, D, E  3) A, B, E, D, C  4) E, D, C, A, B
+   ANSWER: (1) E, D, C, B, A
+   WHY: Indian Contract Act 1872 → Negotiable Instruments Act 1881 → IT Act 2000 → Competition Act 2002 → RTI Act 2005. E, D, C, B, A.
+
+[ORDER] (Dec 2025) Arrange the followings on the basis of Sections of Indian Contract Act, 1872 in ascending order: / A. Agreement in restraint of Marriage / B. Agreement made without consideration / C. Agreement with unlawful objects or consideration / D. Agreement in restraint of Trade / E. Agreement by way of wager / Choose the correct answer from the options given below :
+   OPTIONS: 1) C, B, A, D, E  2) C, A, D, B, E  3) A, B, C, E, D  4) D, B, A, C, E
+   ANSWER: (1) C, B, A, D, E
+   WHY: Contract Act sections: s.23 unlawful object/consideration → s.25 without consideration → s.26 restraint of marriage → s.27 restraint of trade → s.30 wagering. C, B, A, D, E.
+
+[ORDER] (Jun 2025) Arrange the following steps of incorporation of a new Limited Liability Partnership in proper sequence. / A. Reserve LLP Name / B. Preparation of Documents for Incorporation of LLP / C. Procure Digital Signature Certificate / D. LLP incorporation and DIN Application and apply for PAN and TAN / E. Drafting and filling LLP Agreement / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, A, C, D, E  2) A, B, C, E, D  3) C, A, B, D, E  4) D, E, B, A, C
+   ANSWER: (3) C, A, B, D, E
+   WHY: LLP incorporation: obtain DSC → reserve the name (RUN-LLP) → prepare documents → file incorporation (FiLLiP) with DIN, PAN, TAN → file LLP agreement (Form 3) within 30 days. C, A, B, D, E.
+
+[ORDER] (Jun 2025) Arrange the following steps involved in the process of Voluntary Liquidation of a Limited Liability Partnership in correct order. / A. Declaration of Solvency / B. Designated Partners’ Meeting / C. Partners’ Meeting / D. Identification of an Insolvency Professional as liquidator / E. Filing of resolutions with registrar of Companies and Insolvency and Bankruptcy Board of India (IBBI) / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D, E  2) C, B, D, A, E  3) A, D, B, C, E  4) E, D, C, B, A
+   ANSWER: (3) A, D, B, C, E
+   WHY: Voluntary liquidation of an LLP (IBC route): declaration of solvency by designated partners → designated partners' meeting → partners' resolution → appoint insolvency professional as liquidator → file resolutions with RoC and IBBI. A, D, B, C, E (as per key).
+
+[ORDER] (Jun 2024) Arrange the following steps for the Incorporation of a new LLP (Limited Liability Partnership) in the correct order - / A. Drafting of LLP Agreement / B. Deciding the partners and designated partners / C. Electronic filing of documents with ROC & issuing of Certificate of Incorporation by ROC (Registrar of Companies) / D. Checking the availability of Name / E. Obtaining DPIN & Digital Signature Certificate / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, E, D, A, C  2) C, A, B, D, E  3) A, B, C, D, E  4) E, A, C, D, B
+   ANSWER: (1) B, E, D, A, C
+   WHY: LLP incorporation (as per key): decide partners/designated partners → obtain DPIN & DSC → check name availability → draft LLP agreement → e-file with ROC and get Certificate of Incorporation. B, E, D, A, C.
+
+[ORDER] (Dec 2023) Arrange the following steps in the investigation process of combinations by the Competition Commission of India in the correct order. / a. Call for a report from the Director General / b. Invite any person, affected parties to file written objections / c. Direct the parties of combination to publish details of the combination / d. Call for additional information from the parties of the combination / e. Issue a notice for show-cause to the pates of the combination / Choose the correct answer from the option given below:
+   OPTIONS: 1) A, B, C, D, E  2) E, A, C, B, D  3) B, A, C, D, E  4) C, A, D, E, B
+   ANSWER: (2) E, A, C, B, D
+   WHY: CCI combination inquiry (Sec 29): show-cause notice to parties → call for DG report → direct parties to publish details → invite objections from affected persons → call for additional information. E, A, C, B, D.
+
+[ORDER] (Jun 2023) Arrange the following steps in a logical sequence in resource to dishonoring a negotiable instrument: / (a) Noting / (b) Compensation / (c) Protesting / (d) Notice of dishonor / (e) Penalties / Choose the correct answer from the options given below:
+   OPTIONS: 1) d, a, c, b, e  2) c, d, a, b, e  3) c, d, e, b, a  4) a, c, d, b, e
+   ANSWER: (1) d, a, c, b, e
+   WHY: On dishonour: notice of dishonour → noting (by notary) → protest → compensation (s.117) → penalties (s.138 for cheques).
+
+[ORDER] (Jun 2023) The Competition (Amendment) Act, 2023 revamped the Competition Act in which of the following perspectives? / (a) The CCI needs to be intimated if the value of merger and acquisition deal exceeds Rs. 2000 crores / (b) The overall timeline for assessment of combination has been reduced to 150 days from 210 days / (c) "Exclusive selling agreements" has been replaced with "exclusive dealing Agreement" / (d) Entities who are not engaged in identical or similar trade shall also be part of an Anti-competitive Agreement under Section 3(3) of the Act / (e) Anti-competitive conduct like "tie-up arrangements" "re-sale price Maintenance" and "exclusive distribution agreement" have been redefined. / Choo
+   OPTIONS: 1) a, b and c only  2) c and e only  3) a, b, c and d only  4) a, b, c, d and e
+   ANSWER: (4) a, b, c, d and e
+   WHY: The Competition (Amendment) Act 2023 introduced: deal-value threshold of ₹2,000 crore, timeline cut from 210 to 150 days, "exclusive dealing agreement", hub-and-spoke cartels (non-competitors under s.3(3)), and redefined vertical restraints. All five.
+
+[ORDER] (Dec 2019) Following are the events which generally happen in the life of a public limited company: / (a) Public issue of shares (IPO) / (b) Firm Incorporation / (c) Preliminary expenditures / (d) Issue of equity shares to promoters of the company / Choose the correct sequence (chronological order) of the events from the options given below:
+   OPTIONS: 1) a – b– c– d  2) b – c– d– a  3) c – b– a– d  4) c – b– d– a
+   ANSWER: (4) c – b– d– a
+   WHY: Chronology: preliminary expenses (pre-incorporation) → incorporation → issue of shares to promoters → IPO.
+
+[ORDER] (Dec 2024) Arrange the following points (Section wise from Section 14 to 18) of the Indian Contract Act / A. Definition of free consent / B. Misrepresentation / C. Fraud / D. Undue influence / E. Coercion / Choose the correct answer from the options given below:
+   OPTIONS: 1) E, D, C, B, A  2) D, E, C, A, B  3) B, D, E, A, C  4) A, E, D, C, B
+   ANSWER: (4) A, E, D, C, B
+   WHY: Contract Act: s.14 free consent → s.15 coercion → s.16 undue influence → s.17 fraud → s.18 misrepresentation. A, E, D, C, B.
+
+[ORDER] (Jun 2026) Arrange the steps involved in the formation of Limited Liability Partnership in India in its correct order: / A. Choosing a Name for the LLP / B. Executing and filing the LLP Agreement after incorporation / C. Deciding the Partners and Designated Partners. / D. Filing of Incorporation documents / E. Obtaining DIN and Digital Signature / Choose the correct answer from the options given below:
+   OPTIONS: 1) C, A, E, B, D  2) A, C, B, D, E  3) C, E, A, D, B  4) B, E, C, D, A
+   ANSWER: (3) C, E, A, D, B
+   WHY: LLP formation runs C, E, A, D, B. First decide the partners and designated partners (at least 2). Next, obtain DSC and DIN for the designated partners, then reserve the LLP's name (RUN-LLP). Then file the incorporation documents (FiLLiP) to get the certificate
+
+[ORDER] (Jun 2026) Arrange the steps of voluntary winding up of a company in correct order. / A. General Meeting / B. Public announcement by liquidator / C. Board Meeting / D. Submission of report with NCLT / E. Approval of creditors / Choose the correct answer from the options given below:
+   OPTIONS: 1) D, C, A, B, E  2) A, C, E, D, B  3) C, A, E, B, D  4) B, C, A, E, D
+   ANSWER: (3) C, A, E, B, D
+   WHY: Voluntary winding up runs C, A, E, B, D. The Board meets and the directors make a declaration of solvency. The General Meeting passes the winding-up resolution and appoints a liquidator. Creditors approve (by a two-thirds majority in value). The liquidator mak
+
+[ORDER] (Jun 2026) Arrange the priority of claims under the Insolvency and Bankruptcy Code, 2016: / A. Other employees dues (upto 12 months) / B. Government Dues (upto 2 years) and unpaid secured creditors / C. Secured creditors and Workman dues (upto 24 months) / D. Insolvency resolution process and liquidation costs / E. Financial Debts of unsecured creditors / Choose the correct answer from the options given below:
+   OPTIONS: 1) D, C, A, E, B  2) B, D, C, E, A  3) D, B, C, A, E  4) B, C, D, E, A
+   ANSWER: (1) D, C, A, E, B
+   WHY: The Sec 53 IBC liquidation waterfall is D, C, A, E, B. First come insolvency resolution and liquidation costs. Next, workmen's dues (24 months) rank equally with secured creditors who give up their security. Then other employees' dues (12 months), then financi
+
+[ORDER] (Dec 2014 · Paper II) The appropriate sequence of the formation of a company are in the following order:
+   OPTIONS: 1) Promotion, commencement of business and incorporation  2) Promotion, incorporation, capital subscription and commencement of business  3) Capital subscription, promotion, incorporation and commencement of business  4) Incorporation, capital subscription, commencement of business and promotion
+   ANSWER: (2) Promotion, incorporation, capital subscription and commencement of business
+   WHY: The classic stages are promotion, then incorporation (registration), then capital subscription (raising funds), then commencement of business. Now (FY 2025-26): under Sec 10A of the Companies Act 2013 (inserted 2019), a company with share capital must file a d
+
+[ORDER] (Jun 2019) Arrange the following in order of their manifestation: / (a) Offer / (b) Acceptance / (c) Breach of contract / (d) Contract / Choose the correct option from the following:
+   OPTIONS: 1) (a), (b), (c) and (d)  2) (a), (b), (d) and (c)  3) (b), (c), (a) and (d)  4) (a), (d), (c) and (b)
+   ANSWER: (2) (a), (b), (d) and (c)
+   WHY: An offer, when accepted, becomes an agreement and (if enforceable) a contract; only an existing contract can then be breached.
+
+[MATCH] (Dec 2025) Match List - I with List - II. / List - I / A. Doctrine of Caveat Emptor / B. Bailment and Pledge / C. Holder in due Course / D. DPIN / List - II / I. Special Contract / II. Limited Liability Partnership / III. Sales of Goods Act / IV. Negotiable Instrument / Choose the correct answer from the options given below :
+   OPTIONS: 1) A-IV, B-I, C-II, D-III  2) A-I, B-II, C-IV, D-III  3) A-II, B-I, C-III, D-IV  4) A-III, B-I, C-IV, D-II
+   ANSWER: (4) A-III, B-I, C-IV, D-II
+   WHY: Caveat emptor ("let the buyer beware") → Sale of Goods Act, s.16 (III); Bailment & pledge → special contracts, Contract Act (I); Holder in due course → Negotiable Instruments Act, s.9 (IV); DPIN (Designated Partner Identification Number) → LLP Act (II).
+
+[MATCH] (Jun 2025) Match the LIST–I with / LIST–II: / LIST–I / A. Section 2 (85) / B. Section 455 / C. Section 378A / D. Section 2 (6) / LIST–II / I. Associate Company / II. Producer Company / III. Dormant Company / IV. Small Company / Choose the correct answer from the options given below:
+   OPTIONS: 1) A–I, B–II, C–III, D–IV  2) A–I, B–III, C–II, D–IV  3) A–II, B–III, C–I, D–IV  4) A–IV, B–III, C–II, D–I
+   ANSWER: (4) A–IV, B–III, C–II, D–I
+   WHY: Companies Act 2013: s.2(85) Small company; s.455 Dormant company; s.378A Producer company; s.2(6) Associate company.
+
+[MATCH] (Jun 2024) Match the List-I with / List-II / LIST I (Classification of goods as per the Sales of Goods Act, 1932) / A. Specific Goods / B. Ascertained Goods / C. Unascertained Goods / D. Future Goods / LIST II (Their Definition) / I. The goods which are to be manufactured or produced or acquired by the seller after making the contract of sale / II. The goods, which are not identified and agreed upon at the time of formation of contract of sale / III. The goods, which are identified and agreed upon subsequent to the formation of contract of sale / IV. The goods, which are identified and agreed upon at the time of making the contract of sale / Choose the correct answer from the options given below
+   OPTIONS: 1) A-IV, B-III, C-II, D-I  2) A-I, B-II, C-III, D-IV  3) A-IV, B-II, C-III, D-I  4) A-I, B-III, C-II, D-IV
+   ANSWER: (1) A-IV, B-III, C-II, D-I
+   WHY: Specific goods = identified at the time of contract (IV); ascertained = identified after contract (III); unascertained = not identified at contract (II); future goods = to be produced/acquired after contract (I).
+
+[MATCH] (Jun 2024) Match the List-I with / List-II / LIST I (Negotiable Instruments) / A. Inchoate Instrument / B. Ambiguous Instrument / C. Escrow / D. Fictitious Bill / LIST II (Their Explanation) / I. When negotiable instrument is delivered conditionally or for a specific purpose as a collateral security or for safe custody only / II. When the name of the drawer, or the payee, or both are fake in a bill / III. When the instrument owing to its faulty drafting may be interpreted either as a promissory note or bill of exchange / IV. An incomplete instrument in some respect, where a person signs & delivers to another a blank or incomplete paper / Choose the coffee answer from the options given below:
+   OPTIONS: 1) A-II, B-III, C-I, D-IV  2) A-III, B-II, C-IV, D-I  3) A-IV, B-III, C-I, D-II  4) A-I, B-II, C-III, D-IV
+   ANSWER: (3) A-IV, B-III, C-I, D-II
+   WHY: Inchoate = incomplete instrument signed and delivered (IV, s.20); ambiguous = can be read as note or bill (III, s.17); escrow = delivered conditionally/for a specific purpose (I); fictitious bill = drawer/payee names fake (II, s.42).
+
+[MATCH] (Dec 2023) Match List I with the / List II: / List I (Features) / a. Breach of promise to marry / b. Part performance (as much as earned) / c. Absolvation from all obligations / d. Mode of securing the specific performance of negative terms of contract / List II (Remedies for breach of contract) / i. Suit for injunction / ii. Rescission of contract / iii. Sue for quantum meruit / iv. Vindictive damage / Choose the correct answer from the option given below:
+   OPTIONS: 1) a-iv, b-iii, c-ii, d-i  2) a-i, b-ii, c-iii, d-iv  3) a-iii, b-iv, c-i, d-ii  4) a-ii, b-i, c-iv, d-iii
+   ANSWER: (1) a-iv, b-iii, c-ii, d-i
+   WHY: Breach of promise to marry → vindictive/exemplary damages (iv); part performance → quantum meruit (iii); absolving from all obligations → rescission (ii); enforcing a negative term → injunction (i).
+
+[MATCH] (Jun 2023) Match the list I with list II / List I (Schedules under the Companies Act, 2013) / A. Schedule I / B. Schedule II / C. Schedule III / D. Schedule IV / List II (Underlying themes) / I. Computation of Depreciation / II. Code for Independent directors / III. Memorandum of Association / IV. Preparation of balance sheet and statement of profit and loss / Choose the correct answer from the option given below:
+   OPTIONS: 1) A-II, B-I, C-IV, D-III  2) A-III, B-I, C-IV, D-II  3) A-III, B-IV, C-I, D-II  4) A-I, B-III, C-II, D-IV
+   ANSWER: (2) A-III, B-I, C-IV, D-II
+   WHY: Companies Act 2013 schedules: I — forms of MoA/AoA; II — useful lives for depreciation; III — format of balance sheet & P&L; IV — Code for Independent Directors.
+
+[MATCH] (Dec 2019) Math List I with / List II / List I / (a) Transfer of ownership / (b) Sale of goodwill after dissolution / (c) Buy-back of securities / (d) Promissory Note / List II / (i) Negotiable Instrument / (ii) Contract of sale of goods / (iii) Dissolution of partnership firm / (iv) Share capital of company / Choose the correct option from those given below:
+   OPTIONS: 1) (a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)  2) (a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)  3) (a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)  4) (a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)
+   ANSWER: (1) (a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)
+   WHY: Transfer of ownership → contract of sale of goods; sale of goodwill after dissolution → dissolution of firm; buy-back → share capital of company; promissory note → negotiable instrument.
+
+[MATCH] (Dec 2024) Match the LIST-1 with / LIST-II / LIST-I (Key definition Under IT Act 2000) / A. Addressee / B. Adjudicating Officer / C. Affixing Electronic Signature / D. Asymmetric Crypto System / LIST-II (Sections) / I. Section 2(1(f) of the Information Technology Act 2000 / II. Section 2(1)(d) of the Information Technology Act 2000 / III. Section 2(1)(c) of the Information Technology Act 2000 / IV. Section 2(1)(b) of the Information Technology Act 2000 / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-IV, B-III, C-II, D-I  2) A-III, B-IV, C-I, D-II  3) A-II, B-I, C-III, D-IV  4) A-I, B-II, C-III, D-IV
+   ANSWER: (1) A-IV, B-III, C-II, D-I
+   WHY: IT Act 2000, Sec 2(1): (b) addressee, (c) adjudicating officer, (d) affixing electronic signature, (f) asymmetric crypto system. A-IV, B-III, C-II, D-I.
+
+[MATCH] (Dec 2024) Match the LIST-I with / LIST-II / LIST-I (Act) / A. Indian Contract Act / B. Sales of Goods Act / C. Negotiable Instruments Act / D. Companies Act / LIST-II (Year) / I. 2013 / II. 1872 / III. 1930 / IV. 1881 / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-II, B-III, C-IV, D-I  2) A-I, B-II, C-III, D-IV  3) A-IV, B-III, C-II, D-I  4) A-III, B-IV, C-I, D-II
+   ANSWER: (1) A-II, B-III, C-IV, D-I
+   WHY: Indian Contract Act 1872; Sale of Goods Act 1930; Negotiable Instruments Act 1881; Companies Act 2013.
+
+[MATCH] (Jun 2026) Match the LIST-I with / LIST-II / LIST-I (Landmark Cases) / A. Chinnaya Vs Ramaya / B. Mohoribibi Vs Dharmodas Ghose / C. Hadley Vs Baxendale / D. Dunlop Pneumatic Tyre Co Vs Selfridge / LIST-II (Judgment is related to) / I. Minor’s agreements / II. Doctrine of Privity of Contract / III. Consideration / IV. Ordinary Vs Special Damages / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-III, B-I, C-IV, D-II  3) A-II, B-III, C-I, D-IV  4) A-III, B-II, C-IV, D-I
+   ANSWER: (2) A-III, B-I, C-IV, D-II
+   WHY: A-III: in Chinnaya v Ramayya, consideration from a third party (a stranger to the consideration) was held valid. B-I: Mohori Bibee v Dharmodas Ghose held a minor's agreement void. C-IV: Hadley v Baxendale is the leading case on ordinary versus special (remote)
+
+[MATCH] (Jun 2026) Match the LIST-I with / LIST-II / LIST-I (Class of Digital Signature) / A. Class 0 Certificate / B. Class 1 Certificate / C. Class 2 Certificate / D. Class 3 Certificate / LIST-II (Description) / I. High assurance certificates where individuals are required to be physically present before the Certifying Authority. / II. Information provided by subscriber is in sync with the information in well-recognized consumer databases. / III. Issued only for demonstration purposes. / IV. User’s name and e-mail address form an unambiguous subject within the Certifying Authorities database. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-II, C-IV, D-III  2) A-III, B-IV, C-II, D-I  3) A-I, B-II, C-III, D-IV  4) A-IV, B-III, C-II, D-I
+   ANSWER: (2) A-III, B-IV, C-II, D-I
+   WHY: Class 0 is for demonstration only (III). Class 1 means the user's name and e-mail form an unambiguous subject in the CA's database (IV). Class 2 means the subscriber's details are verified against well-recognised consumer databases (II). Class 3 is high assura
+
+[MATCH] (Jun 2019) Match List-I with / List-II: / List I: / (a) Cyber crime | / (b) Doctrine of caveat emptor | / (c) Dishonour of bill | / (d) Patent and copyrights / List II: / (i) Intellectual Property Right Act | / (ii) Negotiable Instruments Act | / (iii) Sale of Goods Act | / (iv) The Information Technology Act
+   OPTIONS: 1) a–iii, b–iv, c–i, d–ii  2) a–iii, b–ii, c–iv, d–i  3) a–iv, b–iii, c–ii, d–i  4) a–ii, b–iv, c–iii, d–i
+   ANSWER: (3) a–iv, b–iii, c–ii, d–i
+   WHY: Cyber crime – IT Act, 2000; caveat emptor – Sale of Goods Act (s.16); dishonour of a bill – Negotiable Instruments Act; patents and copyrights – IPR laws.
+
+[NUMERIC] (Jun 2025) In India, the term of every utility patent granted shall be of ______ years.
+   OPTIONS: 1) 10  2) 20  3) 30  4) 50
+   ANSWER: (2) 20
+   WHY: Patent term in India = 20 years from the date of filing (Sec 53, Patents Act 1970, as amended in 2005 in line with TRIPS).
+
+[NUMERIC] (Dec 2019) Which of the following sections of Companies Act, 2013 facilitates amalgamation, absorption and reconstruction of companies?
+   OPTIONS: 1) 319  2) 320  3) 410  4) 502
+   ANSWER: (1) 319
+   WHY: Official key: Section 319 — dealing with amalgamation/absorption (power to acquire shares of shareholders dissenting from a scheme). Note: under the 2013 Act, compromises & amalgamations are in Sections 230–240.
+
+[NUMERIC] (Jun 2015 · Paper III) EDI system got legal recognition under which one of the following Acts?
+   OPTIONS: 1) Electronics Act, 1996  2) Right to Data Act, 1998  3) DGFT Act, 1999  4) Information Technology Act, 2000
+   ANSWER: (4) Information Technology Act, 2000
+   WHY: The IT Act, 2000 gave legal recognition to transactions carried out by electronic data interchange (EDI) and other electronic communication. The other Acts named do not exist.
+
+[A-R] (Dec 2025) Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R). / Assertion (A) : A gentlemen died leaving a young widow. The relatives of the deceased threatened the widow to adopt a boy otherwise they would not allow her to remove the dead body of her husband for cremation. The widow adopted the boy. / Reason (R) : The widow subsequently cancelled the adoption. The court held her consent was not free due to coercion. / In the light of the above statements, choose the most appropriate answer from the options given below :
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A)  2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)  3) (A) is correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (1) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+   WHY: The widow's consent to adopt was obtained by threatening to stop cremation — this is coercion (Sec 15, Indian Contract Act; Ranganayakamma v. Alwar Setti). An agreement caused by coercion is voidable at the option of the coerced party, so the cancellation was 
+
+[A-R] (Dec 2023) Given below are two statements: one is labelled as Assertion 'A' and the other is labelled as Reason 'R'. / Assertion 'A': A promoter, invariably is the one who has been associated with formation of the company. / Reason 'R': A promoter is the one who undertakes to form a company with reference to a given object and who takes the necessary steps to accomplish that purpose. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both 'A' and 'R' are correct and 'R' is the correct explanation of 'A'.  2) Both 'A' and 'R' are correct but 'R' is NOT the correct explanation of 'A'.  3) 'A' is correct but 'R' is not correct.  4) 'A' is not correct but 'R' is correct
+   ANSWER: (4) 'A' is not correct but 'R' is correct
+   WHY: A is wrong: a person merely associated in a professional capacity (lawyer, accountant) is not a promoter. R is the correct definition (Twycross v. Grant).
+
+[A-R] (Dec 2018) Assertion (A): Consumers need to be given legal protection against certain trade practices and business methods. / Reason (R): Protection as per market forces and 'Caveat Emptor' is not enough as perfectly competitive market is an economist's dream and consumer sovereignty is a myth.
+   OPTIONS: 1) Both (A) and (R) are correct but (R) is not the right explanation of (A)  2) (A) is correct but (R) is incorrect  3) (A) is incorrect but (R) is correct  4) Both (A) and (R) are correct and (R) is the right explanation of (A)
+   ANSWER: (1) Both (A) and (R) are correct but (R) is not the right explanation of (A)
+   WHY: Both are true. Because real markets are imperfect and "buyer beware" leaves consumers exposed, laws such as the Consumer Protection Act, 2019 are needed. Note: R reads like the reason for A, so (4) is defensible; the printed key says (1).
+
+[A-R] (Jun 2015 · Paper III) Assertion (A): Amended Patent Act, in compliance with WTO, provides for grant of product patent as well as process patent for a period of 20 years from the date of application. Reasoning (R): Under the Act, patent may be granted to an invention, which means a new product or process involving an inventive step and capable of industrial application, a technical advance over existing knowledge.
+   OPTIONS: 1) Both (A) and (R) are true but (R) is not correct explanation to (A).  2) (A) is false but (R) is correct.  3) Both (A) and (R) are true and (R) is correct explanation to (A).  4) (A) is correct but (R) is false.
+   ANSWER: (3) Both (A) and (R) are true and (R) is correct explanation to (A).
+   WHY: After the 2005 amendment (TRIPS compliance) India grants both product and process patents for 20 years from the filing date. Such patents are granted to an "invention", defined by novelty, inventive step and industrial application, so (R) explains (A) as per t
+
+[TWO-STATEMENT] (Jun 2023) Given below are two statements: / Statement I: Certificate of incorporation is conclusive evidence that all the requirements of the Companies Act have been complied with in respect of registration. / Statement II: After incorporation, if the company makes a fresh contract in terms of the pre-incorporation contract, the liability of the promoters shall come to an end. / In the light of the above statements, choose the correct answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement are false  3) Statement I is true but Statement II is false  4) Statement I is false but Statement II is true
+   ANSWER: (1) Both Statement I and Statement II are true
+   WHY: Sec 7(7), Companies Act: certificate of incorporation is conclusive evidence of compliance. If the company makes a fresh contract (novation) after incorporation, promoters are released from personal liability. Both true.
+
+[TWO-STATEMENT] (Dec 2018) Choose the correct code for the statements being correct or incorrect. / Statement I: Intellectual Property (IP) is a category of property that includes intangible creations of the human intellect. / Statement II: IPR does not include trade secrets and moral rights.
+   OPTIONS: 1) Both statements I and II are incorrect  2) Statement II is correct, but I is incorrect  3) Both statements I and II are correct  4) Statement I is correct, but II is incorrect
+   ANSWER: (4) Statement I is correct, but II is incorrect
+   WHY: IP covers intangible creations of the mind (Statement I is correct). IPR does include trade secrets, which TRIPS protects as "undisclosed information", and authors' moral rights under copyright. So Statement II is wrong.
+
+[TWO-STATEMENT] (Jul 2016 · Paper III) Read the following and select the right code: / Statement I: A custom to be valid should be proved to be immemorial but may not be ancient. / Statement II: The principle of judicial decision which is only authoritative is known as 'ratio decidendi'.
+   OPTIONS: 1) Both the statements are true.  2) Both the statements are false.  3) Statement I is true but Statement II is false.  4) Statement II is true but Statement I is false.
+   ANSWER: (4) Statement II is true but Statement I is false.
+   WHY: A valid custom must be immemorial, i.e. ancient (existing from time beyond memory), so saying it 'may not be ancient' is false. Ratio decidendi, the legal principle on which a case is decided, is the only binding part of a judgment (obiter dicta are not), so I
+
+[TWO-STATEMENT] (Jul 2016 · Paper III) Statement I: In India a copyright of an unpublished book can be registered under the Copyright Act of India. / Statement II: Once granted by the European Patent Office, the proprietor has a patent which is effective in all contracting states of the Patent Cooperation Treaty and the agreement on Trade Related Aspects of IPR.
+   OPTIONS: 1) Statement (I) is correct and (II) is false.  2) Statement (II) is correct and (I) is false.  3) Statements (I) and (II) both are correct.  4) Statements (I) and (II) both are false.
+   ANSWER: (3) Statements (I) and (II) both are correct.
+   WHY: Under the Copyright Act, 1957, both published and unpublished works can be registered, so I is correct. The key also treats II as correct. Note: a European patent actually takes effect only in the European Patent Convention states the owner validates it in, no
+
+[MULTI-STATEMENT] (Jun 2025) In case of transmission of shares, which of the following is correct? / A. No instrument of transfer is required. / B. Transmission of securities is generally made without any consideration. / C. Shares continue to be subject to the original liabilities. / D. Transmission takes place on death or insolvency of a holder of securities. / E. Stamp duty is payable on transmission of securities. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C and D Only  2) B, C and D Only  3) C, D and E Only  4) A, B, C Only
+   ANSWER: (1) A, B, C and D Only
+   WHY: Transmission (on death, insolvency, by law): no transfer instrument needed, no consideration, shares remain subject to original liabilities, and no stamp duty is payable. So A, B, C, D.
+
+[MULTI-STATEMENT] (Jun 2026) Which of the following are true in case of Lack of Quorum? / A. Any fraction of a number cannot be rounded off as one. / B. Total strength must not include directors whose places are vacant. / C. The meeting automatically stands adjourned to the same day at the same time and place in the next week. / D. The adjourned day falls to be a national holiday, the next succeeding day, which is not a national holiday at the same time and place. / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) B, C, and D  2) A, B, and C  3) A, C, and D  4) C and D only
+   ANSWER: (1) B, C, and D
+   WHY: Under Sec 174, the quorum for a Board meeting is one-third of total strength or 2 directors, whichever is higher, and any fraction is rounded off as one, so A is false. Total strength excludes vacant places (B true). If quorum is lacking, the meeting stands ad
+
+[MULTI-STATEMENT] (Jun 2026) In accordance with The Indian Contract Act, 1872, which of the following statements are correct? / A. A contract with a minor is voidable at his option. / B. A minor can be an agent and is empowered to bind the principal by his acts. / C. A person of unsound mind cannot enter into a valid contract. / D. An alcoholic person can never enter into a valid contract. / E. A contract for the benefit of a minor can be enforced. / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) B and E only  2) A, B, C only  3) B, C, E only  4) A, B, D only
+   ANSWER: (1) B and E only
+   WHY: A minor's agreement is void ab initio, not voidable (Mohori Bibee), so A is wrong. A minor can act as an agent and bind the principal (Sec 184), though the minor is not personally liable, so B is right. A minor can be a promisee or beneficiary, so a contract f
+
+[MULTI-STATEMENT] (Jul 2018) Which among the following is not a correct statement regarding patent?
+   OPTIONS: 1) A patent is a legal protection granted for an invention that is new, non-obvious and useful.  2) The patent grants the patent holder the exclusive right to make use or sell the patented products or process.  3) The exclusive purpose of the patent system is to benefit the patent holder.  4) The Indian Patent Act, 1970, was amended and made effective from January 1, 2005.
+   ANSWER: (3) The exclusive purpose of the patent system is to benefit the patent holder.
+   WHY: A patent system also serves the public: the inventor gets a limited monopoly in exchange for disclosing the invention, which spreads technology and encourages innovation. So it is not meant only to benefit the patent holder. The 2005 amendment (product patents
+
+[DIRECT] (Dec 2025) The certificate of incorporation of ABC is :
+   OPTIONS: 1) Void as it is obtained by forged document  2) Void as it is obtained by including minor promotors  3) Valid, even if irregular, cannot be cancelled  4) Valid, but from 30th June 2024 and not from 25th June
+   ANSWER: (3) Valid, even if irregular, cannot be cancelled
+   WHY: Case passage: under the Companies Act, the certificate of incorporation is conclusive evidence of incorporation. Even if irregularities exist, it is valid and the company's existence cannot be questioned on that ground.
+
+[DIRECT] (Dec 2025) The allotment of shares was challenged as it was done before sending the application to the Registrar of Companies. / Choose the correct answer :
+   OPTIONS: 1) The allotment of shares is void as the certificate of incorporation is not valid  2) The allotment of shares is valid as it is made after obtaining the certificate of incorporation  3) The allotment of shares is void as application to obtain certificate was sent on 30th June  4) The allotment of shares is void as the certificate was obtained by forged document
+   ANSWER: (2) The allotment of shares is valid as it is made after obtaining the certificate of incorporation
+   WHY: Case passage: shares were allotted after the certificate of incorporation was issued, so the company legally existed and the allotment is valid.
+
+[DIRECT] (Dec 2025) The contract to buy a building from Prakash for ₹ 1,00,00,000 will be called :
+   OPTIONS: 1) Pre-incorporation Contract  2) Provisional Contract  3) Preliminary Contract  4) Void Contract
+   ANSWER: (2) Provisional Contract
+   WHY: Case passage: a contract made after incorporation but before the company is entitled to commence business is a provisional contract — binding only once the company is entitled to commence business.
+
+[DIRECT] (Dec 2025) The contract made with Pooja on 20 June 2024 will be called :
+   OPTIONS: 1) Pre-incorporation Contract  2) Provisional Contract  3) Preliminary Contract  4) Standard Contract
+   ANSWER: (1) Pre-incorporation Contract
+   WHY: Case passage: a contract made by promoters on behalf of a company before it was incorporated (20 June 2024) is a pre-incorporation contract.
+
+[DIRECT] (Dec 2025) Which of the followings is correct ?
+   OPTIONS: 1) Pooja can claim payment of machinery from the company as Raj acted on behalf of the company.  2) Pooja can claim the payment from Raj, who will be personally liable as she is considering that it is a provisional contract.  3) Raj will be personally liable as for all pre-incorporation contracts, promotors are personally liable  4) Raj will not be liable as the machinery was used by the company not by Raj for his personal benefits
+   ANSWER: (3) Raj will be personally liable as for all pre-incorporation contracts, promotors are personally liable
+   WHY: A company cannot ratify a pre-incorporation contract (Kelner v. Baxter). So the promoter (Raj) is personally liable to Pooja, unless the company adopts it by novation (s.15(h) Specific Relief Act).
+
+[DIRECT] (Jun 2025) “Active concealment of fact” is associated with which one of the following?
+   OPTIONS: 1) Misrepresentation  2) Undue influence  3) Fraud  4) Mistake
+   ANSWER: (3) Fraud
+   WHY: Active concealment of a fact by one having knowledge of it is FRAUD (Sec 17, Contract Act). Innocent misstatement = misrepresentation (Sec 18).
+
+[DIRECT] (Jun 2025) Which of the following is a horizontal agreement?
+   OPTIONS: 1) Tie in arrangement  2) Resale Price maintenance  3) Cartel  4) Exclusive Distribution
+   ANSWER: (3) Cartel
+   WHY: A cartel (agreement among competitors at the same level, e.g., price fixing) is a horizontal agreement — Sec 3(3), Competition Act. Tie-in, resale price maintenance and exclusive distribution are vertical agreements (Sec 3(4)).
+
+[DIRECT] (Jun 2025) Who can file petition to the Tribunal for the Winding up of a Limited Liability Partnership? / A. Secured Creditors / B. LLP or any of its Partners / C. Registrar of Companies / D. Any person authorised by the central Government / E. Any Voluntary Association / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C Only  2) A and B Only  3) A, B, C and D Only  4) B, C and E Only
+   ANSWER: (3) A, B, C and D Only
+   WHY: A petition for winding up an LLP by the Tribunal can be filed by the LLP, any partner, any creditor, the Registrar, or any person authorised by the Central Government (LLP Winding Up Rules).
+
+[DIRECT] (Jun 2025) What rights does an unpaid seller have against the goods? / A. Right of lien / B. Right to sue for specific performance / C. Right of resale / D. Right of stoppage of goods in transit / E. Right to reorganise possession of goods / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C Only  2) B, C and D Only  3) C, D and E Only  4) A, C, D Only
+   ANSWER: (4) A, C, D Only
+   WHY: Rights of an unpaid seller against the goods (Sale of Goods Act): lien (s.47), stoppage in transit (s.50), resale (s.54). Suit for price/damages is a right against the buyer personally.
+
+[DIRECT] (Jun 2025) What is the primary liability of the drawer of a bill of exchange or cheque?
+   OPTIONS: 1) Liability to compensate the holder in case of dishonour.  2) Liability to pay the amount at maturity.  3) Liability to provide sufficient funds to the drawee.  4) Liability to pay the holder without any condition.
+   ANSWER: (1) Liability to compensate the holder in case of dishonour.
+   WHY: The drawer's liability (s.30 NI Act): to compensate the holder if the instrument is dishonoured by the drawee/acceptor, provided notice of dishonour is given.
+
+[DIRECT] (Jun 2024) Where there is an unconditional contract for the sale of specific goods in a deliverable state, the property (ownership) in goods passes to the buyer when:
+   OPTIONS: 1) the contract is made  2) the payment is made  3) the goods are delivered  4) the goods are dispatched
+   ANSWER: (1) the contract is made
+   WHY: Sec 20, Sale of Goods Act: for an unconditional contract for specific goods in a deliverable state, property passes when the contract is made — irrespective of payment or delivery time.
+
+[DIRECT] (Jun 2024) Which of the following are true about Digital Signature under Information Technology (IT) Act, 2000? / A. A Digital Signature is an Electronic Signature / B. Digital Signatures are accepted Globally / C. Each vendor has to make his own standard to regulate Digital Signatures / D. The term Electronic Signature is broader than Digital Signature / E. A Digital Signature is less secure than Electronic Signature / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, D & E Only  2) A, B & D Only  3) C, B & E Only  4) B, C & D Only
+   ANSWER: (2) A, B & D Only
+   WHY: A digital signature is a type of electronic signature (A), globally accepted standard (B), and "electronic signature" is the broader term (D, introduced by 2008 amendment). Standards are prescribed by law (CCA), and digital signature is more secure.
+
+[DIRECT] (Jun 2024) The maximum number of Partners in a Limited Liability Partnership can be :
+   OPTIONS: 1) Seven  2) Fifty  3) Hundred  4) No Limit
+   ANSWER: (4) No Limit
+   WHY: There is no maximum limit on the number of partners in an LLP (minimum 2, with at least 2 designated partners).
+
+[DIRECT] (Jun 2024) In which of the following cases, undue influence is presumed:
+   OPTIONS: 1) Creditor and debtor  2) Landlord and tenant  3) Husband and Wife  4) Parent and Child
+   ANSWER: (4) Parent and Child
+   WHY: Sec 16(3): undue influence is presumed where one party stands in a fiduciary/active-confidence relationship — parent & child, guardian & ward, doctor & patient, spiritual adviser & devotee, trustee & beneficiary. Not between husband and wife, landlord & tenant
+
+[DIRECT] (Dec 2023) Which one of the following is invalid for the relationship among the agent, the sub-agent and the principal?
+   OPTIONS: 1) Sub-agent works under the control and on the directions of the agent  2) Sub-agent is responsible to the agent only  3) Privity of contract exists between the principal and the sub-agent  4) Agent is responsible to the principal for the acts of the sub-agent
+   ANSWER: (3) Privity of contract exists between the principal and the sub-agent
+   WHY: Sec 192: a properly appointed sub-agent is responsible to the agent, not to the principal — there is NO privity of contract between the principal and the sub-agent (except for fraud/wilful wrong).
+
+[DIRECT] (Dec 2023) In case of anti-competitive activities by a firm, the Competition Commission of India can impose a penalty which shall be not more than
+   OPTIONS: 1) Five percent of the average turnover/income of the firm of the three preceding financial years.  2) Ten percent of the average turnover/income of firm of the three preceding financial years  3) Fifteen percent of the average turnover/income of firm of the three preceding financial years  4) Five percent of the average turnover/income of firm of the five preceding financial years
+   ANSWER: (2) Ten percent of the average turnover/income of firm of the three preceding financial years
+   WHY: Sec 27, Competition Act: CCI may impose a penalty up to 10% of the average turnover for the last three preceding financial years (for cartels, up to 3 × profit or 10% of turnover, whichever is higher).
+
+[DIRECT] (Dec 2023) Which one of the following is an exception to the doctrine of Constructive Notice.
+   OPTIONS: 1) Doctrine of Subrogation  2) Doctrine of Ultra Vires  3) Corporate Veil  4) Turquand Rule
+   ANSWER: (4) Turquand Rule
+   WHY: Doctrine of Indoor Management (Royal British Bank v. Turquand) is the exception to constructive notice: outsiders may assume internal procedures have been complied with.
+
+[DIRECT] (Dec 2023) Which of the following can become the member of an LLP? / a. Resident Indians / b. Limited Liability Partnership / c. Corporation Sole / d. Co-operative society / e. Companies (including foreign companies) / Choose the most appropriate answer from the option given below:
+   OPTIONS: 1) a, b and c only  2) a, c and d only  3) a, b and d only  4) a, e and b only
+   ANSWER: (4) a, e and b only
+   WHY: Partners of an LLP can be individuals (resident or not) or bodies corporate — companies (including foreign companies) and LLPs. A corporation sole or co-operative society cannot be a partner (as per key).
+
+[DIRECT] (Dec 2023) The trademarks can be broadly classified into which of the following categories? / a. Descriptive / b. Normative / c. Generic / d. Explanatory / e. Invented / Choose the most appropriate answer from the option given below:
+   OPTIONS: 1) a, b and d only  2) d, e and c only  3) b, c and e only  4) c, a and e only
+   ANSWER: (4) c, a and e only
+   WHY: Trademark spectrum: generic, descriptive, suggestive, arbitrary and fanciful/invented. From the list: descriptive, generic and invented.
+
+[DIRECT] (Jun 2023) A letter of acceptance sufficiently stamped and duly addressed is put into course of transmission. There is a ___________.
+   OPTIONS: 1) Contract voidable at the option of acceptor  2) Contract voidable at the option of offeror  3) No contract at all  4) Valid contract
+   ANSWER: (4) Valid contract
+   WHY: Sec 4, Contract Act: acceptance is complete against the offeror once the letter is put into the course of transmission (postal rule) — a valid contract arises.
+
+[DIRECT] (Jun 2023) Section 61 to 64 of the Companies Act 2013 states ‘Alteration proper’ which includes: / (a) Cancellation of the unissued shares / (b) Cancellation of issued shares / (c) Increase in share capital by issue of new shares / (d) Decrease of share capital by redemption of shares / (e) Conversion of fully paid shares into stock and vice versa / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) b, c and d only  2) a, c and e only  3) c, d and e only  4) a, b and c only
+   ANSWER: (2) a, c and e only
+   WHY: Sec 61 "alteration proper": increase capital by new shares, consolidate/sub-divide, convert fully paid shares into stock and vice versa, cancel UNISSUED shares. Reduction of issued capital needs s.66 procedure.
+
+[DIRECT] (Jun 2023) An agent is personally liable to third parties in which of the following situations? / (a) If an agent acts for an undisclosed Principal / (b) Trade usage and customs makes agent personally liable / (c) If an agent signs a contract in Principal’s name. / (d) If an agent acts for the named Principal / (e) If an agent works for a foreign Principal / Choose the correct answer from the options given below:
+   OPTIONS: 1) a, b and c only  2) a, b and e only  3) c, d and e only  4) b, c and d only
+   ANSWER: (2) a, b and e only
+   WHY: Sec 230: an agent is personally liable when acting for an undisclosed principal, when trade usage makes him liable, or when contracting for a foreign principal (also when principal cannot be sued).
+
+[DIRECT] (Jun 2023) ‘A’ sells a mobile phone to ‘B’ a minor who pays for it by his cheque. ‘A’ endorses the cheque to ‘C’ who takes it in good faith and for value. The cheque is dishonored on presentation. Can ‘C’ enforce payment of the cheque?
+   OPTIONS: 1) C’ can enforce the payment of cheque only against ‘A’  2) C’ can enforce the payment of cheque either against ‘A’ or ‘B’  3) C’ can enforce payment of cheque both against ‘A’ and ‘B’  4) C’ can enforce the payment of cheque only against ‘B’
+   ANSWER: (1) C’ can enforce the payment of cheque only against ‘A’
+   WHY: A minor's contract is void, so the minor (B) is not liable on the cheque. But the endorser A is liable to the holder in due course C (s.26, NI Act). So C can enforce only against A.
+
+[DIRECT] (Jun 2023) If the application for information is rejected under the Right to Information Act 2005, the CPIO/SPIO is obligated which of the following to furnish the person seeking the information? / (a) Power and functions of information commission / (b) Reasons for such rejection / (c) Obligation of public authorities / (d) The particulars of the appellant authority / (e) The period within which an appeal against such rejection may be preferred / Choose the correct answer from the options given below:
+   OPTIONS: 1) b and c only  2) b, c and d only  3) a, c and e only  4) b, d and e only
+   ANSWER: (4) b, d and e only
+   WHY: Sec 7(8), RTI Act: when rejecting a request, the PIO must communicate the reasons, the period for appeal and the particulars of the appellate authority.
+
+[DIRECT] (Jun 2023) On attaining the age of majority, a minor's agreement ____________.
+   OPTIONS: 1) Can be ratified by him  2) Cannot be ratified by him  3) Becomes void  4) Becomes valid
+   ANSWER: (2) Cannot be ratified by him
+   WHY: A minor's agreement is void ab initio, so it cannot be ratified on attaining majority (Mohori Bibee v. Dharmodas Ghose, 1903).
+
+[DIRECT] (Jun 2023) The doctrine of ‘Caveat emptor’ applies in which of the following situations?
+   OPTIONS: 1) When goods are sold by description  2) When goods are sold by sample  3) When goods are sold under implied conditions and warranties  4) When the buyer does not intimate the purpose to the seller and depends upon his own skill and judgment.
+   ANSWER: (4) When the buyer does not intimate the purpose to the seller and depends upon his own skill and judgment.
+   WHY: Sec 16, Sale of Goods Act: caveat emptor applies when the buyer does not make known the purpose and relies on his own skill and judgment. Sales by description/sample carry implied conditions (exceptions).
+
+[DIRECT] (Dec 2019) Which of the following are true about conditions according to the Sales of Goods Act? / (a) Title / (b) Description / (c) Quite possession / (d) Encumbrances / Choose the correct answer from the following options:
+   OPTIONS: 1) (a) and (d) only  2) (b) and (c) only  3) (a), (c) and (d) only  4) (a) and (b) only
+   ANSWER: (4) (a) and (b) only
+   WHY: Implied conditions (Sale of Goods Act): title (s.14a), description (s.15), sample, quality/fitness. Quiet possession and freedom from encumbrances are implied WARRANTIES.
+
+[DIRECT] (Dec 2019) Which one of the following is Not correct according to the Consumer Protection Act?
+   OPTIONS: 1) District forum shall consist of a lady social worker  2) Sate commission shall consist of person who is or has been a Judge of a High Court  3) District Forum shall consist of Four members  4) National Consumer Disputes Redressal Commission shall consist of a person who is or has been a Judge of the Supreme Court
+   ANSWER: (3) District Forum shall consist of Four members
+   WHY: Under the CPA 1986, the District Forum had a President and two members (one a woman) — three members, not four.
+
+[DIRECT] (Dec 2019) The indemnity holder is NOT entitled to:
+   OPTIONS: 1) All damages which he may be compelled to pay in any suit in respect of any matter to which the promise applies  2) All costs that he may be compelled to bear in defending any such suit  3) All sums that he may have pain under the terms of any compromise of such suit  4) Damages for liability incurred which is not absolute
+   ANSWER: (4) Damages for liability incurred which is not absolute
+   WHY: Sec 125: the indemnity-holder is entitled to damages, costs and sums paid under compromise. Option 4 is not a listed right (as per key).
+
+[DIRECT] (Dec 2019) Which among the following are NOT qualified to be appointed as auditor of a company? / (a) An individual who is a Chartered Accountant and holds a Certificate of Practice as per CA Act, 1949 / (b) A limited liability partnership firm, which has all partners as Chartered Accountants / (c) Officer or employee of a company who is qualified Chartered Accountant degree holder too / (d) Any Chartered Accountant whose appointment will result in the person being the auditor of more than 10 companies / Choose the most appropriate option:
+   OPTIONS: 1) (a) and (b)  2) (b), (c) and (d)  3) (c)  4) (a), (b) and (d)
+   ANSWER: (2) (b), (c) and (d)
+   WHY: Sec 141: an officer/employee of the company is disqualified; a person cannot be auditor of more than 20 companies (key treats d as disqualified). A practising CA and an LLP of CAs are qualified (the key's option 2 lists b, c, d).
+
+[DIRECT] (Dec 2019) Which of the following is NOT a presumption about a negotiable instrument?
+   OPTIONS: 1) Date  2) Consideration  3) Stamp  4) Absolute and good title to the transferee
+   ANSWER: (4) Absolute and good title to the transferee
+   WHY: Sec 118 presumptions: consideration, date, time of acceptance, transfer before maturity, order of endorsements, stamp, holder in due course. "Absolute and good title" is not a presumption.
+
+[DIRECT] (Dec 2019) Who are the parties to a cheque? / (a) Drawer / (b) Payee / (c) Acceptor / (d) Holder / Choose the correct option from the following options:
+   OPTIONS: 1) (a) and (b) only  2) (a), (b) and (d) only  3) (a) and (c) only  4) (a), (b), (c) and (d)
+   ANSWER: (2) (a), (b) and (d) only
+   WHY: A cheque has three main parties — drawer, drawee (bank) and payee — plus holder/endorser. There is no acceptor for a cheque (as per key: drawer, payee, holder).
+
+[DIRECT] (Dec 2019) Which one of the following relates to warranty?
+   OPTIONS: 1) It is of vital importance for completion of contract  2) If there is breach, the aggrieved party can repudiate the contract  3) It is essential to the main purpose of the contract  4) In case of breach, the aggrieved party can claim only damages
+   ANSWER: (4) In case of breach, the aggrieved party can claim only damages
+   WHY: A warranty (s.12(3)) is collateral to the main purpose; on breach the buyer can only claim damages, not repudiate. Options 1–3 describe a condition.
+
+[DIRECT] (Dec 2019) Which of the following is the odd one out?
+   OPTIONS: 1) Specific goods  2) Un-ascertained goods  3) Future goods  4) Ascertained goods
+   ANSWER: (3) Future goods
+   WHY: Specific, ascertained and unascertained goods are classified by identification; future goods are classified by existence (vs existing goods) — the odd one out.
+
+[DIRECT] (Dec 2019) Which one of the following is a void contract?
+   OPTIONS: 1) Unilateral contract  2) A contract which ceases to be enforceable by law  3) Implied contract  4) Express contract
+   ANSWER: (2) A contract which ceases to be enforceable by law
+   WHY: Sec 2(j): a contract which ceases to be enforceable by law becomes void. Unilateral, implied and express contracts are valid kinds of contracts.
+
+[DIRECT] (Dec 2019) According to Sale of Goods Act, which two of the following are defined as ‘goods’? / (a) Moveable property / (b) Growing crops / (c) Actionable claims / (d) Book debt Choose your answer from the following options:
+   OPTIONS: 1) (a) and (d)  2) (b) and (c)  3) (a) and (b)  4) (b) and (d)
+   ANSWER: (3) (a) and (b)
+   WHY: Sec 2(7): goods = every kind of movable property other than actionable claims and money, including stocks, shares, growing crops, grass and things attached to land agreed to be severed.
+
+[DIRECT] (Dec 2024) The Consumer Protection Act was enacted on:
+   OPTIONS: 1) 14𝑡ℎ June, 1986  2) 20𝑡ℎ January, 1987  3) 24𝑡ℎ December, 1986  4) 14𝑡ℎ July, 1987
+   ANSWER: (3) 24𝑡ℎ December, 1986
+   WHY: The Consumer Protection Act, 1986 was enacted on 24 December 1986 (National Consumer Day). It was replaced by the CPA 2019 (effective 20 July 2020).
+
+[DIRECT] (Dec 2024) Which of the following points are considered as essential characteristics of a Promissory Note? / A. It must be in writing. / B. It must not contain an undertaking or promise to pay. / C. The promise to pay must be conditional. / D. A promissory note must be signed by the maker. / E. Promise to pay money only. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, D, and E only  2) A, B, and E only  3) B, C, and D only  4) B and D only
+   ANSWER: (1) A, D, and E only
+   WHY: Promissory note (s.4, NI Act): in writing (A), unconditional undertaking to pay, signed by the maker (D), certain sum of money only (E), to a certain person. B and C are opposite of the law.
+
+[DIRECT] (Dec 2024) Which of the following points are considered as salient features of Limited Liability Partnership (LLP)? / A. LLP is a body corporate. / B. LLP is a legal entity separate from its partners. / C. LLP does not enjoy perpetual succession. / D. Partners of LLP have unlimited liability. / E. LLP is an artificial legal person. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, and E only  2) B, C, and D only  3) C, D, and E only  4) C and D only
+   ANSWER: (1) A, B, and E only
+   WHY: LLP (LLP Act 2008) is a body corporate, a separate legal entity, an artificial legal person with perpetual succession and limited liability of partners. C and D are wrong.
+
+[DIRECT] (Dec 2024) Quasi contracts are based on the doctrine of:
+   OPTIONS: 1) Unjust enrichment  2) Just enrichment  3) Unjust Richment  4) Misrepresentation
+   ANSWER: (1) Unjust enrichment
+   WHY: Quasi-contracts (Sec 68–72, Contract Act) rest on the doctrine of unjust enrichment — no one should be unjustly enriched at another's expense.
+
+[DIRECT] (Dec 2024) If a new contract is substituted in place of an existing contract, it is called:
+   OPTIONS: 1) Waiver  2) Remission  3) Novation  4) Alteration
+   ANSWER: (3) Novation
+   WHY: Novation (Sec 62, Contract Act) = substituting a new contract for the existing one; the original contract need not be performed. Remission = accepting less; alteration = changing terms.
+
+[DIRECT] (Dec 2024) Which of the following are the features of F.E.M.A? / A. Central government can regulate payments to and from a person situated outside the country. / B. Holding of immovable property outside India is restricted. / C. R.B.I can restrict the transaction from capital account even if it is done by an authorized person. / D. All foreign financial transactions are to be done through F.E.M.A authorized person. / E. F.E.M.A applies to Indian citizens living abroad. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C Only  2) B, D, E Only  3) A, B, E Only  4) A, C, D Only
+   ANSWER: (4) A, C, D Only
+   WHY: FEMA 1999: Central Government regulates payments to persons outside India, RBI can restrict capital-account transactions, and dealings must be through authorised persons. FEMA applies to all of India and to branches/agencies outside India owned by residents, n
+
+[DIRECT] (Dec 2024) A contract of indemnity is a:
+   OPTIONS: 1) Wagering Agreement  2) Quasi Contract  3) Void Contract  4) Contingent Contract
+   ANSWER: (4) Contingent Contract
+   WHY: A contract of indemnity (Sec 124) is a contingent contract — liability arises only if the loss occurs (contingent event), as per Sec 31.
+
+[DIRECT] (Jun 2026) A minor who owns property requires an advocate for necessary legal defence in a criminal proceeding. Mr. Rahul pays reasonable legal fees of Rs. 10,000 directly to the advocate on the minor’s behalf. Under Section 68 of the Indian Contract Act, 1872, which remedy is available if the amount is not reimbursed?
+   OPTIONS: 1) As the agreement with a minor is void ab initio, Mr. Rahul cannot recover the amount from the minor.  2) The amount can be recovered from the minor after attaining his age of majority.  3) Mr. Rahul can recover the amount from the guardian of the minor.  4) Mr. Rahul may recover the reasonable cost of these necessary legal services from the minor’s property, not from the minor personally.
+   ANSWER: (4) Mr. Rahul may recover the reasonable cost of these necessary legal services from the minor’s property, not from the minor personally.
+   WHY: Sec 68 is a quasi-contract: a person who supplies necessaries to a minor, which include necessary legal services such as defence in a criminal case, can recover a reasonable price from the minor's property. The minor is never personally liable, even after reac
+
+[DIRECT] (Jun 2026) Which of the following is the example of Agency by estoppel?
+   OPTIONS: 1) A tells B in the presence and within hearing distance of Q that he is Q’s agent. Q doesn’t contradict the statement. Later on B enters into a contract with A, honestly presuming that A is Q’s Agent. Q will be bound by this contract.  2) Q allows his servant to purchase certain goods from B’s shop on credit and later he pays for the goods. The transactions were done many times. Later on, the servant was fired out, but he purchased goods on Q’s credit from the same shop and disappeared. B can recover the amount from Q.  3) A captain can borrow money at a port where the shipping company has no agent, to get the ship fueled so as to complete the voyage.  4) Without A’s authority, his brother B lends his house to C. Later on C pay the rent for the house and A accepts the same.
+   ANSWER: (1) A tells B in the presence and within hearing distance of Q that he is Q’s agent. Q doesn’t contradict the statement. Later on B enters into a contract with A, honestly presuming that A is Q’s Agent. Q will be bound by this contract.
+   WHY: Agency by estoppel (Sec 237) arises when Q, by his conduct or silence, lets B believe that A is his agent; Q cannot later deny it. Option (2) fits holding out/continued apparent authority: the agency ended, but the shop was never told. Option (3) is agency by 
+
+[DIRECT] (Jun 2026) Which of the following alterations to a negotiable instrument constitutes a non-material alteration ?
+   OPTIONS: 1) Alteration in time of payment  2) Filling up an inchoate instrument  3) Adding a new party to the instrument  4) Alteration of amount payable
+   ANSWER: (2) Filling up an inchoate instrument
+   WHY: Filling up an inchoate (incomplete, signed blank) instrument is authorised by Sec 20 of the NI Act, so it is not a material alteration. Changing the date or time of payment, the amount, or adding a party changes the parties' rights, so each is a material alter
+
+[DIRECT] (Dec 2014 · Paper II) When a person transacts with a company on matters which is beyond the power of the company, the person will be governed by the Doctrine of
+   OPTIONS: 1) Management by Exception  2) Constructive Notice  3) Indoor Management  4) Self Management
+   ANSWER: (2) Constructive Notice
+   WHY: The MoA and AoA are public documents, so outsiders are deemed to know what they say (constructive notice). Someone who deals in a matter beyond the company's powers cannot plead ignorance. Indoor management protects outsiders only against internal irregulariti
+
+[DIRECT] (Dec 2015 · Paper III) For the discharge of its functions efficiently, SEBI has been vested with the following powers: / (a) to approve by-laws of stock exchanges / (b) to direct the stock exchanges to amend their by-laws / (c) inspect the books of accounts and call for periodical returns from recognized stock exchanges / (d) inspect the books of accounts of financial intermediaries / (e) compel certain companies to list their shares in one or more stock exchanges (f) registration of brokers
+   OPTIONS: 1) (a), (b), (c) and (f)  2) (a), (c), (d) and (f)  3) (b), (c), (d), (e) and (f)  4) (a), (b), (c), (d), (e) and (f)
+   ANSWER: (4) (a), (b), (c), (d), (e) and (f)
+   WHY: Under the SEBI Act and SCRA, SEBI can approve and amend stock-exchange by-laws, inspect exchanges and intermediaries and call for returns, require companies to list, and register brokers and other intermediaries. All six are SEBI powers.
+
+[DIRECT] (Jan 2017 · Paper III) Under the TRIPS Agreement, a patent is granted subject to which of the following? / a. The product or the process is new. / b. It contains an inventive step. / c. It is capable of industrial application for 15 years from the grant of the patent. / d. It is capable of industrial application for 20 years from the grant of the patent.
+   OPTIONS: 1) Only a and b  2) Only a, b and c  3) Only a, b and d  4) Only a and d
+   ANSWER: (3) Only a, b and d
+   WHY: TRIPS needs novelty, inventive step and industrial application, with a minimum term of 20 years. Strictly the 20 years runs from the filing date, not the grant; the key accepts d anyway.
+
+[DIRECT] (Jul 2016 · Paper II) Which of the following is not a forum of the Consumer Dispute Redressal System?
+   OPTIONS: 1) Local forum  2) District forum  3) State Forum (State Commission)  4) National Commission
+   ANSWER: (1) Local forum
+   WHY: The Consumer Protection Act set up a three-tier system: District, State and National level. There is no 'local' forum. Now (FY 2025-26): under the Consumer Protection Act, 2019 the three tiers are the District Commission, State Commission and National Commissi
+
+[DIRECT] (Jul 2016 · Paper III) To become a director in a company, the person must obtain:
+   OPTIONS: 1) Business Licence  2) Director's Licence  3) TIN  4) DIN
+   ANSWER: (4) DIN
+   WHY: Under the Companies Act, 2013 (s.152-153) no one can be appointed a director without a Director Identification Number (DIN) allotted by the Central Government.
+
+[DIRECT] (Jul 2018) Which of the following does not form the part of the important information to be incorporated in the Memorandum of Association as specified in the Companies Act, 2013?
+   OPTIONS: 1) The name of the company and the state in which it is situated.  2) The objects for which the company is proposed to be incorporated.  3) The rules, regulations and bye-laws for the internal management of the company.  4) The liability of the members of the company, whether limited or unlimited.
+   ANSWER: (3) The rules, regulations and bye-laws for the internal management of the company.
+   WHY: Under Section 4 the MoA contains the name, registered-office state, objects, liability and capital clauses. Rules and bye-laws for internal management belong in the Articles of Association, not the MoA.
+
+[DIRECT] (Jun 2014 · Paper II) Which of the following is true?
+   OPTIONS: 1) A consumer court set up under the Consumer Protection Act does not have the power to punish for its contempt.  2) Professional services are outside the purview of the CPA.  3) A consumer court cannot force a person indulging in misleading advertising to confess his guilt.  4) None of the above.
+   ANSWER: (1) A consumer court set up under the Consumer Protection Act does not have the power to punish for its contempt.
+   WHY: Consumer fora are quasi-judicial bodies; they can penalise non-compliance with their orders, but they have no contempt-of-court power like a High Court. Professional services (e.g. doctors) are covered (IMA v. V.P. Shantha), and a forum can order a corrective 
+
+[DIRECT] (Jun 2014 · Paper III) The Competition Act, 2002, seeks to regulate
+   OPTIONS: 1) Anti-competitive agreements  2) Mergers and amalgamation  3) Unfair trade practices  4) (A) and (B) above
+   ANSWER: (4) (A) and (B) above
+   WHY: The Competition Act covers three things: anti-competitive agreements, abuse of dominant position and combinations (mergers, amalgamations, acquisitions). Unfair trade practices went to consumer law when the MRTP Act was repealed.
+
+[DIRECT] (Jun 2014 · Paper III) Indicate the true statement:
+   OPTIONS: 1) Large industrial houses are outside the purview of the Competition Act, 2002.  2) There is no provision for curbing frivolous complaints under the CPA.  3) The Trade Marks Act, 1999 does not apply to services.  4) All of the above are true.
+   ANSWER: (3) The Trade Marks Act, 1999 does not apply to services.
+   WHY: None of these is actually true. The Competition Act applies to every enterprise, big or small; the CPA, 1986 let fora impose costs on frivolous complaints (Sec 26); and the Trade Marks Act, 1999 extended protection to service marks. Note: on the law, (C) is fa
+
+[DIRECT] (Jun 2014 · Paper III) The time limit for filing a complaint before the District Forum under the Consumer Protection Act, 1986 is
+   OPTIONS: 1) one year  2) two years  3) three years  4) There is no such time limit.
+   ANSWER: (2) two years
+   WHY: A complaint must be filed within two years from the date the cause of action arises (Sec 24A), though delay can be condoned for sufficient cause. Now (FY 2025-26): the Consumer Protection Act, 2019 (Sec 69) keeps the same two-year limit; the forum is now calle
+
+[DIRECT] (Jun 2014 · Paper III) Which of the following refers to a situation in which the merger of companies results in over 25% of the market in the hands of the merged companies?
+   OPTIONS: 1) 'Gateway' condition  2) Restrictive practice  3) 'Share of supply' test  4) 'Asset' test
+   ANSWER: (3) 'Share of supply' test
+   WHY: Under UK merger control, a merger qualifies for review under the 'share of supply' test if the merged firms together supply 25% or more of goods/services in the market. The other jurisdictional test is based on turnover (earlier, assets).
+
+[DIRECT] (Jun 2015 · Paper II) A retiring partner continues to be liable for obligations incurred after his retirement
+   OPTIONS: 1) If unpaid amount is transferred to his loan account.  2) If he does not give public notice.  3) If he starts a similar business elsewhere.  4) In all the situations till he survives.
+   ANSWER: (2) If he does not give public notice.
+   WHY: Under Section 32(3) of the Indian Partnership Act, 1932, a retiring partner stays liable to third parties for acts of the firm after retirement until public notice of the retirement is given. Giving public notice ends that liability.
+
+[DIRECT] (Jun 2015 · Paper III) Which of the following have been recognised as intellectual property eligible for creation of rights as per WTO mandate? / (a) Computer software, music disc, performing art / (b) Geographical indicator / (c) Global positioning system / (d) Journals, books, seeds, design, brand
+   OPTIONS: 1) (a), (b) and (c)  2) (d), (c) and (a)  3) (a), (b) and (d)  4) (c), (a) and (b)
+   ANSWER: (3) (a), (b) and (d)
+   WHY: TRIPS covers copyright and related rights (software, music, performances, books), geographical indications, industrial designs, trademarks and plant varieties. GPS is a technology, not a category of IP.
+
+[DIRECT] (Jun 2019) As per Section 52 of the Companies Act, 2013, the balance in the Securities Premium Account cannot be utilized for:
+   OPTIONS: 1) Payment of dividend  2) Writing off discount on issue of shares  3) Issue of fully paid-up bonus shares  4) Capital losses
+   ANSWER: (1) Payment of dividend
+   WHY: Section 52(2) lists the permitted uses: fully paid bonus shares, writing off preliminary expenses, writing off expenses/commission/discount on issue of shares or debentures, premium on redemption, and buy-back. Paying dividend out of it is not allowed.
+
+[DIRECT] (Jun 2019) Which among the following is NOT included in negotiable instruments?
+   OPTIONS: 1) Cheque  2) Demand Draft  3) Promissory Note  4) Mutual Fund
+   ANSWER: (4) Mutual Fund
+   WHY: The NI Act covers promissory notes, bills of exchange and cheques; a demand draft is a kind of bill/cheque drawn by a bank. A mutual fund unit is a security, not a negotiable instrument.
+
+[DIRECT] (Jun 2019) Which of the following does NOT fall within the ambit of the objectives of the Competition Act, 2002?
+   OPTIONS: 1) Encourage competition  2) Prevent abuse of dominant position  3) Prevent monopolistic rights arising out of intellectual property  4) Regulate mergers and acquisitions
+   ANSWER: (3) Prevent monopolistic rights arising out of intellectual property
+   WHY: The Act prohibits anti-competitive agreements and abuse of dominance and regulates combinations, to promote competition. It expressly protects reasonable exercise of IP rights (s.3(5)), so preventing IP monopolies is not its objective.
+
+[DIRECT] (Jun 2019) Statement (I): Agreement without consideration is always valid. Statement (II): All contracts are agreements but all agreements are not contracts.
+   OPTIONS: 1) Statements (I) and (II) both are correct  2) Both Statements (I) and (II) are incorrect  3) Statement (I) is incorrect and Statement (II) is correct  4) Statement (I) is correct and Statement (II) is incorrect
+   ANSWER: (3) Statement (I) is incorrect and Statement (II) is correct
+   WHY: Under s.25 of the Contract Act an agreement without consideration is void, except in listed cases (natural love and affection in writing, past voluntary service, time-barred debt promise), so it is not 'always' valid. Only agreements enforceable by law are con
+
+[DIRECT] (Jun 2019) Which of the following does NOT come under the definition of 'information' as per the Right to Information Act, 2005?
+   OPTIONS: 1) Logbooks  2) Data material held in electronic form  3) File noting  4) Circular
+   ANSWER: (3) File noting
+   WHY: Section 2(f) lists records, documents, memos, e-mails, opinions, advices, press releases, circulars, orders, logbooks, contracts, reports, papers, samples, models and electronic data. 'File notings' are not named in the definition (their inclusion was later se
+
+[DIRECT] (Jun 2019) 'Doctrine of Caveat Emptor' means:
+   OPTIONS: 1) Buyer should make payment well in time  2) Buyer should beware of all aspects of buying  3) Buyer will be responsible for the whole payment  4) Buyer will not be responsible at any cost
+   ANSWER: (2) Buyer should beware of all aspects of buying
+   WHY: Caveat emptor = 'let the buyer beware' (s.16, Sale of Goods Act): the seller gives no implied guarantee of fitness, so the buyer must check the goods, subject to listed exceptions.
+
+[DIRECT] (Jun 2019) The redressal mechanism for consumer disputes under Section 9 of the Consumer Protection Act envisages a:
+   OPTIONS: 1) Single-tier system  2) Two-tier system  3) Three-tier system  4) Open system independent of hierarchy
+   ANSWER: (3) Three-tier system
+   WHY: Section 9 of the 1986 Act set up District Forums, State Commissions and the National Commission: a three-tier system. Now (FY 2025-26): the Consumer Protection Act, 2019 keeps three tiers as District, State and National Consumer Disputes Redressal Commissions.
+
+[DIRECT] (Jun 2019) Which of the following commodities is kept outside the purview of GST?
+   OPTIONS: 1) Tobacco products  2) Petroleum products  3) Edible oils  4) Insurance products
+   ANSWER: (2) Petroleum products
+   WHY: Crude, petrol, diesel, natural gas and ATF are within GST law but GST on them will apply only from a date the GST Council recommends, so they are still taxed by excise/VAT. Tobacco attracts GST plus other levies. Still true in FY 2025-26 (alcoholic liquor for 

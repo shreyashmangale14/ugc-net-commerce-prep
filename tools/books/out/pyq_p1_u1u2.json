@@ -1,0 +1,2437 @@
+{
+ "paper": 1,
+ "source": "Paper 1 unit-wise PYQ book (pyq10), Unit I Teaching Aptitude & Unit II Research Aptitude",
+ "passages": {},
+ "q": [
+  {
+   "n": 1001,
+   "label": "2026",
+   "q": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).\nAssertion (A): SWAYAM courses are available free of cost to any learner.\nReason (R): SWAYAM courses are telecasted on Gyanvani, the free DD channel.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+   "o": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+    "(A) is correct but (R) is not correct",
+    "(A) is not correct but (R) is correct"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "SWAYAM courses can be taken free by anyone, so (A) is true (only the optional certificate exam carries a fee). (R) is false: Gyan Vani is an FM radio network, and the free DTH TV channels are SWAYAM Prabha, not a 'Gyanvani DD channel'.",
+   "pid": null
+  },
+  {
+   "n": 1002,
+   "label": "2026",
+   "q": "Which of the following are the characteristics of adolescent learners?\nA. They are highly dependent on their parents for decision-making.\nB. They seek peer approval and acceptance.\nC. They experience rapid physical and emotional changes.\nD. They have a fully developed prefrontal cortex.\nE. They begin to develop abstract thinking capabilities.\nChoose the correct answer from the options given below:",
+   "o": [
+    "A, B and C only",
+    "B, C and E only",
+    "C, D and E only",
+    "B, D and E only"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "Adolescents look to peers for approval (B), go through rapid physical and emotional change at puberty (C), and start thinking abstractly as they enter Piaget's formal operational stage (E). They want more independence from parents, so (A) is wrong, and the prefrontal cortex keeps maturing into the mid-20s, so (D) is wrong.",
+   "pid": null
+  },
+  {
+   "n": 1003,
+   "label": "2026",
+   "q": "Match List I with List II:\nList I (Methods of Teaching):\n(a) Lecture Method\n(b) Demonstration Method\n(c) Collaborative Learning\n(d) Flipped Classroom\nList II (Key Characteristics):\n(i) Students learn content at home and apply it in class\n(ii) High student-to-student interaction and shared responsibility\n(iii) Teacher-centered, efficient for large groups\n(iv) Visual and practical showing of a process\nChoose the correct answer from the options given below:",
+   "o": [
+    "a–iii, b–iv, c–ii, d–i",
+    "a–iv, b–iii, c–i, d–ii",
+    "a–iii, b–i, c–iv, d–ii",
+    "a–i, b–iv, c–ii, d–iii"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Lecture: teacher-centred and efficient for large groups (iii). Demonstration: the teacher visibly shows a process (iv). Collaborative learning: students interact and share responsibility (ii). Flipped classroom: content is studied at home and applied in class (i).",
+   "pid": null
+  },
+  {
+   "n": 1004,
+   "label": "2026",
+   "q": "Which of the following evaluation systems is used during the instructional process to monitor student learning and provide ongoing feedback?",
+   "o": [
+    "Summative Evaluation",
+    "Formative Evaluation",
+    "Diagnostic Evaluation",
+    "Placement Evaluation"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "Formative evaluation happens during instruction to monitor progress and give feedback so teaching can be adjusted. Summative comes at the end, diagnostic pinpoints persistent difficulties, and placement happens before instruction begins.",
+   "pid": null
+  },
+  {
+   "n": 1005,
+   "label": "2026",
+   "q": "According to Cognitive Development Theory of Jean Piaget, in which stage do children develop the concept of conservation?",
+   "o": [
+    "Sensory-motor stage",
+    "Pre-operational stage",
+    "Concrete operational stage",
+    "Formal operational stage"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Conservation (knowing that quantity stays the same when shape changes) develops in the concrete operational stage (about 7 to 11 years). Pre-operational children fail conservation tasks because of centration.",
+   "pid": null
+  },
+  {
+   "n": 1006,
+   "label": "2026",
+   "q": "For a general Lesson Plan, arrange the following in appropriate order:\nA. Assessment\nB. Selection of text-teaching material\nC. Recapitulation\nD. Content Delivery\nE. Formulation of Objectives",
+   "o": [
+    "E, B, D, C, A",
+    "A, C, E, B, D",
+    "A, D, C, B, E",
+    "E, C, D, B, A"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "A lesson plan starts by framing objectives (E), then selecting teaching material (B), delivering the content (D), recapitulating (C), and finally assessing (A).",
+   "pid": null
+  },
+  {
+   "n": 1007,
+   "label": "2026",
+   "q": "Match List I with List II:\nList I (Function):\n(a) To identify learning difficulties during instruction\n(b) To grade and certify students at the end of a course\n(c) To place students in appropriate groups before instruction\n(d) To provide continuous feedback to improve learning\nList II (Types of Evaluation):\n(i) Placement\n(ii) Formative\n(iii) Diagnostic\n(iv) Summative\nChoose the correct answer from the options given below:",
+   "o": [
+    "a–iii, b–iv, c–i, d–ii",
+    "a–ii, b–i, c–iv, d–iii",
+    "a–iii, b–ii, c–iv, d–i",
+    "a–iv, b–iii, c–ii, d–i"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Finding learning difficulties during instruction is diagnostic (iii). Grading and certifying at the end is summative (iv). Placing students before instruction is placement (i). Continuous feedback to improve learning is formative (ii).",
+   "pid": null
+  },
+  {
+   "n": 1008,
+   "label": "2026",
+   "q": "Which of the following are the key components of the SWAYAM platform?\nA. Video lectures\nB. Specially prepared reading material that can be downloaded/printed\nC. Self-assessment tests through tests and quizzes\nD. An online discussion forum for clearing doubts\nE. Face-to-face classroom sessions",
+   "o": [
+    "A, B, C and D only",
+    "B, C, D and E only",
+    "A, C, D and E only",
+    "A, B, D and E only"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "SWAYAM courses follow a four-quadrant format: video lectures, downloadable or printable e-content, self-assessment quizzes, and an online discussion forum. Face-to-face classroom sessions are not part of this online platform.",
+   "pid": null
+  },
+  {
+   "n": 1009,
+   "label": "2026",
+   "q": "Given below are two statements:\nStatement I: Choice Based Credit System (CBCS) provides an opportunity for the students to choose courses from the prescribed courses comprising core, elective or minor/soft skill courses.\nStatement II: CBCS is purely teacher-centric and does not allow students flexibility in learning.\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Statement I is true because CBCS lets students choose from core, elective and skill or minor courses. Statement II is false because CBCS is learner-centric and is designed to give students flexibility.",
+   "pid": null
+  },
+  {
+   "n": 1010,
+   "label": "2026",
+   "q": "Which of the following factors affect teaching?\nA. Teacher's communication skills\nB. Teacher's subject knowledge\nC. Socio-economic background of the student\nD. Classroom environment and resources\nE. Student's readiness and motivation",
+   "o": [
+    "A, B, D and E only",
+    "A, B, C and D only",
+    "B, C, D and E only",
+    "A, C, D and E only"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "The printed key counts the teacher's communication skills, the teacher's subject knowledge, the classroom environment and resources, and the learner's readiness and motivation as factors that directly affect teaching. Socio-economic background is treated here as an indirect, background influence, which is why option C is left out.",
+   "pid": null
+  },
+  {
+   "n": 1011,
+   "label": "2026",
+   "q": "Which of the following is NOT a correct statement?",
+   "o": [
+    "Operant behavior is emitted in the presence of discriminative stimuli.",
+    "Learning is the encoding of information in long-term-memory.",
+    "Language doesn't play any role in self-regulation.",
+    "Respondent behavior is elicited in the presence of unconditioned stimuli."
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Statement 3 is the incorrect one: language, including Vygotsky's 'private speech', plays a major role in self-regulation. The other statements are standard: operant behaviour is emitted in the presence of a discriminative stimulus, respondent behaviour is elicited by an unconditioned stimulus, and learning involves encoding into long-term memory.",
+   "pid": null
+  },
+  {
+   "n": 1012,
+   "label": "2026",
+   "q": "Identify the characteristics of 'Field-Dependent' learners:\nA. They perceive global aspects of concepts and materials.\nB. They prefer to work independently.\nC. They are highly socialized and responsive to social reinforcement.\nD. They seek guidance and demonstration from the teacher.\nE. They prefer to work on structured tasks with clear directions.\nChoose the correct answer from the options given below:",
+   "o": [
+    "A, B, C and D only",
+    "A, C, D and E only",
+    "B, C, D and E only",
+    "A, B, D and E only"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "Witkin's field-dependent learners see things globally, are socially oriented and responsive to social reinforcement, look to the teacher for guidance, and prefer structured tasks. Preferring to work independently (B) is a field-independent trait.",
+   "pid": null
+  },
+  {
+   "n": 1013,
+   "label": "2026",
+   "q": "Given below are two statements:\nStatement I: In flipped classroom model, students read or watch recorded videos of the lessons at home before the class, and use the classroom time for discussions and problem-solving.\nStatement II: Flipped classroom model decreases student engagement because they have to study on their own.\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Statement I correctly describes the flipped classroom. Statement II is false because flipping usually raises engagement: class time is used for discussion and problem-solving instead of passive listening.",
+   "pid": null
+  },
+  {
+   "n": 1014,
+   "label": "2026",
+   "q": "Match List I with List II:\nList I (Teacher-centric vs learner-centric methods):\n(a) Direct Instruction\n(b) Project-Based Learning\n(c) Cooperative Learning\n(d) Inquiry-Based Learning\nList II (Description / key strategy):\n(i) Students work in small groups to achieve shared learning goals\n(ii) Structured, teacher-directed approach focusing on step-by- step content delivery\n(iii) Learning is driven by questions, problems, or scenarios formulated by students\n(iv) Students engage in design and execution of an extended, hands-on investigation\nChoose the correct answer from the options given below:",
+   "o": [
+    "a–ii, b–iv, c–i, d–iii",
+    "a–ii, b–i, c–iv, d–iii",
+    "a–iii, b–iv, c–i, d–ii",
+    "a–iv, b–ii, c–iii, d–i"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Direct instruction is structured and teacher-directed (ii). Project-based learning is an extended hands-on investigation (iv). Cooperative learning uses small groups working toward shared goals (i). Inquiry-based learning is driven by questions the students raise (iii).",
+   "pid": null
+  },
+  {
+   "n": 1015,
+   "label": "2026",
+   "q": "Which of the following assessment strategies is specifically designed to provide a comprehensive, longitudinal record of a student's learning progress, achievements, and reflective self- assessments over time?",
+   "o": [
+    "Portfolio Assessment",
+    "Rubrics Assessment",
+    "Peer Assessment",
+    "Criterion-Referenced Assessment"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "A portfolio is a purposeful collection of a student's work gathered over time, including self-reflection, so it shows growth longitudinally. Rubrics are scoring guides, peer assessment is done by classmates, and criterion-referenced tests compare performance with set standards at one point in time.",
+   "pid": null
+  },
+  {
+   "n": 1016,
+   "label": "Dec 2024",
+   "q": "Which of the following are the objectives of the Inquiry Training Model?\nA. To develop skills related to the scientific process\nB. To develop strategies for creative inquiry among students\nC. To develop the capacity for tolerance towards ambiguity among students\nD. To develop a spirit of creativity among students\nChoose the correct answer from the options given below:",
+   "o": [
+    "A, B, C and D",
+    "B and C Only",
+    "A and D Only",
+    "A, B and D Only"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Suchman's Inquiry Training Model aims to build scientific-process skills, strategies for creative inquiry, a spirit of creativity, and tolerance for ambiguity, along with learner autonomy. All four statements are objectives of the model.",
+   "pid": null
+  },
+  {
+   "n": 1017,
+   "label": "Dec 2024",
+   "q": "Arrange the different stages of the Team-Pair-Solo strategy in the correct sequence.\nA. Complete the task individually\nB. Choose a topic\nC. Collaborate on a problem as a large team\nD. Work in pairs on a similar problem\nChoose the correct answer from the options given below:",
+   "o": [
+    "B, C, D, A",
+    "C, A, D, B",
+    "B, C, A, D",
+    "D, A, B, C"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Team-Pair-Solo gradually hands responsibility to the learner. A topic is chosen (B), the whole team solves a problem (C), pairs then work on a similar problem (D), and finally each student completes the task alone (A).",
+   "pid": null
+  },
+  {
+   "n": 1018,
+   "label": "Dec 2024",
+   "q": "This explains how learners monitor and control their cognitive processes?",
+   "o": [
+    "Metacognitive regulation",
+    "Metacognitive apprenticeship",
+    "Metacognitive load",
+    "Convergent thinking"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Metacognitive regulation is the part of metacognition where learners plan, monitor, control and evaluate their own thinking. The other component is metacognitive knowledge, which is knowing about cognition.",
+   "pid": null
+  },
+  {
+   "n": 1019,
+   "label": "Dec 2024",
+   "q": "Direct Instruction by teachers is best used when doing which of the following?",
+   "o": [
+    "Assigning critical thinking exercises.",
+    "Teaching fundamental skills and explicit knowledge.",
+    "Having students use various methods/ways to solve a mathematical problem.",
+    "Encouraging students to refine their creativity in the field of art."
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "Direct instruction is explicit, step-by-step and teacher-led, so it works best for basic skills and clear factual knowledge. Open-ended critical, creative or multi-method tasks suit indirect, learner-centred approaches better.",
+   "pid": null
+  },
+  {
+   "n": 1020,
+   "label": "Dec 2024",
+   "q": "Which of the following tools are more suitable for creating videos for teaching and learning?\nA. Kahoot\nB. Edpuzzle\nC. Screen Cast-O-Matic\nD. MindMeister\nE. Jamboard\nChoose the correct answer from the options given below:",
+   "o": [
+    "A, C and D Only",
+    "B and C Only",
+    "C and E Only",
+    "D and E Only"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "Edpuzzle turns videos into interactive video lessons, and Screencast-O-Matic records screens and lectures, so both are video tools. Kahoot is a quiz game, MindMeister is for mind maps, and Jamboard is a digital whiteboard.",
+   "pid": null
+  },
+  {
+   "n": 1021,
+   "label": "2024 · Shift 2",
+   "q": "In a biology class, a teacher wants to conduct a formative assessment to gauge students' understanding of cell structure and function. Which of the following tools would be most effective for creating interactive quizzes with immediate feedback?\n(A) Google Forms\n(B) Adobe Illustrator\n(C) Kahoot\n(D) Audacity\n(E) Camtasia\nChoose the correct answer from the options given below:",
+   "o": [
+    "(B), (C) and (E) Only",
+    "(A), (C), (D) and (E) Only",
+    "(A) and (C) Only",
+    "(B), (D) and (E) Only"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Google Forms (in quiz mode, with automatic grading) and Kahoot (live game-based quizzes) both give instant feedback. Adobe Illustrator is for graphics, Audacity for audio editing and Camtasia for screen-video editing.",
+   "pid": null
+  },
+  {
+   "n": 1022,
+   "label": "2024 · Shift 2",
+   "q": "Anna sits at her kitchen table and is able to think about what she needs to buy from the grocery store. She is using her ability to:",
+   "o": [
+    "Recognise",
+    "Recite",
+    "Recall",
+    "Memorize"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Anna retrieves the grocery list from memory with no cues in front of her, which is recall. Recognition needs the item to be present, and reciting or memorizing are not retrieval without cues.",
+   "pid": null
+  },
+  {
+   "n": 1023,
+   "label": "2024 · Shift 2",
+   "q": "When the content that we have previously learned interferes with the recall of something newly learned, then the interference is:",
+   "o": [
+    "Retroactive Inhibition",
+    "Proactive Inhibition",
+    "Attention Inhibition",
+    "Response Inhibition"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "When old learning interferes with new learning, it is proactive inhibition (the interference works forward). Retroactive inhibition is the reverse: new learning disrupts recall of old material.",
+   "pid": null
+  },
+  {
+   "n": 1024,
+   "label": "2024 · Shift 2",
+   "q": "Arrange the steps of the cycle of self-regulated learning in logical order:\n(A) Setting goals\n(B) Regulating learning\n(C) Enacting Tactics and Strategies\n(D) Analysing the task\n(E) Devising plans\nChoose the correct answer from the options given below:",
+   "o": [
+    "(E), (D), (B), (A), (C)",
+    "(B), (C), (E), (D), (A)",
+    "(D), (A), (E), (C), (B)",
+    "(A), (E), (C), (B), (D)"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "The self-regulated learning cycle begins by analysing the task (D), then setting goals (A), devising plans (E), enacting tactics and strategies (C), and finally monitoring and regulating learning (B).",
+   "pid": null
+  },
+  {
+   "n": 1025,
+   "label": "Jun 2023 · Shift 2",
+   "q": "Which of the following factors influence the effectiveness of support material?\nA. Clarity and comprehensibility\nB. Quantity of material\nC. Appropriateness for the learner's age and level\nD. Relevance to the learning objectives\nChoose the correct answer from the options given below:",
+   "o": [
+    "A",
+    "A, C and D",
+    "C and D",
+    "B and D"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "Support material is effective when it is clear (A), suited to the learner's age and level (C), and relevant to the objectives (D). More material does not automatically mean better material, so quantity (B) is left out.",
+   "pid": null
+  },
+  {
+   "n": 1026,
+   "label": "Jun 2023 · Shift 2",
+   "q": "An art teacher wants to create an interactive gallery (wall) of famous artists for her students. Which of the following tools would be most suitable?",
+   "o": [
+    "Screen castomatic",
+    "Padlet",
+    "Edpuzzle",
+    "Mentimeter"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "Padlet is a digital wall where images, links and notes can be pinned, which makes it ideal for a virtual gallery. Screencast-O-Matic records the screen, Edpuzzle adds questions to videos, and Mentimeter runs live polls.",
+   "pid": null
+  },
+  {
+   "n": 1027,
+   "label": "Jun 2023 · Shift 2",
+   "q": "If the mobile number of your friend changes, and you often continue to dial his former number, it is an example of",
+   "o": [
+    "Positive transfer of learning",
+    "Negative transfer of learning",
+    "Zero transfer of learning",
+    "Bilateral transfer of learning"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "Dialling the old number is an old habit interfering with a new task, which is negative transfer of learning. Positive transfer would help the new task, and zero transfer would have no effect.",
+   "pid": null
+  },
+  {
+   "n": 1028,
+   "label": "Jun 2023 · Shift 2",
+   "q": "Which of the following are the ways to increase motivational climate in the class?\nA. Use a variety of instructional strategies to maintain student interest.\nB. Give students opportunities to share their experiences and learning with each other\nC. Allow sarcasm and superiority to exhibit in classroom\nD. Fostering classroom atmosphere which is based on trust and cooperation\nChoose the correct answer from the options given below:",
+   "o": [
+    "B and C",
+    "C and D",
+    "A, B and D",
+    "A, C and D"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Varied strategies (A), chances for students to share experiences (B), and an atmosphere of trust and cooperation (D) all raise motivation. Sarcasm and displays of superiority (C) damage the motivational climate.",
+   "pid": null
+  },
+  {
+   "n": 1029,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Which of the following are the examples of scaffolding?\nA. Providing hints and clues to solve problem.\nB. Allowing the students to figure out the problem on their own.\nC. Providing the students with all the answers and solutions to a problem.\nD. Asking leading question to guide the students thinking.\nChoose the correct answer from the options given below:",
+   "o": [
+    "B and C only",
+    "A and D only",
+    "B and D only",
+    "A, B, C and D"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "Scaffolding is temporary support that helps a learner just beyond their current level, such as hints and clues (A) and leading questions (D). Leaving students entirely on their own (B) gives no support, and handing over all the answers (C) removes the learning.",
+   "pid": null
+  },
+  {
+   "n": 1030,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Which of the following are the humanistic approaches to learning?\nA. It emphasizes on self-motivation for better learning.\nB. Its emphasis is on learning at the higher level\nC. It fosters curiosity.\nD. It increases learner's reactivity.\nE. It believes that learning becomes effective when it is need-based.\nChoose the correct answer from the options given below:",
+   "o": [
+    "A and D only",
+    "B, C and E only",
+    "C, D and E",
+    "B and D only"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "The printed key is (3): curiosity (C), active responsiveness of the learner (D), and need-based learning (E) as humanistic ideas (Rogers, Maslow). Note: self-motivation (A) is also a core humanistic idea, so this item is debatable; the printed key says (3).",
+   "pid": null
+  },
+  {
+   "n": 1031,
+   "label": "Jun 2023 · Shift 1",
+   "q": "In swayamprabha, channel no-08 (Physical sciences. Mathematics, Physics, Chemistry and related subjects) is named as -",
+   "o": [
+    "Vageesh",
+    "Saaraswat",
+    "Aryabhatt",
+    "Prabandhan"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "SWAYAM Prabha is a group of free DTH educational TV channels, each covering a subject area. Channel 08, for physical sciences and mathematics, is named 'Aryabhatt' after the ancient Indian mathematician-astronomer.",
+   "pid": null
+  },
+  {
+   "n": 1032,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Which of the following is an example of innovative approach to evaluation systems?",
+   "o": [
+    "Norm referenced testing",
+    "Peer Evaluation",
+    "Standardized testing",
+    "Traditional grading"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "Peer evaluation is an innovative practice because it involves learners in judging one another's work and builds reflection. Norm-referenced tests, standardized tests and traditional grading are conventional evaluation methods.",
+   "pid": null
+  },
+  {
+   "n": 1033,
+   "label": "Mar 2023 · Shift 2",
+   "q": "Which of the following processes are for observational learning proposed by Bandura?\nA. Attention\nB. Adaptation\nC. Retention\nD. Behavioural rehearsal\nE. Motivation\nChoose the correct answer from the options given below:",
+   "o": [
+    "A, C, D",
+    "B, C, E",
+    "A, B, D",
+    "A, C, D, E"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "Bandura's observational learning has four processes: attention, retention, reproduction (behavioural rehearsal), and motivation. 'Adaptation' comes from Piaget, not Bandura.",
+   "pid": null
+  },
+  {
+   "n": 1034,
+   "label": "Mar 2023 · Shift 2",
+   "q": "Given below are two statements:\nStatement I: In adolescence period, foreclosure refers to commitment with going through the period of crises.\nStatement II: In adolescence period, moratorium is the period without going through the period of crises.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct and Statement II is incorrect",
+    "Statement I is incorrect and Statement II is correct"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "In Marcia's identity statuses, foreclosure means commitment without going through a crisis, and moratorium means being in crisis without commitment yet. Both statements swap these meanings, so both are incorrect.",
+   "pid": null
+  },
+  {
+   "n": 1035,
+   "label": "Mar 2023 · Shift 2",
+   "q": "__________ is the process of observation, scaffolding and increasingly independent practice through which a learner can advance towards expertise.",
+   "o": [
+    "Cognitive Apprenticeship",
+    "Adaptation",
+    "Modification",
+    "Concept mapping"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "In cognitive apprenticeship (Collins, Brown and Newman), the learner moves toward expertise by watching an expert (modelling), receiving scaffolding, and then practising more and more independently.",
+   "pid": null
+  },
+  {
+   "n": 1036,
+   "label": "Mar 2023 · Shift 2",
+   "q": "Arrange the five phases of \"Constructivist Learning Approach\" in a sequence.\nA. Explore\nB. Elaborate\nC. Evaluate\nD. Explain\nE. Engage\nChoose the correct answer from the options given below:",
+   "o": [
+    "A, B, E, D, C",
+    "D, A, B, E, C",
+    "C, D, A, E, B",
+    "E, A, D, B, C"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "The 5E constructivist model runs Engage, Explore, Explain, Elaborate, Evaluate, which gives the order E, A, D, B, C.",
+   "pid": null
+  },
+  {
+   "n": 1037,
+   "label": "Mar 2023 · Shift 2",
+   "q": "SWAYAM is a programme initiated by the Government of India and designed to achieve the __________ cardinal principles of Education Policy viz., access, equity and quality.",
+   "o": [
+    "Five",
+    "Four",
+    "Three",
+    "Six"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "SWAYAM was designed to achieve the three cardinal principles of education policy: access, equity and quality.",
+   "pid": null
+  },
+  {
+   "n": 1038,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Summative evaluation is also known as?",
+   "o": [
+    "Content evaluation",
+    "Primary evaluation",
+    "Cost evaluation",
+    "Impact evaluation"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "Summative evaluation judges the overall outcome or worth of a course or programme at its end, so it is also called impact (outcome) evaluation.",
+   "pid": null
+  },
+  {
+   "n": 1039,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Which of the following are the key elements of cooperative learning?\nA. Groups consisting of high, average and low achievers are heterogenous.\nB. Students are mostly passive\nC. Students work in groups to master academic materials\nD. Reward system is individually oriented\nE. Students receive information transmitted only from teachers.\nChoose the correct answer from the options given below:",
+   "o": [
+    "B and D",
+    "A and C",
+    "A, B and E",
+    "C, D and E"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "Cooperative learning uses heterogeneous groups of high, average and low achievers (A) who work together to master material (C). Students are active, rewards are group-based, and information does not come only from the teacher, so B, D and E describe the opposite.",
+   "pid": null
+  },
+  {
+   "n": 1040,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Akshay, an eight-year-old boy, was emotionally stable and performed well in school. His parents have divorced recently. Due to this, he has become a very anxious child. What can Akshay's teacher do to help alleviate his anxiety in the classroom?",
+   "o": [
+    "His teacher could provide structure, organizational tools and choices",
+    "His teacher could respect Akshay's emotional state and leave him alone",
+    "His teacher could provide Akshay with counselling regarding his anxiety",
+    "His teacher could tell the other children that Akshay is anxious, and that they must be extra nice to him"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "A child made anxious by sudden family change benefits from predictability and some control, which structure, organisational tools and choices provide. Ignoring him neglects him, counselling is the counsellor's job, and telling classmates about his anxiety would embarrass him.",
+   "pid": null
+  },
+  {
+   "n": 1041,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Match List I with List II:\nList I:\n(a) Modelling\n(b) Coaching\n(c) Scaffolding\n(d) Articulation\nList II:\n(i) Helping learner in stating and gradually fading the support\n(ii) Observing the performance of an expert\n(iii) Giving words to their understanding of the process and content\n(iv) Giving external support to learner in the form of hints, feedback, reminders, etc\nChoose the correct answer from the options given below:",
+   "o": [
+    "a–iv, b–i, c–iii, d–ii",
+    "a–iii, b–ii, c–iv, d–i",
+    "a–ii, b–iv, c–i, d–iii",
+    "a–i, b–iii, c–iv, d–ii"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "In cognitive apprenticeship, modelling means observing an expert (ii), coaching means giving hints, feedback and reminders (iv), scaffolding means support that is gradually faded (i), and articulation means putting one's understanding into words (iii).",
+   "pid": null
+  },
+  {
+   "n": 1042,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Which of the following statement best describes 'formative evaluation' in evaluation procedure?",
+   "o": [
+    "A teacher awards grades to students after having transacted the course work.",
+    "The teacher clarifies the doubt of the students in the class itself",
+    "The overall performance of students is reported to parents every six months",
+    "The teacher gives marks to students in the final examination at the end of the year."
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "Clearing students' doubts during the lesson is ongoing feedback, which is the essence of formative evaluation. Awarding grades after the course, six-monthly reports and final-exam marks are all summative.",
+   "pid": null
+  },
+  {
+   "n": 1043,
+   "label": "Mar 2023 · Shift 1",
+   "q": "The sequence of using cognitive apprenticeship model in the classroom is?",
+   "o": [
+    "Modelling, coaching, scaffolding, articulation, reflection and exploration",
+    "Coaching, mentoring, assimilation. Socialisation, retention and effect",
+    "Identifying, memorisation, coaching, socialisation, assimilation adaptation",
+    "Exploration, memorisation, retention, remembering, visualisation and implication"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Collins, Brown and Newman's cognitive apprenticeship methods come in this order: modelling, coaching, scaffolding, articulation, reflection, and exploration.",
+   "pid": null
+  },
+  {
+   "n": 1044,
+   "label": "2022 · Shift 2",
+   "q": "In which mode of learning, learners participate in active discussion and get immediate feedback from the teachers?",
+   "o": [
+    "Synchronous mode of Learning",
+    "Asynchronous mode of learning",
+    "Spatial mode of learning",
+    "Relativist mode of learning"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Synchronous learning takes place in real time, so learners can discuss live and get immediate feedback. Asynchronous learning happens at different times, through forums or email for example.",
+   "pid": null
+  },
+  {
+   "n": 1045,
+   "label": "2022 · Shift 2",
+   "q": "If a teacher needs to prepare a small animated video related to his/her topic of teaching which of the following software would be most appropriate?\nA. Mind Mapping tools\nB. Ani maker\nC. Powtoon\nD. Plotagon\nChoose the correct answer from the options given below:",
+   "o": [
+    "A and D only",
+    "A, C and D only",
+    "B, D and E only",
+    "B and C only"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "Animaker and Powtoon are built for quickly creating short animated explainer videos. Mind-mapping tools organise ideas, and option 3 refers to an item E that does not exist in the list.",
+   "pid": null
+  },
+  {
+   "n": 1046,
+   "label": "2022 · Shift 2",
+   "q": "Given below are two statements\nStatement I: Drupal is a paid software that enables users to upload content to server.\nStatement II: Joomla is a free and open-source content management system.\nIn light of the above statements, choose the most appropriate answers from the options given below",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statemen II are incorrect",
+    "Statement I is correct but Statement II is incorrect",
+    "Statement I is incorrect but Statement II is correct"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "Drupal is free, open-source content management software released under the GPL, so Statement I is false. Joomla is also a free, open-source CMS, so Statement II is true.",
+   "pid": null
+  },
+  {
+   "n": 1047,
+   "label": "2022 · Shift 2",
+   "q": "Match List I with List II:\nList I:\n(a) NITTTR\n(b) CEC\n(c) NPTEL\n(d) NIOS\nList II:\n(i) Out of school children educational programmes\n(ii) Engineering UG and PG degree programmes\n(iii) Non-technological undergraduate degree programmes\n(iv) Teacher training programmes\nChoose the correct answer from the options given below:",
+   "o": [
+    "a–iv, b–i, c–ii, d–iii",
+    "a–iii, b–ii, c–i, d–iv",
+    "a–iv, b–iii, c–ii, d–i",
+    "a–iii, b–i, c–iv, d–ii"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "NITTTR trains teachers for technical institutions (iv). CEC produces e-content for non-technical undergraduate programmes (iii). NPTEL covers engineering UG and PG courses (ii). NIOS serves out-of-school learners (i).",
+   "pid": null
+  },
+  {
+   "n": 1048,
+   "label": "2022 · Shift 2",
+   "q": "Under the rubric oriental learning programmes in India. The role of learner was considered to be relatively more:",
+   "o": [
+    "Active",
+    "Passive",
+    "Neutral",
+    "Silent"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "In ancient Indian (oriental) learning such as the gurukul, much depended on the learner's own effort: listening, reflecting, meditating, serving and debating (shastrartha). The learner's role was therefore relatively active.",
+   "pid": null
+  },
+  {
+   "n": 1049,
+   "label": "2022 · Shift 1",
+   "q": "Match List I with List II:\nList I:\n(a) Mind maps\n(b) Gamifications\n(c) Flipped classrooms\n(d) ICT based teaching method\nList II:\n(i) Allow student to explore the lesson before the teacher describes\n(ii) Virtual reality\n(iii) Use of self-learning tools\n(iv) Learning through using quizzes\nChoose the correct answer from the options given below:",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–iv, b–i, c–iii, d–ii",
+    "a–iii, b–iv, c–i, d–ii",
+    "a–ii, b–iii, c–iv, d–i"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Mind maps are self-learning tools (iii). Gamification teaches through quizzes and games (iv). A flipped classroom lets students explore the lesson before the teacher explains it (i). ICT-based teaching includes virtual reality (ii).",
+   "pid": null
+  },
+  {
+   "n": 1050,
+   "label": "2022 · Shift 1",
+   "q": "Match List I with List II:\nList I:\n(a) Formative Evaluation\n(b) Placement Evaluation\n(c) Summative evaluation\n(d) Diagnostic Evaluation\nList II:\n(i) The purpose is to check the aptitude of a candidate for the course or subject Entrance exam can be conducted for the same.\n(ii) It provides the student with feedback regarding his/her success or failure in attaining the instructional objectives\n(iii) This evaluation provides an explanation for the possible causes for problems in learning.\n(iv) It is a method of judging the worth of a programme at the end of programme activities.\nChoose the correct answer from the options given below:",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–iv, b–i, c–iii, d–ii",
+    "a–ii, b–i, c–iv, d–iii",
+    "a–ii, b–iii, c–iv, d–i"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Formative evaluation gives feedback on progress toward objectives (ii). Placement evaluation checks aptitude, for example through an entrance test (i). Summative evaluation judges a programme's worth at the end (iv). Diagnostic evaluation finds the causes of learning problems (iii).",
+   "pid": null
+  },
+  {
+   "n": 1051,
+   "label": "2022 · Shift 1",
+   "q": "Which of the following is/are the feature/s of Reflective level of teaching?\nA. Students learn by understanding the facts and information.\nB. Teaching is nothing but learning the subject by rote.\nC. Development of problem-solving ability\nD. The student's original thinking and creative abilities.\nE. The pupils are kept-in strict discipline and cramming is insisted.\nChoose the correct answer from the options given below:",
+   "o": [
+    "B and C",
+    "D and E",
+    "A and B",
+    "C and D"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "The reflective level of teaching (Hunt) develops problem-solving ability (C) and original, creative thinking (D). Understanding facts (A) belongs to the understanding level, while rote learning, strict discipline and cramming (B, E) belong to the memory level.",
+   "pid": null
+  },
+  {
+   "n": 1052,
+   "label": "2022 · Shift 1",
+   "q": "Put the following in correct sequence in the light of process of Evaluation systems.\nA. Development and use of measurement instruments.\nB. Interpretation of Data.\nC. Setting objectives and criteria\nD. Formulation of judgements and taking of appropriate action.\nChoose the correct answer from the options given below:",
+   "o": [
+    "A, B, C, D",
+    "B, C, A, D",
+    "C, A, B, D",
+    "A, C, B, D"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Evaluation begins by setting objectives and criteria (C), then developing and using measuring instruments (A), interpreting the data (B), and finally making judgements and taking action (D).",
+   "pid": null
+  },
+  {
+   "n": 1053,
+   "label": "2022 · Shift 1",
+   "q": "In which of the learner- centred methods students are first presented with challenges?",
+   "o": [
+    "Self-learning",
+    "Active learning",
+    "Inductive teaching and learning",
+    "Cooperative learning"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Inductive teaching, which covers inquiry-, problem- and case-based approaches, presents students with a challenge or problem first. Students then work out the concepts and principles from it.",
+   "pid": null
+  },
+  {
+   "n": 1054,
+   "label": "2021 · Shift 2",
+   "q": "In which level of teaching 'Seeing of relationship' is promoted as an objective?",
+   "o": [
+    "Memory level",
+    "Understanding level",
+    "Reflective level",
+    "Autonomous development level"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "Morrison's understanding level aims at seeing relationships between facts and forming generalisations. The memory level stops at facts, and the reflective level goes on to problem-solving.",
+   "pid": null
+  },
+  {
+   "n": 1055,
+   "label": "2021 · Shift 2",
+   "q": "Identify from the following spectrum of teaching methods which are called dialogic.\n(A) Team teaching and demonstration.\n(B) Tutorials and case studies\n(C) Group discussions and interactive presentation\n(D) Simulation and role playing\n(E) Computer Aided instruction and Practical tasks\nChoose the correct answer from the options given below:",
+   "o": [
+    "(A) and (C) only",
+    "(B) and (D) only",
+    "(B) and (C) only",
+    "(D) and (E) only"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Dialogic methods rely on two-way discussion: tutorials and case studies (B), and group discussions and interactive presentations (C). Team teaching and demonstration are mainly presentational, and computer-aided instruction is individual.",
+   "pid": null
+  },
+  {
+   "n": 1056,
+   "label": "2021 · Shift 2",
+   "q": "Match List I with List II:\nList I (Key behaviours contributing to effective teaching):\n(a) Lesson clarity\n(b) Instructional variety\n(c) Engagement in learning process\n(d) Students' success rate\nList II (Descriptive features):\n(i) Frequency with which students understand and correctly complete exercises\n(ii) The amount of time students devotes in learning in the classroom\n(iii) Teacher's flexibility of the delivery during presentation of a lesson\n(iv) Direct, audible oral delivery to all students.\nChoose the correct answer from the options given below:",
+   "o": [
+    "a–iv, b–iii, c–ii, d–i",
+    "a–i, b–ii, c–iii, d–iv",
+    "a–ii, b–i, c–iv, d–iii",
+    "a–iii, b–iv, c–i, d–ii"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "In Borich's key behaviours, lesson clarity is direct, audible delivery to all students (iv), instructional variety is flexibility of delivery (iii), engagement is the time students actually spend learning (ii), and success rate is how often students understand and correctly complete exercises (i).",
+   "pid": null
+  },
+  {
+   "n": 1057,
+   "label": "2021 · Shift 2",
+   "q": "Given below are two statements:\nStatement I: Promoting classroom dialogue that encourages students to examine alternatives is an example of direct instruction.\nStatement II: Probing refers to teacher statements that encourage students to elaborate an answer.\nIn the light of the above statements. choose the correct answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "Encouraging students to examine alternatives through dialogue is indirect, not direct, instruction, so Statement I is false. Probing means teacher prompts that ask students to elaborate an answer, so Statement II is true.",
+   "pid": null
+  },
+  {
+   "n": 1058,
+   "label": "2021 · Shift 2",
+   "q": "Given below are two statements: One is labelled as Assertion (A) and the other is labelled as Reason (R):\nAssertion (A): Innovations in evaluation system have to amply safeguard the reliability and validity issues of tools used\nReason (R): The very purpose of evaluation is frustrated. if the evaluation tools do not meet the requirements of reliability and validity\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+   "o": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are correct and (R) is NOT the correct explanation of (A",
+    "(A) is Correct but (R) is not correct",
+    "(A) is not correct but (R) is correct"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Evaluation is only meaningful if its tools are reliable and valid, which is exactly why any innovation must protect reliability and validity. R therefore correctly explains A.",
+   "pid": null
+  },
+  {
+   "n": 1059,
+   "label": "2021 · Shift 1",
+   "q": "Which of the following is designated as key behaviour of effectiveness of teaching as evident from researches?",
+   "o": [
+    "Using student ideas and contribution",
+    "Structuring",
+    "Teacher task-orientation",
+    "Teacher affect"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Research on effective teaching (Borich) lists five key behaviours: lesson clarity, instructional variety, teacher task-orientation, student engagement, and success rate. Using student ideas, structuring and teacher affect are 'helping' behaviours, not key ones.",
+   "pid": null
+  },
+  {
+   "n": 1060,
+   "label": "2021 · Shift 1",
+   "q": "Identify the indirect teaching strategies from the following list:\n(A) Gaining attention, informing the learner of the objective, and presenting the stimulus material\n(B) Concept building through examples and non-examples\n(C) Explaining, exemplification, and practice\n(D) Problem based presentation with pair-share technique\n(E) Encouraging students to use references from their own experiences\nChoose the correct answer from the options given below:",
+   "o": [
+    "(B), (D) and (E)",
+    "(A), (B) and (C)",
+    "(B), (C) and (D)",
+    "(C), (D) and (E)"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Indirect strategies build understanding through students' own thinking: concept learning with examples and non-examples (B), problem-based work with think-pair-share (D), and drawing on students' own experiences (E). Gagné-style events (A) and explain-exemplify-practise (C) are direct instruction.",
+   "pid": null
+  },
+  {
+   "n": 1061,
+   "label": "2021 · Shift 1",
+   "q": "Match List I with List II:\nList I (Modalities of teaching):\n(a) Instruction\n(b) Training\n(c) Conditioning\n(d) Indoctrination\nList II (Implementation):\n(i) One way imposition of ideas from the teacher to the students\n(ii) Associative presentation of ideas from teacher to students\n(iii) Disciplined drill conducted by teacher\n(iv) Active interchange of ideas between teacher and students\nChoose the correct answer from the options given below:",
+   "o": [
+    "a–ii, b–i, c–iv, d–iii",
+    "a–i, b–ii, c–iii, d–iv",
+    "a–iv, b–iii, c–ii, d–i",
+    "a–iii, b–iv, c–i, d–ii"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Instruction is an active interchange of ideas between teacher and students (iv). Training is a disciplined drill (iii). Conditioning is the associative presentation of ideas (ii). Indoctrination is one-way imposition of ideas (i).",
+   "pid": null
+  },
+  {
+   "n": 1062,
+   "label": "2021 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: Computer based testing promotes objectivity in assessment processes.\nStatement II: Choice-based credit system in Indian Higher Education is a new entry.\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are correct.",
+    "Both Statement I and Statement II are incorrect.",
+    "Statement I is correct but Statement II is incorrect.",
+    "Statement I is incorrect but Statement II is correct."
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Computer-based testing uses machine scoring, which increases objectivity. CBCS was introduced in Indian higher education only around 2015, so it is a relatively new entry. Both statements are taken as correct.",
+   "pid": null
+  },
+  {
+   "n": 1063,
+   "label": "2021 · Shift 1",
+   "q": "Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason R.\nAssertion (A): Teaching support system whether traditional or modern is purportedly put in place for effecting economy and ensuring quality in teaching- learning transactions.\nReason (R): Learning outcomes in order to be congruent with stipulated instructional goals need scaffolds to begin with.\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "o": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are correct but (R) is NOT the correct explanation of (A).",
+    "(A) is correct but (R) is not correct.",
+    "(A) is not correct but (R) is correct."
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Teaching support systems are put in place to make teaching-learning more economical and of better quality. They do this by giving the scaffolds learners need for outcomes to match the instructional goals, so R explains A.",
+   "pid": null
+  },
+  {
+   "n": 1064,
+   "label": "Oct 2021",
+   "q": "Which of the following will be considered correct' when T-L model is adhered to?",
+   "o": [
+    "Teaching and learning are independent acts",
+    "Teaching and learning are in integral relationship",
+    "Teaching can be so called even if there is no learning",
+    "There can be learning with no act of teaching taking place"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "The teaching-learning (T-L) model treats teaching and learning as integrally related: teaching is judged by the learning it produces. Options saying they are independent, or that teaching can exist without learning, contradict the model.",
+   "pid": null
+  },
+  {
+   "n": 1065,
+   "label": "Oct 2021",
+   "q": "Facts and information get focused in which level of teaching?",
+   "o": [
+    "Memory level",
+    "Autonomous development level",
+    "Understanding level",
+    "Reflective level"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "The memory level of teaching (Herbart) concentrates on facts and information and their retention, largely through rote learning.",
+   "pid": null
+  },
+  {
+   "n": 1066,
+   "label": "Oct 2021",
+   "q": "A teacher intends to use transformational approach in teaching in order to ensure effective way of influencing student's learning. Which of the following activities will be deemed appropriate in this context?\n(A) Providing a sense respect and trust for students.\n(B) Promoting contingent rewards for efforts of students.\n(C) Intervening in student's task only if standards are not met.\n(D) Communicating high level expectation.\n(E) Promoting careful problem solving and individual consideration.\nChoose the correct answer from the options given below:",
+   "o": [
+    "(A), (B) and (C) only",
+    "(B), (C) and (D) only",
+    "(C), (D) and (E) only",
+    "(A), (D) and (E)only"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "Transformational teaching builds respect and trust (idealised influence), communicates high expectations (inspirational motivation), and encourages careful problem-solving with individual consideration. Contingent rewards (B) and stepping in only when standards are missed (C) are transactional behaviours.",
+   "pid": null
+  },
+  {
+   "n": 1067,
+   "label": "Oct 2021",
+   "q": "Given below are two statements:\nStatement I: Use of support materials during teaching can replace teaching act if used carefully.\nStatement II: Online methods are effective supplements for improving quality of teaching and learning.\nIn the light of the above statements. choose the connect answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is correct, but Statement II is false",
+    "Statement I is incorrect, but Statement II is true"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "Support materials supplement teaching but cannot replace the teacher, so Statement I is false. Online methods are effective supplements for improving quality, so Statement II is true.",
+   "pid": null
+  },
+  {
+   "n": 1068,
+   "label": "Oct 2021",
+   "q": "Given below are two statements:\nStatement I: Measurement is a set of rules for assigning numbers to represent objects, traits, attributes and behaviours.\nStatement II: A test is a procedure in which a sample of an individual's behaviour is obtained. evaluated and scored using standardized procedures.\nIn the light of the above statements, choose the correct answer from the options given below :",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is correct, but Statement II is false",
+    "Statement I is incorrect, but Statement II is true"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Both statements are standard textbook definitions. Measurement means assigning numbers to attributes by rules (Stevens), and a test is a standardized procedure for sampling, evaluating and scoring behaviour.",
+   "pid": null
+  },
+  {
+   "n": 1069,
+   "label": "Oct 2021",
+   "q": "Online platforms make teaching and learning a sub-type of:",
+   "o": [
+    "Technology-induced diversion",
+    "Complex learning culture",
+    "Commercial collaboration",
+    "Alternative education"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "Teaching and learning through online platforms is a non-traditional mode of delivery, so it is classed as a form of alternative education.",
+   "pid": null
+  },
+  {
+   "n": 1070,
+   "label": "Dec 2021",
+   "q": "Match List I with List II:\nList I:\n(a) Cognitive\n(b) Emotional\n(c) Social\n(d) Verbal\nList II:\n(i) Ability to relate to other\n(ii) Ability to articulate the idea\n(iii) Ability to read others facial expression\n(iv) Ability to solve abstract problem\nChoose the correct answer from the options given below:",
+   "o": [
+    "a–i, b–iii, c–iv, d–ii",
+    "a–iv, b–iii, c–i, d–ii",
+    "a–iv, b–iii, c–ii, d–i",
+    "a–iv, b–i, c–ii, d–iii"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "Cognitive ability is solving abstract problems (iv). Emotional ability is reading others' facial expressions (iii). Social ability is relating to others (i). Verbal ability is articulating ideas (ii).",
+   "pid": null
+  },
+  {
+   "n": 1071,
+   "label": "Dec 2021",
+   "q": "Given below are two statements - one is labelled as Assertion (A) and the other is labelled as Reason (R):\nAssertion (A): Motivational aspects of learning and communication efficacy are not interrelated.\nReason (R): Communication as a social product has its own variables in a learning environment.\nIn the light of the above statements choose the correct option:",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct explanation of (A)",
+    "(A) is true, but (R) is false",
+    "(A) is false, but (R) is true"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "Motivation and effective communication in learning are closely linked, so (A) is false. (R) is true because communication, as a social product, has its own variables such as sender, channel, noise and feedback.",
+   "pid": null
+  },
+  {
+   "n": 1072,
+   "label": "Dec 2021",
+   "q": "Match List I with List II:\nList I:\n(a) NPTEL\n(b) CEC\n(c) NCERT and NIOS\n(d) NITTTR\nList II:\n(i) School education\n(ii) Engineering programme\n(iii) Teacher training programme\n(iv) Under graduate education\nChoose the correct answer from the options given below:",
+   "o": [
+    "a–i, b–iii, c–iv, d–ii",
+    "a–ii, b–iv, c–i, d–iii",
+    "a–iv, b–iii, c–ii, d–i",
+    "a–iv, b–i, c–ii, d–iii"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "NPTEL offers engineering programmes (ii). CEC supports undergraduate education (iv). NCERT and NIOS deal with school education (i). NITTTR provides teacher training (iii).",
+   "pid": null
+  },
+  {
+   "n": 1073,
+   "label": "Dec 2021",
+   "q": "Which among the following is least important for the academic success of students?",
+   "o": [
+    "Cognitive competence",
+    "Emotional competence",
+    "Legal competence",
+    "Social competence"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Cognitive, emotional and social competence all support academic success directly. 'Legal competence' has little bearing on it.",
+   "pid": null
+  },
+  {
+   "n": 1074,
+   "label": "Jun 2021",
+   "q": "Brain storming as a method can be used to:",
+   "o": [
+    "Out-of-box thinking",
+    "Coherent thinking",
+    "Generate new ideas in the area of interest",
+    "Critical thinking"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Brainstorming (Osborn) encourages free, judgement-free production of many ideas, so it is used to generate new ideas in an area of interest.",
+   "pid": null
+  },
+  {
+   "n": 1075,
+   "label": "Jun 2021",
+   "q": "A workshop is meant for",
+   "o": [
+    "Hands-on - experience",
+    "Learning with interaction",
+    "Listening to scholarly lectures",
+    "Discussing over one's own work"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "A workshop is a practical session where participants learn by doing, so it offers hands-on experience. Scholarly lectures and paper discussions belong to seminars and conferences.",
+   "pid": null
+  },
+  {
+   "n": 1076,
+   "label": "Jun 2021",
+   "q": "Learning objectives mean",
+   "o": [
+    "Learning experience",
+    "Concise outcomes",
+    "Academic achievement",
+    "Intended learning outcomes"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "Learning objectives state the intended learning outcomes, meaning what learners should know or be able to do after instruction.",
+   "pid": null
+  },
+  {
+   "n": 1077,
+   "label": "Jun 2021",
+   "q": "For optimising self-learning which of the following motivational principles will be most helpful?",
+   "o": [
+    "Using reward and punishment",
+    "Creating scope for fulfilling relatedness need",
+    "Providing scope for satisfying need for competence",
+    "Promoting concerns for meeting status needs"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Self-learning depends on intrinsic motivation, and in self-determination theory the need for competence (feeling capable) is the main driver of persisting at learning alone. Rewards, punishment and status are extrinsic.",
+   "pid": null
+  },
+  {
+   "n": 1078,
+   "label": "Jun 2021",
+   "q": "Which of the following indicate the pillars of learning contained in the UNESCO Report, 1996 'Learning the Treasure Within'.\n(a) Learning to know\n(b) Learning to be\n(c) Learning to learn\n(d) Learning to understand\n(e) Learning to live together\nChoose the correct answer from the options given below:",
+   "o": [
+    "(a), (b), (c) and (d)",
+    "(a), (c), (d) and (e)",
+    "(b), (c), (d) and (e)",
+    "(a), (b), (e) and (c)"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "The Delors Report (1996) names four pillars: learning to know, to do, to live together, and to be. No option lists all four; option 4 has know, be and live together, plus 'learning to learn', which is part of 'learning to know', so it is the best fit.",
+   "pid": null
+  },
+  {
+   "n": 1079,
+   "label": "2021",
+   "q": "According to Bloom's traditional taxonomy, the highest level of learning in cognitive domain is?",
+   "o": [
+    "Application",
+    "Evaluation",
+    "Analysis",
+    "Comprehension"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "Bloom's original 1956 hierarchy runs knowledge, comprehension, application, analysis, synthesis, evaluation, so evaluation is the highest level. In the 2001 revised taxonomy, 'creating' is at the top.",
+   "pid": null
+  },
+  {
+   "n": 1080,
+   "label": "2021",
+   "q": "Assignment method of teaching is a combination of which of the following?",
+   "o": [
+    "Heuristic method and problem-solving method",
+    "Lecture-cum-demonstration method and laboratory method",
+    "Project method and lecture method",
+    "lecture method and field visit method"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "In the assignment method, the teacher first explains or demonstrates and students then complete the set work themselves, much like laboratory practice. The printed key therefore treats it as a combination of lecture-cum-demonstration and laboratory methods.",
+   "pid": null
+  },
+  {
+   "n": 1081,
+   "label": "2021",
+   "q": "Heuristic Method of teaching was developed by:",
+   "o": [
+    "John Dewey",
+    "Friedrich Froebel",
+    "H.E. Armstrong",
+    "Anne Sullivan"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "H.E. Armstrong developed the heuristic ('to find out') method, originally for science and chemistry teaching, in which students discover facts for themselves.",
+   "pid": null
+  },
+  {
+   "n": 1082,
+   "label": "2021",
+   "q": "There are some best practices of using teaching aids in classroom. Below are given certain teaching media aids, please match them according to the size of the class in terms of number of students and the teaching aid to be used:\nSet 1 (Class size):\n(a) Small size class of 2-3 students\n(b) Medium size class of 10-15 students\n(c) Large size of 20-25 students\n(d) Extra large size class of more than 30 students\nSet 2 (Teaching aid):\n(i) Flip-chart or white board\n(ii) PowerPoint slides\n(iii) Oral presentation with display screen\n(iv) Writing on paper\nChoose the correct answer from the options given below:",
+   "o": [
+    "a–iv, b–i, c–iii, d–ii",
+    "a–iii, b–ii, c–iv, d–i",
+    "a–ii, b–iv, c–i, d–iii",
+    "a–iv, b–i, c–ii, d–iii"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "A class of 2 or 3 can work from writing on paper (iv). A medium class of 10 to 15 suits a flip-chart or whiteboard (i). A large class of 20 to 25 suits PowerPoint slides (ii). Over 30 students need an oral presentation with a display screen (iii).",
+   "pid": null
+  },
+  {
+   "n": 1083,
+   "label": "2021",
+   "q": "There are teaching aids which are centred around certain skills such as reading, listening and pronunciation etc. Such teaching aids are called as:",
+   "o": [
+    "Skill based teaching aids",
+    "Audio-lingual teaching aids",
+    "General knowledge teaching aids",
+    "Scientific teaching aids"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Aids designed around particular skills such as reading, listening or pronunciation are called skill-based teaching aids.",
+   "pid": null
+  },
+  {
+   "n": 2001,
+   "label": "2026",
+   "q": "The h-index is used to gauge a researcher's productivity. Which statement accurately defines the h-index?",
+   "o": [
+    "The number of publications an author has authored.",
+    "The average number of citations a publication receives.",
+    "The maximum number h such that an author has h papers each cited at least h times.",
+    "The maximum number h such that an author has h papers each cited at most h times."
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Hirsch's h-index (2005) is the largest h such that the author has h papers each cited at least h times. For example, h = 10 means 10 papers with 10 or more citations each, which captures both productivity and impact.",
+   "pid": null
+  },
+  {
+   "n": 2002,
+   "label": "2026",
+   "q": "Which of the following are included in major research designs?\nA. Experimental\nB. Cross-sectional\nC. Longitudinal\nD. Case-study\nChoose the correct answer from the options given below:",
+   "o": [
+    "A and D Only",
+    "B and C Only",
+    "A, B and D Only",
+    "A, B, C and D"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "Standard texts (Bryman) list experimental, cross-sectional, longitudinal, case study and comparative designs as the major research designs. All four given are included.",
+   "pid": null
+  },
+  {
+   "n": 2003,
+   "label": "2026",
+   "q": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R).\nAssertion (A): Quantitative research has been subjected to many criticisms by qualitative researchers.\nReason (R): A natural science model is not appropriate for studying the social world.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+   "o": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+    "(A) is correct but (R) is not correct",
+    "(A) is not correct but (R) is correct"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "Qualitative researchers criticise quantitative research mainly because they see the natural-science model as unsuitable for people, who interpret their own world. R therefore explains A.",
+   "pid": null
+  },
+  {
+   "n": 2004,
+   "label": "2026",
+   "q": "Which of the following are characteristics of qualitative research?\nA. Researcher as key instrument\nB. Research tool as key instrument\nC. Context-free generalization\nD. Context-specific generalization\nE. Inductive data analysis\nChoose the correct answer from the options given below:",
+   "o": [
+    "A, B and E Only",
+    "B, C and D Only",
+    "A, D and E Only",
+    "A and E Only"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Qualitative research treats the researcher as the key instrument (A), makes context-specific generalisations (D), and analyses data inductively (E). A research tool as the key instrument and context-free generalisation are traits of quantitative research.",
+   "pid": null
+  },
+  {
+   "n": 2005,
+   "label": "2026",
+   "q": "Quantitative research can be characterised as exhibiting certain preoccupations, the most central of which are:\nA. Causality\nB. Replication\nC. Generalisation\nD. Measurement",
+   "o": [
+    "C and D Only",
+    "A and B Only",
+    "A, B and C Only",
+    "A, B, C and D"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "Bryman names four preoccupations of quantitative research: measurement, causality, generalisation and replication. All four are included.",
+   "pid": null
+  },
+  {
+   "n": 2006,
+   "label": "2026",
+   "q": "Match List I with List II:\nList I (Research method):\n(a) Case Study\n(b) Correlational Research\n(c) Observation\n(d) Survey Research\nList II (Difficulty):\n(i) Respondents may distort their responses to make them socially acceptable\n(ii) Difficulties in generalising to the population at large\n(iii) The behaviour of the persons may change, when they are aware of the process of data collection\n(iv) The findings show the nature of association, but not cause-and-effect relationship\nChoose the correct answer from the options given below:",
+   "o": [
+    "a–ii, b–iv, c–iii, d–i",
+    "a–i, b–iv, c–iii, d–ii",
+    "a–iv, b–i, c–ii, d–iii",
+    "a–ii, b–iv, c–iii, d–i"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "Case studies are hard to generalise (ii). Correlational research shows association but not cause (iv). In observation, people change behaviour when watched (iii). In surveys, respondents may give socially desirable answers (i). Note: options 1 and 4 are printed identically; the printed key is (1).",
+   "pid": null
+  },
+  {
+   "n": 2007,
+   "label": "2026",
+   "q": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R.\nAssertion A: Online survey tools have made the surveying and data analysis easier.\nReason R: Online surveys do not present challenges like selection bias.",
+   "o": [
+    "Both A and R are correct and R is the correct explanation of A",
+    "Both A and R are correct but R is NOT the correct explanation of A",
+    "A is correct but R is not correct",
+    "A is not correct but R is correct"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Online survey tools do make data collection and analysis easier, so A is true. They do suffer from selection or coverage bias, because only internet users who choose to respond are reached, so R is false.",
+   "pid": null
+  },
+  {
+   "n": 2008,
+   "label": "2026",
+   "q": "Which of the following statements best describes the p-value in statistical hypothesis testing?",
+   "o": [
+    "The probability of failing to reject the null hypothesis, given the observed results.",
+    "The probability that the null hypothesis is true, given the observed results.",
+    "The probability that the observed results are statistically significant, given that the null hypothesis is true.",
+    "The probability of observing results as extreme or more extreme than currently observed, given that the null hypothesis is true."
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "The p-value is the probability of getting results as extreme as, or more extreme than, those observed if H0 is true. It is not the probability that H0 itself is true, which is the common trap.",
+   "pid": null
+  },
+  {
+   "n": 2009,
+   "label": "2026",
+   "q": "Population standard deviation (σ) and (1/N)Σxᵢ² of different datasets are given in A–D below. Compute the population mean (μ) of each dataset and arrange in descending order.\nA. σ = 5, (1/N)Σxᵢ² = 61\nB. σ = 7, (1/N)Σxᵢ² = 113\nC. σ = 8, (1/N)Σxᵢ² = 145\nD. σ = 6, (1/N)Σxᵢ² = 85",
+   "o": [
+    "C, B, D, A",
+    "A, B, D, C",
+    "D, C, A, B",
+    "B, A, C, D"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "σ² = (1/N)Σx² − μ², so μ = √((1/N)Σx² − σ²). A: √(61−25) = 6. B: √(113−49) = 8. C: √(145−64) = 9. D: √(85−36) = 7. In descending order that is C, B, D, A.",
+   "pid": null
+  },
+  {
+   "n": 2010,
+   "label": "2026",
+   "q": "Arrange the following in terms of increasing order of the minimum number of variables required for their computation:\nA. Mean\nB. First order correlation\nC. Correlation coefficient\nD. Second order correlation\nChoose the correct answer from the options given below:",
+   "o": [
+    "A, B, C, D",
+    "B, A, C, D",
+    "A, C, B, D",
+    "B, D, C, A"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "A mean needs 1 variable, a simple correlation coefficient needs 2, a first-order partial correlation needs 3 (one variable held constant), and a second-order partial correlation needs 4. The increasing order is A, C, B, D.",
+   "pid": null
+  },
+  {
+   "n": 2011,
+   "label": "2026",
+   "q": "Identify the variables that pertain to the interval scale of measurement:\nA. Gender\nB. Date of birth of a person\nC. Religion\nD. Time of the day\nChoose the correct answer from the options given below:",
+   "o": [
+    "A and B only",
+    "B only",
+    "B, C and D only",
+    "B and D only"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "An interval scale has equal units but an arbitrary zero. Calendar dates (B) and clock time (D) fit this. Gender and religion are nominal categories.",
+   "pid": null
+  },
+  {
+   "n": 2012,
+   "label": "2026",
+   "q": "In qualitative research, the criterion that parallels \"internal validity\" in quantitative research is:",
+   "o": [
+    "Credibility",
+    "Transferability",
+    "Dependability",
+    "Confirmability"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "In Lincoln and Guba's trustworthiness criteria, credibility parallels internal validity, transferability parallels external validity, dependability parallels reliability, and confirmability parallels objectivity.",
+   "pid": null
+  },
+  {
+   "n": 2013,
+   "label": "2026",
+   "q": "Quantitative research can be represented as a research strategy that:",
+   "o": [
+    "Embodies a view of social reality as an external, objective reality.",
+    "Emphasizes an inductive approach to the relationship between theory and research.",
+    "Has rejected the practices and norms of natural scientific model.",
+    "Embodies a view of social reality as a constantly shifting emergent property of individuals' creation."
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "Quantitative research is deductive, follows the natural-science (positivist) model, and treats social reality as external and objective (objectivism). Options 2, 3 and 4 describe qualitative research.",
+   "pid": null
+  },
+  {
+   "n": 2014,
+   "label": "Dec 2024",
+   "q": "Identify the correct statements regarding content analysis:\nA. It is a highly transparent research method.\nB. Replication and follow-up studies are not feasible in content analysis.\nC. It can allow for some amount of longitudinal analysis with relative ease.\nD. It can be applied to a wide variety of different types of unstructured textual information.\nChoose the correct answer from the options given below:",
+   "o": [
+    "A, B and C Only",
+    "A, C and D Only",
+    "B, C and D Only",
+    "A, B and D Only"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "Content analysis is transparent (A), allows longitudinal analysis fairly easily (C), and works with many kinds of unstructured text (D). Because its coding scheme is explicit, replication and follow-up studies are easy, so B is false.",
+   "pid": null
+  },
+  {
+   "n": 2015,
+   "label": "Dec 2024",
+   "q": "Research participants are evaluated with a specific questionnaire at the beginning of a study, but the researcher changes the questions for subsequent evaluations to prevent participants from repeating the same answers. What potential threat to the internal validity of the study might arise?",
+   "o": [
+    "Instrumentation",
+    "Maturation",
+    "Attrition/Mortality",
+    "History"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "Changing the measuring instrument between observations creates an instrumentation threat. Maturation is natural change in participants, attrition is participants dropping out, and history is outside events.",
+   "pid": null
+  },
+  {
+   "n": 2016,
+   "label": "Dec 2024",
+   "q": "Match List I with List II (population mean μ and mean of squared scores (1/N)ΣX² are given; List II gives the population standard deviation σ):\nList I:\n(a) μ = 5, (1/N)ΣX² = 61\n(b) μ = 6, (1/N)ΣX² = 85\n(c) μ = 7, (1/N)ΣX² = 113\n(d) μ = 8, (1/N)ΣX² = 145\nList II:\n(i) 7\n(ii) 9\n(iii) 8\n(iv) 6\nChoose the correct answer from the options given below:",
+   "o": [
+    "A-I, B-II, C-III, D-IV",
+    "A-II, B-I, C-IV, D-III",
+    "A-III, B-II, C-IV, D-I",
+    "A-IV, B-I, C-III, D-II"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "σ = √((1/N)ΣX² − μ²). (a) √(61−25) = 6, so (iv). (b) √(85−36) = 7, so (i). (c) √(113−49) = 8, so (iii). (d) √(145−64) = 9, so (ii).",
+   "pid": null
+  },
+  {
+   "n": 2017,
+   "label": "Dec 2024",
+   "q": "Arrange the following measures for a given data set in ascending order:\nA. 7th Decile\nB. Median\nC. 3rd Quartile\nD. 78th Percentile\nChoose the correct answer from the options given below:",
+   "o": [
+    "A, B, C, D",
+    "B, A, C, D",
+    "C, A, D, B",
+    "D, B, C, A"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "Convert everything to percentiles: median = P50, 7th decile = P70, 3rd quartile = P75, and then P78. The ascending order is B, A, C, D.",
+   "pid": null
+  },
+  {
+   "n": 2018,
+   "label": "Dec 2024",
+   "q": "An investigation conducted at a specific time and place, focusing on a single question that does not generalize to broader questions, is called:",
+   "o": [
+    "Ubiquitous research",
+    "Ethnographic research",
+    "Idiographic research",
+    "Qualitative research"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Idiographic research studies a particular case, time or place in depth without seeking general laws. Nomothetic research is the opposite and seeks generalisations.",
+   "pid": null
+  },
+  {
+   "n": 2019,
+   "label": "2024 · Shift 2",
+   "q": "Identify the continuous variables.\n(A) Number of tails obtained in hundred tosses of a coin\n(B) Weight of students in a school\n(C) Marks scored by students in an objective type examination\n(D) Height of plants in an agricultural field\nChoose the correct answer from the options given below:",
+   "o": [
+    "(A) and (B) Only",
+    "(C) and (D) Only",
+    "(A) and (C) Only",
+    "(B) and (D) Only"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "Continuous variables can take any value in a range, such as weight (B) and plant height (D). Number of tails and objective-test marks are counts, so they are discrete.",
+   "pid": null
+  },
+  {
+   "n": 2020,
+   "label": "2024 · Shift 2",
+   "q": "Which of the following represents the epistemological orientation of qualitative research?",
+   "o": [
+    "Deductivism",
+    "Positivism",
+    "Objectivism",
+    "Interpretivism"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "Qualitative research is interpretivist in its epistemology, aiming to understand meanings. Positivism belongs to quantitative research, objectivism is an ontological position, and deductivism is about how theory relates to research.",
+   "pid": null
+  },
+  {
+   "n": 2021,
+   "label": "2024 · Shift 2",
+   "q": "Identify the correct order of the following information about a research article, according to the APA style of writing journal article references.\n(A) Volume number\n(B) Year of publication\n(C) DOI\n(D) Title of article\n(E) Name of journal\nChoose the correct answer from the options given below:",
+   "o": [
+    "(C), (D), (B), (A), (E)",
+    "(B), (D), (E), (A), (C)",
+    "(D), (E), (A), (B), (C)",
+    "(D), (E), (C), (A), (B)"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "An APA journal reference runs Author (Year). Title of article. Journal Name, Volume(issue), pages. DOI. The order of the given items is therefore B, D, E, A, C.",
+   "pid": null
+  },
+  {
+   "n": 2022,
+   "label": "2024 · Shift 2",
+   "q": "In many studies that span a long period of time, participants in the study may leave. This constitutes which of the following threats to internal validity?",
+   "o": [
+    "Testing",
+    "Instrumentation",
+    "Mortality",
+    "Maturation"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Participants dropping out of a long study is mortality, also called attrition, and it can bias the remaining sample.",
+   "pid": null
+  },
+  {
+   "n": 2023,
+   "label": "Jun 2024 · Shift 2",
+   "q": "The reference section of a research article in written in APA style. Arrange the information pertaining to a reference in the correct order\nA. Page number\nB. Year of publication\nC. Name of author\nD. Title of the article\nChoose the correct answer from the options given below:",
+   "o": [
+    "A, B, C and D",
+    "C, A, B and D",
+    "D, C, B and A",
+    "C, B, D, A"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "An APA reference begins with the author's name, then the year in brackets, then the title, and ends with source details such as page numbers. The order is C, B, D, A.",
+   "pid": null
+  },
+  {
+   "n": 2024,
+   "label": "Jun 2024 · Shift 2",
+   "q": "When researchers use designs that call for multiple groups, the most commonly employed test is",
+   "o": [
+    "Z-test",
+    "T-test for difference of means",
+    "Paired t-test",
+    "F-test"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "Comparing more than two groups calls for ANOVA, which uses the F-test. Z and t tests compare only two means, and a paired t-test compares two related measures.",
+   "pid": null
+  },
+  {
+   "n": 2025,
+   "label": "Jun 2024 · Shift 2",
+   "q": "Which among the following is not an advantage of open ended questions in survey research?",
+   "o": [
+    "They are useful for explaining areas in which researcher has limited knowledge.",
+    "Respondents can Answer in their own terms",
+    "They allow unusual responses to be derived.",
+    "They are easy for the interviewers and or respondents to complete."
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "Open-ended questions take longer to answer and are harder to record and code, so being easy to complete is not one of their advantages. Their real strengths are statements 1 to 3.",
+   "pid": null
+  },
+  {
+   "n": 2026,
+   "label": "Jun 2024 · Shift 2",
+   "q": "Given below are two statements.\nStatement I: Coding is a crucial stage in the process of doing a content analysis.\nStatement II: a coding schedule includes all the dimensions that would be employed in the coding process and indications of the guidance for coders.\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both statement I and statement II are false",
+    "Statement I is true but statement II is false",
+    "Statement I is false but statement II is true"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Coding is indeed the crucial stage of content analysis, so Statement I is true. Statement II is false because the dimensions and the guidance for coders are set out in the coding manual; the coding schedule is only the form on which data are entered.",
+   "pid": null
+  },
+  {
+   "n": 2027,
+   "label": "Jun 2023 · Shift 1",
+   "q": "If you want to conclude that a given variable has a causal relation with a second variable, you have to be able to rule out other possible causal variables. The principal of causation involved here is the -",
+   "o": [
+    "Causal ambiguity rule",
+    "Temporal precedence rule",
+    "Convariance rule",
+    "Internal validity rule"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "To infer causation you need covariation, temporal precedence, and the ruling out of rival explanations. That last condition is the internal validity rule.",
+   "pid": null
+  },
+  {
+   "n": 2028,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Identify the disadvantages of closed ended questions in survey research\nA. It is difficult to make forced choice answers exhaustive.\nB. There is loss of spontaneity in respondent's answers.\nC. They are time consuming for interviewers to administer.\nChoose the correct answer from the options given below:",
+   "o": [
+    "A and B only",
+    "B and C only",
+    "A and C only",
+    "A, B and C"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "Closed questions make it hard to offer an exhaustive set of fixed answers (A), and respondents lose spontaneity (B). They are quick to administer, so C is not a disadvantage.",
+   "pid": null
+  },
+  {
+   "n": 2029,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Given below are two statements\nStatement I: Content analysis is an approach to the analysis of documents and texts that seeks to analyze them in qualitative terms.\nStatement II: Content analysis is a very transparent research method.\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "Content analysis quantifies content systematically in predetermined categories (Bryman), so it is not a qualitative approach and Statement I is false. It is very transparent because its coding procedures are explicit, so Statement II is true.",
+   "pid": null
+  },
+  {
+   "n": 2030,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: Review of literature helps the researcher with the interpretation of his/her findings.\nStatement II: Review of literature is not of any help in learning different theoretical and methodological approaches to your research area.\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "A literature review helps the researcher interpret findings against earlier work, so Statement I is true. It is also a main way to learn theoretical and methodological approaches in the field, so Statement II is false.",
+   "pid": null
+  },
+  {
+   "n": 2031,
+   "label": "Mar 2023 · Shift 2",
+   "q": "A researcher wants the research question to be",
+   "o": [
+    "Secretive",
+    "Implicit",
+    "Explicit",
+    "Ambiguous"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "A good research question is stated explicitly, meaning clearly and unambiguously, so that it can guide the design and the data collection.",
+   "pid": null
+  },
+  {
+   "n": 2032,
+   "label": "Mar 2023 · Shift 2",
+   "q": "Symbolic interactionism is a",
+   "o": [
+    "Theory",
+    "Hypothesis",
+    "Research question",
+    "Review"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "Symbolic interactionism, associated with Mead and Blumer, is a theoretical perspective about how people create meaning through interaction. It is not a hypothesis or a research question.",
+   "pid": null
+  },
+  {
+   "n": 2033,
+   "label": "Mar 2023 · Shift 2",
+   "q": "The process of deduction in research has the following steps. Which are they?\nA. Photo-copying the research material\nB. Theory\nC. Hypothesis and data collection\nD. Data analysis, findings, confirmation or rejection of the hypothesis\nE. Preparing the index\nChoose the correct answer from the options given below:",
+   "o": [
+    "A, B, C",
+    "B, C, D",
+    "C, D, E",
+    "A, C, E"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "Deductive research starts from theory (B), derives hypotheses and collects data (C), and then analyses the data and confirms or rejects the hypothesis (D). Photocopying and indexing are not steps of deduction.",
+   "pid": null
+  },
+  {
+   "n": 2034,
+   "label": "Mar 2023 · Shift 2",
+   "q": "Given below are two statements:\nStatement I: Middle range theories are the focus of empirical enquiry.\nStatement II: unlike grand theories, middle range theories function in a restricted domain.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct and Statement II is incorrect",
+    "Statement I is incorrect and Statement II is correct"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "Merton's middle-range theories are close enough to data to guide empirical enquiry, and unlike grand theories they apply to a limited domain. Both statements are correct.",
+   "pid": null
+  },
+  {
+   "n": 2035,
+   "label": "Mar 2023 · Shift 2",
+   "q": "Given below are two statements:\nStatement I: in the systematic sampling, one can choose units directly from the sampling frame, without opting for a table of random numbers.\nStatement II: The simple random sample is the most primary form of non- probability sample.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct and Statement II is incorrect",
+    "Statement I is incorrect and Statement II is correct"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "In systematic sampling, after a random start every k-th unit is taken straight from the frame without random-number tables, so Statement I is true. Simple random sampling is the basic probability sample, not a non-probability one, so Statement II is false.",
+   "pid": null
+  },
+  {
+   "n": 2036,
+   "label": "Mar 2023 · Shift 2",
+   "q": "Which of the following are categories of participants in research?\nA. Good participants\nB. Negative participants\nC. Faithful participants\nD. Apprehensive participants\nE. Traditional participants\nChoose the correct answer from the options given below:",
+   "o": [
+    "A, B, C, D",
+    "B, C, E",
+    "A, B, E",
+    "A, C, D, E"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "The classic participant roles (Weber and Cook) are the good, negative, faithful and apprehensive participant. 'Traditional participant' is not one of these categories.",
+   "pid": null
+  },
+  {
+   "n": 2037,
+   "label": "Mar 2023 · Shift 2",
+   "q": "Use of scientific research to promote one's own cause inappropriately is described as?",
+   "o": [
+    "Improper science",
+    "Unscience",
+    "Routine science",
+    "Junk science"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "Using or twisting scientific research to push one's own cause is called 'junk science'.",
+   "pid": null
+  },
+  {
+   "n": 2038,
+   "label": "Mar 2023 · Shift 2",
+   "q": "Value assigned to nominal scale of measurements are?",
+   "o": [
+    "Permanent",
+    "Orderly",
+    "Arbitrary",
+    "Meaningful"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Nominal-scale numbers are only labels, such as jersey numbers, so their values are arbitrary and carry no order or magnitude.",
+   "pid": null
+  },
+  {
+   "n": 2039,
+   "label": "Mar 2023 · Shift 2",
+   "q": "The approach of accepting knowledge because people have agreed upon, following a reasonable argument is known as?",
+   "o": [
+    "Authoritarian",
+    "A-Priori",
+    "Scientific",
+    "Experiential"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "Among Peirce's methods of knowing (tenacity, authority, a priori, science), the a priori method accepts beliefs that seem agreeable to reason and that people agree on through argument.",
+   "pid": null
+  },
+  {
+   "n": 2040,
+   "label": "2022",
+   "q": "An empirical counterpart of a concept is called",
+   "o": [
+    "Construct",
+    "Definition",
+    "Hypothesis",
+    "Variable"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "A variable is the empirical, measurable counterpart of a concept or construct. For example, the concept 'intelligence' is measured as the variable 'IQ score'.",
+   "pid": null
+  },
+  {
+   "n": 2041,
+   "label": "2022",
+   "q": "The notion of categorical imperatives is a",
+   "o": [
+    "Fragmented norm",
+    "Social distinction",
+    "Moral law",
+    "Situational ethic"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Kant's categorical imperative is an unconditional moral law that binds everyone whatever their goals or the situation.",
+   "pid": null
+  },
+  {
+   "n": 2042,
+   "label": "2022",
+   "q": "Which of the following are the means of control in experimental research?\nA. Controlling physical settings\nB. Choice of participants\nC. Statistical analysis\nD. Focussing on Short-term effects\nE. Side tracking the causal factors\nChoose the correct answer from the options given below:",
+   "o": [
+    "A, B and C only",
+    "B, C and D only",
+    "C, D and E only",
+    "A, D and E only"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "Experiments control extraneous variables through the physical setting (A), the choice and assignment of participants (B), and statistical control such as ANCOVA (C). Focusing on short-term effects or sidetracking causal factors are not means of control.",
+   "pid": null
+  },
+  {
+   "n": 2043,
+   "label": "2022",
+   "q": "Given below are two statements\nStatement I: Research questions are used more in studies that do not focus on the statistical significance of results.\nStatement II: Research questions normally dominate the exploratory studies.\nIn light of the above statements, choose the correct answer from the options given below",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "Research questions, rather than hypotheses, are typical of studies that do not test statistical significance, and they dominate exploratory studies. Both statements are true.",
+   "pid": null
+  },
+  {
+   "n": 2044,
+   "label": "2022",
+   "q": "Given below are two statements, one is labelled as Assertion A and the other is labelled as Reason R.\nAssertion A: The effects of history in a social research study can be fatal.\nReason R: Various events that occur during a study may not affect the opinions and attitudes of respondents.\nIn light of the above Statements, choose the most appropriate answer from the options given below:",
+   "o": [
+    "Both A and R are correct and R is the correct explanation at A.",
+    "Both A and R are correct and R is NOT the correct explanation at A.",
+    "A is correct but R is not correct",
+    "A is not correct but R is correct"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Outside events during a study (history) can seriously distort results, so A is true. R says such events may not affect respondents, which contradicts the very idea of a history threat, so R is false.",
+   "pid": null
+  },
+  {
+   "n": 2045,
+   "label": "2022 · Shift 1",
+   "q": "What is the full form of MLA as a referencing style?",
+   "o": [
+    "Machine Language Adaptation",
+    "Modern Language Association",
+    "Management Language Authority",
+    "Mainstream Language Association"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "MLA stands for Modern Language Association, a citation style common in the humanities.",
+   "pid": null
+  },
+  {
+   "n": 2046,
+   "label": "2022 · Shift 1",
+   "q": "Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason (R).\nAssertion (A): Qualitative research is guided by positivistic epistemology\nReason (R): The aim of quantitative research is only to test hypothesis.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+   "o": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are correct and (R) is NOT the correct explanation of (A).",
+    "(A) is correct but (R) is not correct",
+    "(A) is not correct but (R) is correct"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "Qualitative research follows an interpretivist epistemology, not positivism, so (A) is false. (R) is accepted as true because quantitative research is mainly about testing hypotheses deductively, though the word 'only' overstates it.",
+   "pid": null
+  },
+  {
+   "n": 2047,
+   "label": "2022 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: In present time, researchers prefer to write research papers over writing a monograph.\nStatement II: Monographs and books are not included in the data base of research.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct and Statement II is incorrect",
+    "Statement I is incorrect and Statement II is correct"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "Researchers today do favour journal papers over monographs (I). The printed key also accepts II, because many research databases mainly index journal literature. Note: databases like Scopus also index books, so II is debatable; the printed key says (1).",
+   "pid": null
+  },
+  {
+   "n": 2048,
+   "label": "2022 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: Field notes are important for prompting the ethnographer’s memory and form much of the data for subsequent analysis.\nStatement II: Research methods such as qualitative interviewing are flexible and are less disruptive of-the work and personal lives of both researchers and research participants.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct and Statement II is incorrect",
+    "Statement I is incorrect and Statement II is correct"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "Field notes jog the ethnographer's memory and make up much of the data (Bryman). Qualitative interviewing is flexible and less intrusive than long participant observation. Both statements are correct.",
+   "pid": null
+  },
+  {
+   "n": 2049,
+   "label": "2022 · Shift 1",
+   "q": "Which among the following are examples of personal documents, for the purpose of sources of data?\nA. Diaries\nB. Mass media outputs\nC. Letters\nD. Autobiographies\nE. Company documents\nChoose the correct answer from the options given below:",
+   "o": [
+    "A, B, C",
+    "A, C, E",
+    "A, C, D",
+    "B, C, D"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Personal documents are private writings such as diaries, letters and autobiographies. Mass-media outputs and company documents are public or organisational documents.",
+   "pid": null
+  },
+  {
+   "n": 2050,
+   "label": "2021 · Shift 1",
+   "q": "In which method of research an independent variable is manipulated with an intent to observe concomitant changes in dependent variable?",
+   "o": [
+    "Ex Post Facto method",
+    "Case study method",
+    "Descriptive survey method",
+    "Experimental method"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "The experimental method deliberately manipulates the independent variable and observes the resulting change in the dependent variable.",
+   "pid": null
+  },
+  {
+   "n": 2051,
+   "label": "2021 · Shift 1",
+   "q": "Identify the features of empirico‐ inductive paradigm of research\n(A) Research is concerned with the process rather than simply with outcomes or products\n(B) Based on logical positivist philosophy which assumes a single objective reality\n(C) Researchers are concerned with what are called ‘participant perspectives’\n(D) Attempts to establish universal context free generalizations\nChoose the correct answer from the options given below:",
+   "o": [
+    "(A) and (B) only",
+    "(B) and (C) only",
+    "(C) and (D) only",
+    "(A) and (C) only"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "The empirico-inductive (qualitative, naturalistic) paradigm focuses on process (A) and participants' perspectives (C). A single objective reality and context-free generalisations (B, D) belong to the positivist, hypothetico-deductive paradigm.",
+   "pid": null
+  },
+  {
+   "n": 2052,
+   "label": "2021 · Shift 1",
+   "q": "Match List I with List II:\nList I:\n(a) Simple Random Sampling\n(b) Stratified Random Sampling\n(c) Cluster Sampling\n(d) Snowball sampling\nList II:\n(i) The first member is used as an informant to identify other. The process goes on like this\n(ii) The units are chosen intact on the basis of their settings\n(iii) The units are chosen from defined groups/levels randomly\n(iv) The units are chosen by giving equal and independent chance to each\nChoose the correct answer from the options given below:",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–iv, b–iii, c–ii, d–i",
+    "a–iii, b–iv, c–i, d–ii",
+    "a–ii, b–i, c–iv, d–iii"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "Simple random sampling gives every unit an equal and independent chance (iv). Stratified sampling draws randomly from defined strata (iii). Cluster sampling picks intact groups (ii). Snowball sampling uses each member to find the next (i).",
+   "pid": null
+  },
+  {
+   "n": 2053,
+   "label": "2021 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: Action Research is used primarily to improve a given situation by a practitioner.\nStatement II: Applied research is directed at exploring applicability of principles already established.\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are correct.",
+    "Both Statement I and Statement II are incorrect.",
+    "Statement I is correct but Statement II is incorrect.",
+    "Statement I is incorrect but Statement II is correct."
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "Action research is done by practitioners to improve their own situation, and applied research tests how well established principles apply to practical problems. Both statements are correct.",
+   "pid": null
+  },
+  {
+   "n": 2054,
+   "label": "2021 · Shift 1",
+   "q": "Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason R.\nAssertion (A): A research thesis has to follow a prescribed format and style of referencing.\nReason (R): This ensures the observance of research ethics.\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "o": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are correct but (R) is NOT the correct explanation of (A).",
+    "(A) is correct but (R) is not correct.",
+    "(A) is not correct but (R) is correct."
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "A thesis must follow a prescribed format and referencing style, so A is true. The purpose of the format is uniformity and easy tracing of sources, not observance of ethics as such, so R is not correct.",
+   "pid": null
+  },
+  {
+   "n": 2055,
+   "label": "2021 · Shift 2",
+   "q": "In which of the following research methods, process of hypothesis testing optimally safeguards the role of extraneous variables?",
+   "o": [
+    "Expost Facto method",
+    "Experimental method",
+    "Historical method",
+    "Descriptive survey method"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "The experimental method controls extraneous variables best, through randomisation, control groups and manipulation, so hypothesis testing there is most secure.",
+   "pid": null
+  },
+  {
+   "n": 2056,
+   "label": "2021 · Shift 2",
+   "q": "Which of the following belong to the category of true experimental design?\n(A) One group pre-test post-test design\n(B) Two groups randomized subject’s post-test only design\n(C) Two groups static designs\n(D) Randomised groups pre-test post-test design\n(E) One group time series design\nChoose the correct answer from the options given below:",
+   "o": [
+    "(A) and (B) only",
+    "(B and (C) only",
+    "(B) and (D) only",
+    "D) and (E) only"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "True experiments need random assignment and a control group: the randomised two-group post-test-only design (B) and the randomised pre-test-post-test design (D). One-group and static-group designs are pre-experimental, and the one-group time series is quasi-experimental.",
+   "pid": null
+  },
+  {
+   "n": 2057,
+   "label": "2021 · Shift 2",
+   "q": "Match List I with List II:\nList I:\n(a) Problem formulation\n(b) Hypothesis making\n(c) Research design\n(d) Data analysis\nList II:\n(i) Appropriation of techniques used\n(ii) Ensuring internal validity optimally\n(iii) Unambiguous labelling of variables being related\n(iv) Focused issues in terms evidences\nChoose the correct answer from the options given below:",
+   "o": [
+    "a–ii, b–i, c–iv, d–iii",
+    "a–i, b–ii, c–iii, d–iv",
+    "a–iv, b–iii, c–ii, d–i",
+    "a–iii, b–iv, c–i, d–ii"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Problem formulation sets the focused issue in terms of evidence (iv). Hypothesis-making labels the related variables unambiguously (iii). Research design aims to secure internal validity (ii). Data analysis applies the appropriate techniques (i).",
+   "pid": null
+  },
+  {
+   "n": 2058,
+   "label": "2021 · Shift 2",
+   "q": "Given below are two statements :\nStatement I: Use of ICT in research is a super imposition which should be discouraged.\nStatement II : Research ethics and its observance has to be a mandatory requirement.\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "ICT is a useful aid to research and should be encouraged, not dismissed as an imposition, so Statement I is false. Observing research ethics is mandatory, so Statement II is true.",
+   "pid": null
+  },
+  {
+   "n": 2059,
+   "label": "2021 · Shift 2",
+   "q": "Given below are two statements: One is labelled as Assertion (A) and the other is labelled as Reason (R):\nAssertion (A): Format and styles of referencing in a research thesis are formal requirements.\nReason (R): Formal requirements and their observance help promote standardization and objectivity.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are true and (R) is NOT the correct explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "Formatting and referencing styles are formal requirements of a thesis, and their purpose is standardisation and objectivity. R therefore explains A.",
+   "pid": null
+  },
+  {
+   "n": 2060,
+   "label": "Oct 2021",
+   "q": "A teacher consistently makes an effort improve the quality of learning through use of various interventions. The approach adopted by him/her can be in the ambit of which type of research ?",
+   "o": [
+    "Fundamental research",
+    "Applied research",
+    "Action research",
+    "Evaluative research"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "A teacher who repeatedly tries out interventions to improve learning in their own class is doing action research: practitioner research aimed at improving a local situation.",
+   "pid": null
+  },
+  {
+   "n": 2061,
+   "label": "Oct 2021",
+   "q": "Through which of the following methods of research 'cause and effect relationship' is focused?",
+   "o": [
+    "Historical method",
+    "Experimental method",
+    "Ex Post facto method",
+    "Case study method"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "Establishing cause and effect is the main aim of the experimental method. Ex post facto designs can only suggest causes after the fact.",
+   "pid": null
+  },
+  {
+   "n": 2062,
+   "label": "Oct 2021",
+   "q": "The scope for 'creativity' and 'imagination' 1s largest in which of the following steps of research?",
+   "o": [
+    "Defining and deciding the procedures for sampling",
+    "Identifying and defining the research problem",
+    "Data analysis using quantitative methods and interpretation",
+    "Hypothesis making and hypothesis testing"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "Forming hypotheses means proposing tentative, imaginative explanations, which is where creativity matters most; the printed key pairs it with hypothesis testing. Sampling procedures and statistical analysis are largely procedural steps.",
+   "pid": null
+  },
+  {
+   "n": 2063,
+   "label": "Oct 2021",
+   "q": "Given below are two statements : One is labelled as Assertion (A) and the other is labelled as Reason (R):\nAssertion (A): Use of Ict in research facilitates access and accuracy of research findings.\nReason (R): A researcher has to follow various styles of referencing and format while writing a thesis with an intent for deriving support from ICT.\nIn the light of the above statements, choose the most appropriate answer from the options given below :",
+   "o": [
+    "Both (A) and (R) are correct and (R) is the connect explanation of A)",
+    "Both (A) and (R) are correct but (R) is NOT the correct explanation of (A)",
+    "(A) is correct but (R) is not correct",
+    "(A) is not correct but (R) is correct"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "ICT does improve access to sources and the accuracy of research, so (A) is true. (R) is false because referencing styles and formats are followed for standardisation and acknowledgement, not to get support from ICT.",
+   "pid": null
+  },
+  {
+   "n": 2064,
+   "label": "Oct 2021",
+   "q": "Given below are two statements:\nStatement I: In Order to ensure authenticity a researcher has to indicate original sources from which data are culled.\nStatement II : In data analysis and interpretation the researcher has to evince necessary rigour and appropriateness of procedures.\nIn the light of the above -statements, choose the most appropriate answer from the options given below ;",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct but Statement II is incorrect",
+    "Statement I is incorrect but Statement II is correct"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "Citing original sources ensures authenticity, and rigorous, appropriate procedures in analysis ensure valid conclusions. Both statements are correct.",
+   "pid": null
+  },
+  {
+   "n": 2065,
+   "label": "Dec 2021",
+   "q": "According to one paradigm of research, following sequence is followed by the researchers\nTheory ➔ Generation of hypotheses ➔ Data collection ➔ Data analysis and results ➔ Hypotheses confirmed or rejected ➔ Revision of theory This way of conceptualizing research is based on which of the following :",
+   "o": [
+    "Inductive approach",
+    "Deductive approach",
+    "Qualitative approach",
+    "Interpretative approach"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "Going from theory to hypotheses, data, confirmation or rejection, and then revising the theory is the deductive approach. The inductive approach moves from data to theory.",
+   "pid": null
+  },
+  {
+   "n": 2066,
+   "label": "Dec 2021",
+   "q": "Which of the following statements fails to indicate the intent of purposive sampling?",
+   "o": [
+    "Purposive sampling is not the fundamental principle for selecting cases and individuals in qualitative research",
+    "Purposive sampling places the investigator’s research questions at the forefront Of sampling considerations",
+    "Theoretical saturation is a useful principle for making decision about sample size",
+    "There is considerable disagreement about what is an acceptable minimum sample size in qualitative research"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "Purposive sampling is the fundamental sampling principle in qualitative research, so statement 1 is false. The other three statements (research questions drive sampling, theoretical saturation sets sample size, and minimum size is disputed) are true.",
+   "pid": null
+  },
+  {
+   "n": 2067,
+   "label": "Dec 2021",
+   "q": "In educational institutions, students usually have group journals/magazines and write in them on regular basis. Which of the following statements are correct about journaling as a method of informal assessment.\n(a) As a tool that provides opportunity to the students to express their thoughts and ideas\n(b) As an opportunity to showcase what they have learned\n(c) As a way to cope with the stress\n(d) As a tool to settle scores with the authority\nChoose the correct answer from the options given below:",
+   "o": [
+    "(a) and (c) only",
+    "(b) and (c) only",
+    "(a) and (b) only",
+    "(c) and (d) only"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "As informal assessment, journaling lets students express their thoughts and ideas (a) and show what they have learned (b). Coping with stress is a personal benefit rather than an assessment purpose, and settling scores is a misuse.",
+   "pid": null
+  },
+  {
+   "n": 2068,
+   "label": "Dec 2021",
+   "q": "Spotting gaps in the research literature is the chief way of identifying research questions. In this context ‘spotting gaps’ in the research literature refers to:\n(a) Identifying under-researched areas\n(b) Recognizing the gap between two researchers background\n(c) Identifying inconsistent findings in an area of research\n(d) Recognizing gap in the characteristics of sample and population\nChoose the correct answer from the options given below:",
+   "o": [
+    "(a) and (c) only",
+    "(b) and (d) only",
+    "(a) and (b) only",
+    "(c) and (d) only"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "Gap-spotting means finding under-researched areas (a) and inconsistent or conflicting findings (c) in the literature. It does not refer to differences between researchers or between sample and population.",
+   "pid": null
+  },
+  {
+   "n": 2069,
+   "label": "Dec 2021",
+   "q": "Given below are two statements - one is labelled as Assertion (A) and the other is labelled as Reason (R):\nAssertion (A): A researcher can draw a definitive conclusion even if there is a little evidence to support it.\nReason (R.): Statistical test of significances helps a researcher in drawing logically correct inferences from the data.\nIn the light of the above statements choose the correct option:",
+   "o": [
+    "Both (A) and (R) are correct, and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are correct, and (R) is not correct explanation of (A)",
+    "(A) is true, but (R) is false",
+    "(A) is false, but (R) is true"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "A definitive conclusion needs adequate evidence, so (A) is false. (R) is true because significance tests help a researcher draw logically sound inferences from data.",
+   "pid": null
+  },
+  {
+   "n": 2070,
+   "label": "Jun 2021",
+   "q": "Which of the following research types has a potential for enhancing teaching competencies?",
+   "o": [
+    "Fundamental research",
+    "Applied research",
+    "Impact assessment research",
+    "Action research"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "Action research is done by teachers on their own practice, so it directly builds teaching competence.",
+   "pid": null
+  },
+  {
+   "n": 2071,
+   "label": "Jun 2021",
+   "q": "A pilot study is also called a",
+   "o": [
+    "descriptive study",
+    "feasibility study",
+    "correlational study",
+    "explanatory study"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "A pilot study is a small trial run before the main study to check whether the design and tools work, so it is also called a feasibility study.",
+   "pid": null
+  },
+  {
+   "n": 2072,
+   "label": "Jun 2021",
+   "q": "In research, reliability is that quality of a measurement procedure which provides",
+   "o": [
+    "repeatability and accuracy",
+    "punctuality and accuracy",
+    "accuracy and speed",
+    "speed and repeatability"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "Reliability is the consistency of a measure: it gives the same, precise results when repeated, so the key is repeatability and accuracy. Punctuality and speed are irrelevant.",
+   "pid": null
+  },
+  {
+   "n": 2073,
+   "label": "Jun 2021",
+   "q": "The fish bowl draw is a method of drawing a/an",
+   "o": [
+    "independent sample",
+    "structured sample",
+    "non-random sample",
+    "random sample"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "In a fish-bowl (lottery) draw, every unit's slip has an equal chance of being picked, so the result is a random sample.",
+   "pid": null
+  },
+  {
+   "n": 2074,
+   "label": "Jun 2021",
+   "q": "A questionnaire that offers no scope for any respondent’s own view is called",
+   "o": [
+    "closed-ended",
+    "schedule",
+    "open-ended",
+    "unstructured"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "A closed-ended questionnaire offers only fixed answer choices, so respondents cannot add their own views.",
+   "pid": null
+  },
+  {
+   "n": 2075,
+   "label": "Jun 2021",
+   "q": "In experimental research-based studies the observations derived from which of the following variables are considered for statistical analysis?",
+   "o": [
+    "Independent variable",
+    "Dependent variable",
+    "Moderator variable",
+    "Control variable"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "In experiments, the dependent variable is the measured outcome, and those observations are what get analysed statistically. The independent variable is manipulated, and control variables are held constant.",
+   "pid": null
+  },
+  {
+   "n": 2076,
+   "label": "2021",
+   "q": "The originality of a research topic will depend upon factors of:\n(a) Uniqueness of the topic\n(b) utilitarian dimensions\n(c) Support system\n(d) Non-requirement of supervision\n(e) Feasibility of the study\nCode:",
+   "o": [
+    "(a), (b), (c) and (e)",
+    "(b), (c), (d) and (e)",
+    "(a), (b), (c) and (d)",
+    "(a) (b) (d) and (e)"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "A topic's originality and viability depend on its uniqueness, its usefulness, the support available, and its feasibility. Research still needs supervision, so (d) is wrong.",
+   "pid": null
+  },
+  {
+   "n": 2077,
+   "label": "2021",
+   "q": "Which among the following provides the strongest evidence of cause-and- effect Relationship between independent and dependent variables?",
+   "o": [
+    "Correlational approach",
+    "Non-experimental approach",
+    "Experimental approach",
+    "Descriptive statistics"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Only experiments, which manipulate the independent variable under control, give strong evidence of cause and effect. Correlation and descriptive approaches show association only.",
+   "pid": null
+  },
+  {
+   "n": 2078,
+   "label": "2021",
+   "q": "With what name an attribute like height, weight or happiness that is measurable and that is assigned with changing values be called?",
+   "o": [
+    "Heuristic",
+    "Statistics",
+    "Variable",
+    "Sample"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "A measurable attribute that can take different values, such as height, weight or happiness, is a variable.",
+   "pid": null
+  },
+  {
+   "n": 2079,
+   "label": "2021",
+   "q": "A research report will contain :\n(a) Financial accounts\n(b) Prefatory parts\n(c) Utilisation certificates\n(d) Title page\n(e) Table of contents\n(f) Terminal chapters\nCode:",
+   "o": [
+    "(a), (b), (c) and (e)",
+    "(b), (d), (e) and (f)",
+    "(c), (d), (e) and (f)",
+    "(a), (c), (d) and (e)"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "A research report contains prefatory parts, a title page, a table of contents, and terminal chapters such as conclusions and recommendations. Financial accounts and utilisation certificates are grant-administration documents, not report contents.",
+   "pid": null
+  }
+ ]
+}

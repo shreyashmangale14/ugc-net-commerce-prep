@@ -1,0 +1,546 @@
+UNIT p1u4 — 109 PYQs. Formats: {"DIRECT":69,"MATCH":11,"TWO-STATEMENT":8,"ORDER":10,"A-R":9,"MULTI-STATEMENT":1,"NUMERIC":1}
+
+[ORDER] (Dec 2025) Arrange the following levels of communication in the sequential order of complexity beginning with the most personal. Intergroup / B. Interpersonal / C. Intragroup / D. Intrapersonal / E. Institutional / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, D, A, C, E  2) B, A, D, C, E  3) D, B, E, C, A  4) D, B, C, A, E
+   ANSWER: (4) D, B, C, A, E
+   WHY: From most personal to most complex: Intrapersonal → Interpersonal → Intragroup → Intergroup → Institutional/organisational (→ mass). D, B, C, A, E.
+
+[ORDER] (Jun 2026) Arrange the following theories of communication, chronologically according to their development year, starting from earliest. / A. Agenda Setting Theory / B. The Cultivation Theory / C. Cognitive Dissonance Theory / D. Social Responsibility Theory / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D  2) A, C, D, B  3) D, C, B, A  4) A, D, C, B
+   ANSWER: (3) D, C, B, A
+   WHY: Social Responsibility Theory came from the Hutchins Commission (1947) and Four Theories of the Press (1956); Cognitive Dissonance by Festinger (1957); Cultivation Theory by Gerbner (late 1960s-1970s); Agenda Setting by McCombs and Shaw (1972). Earliest to late
+
+[ORDER] (Sep 2026) Arrange the following models of communication, chronologically as per their year of introduction, starting from the earliest : / A. Westley and Maclean / B. Osgood / C. Harold / D. Lasswell / D. George Gerbner / E. Theodore M. Newcomb / Choose the correct answer from the options given below :
+   OPTIONS: 1) C, E, B, D, A  2) A, B, C, D, E  3) E, D, C, B, A  4) D, B, A, C, E
+   ANSWER: (1) C, E, B, D, A
+   WHY: Lasswell's model (1948), Newcomb's ABX model (1953), Osgood (Osgood–Schramm circular model, 1954), Gerbner's general model (1956), Westley and MacLean (1957). So C, E, B, D, A.
+
+[ORDER] (2026) Arrange the following institutions chronologically according to their year of establishment: / A. Advertising Agencies Association of India / B. All India Federation of Working Journalists / C. United News of India / D. Indian Languages Newspaper Association / E. Indian Society of Advertisers
+   OPTIONS: 1) A, B, C, D, E  2) E, D, C, B, A  3) D, A, B, E, C  4) B, C, A, D, E
+   ANSWER: (3) D, A, B, E, C
+   WHY: Order by founding year as per the key: ILNA 1941 (D), AAAI 1945 (A), AIFWJ 1950 (B), ISA 1952 (E), UNI 1959/61 (C) → D, A, B, E, C.
+
+[ORDER] (2026) Chronologically arrange the following communication models: / A. Westley and Maclean's Communication Model / B. Osgood's Communication Model / C. Harold / D. Lasswell's Communication Model / D. Theodore M. Newcomb's Communication Model / E. Claude Shannon and Warren Weaver's Communication Model
+   OPTIONS: 1) A, B, C, D, E  2) E, D, C, B, A  3) D, B, A, E, C  4) C, E, D, B, A
+   ANSWER: (4) C, E, D, B, A
+   WHY: Lasswell 1948 (C), Shannon–Weaver 1949 (E), Newcomb 1953 (D), Osgood (with Schramm) 1954 (B), Westley–MacLean 1957 (A) → C, E, D, B, A.
+
+[ORDER] (Dec 2024) The correct sequence of media's profit maximization strategies listed by / B. L. Otayr is: / A. Celebrity / B. Spectacular performance / C. Synergy / D. Planned obsolescence / E. Logic of safety
+   OPTIONS: 1) E, A, B, C, D  2) A, B, C, D, E  3) C, D, E, A, B  4) D, E, A, B, C
+   ANSWER: (4) D, E, A, B, C
+   WHY: The printed key gives the order Planned obsolescence → Logic of safety → Celebrity → Spectacular performance → Synergy (D, E, A, B, C). These are media-industry ways to cut risk and raise profit; learn the sequence as keyed.
+
+[ORDER] (2024 · Shift 2) Identify the correct chronological sequence of the following: / (A) Launch of Twitter / (B) Launch of Facebook / (C) Appearance of social network sites / (D) Launch of Sputnik / (E) 'War of the worlds' broadcast
+   OPTIONS: 1) (A), (C), (B), (E), (D)  2) (E), (D), (C), (B), (A)  3) (B), (E), (D), (A), (C)  4) (C), (B), (A), (D), (E)
+   ANSWER: (2) (E), (D), (C), (B), (A)
+   WHY: War of the Worlds broadcast 1938 → Sputnik 1957 → social network sites (late 1990s) → Facebook 2004 → Twitter 2006 → E, D, C, B, A.
+
+[ORDER] (2022 · Shift 2) The sequence of common elements in the field of experience as related to communication and identified by Wilbur Schramm: / A. Values / B. language / C. Attitudes / D. Beliefs / E. Culture
+   OPTIONS: 1) A, B, C, D, E  2) B, E, C, D, A  3) B, A, D, E, C  4) C, D, E, A. B
+   ANSWER: (2) B, E, C, D, A
+   WHY: As per the key, Schramm's common field of experience runs language → culture → attitudes → beliefs → values (B, E, C, D, A).
+
+[ORDER] (Oct 2021) Identify the correct sequence of mass media functions: / (A) Entertainment / (B) Information (C))Transmission of culture / (D) Social integration (E)Education
+   OPTIONS: 1) (A), (C) (D), (E), (B  2) (B). (C), (E), (D), (A)  3) (B). (E). (A), (C), (D)  4) C . (D), (E, (A). (B)
+   ANSWER: (3) (B). (E). (A), (C), (D)
+   WHY: As per the key, the sequence is information → education → entertainment → transmission of culture → social integration (B, E, A, C, D).
+
+[ORDER] (Dec 2021) Identify the correct sequence of one-way process of communication, from the following sequences
+   OPTIONS: 1) Sender, Decoding, Message, Channel, Encoding, Receiver  2) Sender, Encoding, Message, Channel, Decoding, Receiver  3) Receiver, Encoding, Message, Channel, Decoding, Sender  4) Sender, Message, Decoding, Encoding, Channel, Receiver
+   ANSWER: (2) Sender, Encoding, Message, Channel, Decoding, Receiver
+   WHY: Sender encodes the message, sends it through a channel, the receiver decodes it: Sender → Encoding → Message → Channel → Decoding → Receiver.
+
+[MATCH] (Jun 2024) Match List – I with / List – II: / List I (Patterns of communication) / a. Physical situation / b. Persons involved in interaction / c. Manner of communication enacted / d. Channels of communication / List II (Social Unit) / i. Participants / ii. Key / iii. Instrumentality / iv. Scene or setting / Choose the correct answer from the options given below:
+   OPTIONS: 1) a-i, b-ii, c-iii, d-iv  2) a-ii, b-iii, c-iv, d-i  3) a-iii, b-iv, c-i, d-ii  4) a-iv, b-i, c-ii, d-iii
+   ANSWER: (4) a-iv, b-i, c-ii, d-iii
+   WHY: Dell Hymes' SPEAKING model: Setting/Scene = physical situation (iv); Participants = persons involved (i); Key = manner/tone (ii); Instrumentalities = channels (iii).
+
+[MATCH] (Jun 2025) Match the List-I with / List-II / List-I (Films) / A. Mughal-e-Azam / B. Sholay / C. Bobby / D. Maine Pyar Kiya / List-II (Year of Release) / I. 1975 / II. 1973 / III. 1989 / IV. 1960 / Choose the correct answer from the options given below:
+   OPTIONS: 1) A–I, B–II, C–III, D–IV  2) A–IV, B–I, C–II, D–III  3) A–IV, B–III, C–II, D–I  4) A–III, B–II, C–IV, D–I
+   ANSWER: (2) A–IV, B–I, C–II, D–III
+   WHY: Mughal-e-Azam — 1960; Sholay — 1975; Bobby — 1973; Maine Pyar Kiya — 1989.
+
+[MATCH] (Dec 2025) Match the LIST-I with / LIST-II: / LIST-I (Type of Noise in Communication) / A. Physiological / B. Physical / C. Psychological / D. Semantic / LIST-II (Examples) / I. Words not understood / II. Fatigue / III. Prejudice / IV. Bright Lights / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-III, B-IV, C-II, D-I  2) A-II, B-IV, C-III, D-I  3) A-I, B-IV, C-II, D-III  4) A-III, B-II, C-IV, D-I
+   ANSWER: (2) A-II, B-IV, C-III, D-I
+   WHY: Physiological noise = fatigue, hunger, illness (II); Physical = bright lights, loud sounds (IV); Psychological = prejudice, biases (III); Semantic = words not understood (I).
+
+[MATCH] (Jun 2026) Match the LIST-I with / LIST-II / LIST-I – (Communication Type) / A. Intra-personal / B. Inter-personal / C. Group / D. Public / LIST-II – (Characteristics) / I. Tends to occur within a more formal and structured setting / II. It occurs between three or more persons / III. It is face-to-face and occurs between two persons / IV. It is a communication within ourselves. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-III, B-IV, C-I, D-II  3) A-IV, B-III, C-II, D-I  4) A-II, B-IV, C-I, D-III
+   ANSWER: (3) A-IV, B-III, C-II, D-I
+   WHY: Intra-personal = within ourselves (IV). Inter-personal = face-to-face between two persons (III). Group = among three or more persons (II). Public = a speaker addressing an audience in a more formal, structured setting (I).
+
+[MATCH] (Sep 2026) Match the LIST-I with / LIST-II / LIST-I – (Communication Theory) / A. Cognitive Dissonance / B. The Cultivation / C. Agenda Setting / D. Democratic–Participant Media / LIST-II – (Coined / Developed / Formulated By) / I. Denis McQuail / II. Maxwell McCombs and Donald L. Shaw / III. George Gerbner / IV. L.A. Festinger / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-IV, B-III, C-II, D-I  2) A-I, B-II, C-III, D-IV  3) A-III, B-IV, C-I, D-II  4) A-II, B-I, C-IV, D-III
+   ANSWER: (1) A-IV, B-III, C-II, D-I
+   WHY: Cognitive Dissonance – Leon Festinger (IV); Cultivation theory – George Gerbner (III); Agenda Setting – McCombs and Shaw (II); Democratic-participant media theory – Denis McQuail (I).
+
+[MATCH] (2026) Match List I with / List - II: / List - I (Folk Theatre Forms) / List - II (States of Origin) / A. Tamasha / I. Gujarat / B. Yakshagana / II. Tamil Nadu / C. Bhavai / III. Karnataka / D. Therukoothu / IV. Maharashtra
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iv, b–iii, c–i, d–ii  3) a–iii, b–ii, c–iv, d–i  4) a–iv, b–iii, c–i, d–ii
+   ANSWER: (2) a–iv, b–iii, c–i, d–ii
+   WHY: Tamasha – Maharashtra, Yakshagana – Karnataka, Bhavai – Gujarat, Therukoothu – Tamil Nadu. Options 2 and 4 are printed identically; both give this match.
+
+[MATCH] (2026) Match List I with / List - II: / List - I (TV Services) / List - II (Starting Year) / A. International Satellite System, Intelsat began operating in / I. September 15, 1959 / B. International Satellite System, Intersputnik began operating in / II. January 1, 1976 / C. Delhi Television Centre went on air / III. 1971 / D. 'Commercials' came to be telecast at all the TV centres from / IV. 1965
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iv, b–iii, c–ii, d–i  3) a–iv, b–iii, c–i, d–ii  4) a–iii, b–ii, c–iv, d–i
+   ANSWER: (3) a–iv, b–iii, c–i, d–ii
+   WHY: Intelsat's first satellite (Early Bird) – 1965; Intersputnik – 1971; Delhi TV centre on air – 15 Sept 1959; commercials on TV – 1 Jan 1976. So A–IV, B–III, C–I, D–II.
+
+[MATCH] (Mar 2023 · Shift 1) Match List I with List II. LIST-1 Motion pictures / LIST II Audience types A High brow I Those who want to escape from daily routine B Middle brow II Much sophisticated and have deeper understanding of the medium C Low brow III Intellectual satisfaction oriented d Post brow IV Can distinguish between good and bad films
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–ii, b–iii, c–iv, d–i  3) a–iii, b–iv, c–i, d–ii  4) a–iv, b–i, c–ii, d–iii
+   ANSWER: (3) a–iii, b–iv, c–i, d–ii
+   WHY: High-brow – intellectual satisfaction (III); middle-brow – can tell good films from bad (IV); low-brow – escape from routine (I); post-brow – very sophisticated understanding (II).
+
+[MATCH] (2022 · Shift 1) Match List-I with List-II. / LIST-I / LIST-II A People I Semanticism B Ideas II Lead to modification of physical environment C Noise III Information processors D Language IV Expression of creativity
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iv, b–i, c–iii, d–ii  3) a–ii, b–i, c–iv, d–iii  4) a–iii, b–iv, c–ii, d–i
+   ANSWER: (4) a–iii, b–iv, c–ii, d–i
+   WHY: As per the key: people – information processors (III); ideas – expression of creativity (IV); noise – modifies the physical environment (II); language – semanticism (I).
+
+[MATCH] (2021 · Shift 1) Match List I with / List II / List I Types of communication / List II Function served / (A) Mass communication (I) Corridor discussion / (B) Intrapersonal communication (II) Classroom Teaching / (C) Group communication (III) For communicates with oneself / (D) Interpersonal communication (IV) For mechanical message transmission
+   OPTIONS: 1) a–iv, b–iii, c–ii, d–i  2) a–i, b–ii, c–iii, d–iv  3) a–ii, b–iii, c–iv, d–i  4) a–iii, b–ii, c–i, d–iv
+   ANSWER: (1) a–iv, b–iii, c–ii, d–i
+   WHY: Mass communication – mechanical transmission (IV); intrapersonal – with oneself (III); group – classroom teaching (II); interpersonal – corridor talk (I).
+
+[MATCH] (Oct 2021) Match List I with / List II / List I (Examples of communication barrier) / List II (Types of communication barrier) / (A) Unclear printing in a newspaper (I) Psychological noise / (B) Different understanding of the message (II)Cultural stereotyping / (C) Passive audience reception of the message (III)Physical noise / (D) Prejudice against certain ethnic groups (IV)Semantic noise
+   OPTIONS: 1) a–iv, b–iii, c–i, d–ii  2) a–ii, b–i, c–iv, d–iii  3) a–iii, b–iv, c–i, d–ii  4) a–i, b–ii, c–iii, d–iv
+   ANSWER: (3) a–iii, b–iv, c–i, d–ii
+   WHY: Unclear printing – physical noise (III); different understanding of meaning – semantic noise (IV); passive reception – psychological noise (I); ethnic prejudice – cultural stereotyping (II).
+
+[NUMERIC] (Jun 2021) It is estimated that the meaning derived by the students from non-verbal communication in relation to verbal communication is ____ more.
+   OPTIONS: 1) 1/3  2) 2/3  3) 1/6  4) 2/7
+   ANSWER: (2) 2/3
+   WHY: Non-verbal cues carry far more meaning than words – roughly two-thirds (Birdwhistell's ~65%; Mehrabian's 93% for feelings). 2/3 is the keyed figure.
+
+[A-R] (2026) Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). / Assertion (A): Gandhiji's papers published many advertisements. / Reason (R): They enjoyed wide circulation. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A)  2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)  3) (A) is correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (4) (A) is not correct but (R) is correct
+   WHY: A is false: Gandhi refused commercial advertisements in Young India, Navajivan and Harijan, running them on subscriptions instead. R is true: the papers still had very wide circulation.
+
+[A-R] (2026) Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R. / Assertion A: The world has become a 'global village' due to Mass Media. / Reason R: People cannot share their opinions and views freely on social networking sites.
+   OPTIONS: 1) Both A and R are correct and R is the correct explanation of A  2) Both A and R are correct but R is NOT the correct explanation of A  3) A is correct but R is not correct  4) A is not correct but R is correct
+   ANSWER: (3) A is correct but R is not correct
+   WHY: A is true: mass/electronic media made the world a 'global village' (McLuhan). R is false: social networking sites let people share views freely.
+
+[A-R] (2026) Given below are two statements: / Assertion A: People tend to ignore media messages they feel are in accord with their already-held attitudes. / Reason R: Selective exposure theory suggests audiences match choice to tastes/ideas.
+   OPTIONS: 1) Both A and R are correct and R is the correct explanation of A  2) Both A and R are correct but R is NOT the correct explanation of A  3) A is correct but R is not correct  4) A is not correct but R is correct
+   ANSWER: (4) A is not correct but R is correct
+   WHY: A is false: people seek out, not ignore, messages that agree with their views. R is true: selective exposure means people choose media matching their beliefs.
+
+[A-R] (2021 · Shift 2) Given below are two statements : One is labelled as Assertion (A) and the other is labelled as / Reason (R): / Assertion (A): Those ·who receive the message and get themselves influenced by them in the process, are designated as audience / Reasons (R): An individual m many. who listen. watch or read the messages are called audience. / In the light of the above statements, choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct Explanation of (A)  2) Both (A) and (R) are correct and (R) is NOT the correct Explanation of (A)  3) (A) is correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (1) Both (A) and (R) are correct and (R) is the correct Explanation of (A)
+   WHY: Both are correct and R explains A: the people who listen, watch or read messages – and are influenced by them – are the audience.
+
+[A-R] (2021 · Shift 1) Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason R. / Assertion (A): A man pulls a loaded truck by his hair which becomes news. / Reasons (R): Unusual things make news called oddity and generate public interest. / In the light of the above statements, / Choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct Explanation of (A).  2) Both (A) and (R) are correct but (R) is NOT the correct Explanation of (A).  3) (A) is correct but (R) is not correct.  4) (A) is not correct but (R) is correct.
+   ANSWER: (1) Both (A) and (R) are correct and (R) is the correct Explanation of (A).
+   WHY: Unusual events (oddity) are a news value; a man pulling a truck by his hair is newsworthy because it is odd. R explains A.
+
+[A-R] (Oct 2021) Given below are two statements : One is labelled as Assertion • A) and the other is labelled as / Reason (R) : / Assertion (A): A society garners commonality through its language customs, history and geography. / Reasons (R) : A society s unity through commonality is facilitated by its communication system and culture. / In the light of the above statements choose the Correct Answer from the options given below:
+   OPTIONS: 1) Both (A) and (R) are true and (R) is the correct Explanation of (A)  2) Both (A) and (R) are true but (R) is OT the correct Explanation of (A)  3) (A) is true but (R) is false  4) (A) is false but (R) is true
+   ANSWER: (1) Both (A) and (R) are true and (R) is the correct Explanation of (A)
+   WHY: Language, customs, history and geography give a society commonality, and communication and culture carry this to create unity – so R explains A.
+
+[A-R] (Dec 2021) Given below are two statements - one is labelled as Assertion (A) and the other is labelled as / Reason (R): / Assertion (A): No social activity is possible without communication. / Reasons (R): Communication plays vital role in our daily life. / In the light of the above statements choose the correct option:
+   OPTIONS: 1) Both (A) and (R) are true and (R) is the correct Explanation of (A)  2) Both (A) and (R) are true but (R) is not the correct Explanation of (A)  3) (A) is true, but (R) is false  4) (A) is false, but (R) is true
+   ANSWER: (1) Both (A) and (R) are true and (R) is the correct Explanation of (A)
+   WHY: No social activity happens without communication because communication plays a vital role in daily life – R explains A.
+
+[A-R] (Jun 2021) Assertion (A): The arts; have grown out of the fundamental desire and need to communicate / Reason (R): Language is inseparable from culture which is its very source of sustenance and fundamental to communication
+   OPTIONS: 1) Both (A) and (R) are true and (R) is the correct Explanation of (A)  2) Both (A) and (R) are true but (R) is not the correct Explanation of (A)  3) (A) is true but (R) is false  4) (A) is false but (R) is true
+   ANSWER: (2) Both (A) and (R) are true but (R) is not the correct Explanation of (A)
+   WHY: Both are true but separate: A is about the arts coming from the need to communicate; R is about language and culture, so it does not explain A.
+
+[A-R] (Jun 2021) Assertion (A): Making good predictions in classroom communication may become difficult. / Reason (R): It happens when interactions with students takes place at superficial level. Code:
+   OPTIONS: 1) Both (A) and (R) are true.  2) Both (A) and (R) are true, but (R) is not the correct Explanation of (A).  3) (A)is true, but (R) is false.  4) (A) is false, but (R) is true.
+   ANSWER: (1) Both (A) and (R) are true.
+   WHY: Predicting student responses is hard when interaction stays superficial, since the teacher has little information about the learners. The key treats R as explaining A.
+
+[TWO-STATEMENT] (Dec 2023) Given below are two statements: / Statement I: According to Buddhism, linguistic communication should be used to adopt moral stance. / Statement II: Critical introspection is not preferred by Buddhist as part of intra-personal communication. / In the light of above statements, choose the most appropriate answer from the questions given below:
+   OPTIONS: 1) Both statement I and II are correct.  2) Both statement I and statement II are incorrect.  3) Statement I is correct, but statement II is incorrect.  4) Statement I is incorrect, but statement II is correct.
+   ANSWER: (3) Statement I is correct, but statement II is incorrect.
+   WHY: Buddhism holds that speech (Right Speech) should reflect a moral stance — Statement I correct. Buddhism strongly encourages critical introspection/mindfulness for intrapersonal communication, so Statement II is false.
+
+[TWO-STATEMENT] (Jun 2023 · Shift 2) Given below are two statements. / Statement I: in communication, meaning construction is a process of making choices. / Statement II: use of language for communication is a restrictive practice in public domain. / In the light of the above statements, choose the Correct Answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both statement I and statement II are false  3) Statement I is true but statement II is false  4) Statement I is false but statement II is true
+   ANSWER: (3) Statement I is true but statement II is false
+   WHY: I is true: making meaning means choosing words, signs and channels. II is false: language enables public communication rather than restricting it.
+
+[TWO-STATEMENT] (Jun 2023 · Shift 1) Given below are two statements: / Statement I: The words communication, community and communion are etymologically related. / Statement II: As human society developed more and more simple system of communication emerged. / In the light of the above statements, choose the Correct Answer from the options give below:
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement 1 is correct but Statement II is incorrect  4) Statement I is incorrect but Statement II is correct
+   ANSWER: (3) Statement 1 is correct but Statement II is incorrect
+   WHY: I is true: communication, community and communion all come from Latin 'communis' (common). II is false: as societies grew, communication systems became more complex, not simpler.
+
+[TWO-STATEMENT] (Jun 2023 · Shift 1) Given below are two statements: / Statement I: The study of mass communication process is characterized by a macroscopic view of messages. / Statement II: Semiology seeks a microscopic view of deconstructing messages. / In the light of the above statements, choose the Correct Answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is true but Statement II is false  4) Statement I is false but Statement II is true
+   ANSWER: (1) Both Statement I and Statement II are true
+   WHY: Mass communication research takes a macro view of messages and their spread; semiology analyses individual signs and codes in detail (micro). Both are true.
+
+[TWO-STATEMENT] (Mar 2023 · Shift 2) Given below are two statements: / Statement I: John Fiske does not support the way in which the term ‘myth’ is used by Roland Barthes / Statement II: Barthes links ‘myth’ with a capitalist social order which is a statement of falsehood. In light of the above statements, choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both statement I and statement II are correct.  2) Both statement I and statement II are incorrect.  3) Statement I is correct but statement II is incorrect.  4) Statement I is incorrect but statement II is correct.
+   ANSWER: (3) Statement I is correct but statement II is incorrect.
+   WHY: As per the key, I is correct: Fiske does not simply accept Barthes' use of 'myth'. II is incorrect: for Barthes, myth naturalises dominant (bourgeois) meanings; it is not just a 'statement of falsehood'.
+
+[TWO-STATEMENT] (Mar 2023 · Shift 1) Given below are two statements: / Statement I: According to some experts, communication reflects the primary group affiliation of a person. / Statement II: Communication should be understood within the broad social structure and process. / In the light of the above statements, choose the Correct Answer from the options given below:
+   OPTIONS: 1) Both statement I and Statement II are correct  2) Both statement I and Statement II are incorrect  3) Statement I is correct but statement II is incorrect  4) Statement I is incorrect but statement II is correct
+   ANSWER: (1) Both statement I and Statement II are correct
+   WHY: Both are correct: communication reflects a person's primary groups (family, peers), and it must be understood within the wider social structure.
+
+[TWO-STATEMENT] (2022 · Shift 2) Given below are two statements / Statement I: In communication, codes have never neutral in their reception. / Statement II: Codes always represent meaning, reflecting partiality. In light of the above statemen choose the Correct Answer from the options given below
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is true but Statement II is false  4) Statement I is false but Statement II is true
+   ANSWER: (1) Both Statement I and Statement II are true
+   WHY: Codes are never neutral: they carry meanings that reflect a point of view, so both statements are true.
+
+[TWO-STATEMENT] (2021 · Shift 2) Given below are two statements: / Statement I: Society plays a key part in the shaping of communication process. / Statement II: Communication is concerned with the production, distribution and formation of public knowledge in society. / In the light of the above statements, choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct but Statement II is incorrect  4) Statement I is incorrect but Statement II is correct
+   ANSWER: (1) Both Statement I and Statement II are correct
+   WHY: Both are correct: society shapes how communication works, and communication produces, distributes and forms public knowledge.
+
+[MULTI-STATEMENT] (Oct 2021) Which of the following are true in respect of communication? It is (A filtering process / (B) barrierless process / (C) life-long process / (D) universal process (E collective process
+   OPTIONS: 1) (A), (B), (C) only  2) (B), (C), (D) only  3) (C), (D), (E) only  4) (D), (E), (A) only
+   ANSWER: (3) (C), (D), (E) only
+   WHY: Communication is lifelong (C), universal (D) and collective/social (E). It is never free of barriers.
+
+[DIRECT] (Jun 2024) Description of ‘actual words, written or spoken, used to tell a story’ and images or pictures come under the category of
+   OPTIONS: 1) Discourse  2) Event  3) Law  4) Performance
+   ANSWER: (1) Discourse
+   WHY: Discourse = the actual words (written/spoken) and images used to tell a story — the "how" of telling. In narrative theory, story = what happens (events), discourse = how it is presented.
+
+[DIRECT] (Jun 2024) The general context of communication is known as communication -
+   OPTIONS: 1) situation  2) position  3) praxis  4) convention
+   ANSWER: (1) situation
+   WHY: The communication situation is the general context in which communication happens — the setting, participants and purpose taken together.
+
+[DIRECT] (Jun 2024) Which of the following are essential elements of mass communication? / a. Electronic observation / b. Technological medium / c. Large audience / d. Professional communicators / e. Organizational structure / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Only a, b, e  2) Only a, c, d  3) Only a, c, d, e  4) Only b, c, d, e
+   ANSWER: (4) Only b, c, d, e
+   WHY: Mass communication needs a technological medium, a large heterogeneous audience, professional communicators and an organisational structure (media house). "Electronic observation" is not an element.
+
+[DIRECT] (Jun 2024) Which of the following, in communication, are the rhetorical structures’? a. paralanguage b. clusters c. form d. genre e. narrative / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Only a, b, c, d  2) Only b, c, d, e  3) Only a, c, e  4) Only a, d, e
+   ANSWER: (2) Only b, c, d, e
+   WHY: Rhetorical structures (Sonja Foss) include clusters, form, genre and narrative. Paralanguage (tone, pitch) is a non-verbal element, not a rhetorical structure.
+
+[DIRECT] (Dec 2023) When the primary function of communication is to convey new information, it is known as:
+   OPTIONS: 1) Subliminal function  2) Single task function  3) Referential function  4) Differential function
+   ANSWER: (3) Referential function
+   WHY: Roman Jakobson's functions of language: Referential (conveys information/content), Emotive (speaker's feelings), Conative (influences receiver), Phatic (keeps channel open), Metalingual (code), Poetic (message form).
+
+[DIRECT] (Dec 2023) One of the four maxims of conversation, quantity maxim reflects the right amount of:
+   OPTIONS: 1) Paradigms  2) Syntagms  3) Similes  4) Information
+   ANSWER: (4) Information
+   WHY: H.P. Grice's Cooperative Principle has four maxims: Quantity (right amount of information), Quality (truthfulness), Relation (relevance), Manner (clarity). Memory trick: "QQRM".
+
+[DIRECT] (Dec 2023) Which of the following contextual factors determine meaning in communication behaviour? / A. Physical location / B. Participants / C. Preceding events / D. Nonfunctional goals / E. Absence of audience / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C only  2) B, C and D only  3) C, D and E only  4) A, D and E only
+   ANSWER: (1) A, B and C only
+   WHY: Context that shapes meaning includes physical setting/location, the participants and preceding events (history of the interaction). "Nonfunctional goals" and "absence of audience" are not contextual factors.
+
+[DIRECT] (Dec 2023) Which of the following belong to the field of proxemics in communication? / A. Facial Expressions / B. Crowding / C. Territoriality / D. Personal space / E. Eye Contact / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C only  2) B, C and D only  3) C, D and E only  4) A, D and E only
+   ANSWER: (2) B, C and D only
+   WHY: Proxemics (Edward T. Hall) = study of use of space: personal space, territoriality and crowding. Facial expressions belong to kinesics; eye contact is oculesics.
+
+[DIRECT] (Jun 2025) When a person is talking to himself/herself or contemplating or dreaming while in sleep, then this type of communication is known as
+   OPTIONS: 1) Inter-personal  2) Intra-personal  3) Intra-cultural  4) Inter-cultural
+   ANSWER: (2) Intra-personal
+   WHY: Intra-personal communication happens within oneself — self-talk, thinking, contemplating, dreaming. Inter-personal is between two or more people.
+
+[DIRECT] (Jun 2025) If the sender has not formulated the idea, thought or message in proper manner, it can result into a barrier in communication. The barrier occurs at what level?
+   OPTIONS: 1) Transmission stage  2) At the end of the decoder  3) At the level of the encoder  4) Technical stage
+   ANSWER: (3) At the level of the encoder
+   WHY: If the message/idea is not properly formulated by the sender, the barrier arises at the encoding stage — i.e., at the level of the encoder (sender).
+
+[DIRECT] (Jun 2025) As of February 28, 2025, write the highest grossing Indian films starting from highest grossing to the lowest grossing. / A. Baahubali-2 / B. RRR / C. Pushpa-2 / D. KGF – Chapter 2 / E. Dangal / Choose the correct answer from the options given below:
+   OPTIONS: 1) E, A, C, B, D  2) A, B, C, D, E  3) B, A, D, E, C  4) D, B, C, A, E
+   ANSWER: (1) E, A, C, B, D
+   WHY: Highest-grossing Indian films (worldwide, Feb 2025): Dangal > Baahubali 2 > Pushpa 2 > RRR > KGF Chapter 2. (A current-affairs type question.)
+
+[DIRECT] (Jun 2025) What among the following are some media organisations? / A. Registrar of Newspaper for India (RNI) / B. National Institute of Fashion Technology (NIFT) / C. The Press Council of India (PCI) / D. Audit Bureau of Circulation Ltd (ABC) / E. University School of Mass Communication (USMC) / Choose the correct answer from the options given below:
+   OPTIONS: 1) B and E Only  2) A and B Only  3) A, C and D Only  4) A, B and C Only
+   ANSWER: (3) A, C and D Only
+   WHY: RNI (Registrar of Newspapers for India), Press Council of India and Audit Bureau of Circulations are media organisations. NIFT is a fashion institute; USMC is a university school.
+
+[DIRECT] (Dec 2025) Which of the following Principles are true for a typical communication process?
+   OPTIONS: 1) Communication messages are both verbal and non-verbal.  2) The communication process does not involve mutual influence.  3) Communication messages can be intentional or unintentional.  4) Communication is both complex and subtle.
+   ANSWER: (3) Communication messages can be intentional or unintentional.
+   WHY: All the statements except 2 are standard principles; the key marks option 3 — communication messages can be intentional or unintentional (you cannot NOT communicate). Communication always involves mutual influence.
+
+[DIRECT] (Dec 2025) Planned publicity that spreads spontaneously and rapidly 'by word of mouth' (but also by social network sites) throughout a potential media consumer market, refers to:
+   OPTIONS: 1) News  2) Viral Advertising  3) Communique  4) Rejoinder
+   ANSWER: (2) Viral Advertising
+   WHY: Viral advertising/marketing = planned publicity that spreads rapidly by word of mouth and social networks, like a virus.
+
+[DIRECT] (Dec 2025) The mental or psychological recasting of a message so that its meaning is in line with a person's beliefs and attitudes, is.
+   OPTIONS: 1) Selective Perception  2) Assertion  3) Lobbying  4) Reflection
+   ANSWER: (1) Selective Perception
+   WHY: Selective perception = interpreting a message so it fits one's existing beliefs/attitudes (along with selective exposure and selective retention).
+
+[DIRECT] (Jun 2026) ‘Communication is a process which increases commonality, but also requires elements of commonality for it to occur at all’. Who defined this statement?
+   OPTIONS: 1) Jim Owens  2) Denis McQuail  3) Marshall McLuhan  4) Raymond Williams
+   ANSWER: (2) Denis McQuail
+   WHY: This line is from Denis McQuail's writing on communication and society: communication increases what people share in common, yet some common ground (language, signs, meanings) must already exist for it to happen.
+
+[DIRECT] (Jun 2026) Individual reflection, contemplation and meditation are the examples of which of the following types of communication?
+   OPTIONS: 1) Interpersonal Communication  2) Group Communication  3) Intrapersonal Communication  4) Mass Communication
+   ANSWER: (3) Intrapersonal Communication
+   WHY: Intrapersonal communication is communication within oneself — thinking, reflecting, meditating, self-talk. Example: deciding silently what to say before an interview.
+
+[DIRECT] (Jun 2026) Which among the following are known as Interpersonal Communication? / A. Direct / B. Face-to-face / C. Communication between two persons / D. Indirect / E. Communication with self / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and E only  2) D and E only  3) A, B and C only  4) B, C and D only
+   ANSWER: (3) A, B and C only
+   WHY: Interpersonal communication is direct, face-to-face communication between two persons (A, B, C). Communication with self is intrapersonal, and indirect communication through media is mass/mediated communication.
+
+[DIRECT] (Sep 2026) “Communication does not consist of the transmission of meaning. Meanings are not transmitted or transferable. Only messages are transmitted and meanings are not in the message, they are in the message users.” Who has made the above statement ?
+   OPTIONS: 1) Denis McQuail  2) Raymond Williams  3) Berlo  4) Harold D. Lasswell
+   ANSWER: (3) Berlo
+   WHY: David Berlo (SMCR model, 1960) argued that meanings are in people, not in messages; only messages are transmitted. Example: the word "cool" can mean cold or stylish depending on the listener.
+
+[DIRECT] (Sep 2026) A pictorial presentation to show the structure of communication process in which various elements are linked; is known as __________.
+   OPTIONS: 1) Theory  2) Press Conference  3) Model  4) Propaganda
+   ANSWER: (3) Model
+   WHY: A model is a pictorial/diagrammatic representation showing how the elements of the communication process (sender, message, channel, receiver, feedback) are linked. A theory explains; a model shows the structure.
+
+[DIRECT] (Sep 2026) According to the book “The Dynamics of Mass Communication” by Dominick (1990), what are the main functions of media ? / A. Surveillance / B. Agriculture based knowledge / C. Interpretation / D. Geo–Climatic information / E. Entertainment / Choose the correct answer from the options given below :
+   OPTIONS: 1) B and D Only  2) A, B and C Only  3) A, C and E Only  4) B, C and D Only
+   ANSWER: (3) A, C and E Only
+   WHY: Dominick listed the functions of mass media as surveillance, interpretation, linkage, transmission of values (socialisation) and entertainment. Agriculture knowledge and geo-climatic information are not listed functions. So A, C and E.
+
+[DIRECT] (2026) What are the communication media?
+   OPTIONS: 1) A conference or a Meeting  2) Advertisers and Camera Crew  3) Newspapers, Radio, Video and Television  4) Mela or Procession
+   ANSWER: (3) Newspapers, Radio, Video and Television
+   WHY: Media are the channels that carry messages to audiences – newspapers, radio, video and TV. Meetings and melas are settings, and advertisers/crew are people, not media.
+
+[DIRECT] (2026) Which of the following are traditional forms of communication? / A. Street plays / B. Puppetry / C. Nautanki / D. Posters / E. Single screen film theaters
+   OPTIONS: 1) D and E Only  2) B, C and D Only  3) C, D and E Only  4) A, B and C Only
+   ANSWER: (4) A, B and C Only
+   WHY: Street plays, puppetry and Nautanki are traditional folk media (A, B, C). Posters and single-screen cinemas are modern print/electronic media.
+
+[DIRECT] (2026) What among the following are sources of News/News Agencies? / A. Reuters / B. Associated Press / C. United News of India / D. National Institute of Design / E. Asian Academy of Film and Television
+   OPTIONS: 1) A, B and C Only  2) D and E Only  3) B, C and D Only  4) C, D and E Only
+   ANSWER: (1) A, B and C Only
+   WHY: Reuters, AP and UNI are news agencies (A, B, C). NID is a design institute and AAFT a media training school.
+
+[DIRECT] (2026) 'Who; Says what; In which channel; To whom; With what effect?' The above communication model was given by:
+   OPTIONS: 1) Aristotle  2) Shannon and Weaver  3) Harold D. Lasswell  4) Osgood and Schramm
+   ANSWER: (3) Harold D. Lasswell
+   WHY: 'Who says what in which channel to whom with what effect' is Harold Lasswell's verbal model (1948). Shannon–Weaver is the mathematical model with noise.
+
+[DIRECT] (2026) People who exercise influence over decisions made by others are known as:
+   OPTIONS: 1) Opinion Followers  2) Transmitters  3) Receivers  4) Opinion Leaders
+   ANSWER: (4) Opinion Leaders
+   WHY: In the two-step flow (Lazarsfeld & Katz), opinion leaders take in media messages and influence the decisions of others.
+
+[DIRECT] (2026) McLuhan's conception of a new form of social organization emerging due to instantaneous electronic media connecting the entire world into one great social, political, and cultural system, is known as:
+   OPTIONS: 1) Global Village  2) Global City  3) Global District  4) Global Block
+   ANSWER: (1) Global Village
+   WHY: McLuhan called the world joined by instant electronic media a 'global village' (The Gutenberg Galaxy, 1962).
+
+[DIRECT] (Dec 2024) In the context of digital communication, which of the following are examples of simplex type of communication? / A. Radio broadcast / B. Television broadcast / C. Computer to Printer communication / D. Keyboard to Computer communication / E. Walkie-Talkie communication
+   OPTIONS: 1) E Only  2) A, B, C and D Only  3) A, C and E Only  4) D and E Only
+   ANSWER: (2) A, B, C and D Only
+   WHY: Simplex = one-way only. Radio, TV broadcast, computer-to-printer and keyboard-to-computer are one-way (A–D). A walkie-talkie is half-duplex (both ways, one at a time).
+
+[DIRECT] (Dec 2024) One of the major barriers in organizational communication is:
+   OPTIONS: 1) Semantic distortion  2) Effective downward communication  3) Immediate feedback  4) Flexible human environment
+   ANSWER: (1) Semantic distortion
+   WHY: Semantic distortion – the receiver reads a different meaning from the sender's words – is a classic barrier. The other options help communication.
+
+[DIRECT] (Dec 2024) Which of the following helps in improving communication? / A. Not paying attention to others' ideas / B. Comprehensible encoding / C. Clarifying the purpose of the message / D. Identifying the needs of the receiver / E. Ignoring the receiver's emotions
+   OPTIONS: 1) A, B, C Only  2) B, C, D Only  3) C, D, E Only  4) A, D, E Only
+   ANSWER: (2) B, C, D Only
+   WHY: Clear encoding, a clear purpose and knowing the receiver's needs (B, C, D) improve communication; ignoring ideas or emotions creates barriers.
+
+[DIRECT] (Dec 2024) In the line organisation, the best suited communication (flow) is
+   OPTIONS: 1) Horizontal  2) Upward  3) Downward  4) Gestural
+   ANSWER: (3) Downward
+   WHY: Line organisation is a chain of command from top to bottom, so communication flows mainly downward (orders and instructions).
+
+[DIRECT] (2024 · Shift 2) As a mode of communication, drama has four forms from the western perspective. They are: / (A) Tragedy / (B) Comedy / (C) Serious drama / (D) Melodrama / (E) Character drama
+   OPTIONS: 1) (A), (B), (C), (D) Only  2) (B), (C), (E) Only  3) (A), (C), (D), (E) Only  4) (A), (B), (D), (E) Only
+   ANSWER: (1) (A), (B), (C), (D) Only
+   WHY: In the Western tradition, drama is classified as tragedy, comedy, serious drama and melodrama (A–D). 'Character drama' is not one of the four.
+
+[DIRECT] (2024 · Shift 2) A cartoon is of:
+   OPTIONS: 1) High definition  2) Low definition  3) Neutral definition  4) Negative definition
+   ANSWER: (2) Low definition
+   WHY: McLuhan calls a cartoon low-definition: it gives little visual detail, so the viewer fills in the rest (a 'cool' medium).
+
+[DIRECT] (2024 · Shift 2) Which of the following concepts are related to mass communication ? / (A) Global village / (B) Medium is the message / (C) The extension of man / (D) Pop culture prophet
+   OPTIONS: 1) (A), (D) Only  2) (A), (B) and (C) Only  3) (B), (C) and (D) Only  4) (A) and (B) Only
+   ANSWER: (2) (A), (B) and (C) Only
+   WHY: 'Global village', 'the medium is the message' and 'extensions of man' are McLuhan's mass-communication concepts (A, B, C). 'Pop culture prophet' is a nickname for McLuhan, not a concept.
+
+[DIRECT] (2024 · Shift 2) The period of time when a communication network becomes inoperative, is referred to as:
+   OPTIONS: 1) Time fit  2) Uptime  3) Downtime  4) Loadtime
+   ANSWER: (3) Downtime
+   WHY: Downtime is the period when a network or system is not working; uptime is the time it works.
+
+[DIRECT] (Jun 2023 · Shift 2) Which of the following features of narrowcasting? / A. Large area of reach / B. Weak reception / C. Limited reach in terms of geographical area / D. Noise free / E. Appropriate for specialised media channels
+   OPTIONS: 1) A, B, C only  2) B, C, D only  3) A, C, D only  4) C, D, E only
+   ANSWER: (4) C, D, E only
+   WHY: Narrowcasting targets a small, specific audience: limited reach (C), clear/noise-free reception (D) and suitability for specialised channels (E). Wide reach is broadcasting.
+
+[DIRECT] (Jun 2023 · Shift 2) In films, the elements of silence is identified as?
+   OPTIONS: 1) Aural syntagm  2) Aural paradigm  3) Aural position  4) Aural resistance
+   ANSWER: (2) Aural paradigm
+   WHY: In film semiotics, silence is one of the possible sound choices (sound vs silence) at a point – a choice from the aural paradigm. A syntagm is the sequence/arrangement.
+
+[DIRECT] (Jun 2023 · Shift 2) media literacy is considered as a?
+   OPTIONS: 1) Corporate campaign  2) Limited objective  3) Temporary fad  4) Continuous process
+   ANSWER: (4) Continuous process
+   WHY: Media keep changing, so media literacy (accessing, analysing, evaluating media) must keep being learnt – a continuous process.
+
+[DIRECT] (Jun 2023 · Shift 2) which of the following are the types of implicit memory? / A. Semantic memory / B. Procedural memory / C. Priming / D. Episodic memory / E. Classical conditioning effects
+   OPTIONS: 1) A and D  2) C, D and E  3) B, C and E  4) A and B
+   ANSWER: (3) B, C and E
+   WHY: Implicit (non-declarative) memory works without conscious recall: procedural memory, priming and classical conditioning (B, C, E). Semantic and episodic are explicit memory.
+
+[DIRECT] (Jun 2023 · Shift 1) The audiences of digital media are affected by?
+   OPTIONS: 1) Limited geographical area  2) Fragmentation  3) Passive messages  4) Identity - crisis
+   ANSWER: (2) Fragmentation
+   WHY: Digital media spread audiences across countless platforms and niches – audience fragmentation. Digital media are not bound to a limited area.
+
+[DIRECT] (Jun 2023 · Shift 1) In films, close-ups are termed as
+   OPTIONS: 1) Pro-active paradigms  2) Static paradigms  3) Visual paradigms  4) Altered paradigms
+   ANSWER: (3) Visual paradigms
+   WHY: A close-up is one choice from the set of possible shots (close-up, mid, long), i.e. a visual paradigm.
+
+[DIRECT] (Jun 2023 · Shift 1) Which of the following are the distinguishable features of Buddhist concept of communication? / A. Unidirectional / B. Process – oriented / C. Competitiveness / D. Creation of meaning / E. Behaviour - centered
+   OPTIONS: 1) A, B, C only  2) B, C, D only  3) C, D, E only  4) B, D, E only
+   ANSWER: (4) B, D, E only
+   WHY: The Buddhist view sees communication as a process (B) of creating shared meaning (D), linked to right conduct/behaviour (E). It is not one-way or competitive.
+
+[DIRECT] (Mar 2023 · Shift 2) To gain a good vocabulary for effective communication, learners should depend upon?
+   OPTIONS: 1) Teachers  2) Backbenchers  3) Their own initiatives  4) Outside tutors
+   ANSWER: (3) Their own initiatives
+   WHY: Teachers and tutors can guide, but vocabulary grows mainly through the learner's own reading and practice.
+
+[DIRECT] (Mar 2023 · Shift 2) __________ are made at the level of connotation, in communication.
+   OPTIONS: 1) Complexities  2) False perceptions  3) Value judgement  4) Deceitful creation
+   ANSWER: (3) Value judgement
+   WHY: Denotation is the literal meaning; connotation adds cultural associations, where value judgements are made.
+
+[DIRECT] (Mar 2023 · Shift 2) Which of the following are the characteristics of virtual interaction? / A. Time-zone constraints are abundant within a small country. / B. It is aspatial. / C. It is spatial. / D. Mutual presence is redundant. / E. Virtual interaction through some system is asynchronous.
+   OPTIONS: 1) A, B and C only  2) B, C and D only  3) C, D and E only  4) B, D and E only
+   ANSWER: (4) B, D and E only
+   WHY: Virtual interaction is not tied to place (aspatial, B), needs no physical co-presence (D), and often runs asynchronously (E). Time zones within a small country are not 'abundant'.
+
+[DIRECT] (Mar 2023 · Shift 2) In communication, paradigms are the basis of
+   OPTIONS: 1) Numbers  2) Syntagms  3) Syntax  4) Punctuations
+   ANSWER: (2) Syntagms
+   WHY: Paradigms are the sets of choices; the units chosen from them are combined into syntagms (sequences). So paradigms underlie syntagms.
+
+[DIRECT] (Mar 2023 · Shift 1) The three divisions of signs identified by Charles Pierce are: / A. Modular / B. Prescriptive / C. Iconic / D. Indexical / E. Symbolic
+   OPTIONS: 1) A, B, C  2) B, C, D  3) C, D, E  4) A, B, E
+   ANSWER: (3) C, D, E
+   WHY: C. S. Peirce divided signs into icon (resemblance), index (causal link) and symbol (convention) – C, D, E.
+
+[DIRECT] (Mar 2023 · Shift 1) Western concepts of communication are based on
+   OPTIONS: 1) Collectivism  2) Individualism  3) Impressionism  4) Absolutism
+   ANSWER: (2) Individualism
+   WHY: Western communication models stress the individual sender, self-expression and persuasion – individualism. Eastern views lean towards collectivism and harmony.
+
+[DIRECT] (Mar 2023 · Shift 1) When media create pictures in the head, they act as?
+   OPTIONS: 1) Corporate agenda setters  2) Political representatives  3) Tools of dissonance  4) Agents of consonance
+   ANSWER: (4) Agents of consonance
+   WHY: When media create 'pictures in our heads' (Lippmann), they make audiences' views of the world similar – they act as agents of consonance.
+
+[DIRECT] (2022 · Shift 2) Communicative power is meaningful only in the network of.
+   OPTIONS: 1) Social relations  2) Ethical resistance  3) Restrictive freedom  4) Political oneupmanship
+   ANSWER: (1) Social relations
+   WHY: Communicative power has meaning only within a network of social relations between people.
+
+[DIRECT] (2022 · Shift 2) Referential framing connects communication media with
+   OPTIONS: 1) Fantasy world  2) Reality  3) Self-regulation  4) Morality disruptions
+   ANSWER: (2) Reality
+   WHY: Referential framing ties media content to the real world it refers to, i.e. reality.
+
+[DIRECT] (2022 · Shift 2) The key features of the interaction model of communication are: / A. It is a two-way process / B. The physical context of communication is unimportant. / C. The psychological context of communication is always taken into account / D. Feedback is not a response to the message received. / E. It is less message- focussed.
+   OPTIONS: 1) A, B and C only  2) B. C and D only  3) A, C and E only  4) C, D and E only
+   ANSWER: (3) A, C and E only
+   WHY: The interaction model is two-way (A), considers psychological context (C) and is less focused on the message alone (E). Physical context matters, and feedback is a response to the message.
+
+[DIRECT] (2022 · Shift 1) In terms of communication, most online platforms of teaching and learning are:
+   OPTIONS: 1) Synchronous  2) Asynchronous  3) One- to – one  4) Tied to specific time frame
+   ANSWER: (2) Asynchronous
+   WHY: Most online learning platforms (recorded lectures, forums, LMS) let people take part at different times – asynchronous.
+
+[DIRECT] (2022 · Shift 1) Which of the following are barriers to acceptance of communicated messages? / A. Body language with positive vibes / B. Attitude of the listener / C. Values of the decoder / D. Status clash / E. Knowledge stimuli
+   OPTIONS: 1) A, B, C  2) B, C, D  3) C, D, E  4) A, D, E
+   ANSWER: (2) B, C, D
+   WHY: The listener's attitude (B), the decoder's values (C) and status clashes (D) block acceptance of a message. Positive body language and knowledge stimuli help.
+
+[DIRECT] (2021 · Shift 2) When the attitude of the communicator towards self is positive but towards others it is negative, the communicator is said to be?
+   OPTIONS: 1) Self-confident  2) Lacking in self-confidence and authenticity  3) Self-conceited  4) Communicating without confidence and without optimism
+   ANSWER: (3) Self-conceited
+   WHY: Positive about oneself but negative about others ('I'm OK, you're not OK') is self-conceit.
+
+[DIRECT] (2021 · Shift 2) If the action desired in the message is satisfactorily performed or the information is faithfully received. it is said that,
+   OPTIONS: 1) Communication loop has been closed  2) Communication has just begun  3) Communication is successful  4) Communication process is smooth
+   ANSWER: (1) Communication loop has been closed
+   WHY: When the desired action is done or the information is faithfully received, the feedback loop is complete – the communication loop is closed.
+
+[DIRECT] (2021 · Shift 2) Many Voices, one world : Communication and Society : Today and Tomorrow (UNESCO). known as the MacBride commission, is about: / (A) The needs of developing countries (B Industrial growth (C Disarmament and world peace / (D) Balance information flow / (E) International understanding
+   OPTIONS: 1) (A). (D), (E) only  2) (A), (B), and (C) only  3) (A). (C), and (D) only  4) (A), (B), and (D) only
+   ANSWER: (1) (A). (D), (E) only
+   WHY: The MacBride Report (1980) dealt with developing countries' needs (A), a balanced flow of information (D) and international understanding (E) – the NWICO debate.
+
+[DIRECT] (2021 · Shift 1) Which of the following is an example of physical barrier to communication?
+   OPTIONS: 1) Cultural disparity  2) Inattention  3) Verbalism  4) Ill health
+   ANSWER: (4) Ill health
+   WHY: Ill health is a physical (bodily) barrier. Cultural disparity is socio-cultural, inattention is psychological, verbalism is a language barrier.
+
+[DIRECT] (2021 · Shift 1) When in a classroom communication, a teacher shows ability of creativity, correlation and analysis, it belongs to which category of skills?
+   OPTIONS: 1) Thinking skills  2) Expression skills  3) Media utilization skills  4) Human skills
+   ANSWER: (1) Thinking skills
+   WHY: Creativity, correlation and analysis are thinking (cognitive) skills.
+
+[DIRECT] (2021 · Shift 1) Why do we communicate? / (A) For social interaction. / (B) For happiness’s sake. / (C) For messages to be understood. / (D) For sharing of experience. / (E) For protection of traditions.
+   OPTIONS: 1) (A), (C), (E) only  2) (B), (C), (D) only  3) (A), (C), (D) only  4) (A), (B), (E) only
+   ANSWER: (3) (A), (C), (D) only
+   WHY: We communicate to interact socially (A), to be understood (C) and to share experience (D).
+
+[DIRECT] (Dec 2021) Identify the technical term used to describe body language from the following
+   OPTIONS: 1) Proxemics  2) Chronemics  3) Kinesics  4) Haptics
+   ANSWER: (3) Kinesics
+   WHY: Kinesics is the study of body movement and gestures. Proxemics – space, chronemics – time, haptics – touch.
+
+[DIRECT] (Dec 2021) Identify the skills promoted by communication from the following: / (a) Reading and Listening / (b) Listening and helping / (c) Helping and speaking / (d) Speaking and writing
+   OPTIONS: 1) (a) and (b) only  2) (b) and (c) only  3) (a) and (d) only  4) (c) and (d) only
+   ANSWER: (3) (a) and (d) only
+   WHY: The four language skills are listening, speaking, reading and writing; 'reading and listening' and 'speaking and writing' fit, 'helping' does not.
+
+[DIRECT] (Jun 2021) We listen attentively to and favourably interpret messages which boost our self-image, and reject or misinterpret messages which threaten that image. This is called:
+   OPTIONS: 1) communication selectivity  2) change resistance  3) image rationalisation  4) communication distortion
+   ANSWER: (1) communication selectivity
+   WHY: Accepting messages that support our self-image and rejecting those that threaten it is selective perception – communication selectivity.
+
+[DIRECT] (Jun 2021) Gate keeping by media to ensure what audiences consume is indicative of
+   OPTIONS: 1) The audience’s voice in media programming  2) Media’s control on society  3) Feedback received by the media  4) Media’s role in creating culture
+   ANSWER: (2) Media’s control on society
+   WHY: Gatekeeping means the media decide what reaches the audience, showing the media's control over what society consumes.
+
+[DIRECT] (Jun 2021) Which of the following is a characteristic of interpersonal communication?
+   OPTIONS: 1) It is both focused and unfocused  2) It is not participation friendly  3) It is philosophical  4) It is metaphorical
+   ANSWER: (1) It is both focused and unfocused
+   WHY: Interpersonal communication can be focused (purposeful talk) or unfocused (casual exchange), and it is highly participative.
+
+[DIRECT] (Jun 2021) A teacher while offering feedback in a classroom transaction utters ‘No, you are incorrect’. This will be called which type of feedback?
+   OPTIONS: 1) Positive  2) Negative  3) Confirmatory  4) Corrective
+   ANSWER: (2) Negative
+   WHY: 'No, you are incorrect' only says the answer is wrong without guidance, so it is negative feedback; corrective feedback would show how to fix it.
+
+[DIRECT] (Jun 2021) Feedback makes the classroom communication process: / (a) Linear / (b) Circular / (c) Complete / (d) Interactive / (e) Disorganised Code:
+   OPTIONS: 1) (b), (c) and (d)  2) (c), (d) and (e)  3) (d), (e) and (a)  4) (e), (a) and (b)
+   ANSWER: (1) (b), (c) and (d)
+   WHY: Feedback makes classroom communication circular (b), complete (c) and interactive (d) rather than linear.
+
+[DIRECT] (Jun 2021) Iconic production of classroom communication includes:
+   OPTIONS: 1) Telephone  2) E-mail  3) Graphics  4) Scripting
+   ANSWER: (3) Graphics
+   WHY: Iconic means using images that resemble the thing – graphics. Telephone and e-mail are channels; scripting is verbal.
+
+[DIRECT] (Jun 2021) The primary bases of inter-personal power in relation to classroom communication are: / (a) Coercive power / (b) Reward power / (c) Referent power / (d) Legitimate power / (e) Recreational power Code:
+   OPTIONS: 1) (a) and (e)  2) (a), (c) and (e)  3) (b), (d) and (e)  4) (a), (b), (c) and (d)
+   ANSWER: (4) (a), (b), (c) and (d)
+   WHY: French and Raven's bases of power: coercive, reward, referent, legitimate (plus expert). 'Recreational power' is not one.

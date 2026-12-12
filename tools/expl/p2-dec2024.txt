@@ -1,0 +1,100 @@
+1|1|Ricardo's comparative cost model assumes 2 countries, 2 commodities and only ONE factor of production — labour (labour theory of value).
+2|7|RBI's developmental (promotional) role: building financial institutions (NABARD, IDBI, SIDBI), financial inclusion, priority-sector credit — supporting national objectives. Option 1 is its monetary role; 2 regulatory; 3 currency management.
+3|7|SEBI regulations by year: Intermediaries 2008 → REITs 2014 → LODR 2015 → ICDR 2018 → Index Providers 2024. B, C, E, A, D.
+4|9|The Consumer Protection Act, 1986 was enacted on 24 December 1986 (National Consumer Day). It was replaced by the CPA 2019 (effective 20 July 2020).
+5|1|Exchange rate = price of one currency in terms of another (IV); forward market = settlement on a future date (III); arbitrage = riskless profit from price differences (II); direct quote = foreign currency price in home currency units (I), e.g., $1 = ₹84.
+6|8|Highly customer-centric firms are market-driven, value-driven and try to make competitors irrelevant (Blue Ocean thinking). Process-oriented and price-driven are traits of product/sales-centric firms.
+7|4|Net proceeds = 1,10,000 (10% premium). Interest = 10,000. Kd (before tax) = 10,000/1,10,000 = 9.09%. After tax = 9.09% × (1 − 0.5) = 4.54%.
+8|6|Holland's RIASEC: Social → teacher; Conventional → corporate manager/accountant; Investigative → mathematician/scientist; Realistic → mechanic.
+9|1|The Bretton Woods Conference (July 1944) created the IMF and the IBRD (World Bank). WTO came in 1995; ADB in 1966.
+10|6|Robbins' conflict process: potential opposition/incompatibility → cognition & personalisation → intentions → behaviour → outcomes. B, D, E, C, A.
+11|7|PM Jan Dhan Yojana 2014; PM MUDRA 2015; Stand-Up India 2016; PM Vaya Vandana Yojana 2017.
+12|6|Brainstorming is highly task-oriented (focus on generating ideas). It has low money costs, limited interpersonal conflict, but some social pressure (Robbins' comparison of group techniques).
+13|6|Graphic rating scale problems: unclear standards, halo effect, central tendency, leniency/strictness, bias. It is easy to develop and not very time-consuming.
+14|6|Robbins: behavioural symptoms of stress = changes in productivity, absenteeism, turnover, eating/smoking habits, sleep. Lower job satisfaction is a PSYCHOLOGICAL symptom.
+15|6|Markov analysis (transition probability matrix) forecasts internal SUPPLY of personnel. Trend analysis, ratio analysis and managerial judgment are used for DEMAND forecasting.
+16|3|Higher IC → higher satisfaction (I); convex IC → diminishing MRS (II); price line → constant price ratio (IV); IC → same satisfaction along the curve (III).
+17|3|AFC = TFC/Q keeps falling as output rises (rectangular hyperbola) — it can never be U-shaped. AVC, AC and MC are U-shaped.
+18|4|NPV steps: estimate cash outflows → estimate cash inflows → PV of outflows → PV of inflows → NPV = PV inflows − PV outflows. B, C, E, D, A.
+19|10|West Bengal → Chandigarh (state to UT) is inter-state supply → IGST. Puducherry (UT with legislature, treated as a State) → Chennai (Tamil Nadu) is also inter-state → IGST.
+20|10|Sec 194 = dividend; 194C = contractors/sub-contractors; 194E = payments to non-resident sportsmen/sports associations; 194F = repurchase of units by mutual fund/UTI.
+21|5|SD of first n natural numbers = √[(n² − 1)/12] = √[(49 − 1)/12] = √4 = 2.
+22|10|A is true (AY = 12 months from 1 April). D and E are true (an assessee is always a person; a person can be an assessee even without assessable income, e.g., for refund/loss). Rounding off of income is s.288A and of tax is s.288B — so B and C are swapped.
+23|8|Kotler: value-added rises as channel cost rises — Internet (lowest) → retail store → distributors → value-added partners → sales force (highest). C, A, E, D, B.
+24|5|Z-test → difference of means of two large samples (III); chi-square → association between attributes (I); ANOVA → means of more than two groups (IV); Mann–Whitney U → two independent groups, non-parametric (II).
+25|1|An adverse (unfavourable) balance of trade = trade deficit = imports > exports.
+26|9|Promissory note (s.4, NI Act): in writing (A), unconditional undertaking to pay, signed by the maker (D), certain sum of money only (E), to a certain person. B and C are opposite of the law.
+27|1|Comparative cost → David Ricardo; Opportunity cost → Gottfried Haberler; Factor endowment → Heckscher & Ohlin; Absolute advantage → Adam Smith.
+28|5|Snowball sampling (referral chain) is a non-probability method. Simple random, cluster and multi-stage are probability methods.
+29|9|LLP (LLP Act 2008) is a body corporate, a separate legal entity, an artificial legal person with perpetual succession and limited liability of partners. C and D are wrong.
+30|3|TP is maximum when MP = 0. When MP is maximum, TP rises at its fastest rate (point of inflexion). AP is maximum where MP = AP.
+31|2|Vouching = checking entries in the books with documentary evidence (vouchers) to prove authenticity — the "backbone of auditing".
+32|9|IT Act 2000, Sec 2(1): (b) addressee, (c) adjudicating officer, (d) affixing electronic signature, (f) asymmetric crypto system. A-IV, B-III, C-II, D-I.
+33|2|Working capital = CA − CL → CL = 4,00,000 − 2,40,000 = 1,60,000. Current ratio = 4,00,000/1,60,000 = 2.5 : 1.
+34|5|A discrete random variable takes at most countably many values (C); a random variable is a real-valued function defined on the sample space (D); it is an uncertain quantity whose value depends on chance (E).
+35|1|UNCTAD 1964; WTO 1 Jan 1995; NAFTA 1994; ASEAN 1967.
+36|3|Adam Smith — The Wealth of Nations (1776); Alfred Marshall — Principles of Economics (1890); J.R. Hicks — Value and Capital (1939); Leontief — Input-Output Economics.
+37|5|Cooper & Schindler research question hierarchy: management dilemma → management question → research question → investigative questions → measurement questions. C, A, D, E, B.
+38|2|B, D and E are correct. Section 31 (not 25) covers introduction of a partner; and new share = old share − sacrifice (for old partners), so C is wrong.
+39|7|Treasury bills: negotiable, highly liquid (91/182/364 days), assured (risk-free) yield, low transaction cost. They are issued at a DISCOUNT and redeemed at par.
+40|4|Cumulative inflows: 8,000 → 14,000 → 18,000 after 3 years. Remaining 500 out of 2,000 in year 4 = 0.25 year. Payback = 3.25 years.
+41|8|Kotler: Introduction → build selective distribution; Growth → build intensive distribution; Maturity → build more intensive distribution; Decline → phase out unprofitable outlets.
+42|3|Oligopoly: few sellers with many buyers (B), barriers to entry (D), interdependence of firms (E), price rigidity (kinked demand).
+43|9|Contract Act: s.14 free consent → s.15 coercion → s.16 undue influence → s.17 fraud → s.18 misrepresentation. A, E, D, C, B.
+44|5|As per the official key, prefatory items run: letter of transmittal → title page → authorisation statement → executive summary → table of contents.
+45|9|Quasi-contracts (Sec 68–72, Contract Act) rest on the doctrine of unjust enrichment — no one should be unjustly enriched at another's expense.
+46|4|A, C and E are correct. B is reversed (money today is worth MORE than money in future). D is not a valid relation (PV = FV/(1 + r)ⁿ).
+47|6|Official key: A-IV, B-I, C-III, D-II. Note: in Robbins' textbook, accommodating = placing the other's interest above one's own and compromising = each gives up something; the official key pairs them the other way round. Competing (IV) and collaborating (I) are standard.
+48|4|Gross working capital = total investment in current assets. Net working capital = CA − CL.
+49|10|House property: s.23 annual value → s.24 deductions → s.25A arrears/unrealised rent → s.26 co-owned property → s.27 deemed ownership. C, E, B, D, A.
+50|9|Indian Contract Act 1872; Sale of Goods Act 1930; Negotiable Instruments Act 1881; Companies Act 2013.
+51|2|Conservatism = anticipate no profit, provide for all losses (IV); dual aspect = every transaction has two-fold effect (III); business entity = business separate from owner (II); consistency = same policies period to period (I).
+52|4|Factors determining working capital: nature of business, business cycle fluctuations, credit policy, production cycle, seasonality, growth. Long-term finance sources and employee skills are not determinants.
+53|8|Kotler's steps for effective communication: identify target audience → determine objectives → design the message → select channels → decide budget/communication mix. C, E, A, B, D.
+54|5|The standard deviation of the sampling distribution of a statistic is called its Standard Error (e.g., SE of mean = σ/√n).
+55|9|Novation (Sec 62, Contract Act) = substituting a new contract for the existing one; the original contract need not be performed. Remission = accepting less; alteration = changing terms.
+56|7|RBI requires Indian banks (including PSBs) to maintain a CRAR of 9% plus 2.5% capital conservation buffer, i.e., about 11.5%; PSBs were asked to keep 12%, which is the official key (Basel III norms in India are stricter than the 8% global minimum).
+57|7|RBI 1935 → SBI 1955 → NABARD 1982 → SIDBI 1990 → SEBI (statutory) 1992. B, C, E, D, A.
+58|5|Skewness measures lack of symmetry (A). In a positively (right) skewed distribution, Mean > Median > Mode — the mean lies to the right of both median and mode (B, C).
+59|6|Organisational version of Maslow: physiological → workplace conditions; safety → work safety; social → supportive co-workers; esteem → responsibilities; self-actualisation → job challenge. B, C, A, D, E.
+60|6|Formalisation = degree to which jobs are standardised and guided by rules and procedures (Robbins' 6 elements of structure).
+61|10|A: commuted pension of a government employee is fully exempt u/s 10(10A) ✔. B: s.30 covers rent, rates, taxes, repairs, insurance of buildings ✔. E: short-term capital asset is defined in s.2(42A) ✔. Depreciation is s.32 (not 33); capital gain arises only on transfer of a CAPITAL asset.
+62|3|Under every market form the profit-maximising equilibrium condition is MR = MC (with MC cutting MR from below). Options 1–3 are wrong conditions.
+63|6|Hackman & Oldham JCM: experienced meaningfulness comes from skill variety, task identity and task significance. Autonomy → experienced responsibility; feedback → knowledge of results.
+64|3|Returns to scale = all factors changed in the same proportion (long run). Law of variable proportions = only one factor varied (short run).
+65|10|He stays 100 days each year: ≥ 60 days in the PY and ≥ 365 days in the preceding 4 years (400 days) → Resident. But in the preceding 7 years he stayed only 700 days (≤ 729) → Not Ordinarily Resident (RNOR).
+66|10|Section 92C prescribes the methods for computing Arm's Length Price (CUP, Resale Price, Cost Plus, Profit Split, TNMM and other methods).
+67|2|A and E are correct. B describes OVER-subscription; Sec 53 (not 49) prohibits issue at a discount (except sweat equity); forfeited-share balance is ADDED to paid-up capital until reissue (not deducted).
+68|3|For substitutes, cross elasticity is positive: if price of X rises, demand for its substitute Y rises (e.g., tea and coffee).
+69|2|Break-even sales = Actual sales − MoS = 48,000 − 8,000 = 40,000. P/V ratio = Fixed cost/BEP sales = 12,000/40,000 = 30%.
+70|9|FEMA 1999: Central Government regulates payments to persons outside India, RBI can restrict capital-account transactions, and dealings must be through authorised persons. FEMA applies to all of India and to branches/agencies outside India owned by residents, not to Indian citizens living abroad generally.
+71|8|Kotler: perceptions matter more than reality in marketing (B) and consumers are constructive decision-makers influenced by context (D). People perceive the same object DIFFERENTLY; CULTURAL factors (not personal) exert the broadest influence.
+72|5|Experimental research design is the most precise — it controls variables and establishes cause-and-effect. Exploratory is the least structured.
+73|8|Behavioural targeting variables: purchase frequency, quantity, price sensitivity, brand loyalty, usage rate. Income is a demographic variable.
+74|4|Capital structure = the mix of long-term sources: equity, preference capital, debentures and long-term loans. Financial structure includes short-term sources as well.
+75|1|Monetary measures for BoP disequilibrium: monetary contraction (deflation), devaluation/depreciation and exchange control. Abolishing export duties is a non-monetary (trade/fiscal) measure.
+76|9|A contract of indemnity (Sec 124) is a contingent contract — liability arises only if the loss occurs (contingent event), as per Sec 31.
+77|8|A matrix (product-market) organisation suits firms producing many products for many markets — it combines product managers and market managers.
+78|8|Market skimming works when demand is high/inelastic, the high price signals quality and doesn't invite competitors. If the market is highly price-sensitive, penetration pricing is preferred.
+79|10|Steps: determine residential status → compute income under each head → club incomes of spouse/minor → set off & carry forward losses → arrive at Gross Total Income (then deductions → Total Income). E, D, C, B, A.
+80|2|Material cost variance = SC for actual output − AC (IV); price variance = AQ × (SP − AP) (III); usage variance = SP × (SQ − AQ) (II); mix variance = SP × (RSQ − AQ) (I).
+81|10|Sec 90 = bilateral relief (DTAA); Sec 90A = agreements between specified associations; Sec 91 = unilateral relief; Sec 89 = relief for salary arrears.
+82|7|EXIM Bank's value-added services include workshops and seminars on export opportunities, along with research and advisory support, in addition to its lending programmes.
+83|1|Balassa's stages: Free Trade Area → Customs Union → Common Market → Economic Union → Political Union (total integration). B, C, D, E, A.
+84|8|Facebook, Twitter (X) and YouTube are social networking/media platforms. Blogs are a type of content/publishing medium, not a social network (as per key).
+85|2|Process costing with WIP: analyse physical units → statement of equivalent production → cost per equivalent unit → statement of evaluation → process account. E, D, C, B, A.
+86|7|Under IRDA Act 1999 the minimum paid-up capital was ₹100 crore for life/general insurers and ₹200 crore for reinsurers (not ₹300 crore). (Note: the 2015 amendment raised FDI limits; capital norms are now relaxed.)
+87|7|SEBI regulates through regulations, rules, guidelines, schemes, circulars and orders — all of these.
+88|3|Tannenbaum–Schmidt continuum (from most subordinate freedom to most manager control): manager lets subordinates function within limits → defines limits, group decides → presents problem, gets suggestions, decides → offers tentative decision subject to change → sells decision (→ tells). D, A, E, B, C.
+89|2|Prepaid insurance is a representative personal account (it represents the insurer who owes the service). Outstanding and prepaid expenses/income are representative personal accounts.
+90|10|Tax evasion = avoiding tax by illegal means (concealment, false accounts) — punishable. Tax avoidance uses legal loopholes; tax planning is legitimate.
+91|7|Passage-based: a major challenge in India's digital banking is lack of standardisation and interoperability among platforms.
+92|7|Passage-based: the second phase of modern banking began with economic liberalisation (1991), which allowed new private banks.
+93|7|Passage-based: AI helps digital banks through advanced analytics — fraud detection, credit scoring, personalised services.
+94|7|Passage-based: neo banks focus on the unbanked and underbanked segments using digital-only services.
+95|7|Passage-based: lack of standardisation and interoperability causes confusion and inconvenience for customers.
+96|10|GST is a destination-based consumption tax: tax accrues to the state where goods/services are finally consumed, not where they are produced.
+97|10|Cascading effect = "tax on tax": tax charged on a value that already includes tax paid at an earlier stage.
+98|10|GST removes cascading through input tax credit — tax paid on inputs at earlier stages is set off against output tax.
+99|10|GST is an indirect tax, so its burden (incidence) is finally borne by the end consumer.
+100|10|Official key: GST Council. Note: factually, the Central Board of Indirect Taxes and Customs (CBIC, Dept. of Revenue, Ministry of Finance) administers customs, central excise, CGST, IGST and narcotics; the GST Council is the recommending body (Art. 279A). Read the passage carefully on such questions.

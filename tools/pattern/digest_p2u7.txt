@@ -1,0 +1,966 @@
+UNIT p2u7 — 193 PYQs. Formats: {"DIRECT":119,"A-R":8,"MATCH":25,"ORDER":15,"NUMERIC":21,"TWO-STATEMENT":3,"MULTI-STATEMENT":2}
+
+[ORDER] (Dec 2025) Arrange the following committees as per their year of formation in ascending order : / A. Narsimham Committee - I / B. Padmanabhan Committee / C. Verma Committee / D. Saraf Committee / E. Rashid Jilani Committee / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D, E  2) A, E, D, B, C  3) A, E, B, D, C  4) A, D, E, B, C
+   ANSWER: (2) A, E, D, B, C
+   WHY: Narasimham I (1991) → Rashid Jilani (1993) → Saraf (1994) → Padmanabhan (1995, bank inspection) → Verma (1999, weak banks). A, E, D, B, C.
+
+[ORDER] (Jun 2025) Arrange the following Development Financial Institutions in chronological order of their establishment (Old to New). / A. IFCI / B. IDBI / C. NABARD / D. SIDBI / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D  2) B, A, C, D  3) C, D, A, B  4) D, C, B, A
+   ANSWER: (1) A, B, C, D
+   WHY: IFCI 1948 → IDBI 1964 → NABARD 1982 → SIDBI 1990. A, B, C, D.
+
+[ORDER] (Jun 2025) Arrange the following in chronological order of the Milestones achieved by the National Stock Exchange of India: / A. Commencement of Trading in Index options / B. Launch of securities Lending and Borrowing Scheme / C. Commencement of Derivatives Trading in Index Futures / D. Launch of Mutual Fund Service System / E. Launch of S & P CNX Nifty Options:
+   OPTIONS: 1) B, D, E, A, C  2) A, C, E, B, D  3) E, A, C, D, B  4) E, C, A, B, D
+   ANSWER: (4) E, C, A, B, D
+   WHY: NSE milestones: S&P CNX Nifty launched (1996) → index futures (June 2000) → index options (June 2001) → securities lending & borrowing (2008) → Mutual Fund Service System (2009). E, C, A, B, D.
+
+[ORDER] (Jun 2024) Arrange the following banks in an increasing order of their year of formation- / A. State Bank of India / B. Imperial Bank of India / C. Reserve Bank of India / D. Regional Rural Banks / E. Small Finance Bank / Choose the correct answer from the options given below:
+   OPTIONS: 1) E, D, C, B, A  2) E, D, A, B, C  3) B, C, A, D, E  4) C, B, A, D, E
+   ANSWER: (3) B, C, A, D, E
+   WHY: Imperial Bank of India 1921 → RBI 1935 → SBI 1955 → RRBs 1975 → Small Finance Banks 2015–16. B, C, A, D, E.
+
+[ORDER] (Jun 2024) Arrange the following Financial Institution in the increasing order of their date of establishment- / A. NABARD / B. EXIM Bank / C. UTI / D. SIDBI / E. ECGC / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D, E  2) C, B, A, D, E  3) C, A, B, E, D  4) E, C, B, A, D
+   ANSWER: (4) E, C, B, A, D
+   WHY: ECGC 1957 → UTI 1964 → EXIM Bank 1982 (Jan) → NABARD 1982 (July) → SIDBI 1990. E, C, B, A, D.
+
+[ORDER] (Dec 2023) Arrange the steps in the book building process for public issue of shares in India. / a. Determine issue price, market clearing price and price discovery / b. Book runner and syndicate members generate awareness, create demand and run the order book / c. Appointment of the merchant banker and syndicate members (SEBI registerd intermediaries) as underwriters / d. Preparation and filing of red herring propectus with the SEBI for approval / e. Allotment and listing of shares on stock exchange (s) / Choose the correct answer from the option given below:
+   OPTIONS: 1) c, d, b, a, e  2) d, c, a, b, e  3) a, b, c, d, e  4) b, c, d, e, a
+   ANSWER: (1) c, d, b, a, e
+   WHY: Book building: appoint merchant banker (book runner) & syndicate → file red herring prospectus with SEBI → generate demand and run the order book → determine the price (price discovery) → allotment & listing.
+
+[ORDER] (Dec 2023) Arrange the following SBI-sponsored RRBs in an increasing order of their existence since formation. / a. Rajasthan Marudhara Gramin Bank / b. Telangana Gramin Bank / c. Saurashtra Gramin Bank / d. Madhyanchal Gramin Bank / e. Arunachal Pradesh Rural Bank / Choose the correct answer from the option given below:
+   OPTIONS: 1) A, D, B, E, C  2) C, E, D, A, B  3) B, A, C, E, D  4) D, E, A, B, C
+   ANSWER: (2) C, E, D, A, B
+   WHY: By year of formation (as per key): Saurashtra Gramin Bank → Arunachal Pradesh Rural Bank → Madhyanchal Gramin Bank → Rajasthan Marudhara Gramin Bank → Telangana Gramin Bank (formed after Telangana state in 2014).
+
+[ORDER] (Jun 2023) Sequence the following steps in the operational functioning of the Asset Reconstruction Companies (as per SARFAESI Act 2002): / a) Charge a 2 percent management fee / b) Issue security receipts to bank / c) Make payment to bank / d) Buys loans of bank at a discount / e) Carry out the recovery / Choose the correct answer from the options given below:
+   OPTIONS: 1) d, c, a, e, b  2) d, b, e, a, c  3) d, b, c, e, a  4) d, a, b, e, c
+   ANSWER: (2) d, b, e, a, c
+   WHY: ARC working: buys NPAs from banks at a discount → issues security receipts (SRs) to the bank → carries out recovery → charges management fee (~2%) → pays the bank (redeems SRs).
+
+[ORDER] (Jun 2023) Starting from the earliest, sequence the steps taken to develop the money market in India. / a) Introduction of Interest Rate Swaps (IRSs) / b) Introduction of Commercial Paper / c) Introduction of Ways and Means Advances (WMA) linked to bank rate / d) Introduction of Liquidity Adjustment Facility (LAF) / e) Implementation of Real Time Gross Settlement (RTGS) / Choose the correct answer from the options given below:
+   OPTIONS: 1) c, b, d, a, e  2) d, c, b, e, a  3) b, d, c, a, e  4) b, c, d, a, e
+   ANSWER: (4) b, c, d, a, e
+   WHY: Money market milestones: Commercial Paper (1990) → WMA linked to bank rate (1997) → LAF (2000) → Interest Rate Swaps (1999)? As per official key: b, c, d, a, e — RTGS (2004) last.
+
+[ORDER] (Dec 2019) Arrange the following financial institutions in ascending order of their year of establishment: / (a) National Housing Bank / (b) Export-Import Bank of India / (c) NABARD / (d) Unit Trust of India / Choose the correct option from those below:
+   OPTIONS: 1) a – b– c– d  2) b – c– d– a  3) d – b– c– a  4) c – b– d– a
+   ANSWER: (3) d – b– c– a
+   WHY: UTI 1964 → EXIM Bank 1982 (Jan) → NABARD 1982 (July) → NHB 1988. d, b, c, a.
+
+[ORDER] (Dec 2024) Arrange the following Securities Exchange Board of India (SEBI) regulations in ascending order of their enactment: / (A) ICDR regulations / (B) Intermediaries regulations / (C) Real estate investment trusts regulations / (D) Index Providers Regulations / (E) Listing Obligations and Disclosure Requirements Regulations / Choose the correct answer:
+   OPTIONS: 1) B, C, E, A, D  2) D, A, E, C, B  3) A, C, D, E, B  4) B, A, E, D, C
+   ANSWER: (1) B, C, E, A, D
+   WHY: SEBI regulations by year: Intermediaries 2008 → REITs 2014 → LODR 2015 → ICDR 2018 → Index Providers 2024. B, C, E, A, D.
+
+[ORDER] (Dec 2024) Arrange the following institutions in ascending order of their year of establishment: / A. SEBI / B. Reserve Bank of India / C. State Bank of India / D. SIDBI / E. NABARD / Choose the correct answer from the options given below:
+   OPTIONS: 1) C, B, E, A, D  2) B, C, E, D, A  3) B, C, A, E, D  4) E, B, C, D, A
+   ANSWER: (2) B, C, E, D, A
+   WHY: RBI 1935 → SBI 1955 → NABARD 1982 → SIDBI 1990 → SEBI (statutory) 1992. B, C, E, D, A.
+
+[ORDER] (Dec 2024) What is a consequence of the lack of standardization and interoperability in the digital banking ecosystem?
+   OPTIONS: 1) Convenience for customers  2) Increased trust in digital banking  3) Confusion and inconvenience for customers  4) Reduction in transaction costs
+   ANSWER: (3) Confusion and inconvenience for customers
+   WHY: Passage-based: lack of standardisation and interoperability causes confusion and inconvenience for customers.
+
+[ORDER] (Jun 2026) Arrange the following in chronological order of NSE Milestones: / A. Launch of Exchange Traded Funds / B. Launch of Mutual Fund Service System / C. Commencement of Derivatives Trading in Index Futures / D. Launch of Futures and Options on Bank Nifty Index / E. Launch of S&P CNX Nifty / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D, E  2) E, D, C, B, A  3) C, E, A, B, D  4) E, C, A, D, B
+   ANSWER: (4) E, C, A, D, B
+   WHY: NSE milestones: S&P CNX Nifty launched 1996 (E); index futures trading began 2000 (C); first ETF (Nifty BeES) around 2001-02 (A); F&O on Bank Nifty in 2005 (D); Mutual Fund Service System in 2009 (B). So E, C, A, D, B.
+
+[ORDER] (Jun 2026) Arrange the following Acts related to financial sector regulation in India in ascending order on the basis of their year of enactment: / A. The Banking Regulation Act / B. The Pension Fund Regulatory and Development Authority Act / C. Insurance Regulatory and Development Authority of India Act / D. The Securitization and Reconstruction of Financial Assets and Enforcement of Security Interest Act / E. Securities and Exchange Board Act / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, C, E, B, D  2) A, E, C, D, B  3) B, A, E, D, C  4) C, B, E, D, A
+   ANSWER: (2) A, E, C, D, B
+   WHY: Banking Regulation Act 1949 (A); SEBI Act 1992 (E); IRDA Act 1999 (C); SARFAESI Act 2002 (D); PFRDA Act 2013 (B). So A, E, C, D, B.
+
+[MATCH] (Dec 2025) Match List - I with List - II. / List - I / A. EXIM Bank / B. NHB / C. IDBI / D. NABARD / List - II / I. Advancing Credit for agriculture and other economic activities in rural area / II. Financing Exports and Imports / III. Promoting Housing Finance Institution / IV. Financing, Promoting and Developing industries / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-II, B-I, C-IV, D-III  3) A-II, B-III, C-IV, D-I  4) A-II, B-III, C-I, D-IV
+   ANSWER: (3) A-II, B-III, C-IV, D-I
+   WHY: EXIM Bank (1982) → financing exports/imports; NHB (1988) → promoting housing finance institutions; IDBI (1964) → financing & developing industry; NABARD (1982) → agriculture & rural credit.
+
+[MATCH] (Jun 2025) Match the List–I with / List–II: / List–I (Term) / A. Nostro Account / B. Vostro Account / C. Bid / D. Offer / List–II (Explanation) / I. Account held by a foreign bank with a local bank / II. An Indian Bank's Swiss Franc A/C with a bank in Switzerland / III. Price at which the dealer is willing to buy another currency / IV. Price at which the dealer is willing to sell another currency / Choose the correct answer from the options given below:
+   OPTIONS: 1) A–I, B–II, C–III, D–IV  2) A–II, B–I, C–III, D–IV  3) A–III, B–II, C–IV, D–I  4) A–IV, B–III, C–I, D–II
+   ANSWER: (2) A–II, B–I, C–III, D–IV
+   WHY: Nostro ("our account with you") = Indian bank's account abroad, e.g., Swiss franc A/c in Switzerland (II). Vostro ("your account with us") = foreign bank's account with an Indian bank (I). Bid = dealer's buying rate (III); Offer/Ask = dealer's selling rate (IV
+
+[MATCH] (Jun 2024) Match / List-I and / List-II / List I (Institutions) / A. National Housing Bank / B. Industrial Development Bank of India / C. Small Industrial Development Bank of India / D. Industrial Finance Corporation of India / List II (Date of establishment) / I. 01 – 07 – 1964 / II. 01 – 07 – 1948 / III. 02 – 04 – 1990 / IV. 09 – 07 – 1988 / Choose the correct answer from the options given below:
+   OPTIONS: 1) A- I, B-II, C- III, D-IV  2) A- III, B-I, C-IV, D-II  3) A- I, B- IV, C-III, D-II  4) A- IV, B-I, C-III, D-II
+   ANSWER: (4) A- IV, B-I, C-III, D-II
+   WHY: NHB 9 July 1988; IDBI 1 July 1964; SIDBI 2 April 1990; IFCI 1 July 1948.
+
+[MATCH] (Dec 2023) Match List I with / List II: / List I (Asset classes) / a. Asset Class A / b. Asset Class C / c. Asset Class E / d. Asset Class G / List II (Type of Investments) / i. Equity shares of companies traded in futures and options segments / ii. Government securities and state development loans / iii. Alternate Assets / iv. Corporate bonds/debentures which are listed and rated not below A / Choose the correct answer from the option given below:
+   OPTIONS: 1) a-i, b-iv, c-ii, d-iii  2) a-iii, b-ii, c-iv, d-i  3) a-iii, b-iv, c-i, d-ii  4) a-i, b-iii, c-ii, d-iv
+   ANSWER: (3) a-iii, b-iv, c-i, d-ii
+   WHY: NPS (Tier I) asset classes: E = equity (F&O stocks), C = corporate bonds rated ≥ A, G = government securities & SDLs, A = alternative assets (REITs, InvITs, AIFs).
+
+[MATCH] (Jun 2023) Match list I with II list. / List I (Purpose) / A. Study all aspects of Electronic Fund Transfer (EFT) / B. Working group on NBFCs / C. Suggest alternate methods of Lending / D. Expert group on Foreign exchange markets / List II (Committee) / I. Rashid Jilani Committee (1992) / II. Sodhani Committee (1994) / III. Malegam Committee (1995) / IV. Shere Committee (1995) / Choose the correct answer from the question given below:
+   OPTIONS: 1) A-III, B-I, C-II, D-IV  2) A-II, B-I, C-III, D-IV  3) A-I, B-III, C-II, D-IV  4) A-IV, B-III, C-I, D-II
+   ANSWER: (4) A-IV, B-III, C-I, D-II
+   WHY: EFT → Shere Committee (1995); NBFCs → Malegam? (as per key: B-III); alternate lending methods → Rashid Jilani (1992); foreign exchange markets → Sodhani (1994).
+
+[MATCH] (Dec 2019) Match the following Banking Sector reform committees with their respective purpose: / List I (Committee) / (a) Y.V. Reddy Committee / (b) Rashid Jilani Committee / (c) S.M Kelkar Committee / (d) I.T Vaz Committee / List II (Purpose) / (i) Revised method of lending in place of cash credit system / (ii) Rationalization of interest rate on small savings / (iii) Working capital lending norms / (iv) Regional Rural Banks / Choose the correct option from those given below:
+   OPTIONS: 1) (a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)  2) (a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)  3) (a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)  4) (a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)
+   ANSWER: (2) (a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)
+   WHY: Y.V. Reddy Committee → rationalisation of interest on small savings (2001); Rashid Jilani → revised method of lending replacing cash credit (1993); Kelkar → RRBs (1986); I.T. Vaz → working-capital lending norms (1995).
+
+[MATCH] (Dec 2024) Match the LIST-I with / LIST-II / LIST-I (Financial Inclusion Yojana) / A. PM Jan Dhan / B. PM Mudra / C. Stand Up India / D. Vaya Vandana / LIST-II (Year) / I. 2016 / II. 2014 / III. 2017 / IV. 2015 / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-II, B-IV, C-I, D-III  2) A-II, B-I, C-IV, D-III  3) A-IV, B-I, C-III, D-II  4) A-II, B-III, C-I, D-IV
+   ANSWER: (1) A-II, B-IV, C-I, D-III
+   WHY: PM Jan Dhan Yojana 2014; PM MUDRA 2015; Stand-Up India 2016; PM Vaya Vandana Yojana 2017.
+
+[MATCH] (Jun 2026) Match the LIST-I with / LIST-II / LIST-I (Development Financial Institution Name) / A. Industrial Finance Corporation of India Limited / B. Industrial Development Bank of India / C. National Bank for Agriculture and Rural Development / D. Small Industries Development Bank of India / LIST-II (Establishment Year) / I. 1948 / II. 1964 / III. 1982 / IV. 1990 / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-IV, B-III, C-II, D-I  3) A-II, B-I, C-IV, D-III  4) A-IV, B-III, C-I, D-II
+   ANSWER: (1) A-I, B-II, C-III, D-IV
+   WHY: IFCI was set up in 1948 (India's first DFI), IDBI in 1964, NABARD in 1982 (on the CRAFICARD recommendation) and SIDBI in 1990 (as an IDBI subsidiary). So A-I, B-II, C-III, D-IV.
+
+[MATCH] (Jun 2026) Match the LIST-I with / LIST-II / LIST-I (Year) / A. 1994 / B. 1995 / C. 1997 / D. 2003 / LIST-II (Reforms in Government Securities Market) / I. Introduction of Trading in Government Securities on Stock Exchange / II. Introduction of Ways and Means Advances Scheme / III. Introduction of Delivery versus Payment System / IV. Setting up of Securities Trading Corporation of India / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-IV, B-III, C-II, D-I  3) A-I, B-IV, C-II, D-III  4) A-III, B-II, C-IV, D-I
+   ANSWER: (2) A-IV, B-III, C-II, D-I
+   WHY: 1994 = Securities Trading Corporation of India set up (IV); 1995 = Delivery versus Payment (DvP) system introduced (III); 1997 = Ways and Means Advances replaced ad hoc treasury bills (II); 2003 = trading in G-secs started on stock exchanges (I).
+
+[MATCH] (Dec 2014 · Paper II) Match / List-I (Event) with / List-II (Year): / List I: / (a) RBI Nationalization | / (b) Imperial Bank Nationalization | / (c) Nationalization of 14 Commercial Banks | / (d) Establishment of IDBI / List II: / (i) 1964 | / (ii) 1949 | / (iii) 1955 | / (iv) 1969
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–ii, b–iii, c–i, d–iv  3) a–iii, b–ii, c–iv, d–i  4) a–ii, b–iii, c–iv, d–i
+   ANSWER: (4) a–ii, b–iii, c–iv, d–i
+   WHY: RBI was nationalised on 1 Jan 1949 (a–ii). The Imperial Bank became SBI in 1955 (b–iii). Fourteen banks were nationalised in July 1969 (c–iv), and IDBI was set up in 1964 (d–i).
+
+[MATCH] (Dec 2015 · Paper II) Match the items of List-I with / List-II in terms of functions of a bank: / List-I (Activities): / (a) Underwriting | / (b) Transfer of funds | / (c) Overdraft | / (d) Recurring Deposits / List-II (Functions): / (i) Primary Functions | / (ii) Granting Advances | / (iii) Utility Functions | / (iv) Agency Functions
+   OPTIONS: 1) a–i, b–ii, c–iv, d–iii  2) a–iv, b–iii, c–ii, d–i  3) a–iii, b–iv, c–ii, d–i  4) a–ii, b–iv, c–iii, d–i
+   ANSWER: (3) a–iii, b–iv, c–ii, d–i
+   WHY: Underwriting securities is a general utility service (iii). Transferring and remitting funds for customers is an agency function (iv). An overdraft is a way of granting advances (ii). Accepting recurring deposits is a primary function (i).
+
+[MATCH] (Dec 2018) Match List I with List II. / List I: / (a) NPA | / (b) SLR | / (c) Repo rate | / (d) CRR / List II: / (i) The percentage of deposits to be kept with RBI in the form of cash | / (ii) The rate at which RBI lends money to commercial banks | / (iii) Loans and advances not paid for more than 90 days | / (iv) The percentage of net demand and time liabilities to be kept in the form of liquid assets
+   OPTIONS: 1) a–iii, b–ii, c–iv, d–i  2) a–iii, b–iv, c–ii, d–i  3) a–iii, b–iv, c–i, d–ii  4) a–ii, b–iii, c–iv, d–i
+   ANSWER: (2) a–iii, b–iv, c–ii, d–i
+   WHY: An NPA is a loan overdue for more than 90 days. SLR is the share of NDTL held in liquid assets such as cash, gold and approved securities. Repo is RBI's short-term lending rate to banks against securities. CRR is the cash balance banks keep with RBI.
+
+[MATCH] (Jan 2017 · Paper II) Match List-I with / List-II regarding evaluation of project applications. / List I: / (a) Managerial Appraisal | / (b) Economic Appraisal | / (c) Financial Appraisal | / (d) Technical Appraisal / List II: / (i) Analysis of working results | / (ii) Disposal of factory effluents | / (iii) Analysis about traits of an entrepreneur | / (iv) Analysis on employment potential
+   OPTIONS: 1) a–i, b–ii, c–iv, d–iii  2) a–ii, b–i, c–iii, d–iv  3) a–iii, b–iv, c–i, d–ii  4) a–iv, b–iii, c–ii, d–i
+   ANSWER: (3) a–iii, b–iv, c–i, d–ii
+   WHY: Managerial appraisal looks at the promoter's ability; economic appraisal at wider benefits like jobs; financial appraisal at projected working results; technical appraisal at plant, technology and effluent disposal.
+
+[MATCH] (Jan 2017 · Paper II) Match Column-I with Column-II. Column I: / (a) Relationship Banking | / (b) Merchant Banking | / (c) Indigenous Banking | / (d) Development Banking Column II: / (i) Dealing in hundis and acceptance of deposits | / (ii) Widening the entrepreneurial base and assisting a rapid rate of industrial growth | / (iii) Engaged in the business of issue management | / (iv) Creating, maintaining and enhancing strong relationships with customers
+   OPTIONS: 1) a–iv, b–ii, c–i, d–iii  2) a–ii, b–iv, c–iii, d–i  3) a–iv, b–iii, c–i, d–ii  4) a–ii, b–i, c–iv, d–iii
+   ANSWER: (3) a–iv, b–iii, c–i, d–ii
+   WHY: Relationship banking – long-term customer relationships; merchant banking – issue management; indigenous bankers – hundis and deposits; development banks – promoting industry and new entrepreneurs.
+
+[MATCH] (Jan 2017 · Paper III) Match / List-I (institution) with / List-II (year of establishment). / List I: / (a) IFCI | / (b) SIDBI | / (c) NABARD | / (d) EXIM Bank / List II: / (i) 1981 | / (ii) 1982 | / (iii) 1948 | / (iv) 1990
+   OPTIONS: 1) a–iii, b–i, c–ii, d–iv  2) a–iv, b–ii, c–iii, d–i  3) a–iv, b–iii, c–ii, d–i  4) a–iii, b–iv, c–ii, d–i
+   ANSWER: (4) a–iii, b–iv, c–ii, d–i
+   WHY: IFCI 1948 (India's first DFI), SIDBI 1990, NABARD 1982, EXIM Bank 1981 (Act) – starting operations in 1982.
+
+[MATCH] (Jul 2016 · Paper II) Match the items of Column I with Column II and suggest the correct code: Column I: / (a) Interbank call market | / (b) Commercial bills | / (c) Commercial paper market | / (d) Treasury bills Column II: / (i) Money market | / (ii) Promissory note | / (iii) Short-term maturity | / (iv) Government papers
+   OPTIONS: 1) a–i, b–ii, c–iv, d–iii  2) a–iii, b–i, c–ii, d–iv  3) a–i, b–iii, c–iv, d–ii  4) a–iv, b–iii, c–ii, d–i
+   ANSWER: (2) a–iii, b–i, c–ii, d–iv
+   WHY: Call money is overnight/very short-term (iii); commercial bills are a money market instrument (i); commercial paper is an unsecured promissory note (ii); treasury bills are government papers (iv).
+
+[MATCH] (Jul 2016 · Paper II) Match the items of List I with List II with regard to the Basel III norms and select the correct code: / List I: / (a) Pillar 1 | / (b) Pillar 2 | / (c) Pillar 3 / List II: / (i) Supervisory review process | / (ii) Market discipline | / (iii) Minimum regulatory capital requirements based on Risk Weighted Assets (RWAs)
+   OPTIONS: 1) a–i, b–ii, c–iii  2) a–i, b–iii, c–ii  3) a–iii, b–ii, c–i  4) a–iii, b–i, c–ii
+   ANSWER: (4) a–iii, b–i, c–ii
+   WHY: Basel pillars: Pillar 1 = minimum capital on risk-weighted assets; Pillar 2 = supervisory review; Pillar 3 = market discipline through disclosure.
+
+[MATCH] (Jul 2018) Match the items of List-II with the items of List-I. / List I: / (a) Term finance | / (b) Refinance | / (c) Financial inclusion | / (d) Venture capital / List II: / (i) Providing finance to new or existing industrial units for encouraging commercial application of technology/expansion | / (ii) Delivering of banking services at affordable cost to the vast sections of disadvantaged and low income groups | / (iii) Providing replenishment finance to eligible institutions for their loans to industrial concerns | / (iv) Providing finance to the borrowers for expansion and modernization of plant and equipment
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–i, b–ii, c–iv, d–iii  3) a–iv, b–iii, c–ii, d–i  4) a–iv, b–iii, c–i, d–ii
+   ANSWER: (3) a–iv, b–iii, c–ii, d–i
+   WHY: Term finance funds expansion and modernisation (iv); refinance replenishes lenders for loans already given (iii); financial inclusion brings affordable banking to the poor (ii); venture capital backs new technology ventures (i).
+
+[MATCH] (Jun 2014 · Paper II) Match the items of List-I with those in / List-II and select the correct answer. / List I: / (a) Bank Rate Policy | / (b) Credit Rationing | / (c) Variable Reserve System | / (d) Open Market Operations / List II: 1. Involving the shortening of the currency of bills eligible for rediscount | 2. Involving the purchase and sale of securities in the open market | 3. Involving the alteration of discount rate | 4. Involving the variation of the minimum reserves
+   OPTIONS: 1) a–1, b–4, c–2, d–3  2) a–2, b–1, c–3, d–4  3) a–4, b–2, c–1, d–3  4) a–3, b–1, c–4, d–2
+   ANSWER: (4) a–3, b–1, c–4, d–2
+   WHY: Bank rate policy changes the rediscount rate (a–3); credit rationing restricts rediscount, e.g. by shortening the maturity of eligible bills (b–1); the variable reserve system varies minimum reserve ratios like CRR (c–4); open market operations buy and sell se
+
+[MATCH] (Jun 2014 · Paper II) Match the items of List-I with the items of / List-II and select the correct answer using the codes given below the lists. / List I: / (a) Rural Industries Programme | / (b) Mahila Vikas Nidhi Scheme | / (c) Entrepreneurship Development Programme | / (d) Micro Credit Scheme / List II: / (i) Meant for various target groups like rural youth, ex-servicemen, women and SC/ST | / (ii) Aims at ensuring flow of credit to the disadvantaged sections of the society | / (iii) Commercial exploitation of local resources | / (iv) Provides assistance to voluntary organisations for the benefit of women
+   OPTIONS: 1) a–i, b–iii, c–ii, d–iv  2) a–ii, b–iv, c–i, d–iii  3) a–iv, b–ii, c–iii, d–i  4) a–iii, b–iv, c–i, d–ii
+   ANSWER: (4) a–iii, b–iv, c–i, d–ii
+   WHY: These are SIDBI promotional schemes: the Rural Industries Programme uses local resources commercially (a–iii); Mahila Vikas Nidhi helps voluntary agencies working for women (b–iv); EDPs target groups such as rural youth, ex-servicemen, women and SC/ST (c–i); m
+
+[MATCH] (Jun 2014 · Paper III) Match the items of List-I with those of / List-II and select the correct answer. / List I: (1) Narasimham Committee | (2) Shetty Committee | (3) Ghosh Committee | (4) Janakiraman Committee / List II: / (a) Lending under consortium arrangement | / (b) Frauds and malpractices in banks | / (c) Securities operations of banks and financial institutions | / (d) Financial system in India
+   OPTIONS: 1) a–3, b–4, c–2, d–1  2) a–2, b–3, c–4, d–1  3) a–4, b–2, c–3, d–1  4) a–3, b–4, c–1, d–2
+   ANSWER: (2) a–2, b–3, c–4, d–1
+   WHY: Shetty Committee – consortium lending (a–2); A. Ghosh Committee – frauds and malpractices (b–3); Janakiraman Committee – the 1992 securities scam/securities operations (c–4); Narasimham Committee – financial system (d–1).
+
+[MATCH] (Jun 2015 · Paper III) Match the items in List-I with the items in / List-II: / List I: / (a) ATM card | / (b) Debts due for more than 30 days | / (c) Micro finance | / (d) State level finance corporations / List II: / (i) NPA | / (ii) John Shepherd-Barron | / (iii) State Financial Corporations Act | / (iv) NABARD
+   OPTIONS: 1) a–i, b–iii, c–ii, d–iv  2) a–ii, b–i, c–iv, d–iii  3) a–iv, b–iii, c–ii, d–i  4) a–ii, b–i, c–iii, d–iv
+   ANSWER: (2) a–ii, b–i, c–iv, d–iii
+   WHY: John Shepherd-Barron invented the ATM (1967); overdue debts relate to NPAs; NABARD promotes micro finance (SHG–bank linkage); state finance corporations are set up under the SFC Act, 1951. Now (FY 2025-26): a loan becomes an NPA when interest or principal is o
+
+[MATCH] (Jun 2015 · Paper III) Match the items of List-I with the items of / List-II: / List I: / (a) SEBI | / (b) RBI | / (c) STCI | / (d) OTCEI / List II: / (i) Exchange for small companies | / (ii) Secondary market in treasury bills | / (iii) Regulation of secondary market | / (iv) Ad-hoc treasury bills
+   OPTIONS: 1) a–iv, b–ii, c–iii, d–i  2) a–iii, b–iv, c–ii, d–i  3) a–iii, b–i, c–ii, d–iv  4) a–ii, b–iii, c–i, d–iv
+   ANSWER: (2) a–iii, b–iv, c–ii, d–i
+   WHY: SEBI regulates the securities (secondary) market; the RBI issued ad hoc T-bills to fund the government; STCI (Securities Trading Corporation of India) made a secondary market in T-bills and government securities; OTCEI was set up as an exchange for small compa
+
+[MATCH] (Jun 2019) Match List-I with / List-II: / List I: / (a) Interbank call market | / (b) Commercial bills | / (c) Commercial papers | / (d) Treasury bills / List II: / (i) Money market | / (ii) Promissory note | / (iii) Short-term maturity | / (iv) Government papers
+   OPTIONS: 1) a–i, b–ii, c–iv, d–iii  2) a–iii, b–i, c–ii, d–iv  3) a–i, b–iii, c–iv, d–ii  4) a–iv, b–iii, c–ii, d–i
+   ANSWER: (2) a–iii, b–i, c–ii, d–iv
+   WHY: Call money is ultra short-term (overnight to 14 days) interbank borrowing; commercial bills are a money market instrument; commercial paper is an unsecured usance promissory note; treasury bills are government securities.
+
+[MATCH] (Nov 2017 · Paper II) Match the name of organisation (List-I) with year of establishment (List-II): / List I: / (a) IDBI | / (b) ICICI | / (c) LIC of India | / (d) SIDBI / List II: / (i) 1956 | / (ii) 1955 | / (iii) 1990 | / (iv) 1964
+   OPTIONS: 1) a–iii, b–i, c–ii, d–iv  2) a–iii, b–i, c–iv, d–ii  3) a–iv, b–ii, c–i, d–iii  4) a–i, b–ii, c–iii, d–iv
+   ANSWER: (3) a–iv, b–ii, c–i, d–iii
+   WHY: IDBI 1964, ICICI 1955, LIC 1956, SIDBI 1990. Now: IDBI and ICICI have since become banks (ICICI merged into ICICI Bank in 2002; IDBI Bank formed 2004).
+
+[NUMERIC] (Jun 2025) The State Bank of India came into existence in the year:
+   OPTIONS: 1) 1947  2) 1950  3) 1955  4) 1969
+   ANSWER: (3) 1955
+   WHY: SBI was formed on 1 July 1955 by nationalising the Imperial Bank of India under the SBI Act 1955 (Gorwala Committee recommendation).
+
+[NUMERIC] (Jun 2025) A term loan becomes Non Performing Asset (NPA) if its interest and/or instalment of principal remains overdue for a period of more than:
+   OPTIONS: 1) 30 days  2) 60 days  3) 75 days  4) 90 days
+   ANSWER: (4) 90 days
+   WHY: A term loan becomes an NPA when interest/instalment remains overdue for more than 90 days.
+
+[NUMERIC] (Jun 2025) In which of the following year Investor Protection and Education Fund Regulations was issued by the Securities and Exchange Board of India?
+   OPTIONS: 1) 1992  2) 1999  3) 2003  4) 2009
+   ANSWER: (4) 2009
+   WHY: SEBI (Investor Protection and Education Fund) Regulations were issued in 2009.
+
+[NUMERIC] (Jun 2024) In which one of the following ratios, the share capital of RRBs is prescribed for the Central Government, State Government and Sponsoring bank?
+   OPTIONS: 1) 50:30:20  2) 50:35:15  3) 60:20:20  4) 50:15:35
+   ANSWER: (4) 50:15:35
+   WHY: RRB share capital (RRB Act 1976): Central Government 50%, State Government 15%, Sponsor bank 35%.
+
+[NUMERIC] (Jun 2024) The availability of coal stock with power plants this year is approximately ________ more than it was 2 years ago.
+   OPTIONS: 1) 26%  2) 52%  3) 70%  4) 100%
+   ANSWER: (3) 70%
+   WHY: Passage-based: plants held 16 days of coal stock in 2024 vs 9.4 days in 2022 → (16 − 9.4)/9.4 ≈ 70% more.
+
+[NUMERIC] (Jun 2024) Out of the total installed Power capacity, the installed capacity of fossil power is:
+   OPTIONS: 1) 45.3%  2) 50%  3) 54.7%  4) 45%
+   ANSWER: (3) 54.7%
+   WHY: Passage-based: non-fossil capacity is 45.3% of the total, so fossil capacity = 100 − 45.3 = 54.7%.
+
+[NUMERIC] (Jun 2024) How much (approximately) was the national power demand in 2022?
+   OPTIONS: 1) 200 GW  2) 175 GW  3) 62.5 GW  4) 146 GW
+   ANSWER: (4) 146 GW
+   WHY: Passage-based: current demand is 250 GW, which is 71% more than in 2022. So 2022 demand = 250/1.71 ≈ 146 GW.
+
+[NUMERIC] (Dec 2023) Which one of the following committees has suggested the establishment of NBFCs' regulatory framework?
+   OPTIONS: 1) Raj Study Group (1975)  2) Chakkravarty Committee (1985)  3) Vaghul Committee (1987)  4) Shah Committee (1992)
+   ANSWER: (4) Shah Committee (1992)
+   WHY: The Shah Committee (A.C. Shah, 1992) recommended a regulatory framework for NBFCs. (Raj, 1975 and Chakravarty, 1985 dealt with other issues; Vaghul, 1987 with the money market.)
+
+[NUMERIC] (Jun 2023) Which Committee had recommended a comprehensive framework of reform in the insurance sector?
+   OPTIONS: 1) Ghosh Committee (1993)  2) Sodhani Committee (1994)  3) Malhotra Committee (1993)  4) Kalia Committee (1994)
+   ANSWER: (3) Malhotra Committee (1993)
+   WHY: The Malhotra Committee (R.N. Malhotra, 1993) recommended insurance sector reforms → IRDA Act 1999 and private entry.
+
+[NUMERIC] (Dec 2019) 14 Days intermediate T-bills were brought into effect from 1996-97 after the abolition of which of the following?
+   OPTIONS: 1) 91 Days T-bills  2) 182 Days T-bills  3) 273 Days T-bills  4) 364 Days T-bills
+   ANSWER: (1) 91 Days T-bills
+   WHY: 14-day intermediate T-bills were introduced in 1997 after the abolition of 91-day ad hoc T-bills (along with WMA introduction).
+
+[NUMERIC] (Dec 2019) Choose incorrect statement from the following
+   OPTIONS: 1) 28 Days T- bills were introduced in 1998  2) 364 Days T- bills were introduced in 1992  3) 182 Days T- bills were introduced in 1986  4) 273 Days T- bills were introduced in 2006
+   ANSWER: (4) 273 Days T- bills were introduced in 2006
+   WHY: 273-day T-bills were introduced in 1997 (and later discontinued), not 2006. 182-day (1986), 364-day (1992), 28-day? — the key marks option 4 as incorrect.
+
+[NUMERIC] (Dec 2019) Which among the following is NOT a correct statement?
+   OPTIONS: 1) The Reserve Bank of India worked as Central Bank of Burma till April 1947  2) The Reserve Bank of India worked as Central Bank of Pakistan till June 1948  3) The Reserve Bank of India worked as Central Bank of Bangladesh from January 1972 to December 1975  4) The Reserve Bank of India commenced its operations on April1, 1935
+   ANSWER: (3) The Reserve Bank of India worked as Central Bank of Bangladesh from January 1972 to December 1975
+   WHY: RBI served as central bank of Burma till April 1947 and of Pakistan till June 1948. It never acted as the central bank of Bangladesh (1972–75) — that statement is false.
+
+[NUMERIC] (Dec 2024) The Capital Adequacy Ratio (CAR) for Indian Public Sector banks set by RBI is:
+   OPTIONS: 1) 9%  2) 10%  3) 11%  4) 12%
+   ANSWER: (4) 12%
+   WHY: RBI requires Indian banks (including PSBs) to maintain a CRAR of 9% plus 2.5% capital conservation buffer, i.e., about 11.5%; PSBs were asked to keep 12%, which is the official key (Basel III norms in India are stricter than the 8% global minimum).
+
+[NUMERIC] (Jun 2026) The Reserve Bank of India started functioning from
+   OPTIONS: 1) April 1, 1934  2) April 1, 1935  3) April 1, 1949  4) April 1, 1950
+   ANSWER: (2) April 1, 1935
+   WHY: RBI was set up under the RBI Act 1934 and started functioning on 1 April 1935. It was nationalised on 1 January 1949; 1934 is the year of the Act, not of operations.
+
+[NUMERIC] (Jun 2026) A Non Performing Asset (NPA) in respect of a term loan is a loan where interest and/or instalment of principal remain overdue for a period of more than
+   OPTIONS: 1) 30 days  2) 45 days  3) 60 days  4) 90 days
+   ANSWER: (4) 90 days
+   WHY: Under RBI's prudential norms, a term loan becomes an NPA when interest and/or principal instalment stays overdue for more than 90 days.
+
+[NUMERIC] (Dec 2018) Banking Ombudsman Scheme was introduced by RBI with effect from
+   OPTIONS: 1) 2005  2) 1998  3) 2001  4) 1995
+   ANSWER: (4) 1995
+   WHY: RBI first brought in the Banking Ombudsman Scheme in 1995 under s.35A of the Banking Regulation Act. It was revised in 2002, 2006 and later. Now (FY 2025-26): it has been merged into the RBI Integrated Ombudsman Scheme, 2021, which covers banks, NBFCs and paym
+
+[NUMERIC] (Jan 2017 · Paper II) In which year was the IFCI Act amended to make it possible to provide assistance, inter alia, for medical, health or other allied services?
+   OPTIONS: 1) 1960  2) 1970  3) 1973  4) 1986
+   ANSWER: (4) 1986
+   WHY: The 1986 amendment widened IFCI's scope beyond manufacturing to services such as medical and health. (IFCI was later converted into a company, IFCI Ltd, in 1993.)
+
+[NUMERIC] (Jun 2014 · Paper II) According to the FDI Policy of the Government of India (2012), FDI in banks is limited to
+   OPTIONS: 1) 20% in Nationalised Banks and 74% in Private Sector Banks.  2) 20% in Nationalised Banks and 49% in Private Sector Banks.  3) 16% in Nationalised Banks and 74% in Private Sector Banks.  4) 49% in Nationalised Banks and 51% in Private Sector Banks.
+   ANSWER: (1) 20% in Nationalised Banks and 74% in Private Sector Banks.
+   WHY: The policy capped foreign investment at 20% in public sector (nationalised) banks and 74% in private sector banks. Now (FY 2025-26): the same caps apply — 20% in public sector banks (government route) and 74% in private banks (49% automatic, beyond that with g
+
+[NUMERIC] (Jun 2014 · Paper II) According to the recent guidelines (2013) of the Reserve Bank of India, new Private Sector Banks are required to have a minimum paid-up equity capital of
+   OPTIONS: 1) Rs. 300 crores  2) Rs. 200 crores  3) Rs. 400 crores  4) Rs. 500 crores
+   ANSWER: (4) Rs. 500 crores
+   WHY: RBI's February 2013 guidelines for licensing new private sector banks required a minimum initial paid-up voting equity capital of Rs. 500 crore (earlier, 1993 and 2001 rules required Rs. 100 crore and Rs. 200–300 crore).
+
+[NUMERIC] (Jun 2019) Which of the following is the predecessor of the IRDA Act, 1999?
+   OPTIONS: 1) The Insurance Act, 1938  2) The Life Insurance Corporation Act, 1956  3) The Marine Insurance Act, 1963  4) The Public Liability Insurance Act, 1991
+   ANSWER: (1) The Insurance Act, 1938
+   WHY: The Insurance Act, 1938 was the original comprehensive law regulating insurance in India (via the Controller of Insurance). The IRDA Act, 1999 created the regulator IRDA, which works alongside and amended the 1938 Act.
+
+[NUMERIC] (Jun 2019) Credit worthiness score in India ranges between:
+   OPTIONS: 1) 300 to 600  2) 300 to 900  3) 500 to 1000  4) 900 to 1600
+   ANSWER: (2) 300 to 900
+   WHY: CIBIL (and other bureau) credit scores in India run from 300 to 900; above about 750 is considered good.
+
+[A-R] (Dec 2025) Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R). / Assertion (A) : RTGS system is a funds transfer mechanism where transfer of money takes place from one bank to another on a real time and on gross basis. / Reason (R) : There is no minimum ceiling for the RTGS transactions. / In the light of the above statements, choose the most appropriate answer from the options given below :
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A)  2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)  3) (A) is correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (3) (A) is correct but (R) is not correct
+   WHY: RTGS = real-time, gross (transaction-by-transaction) settlement — A is correct. R is wrong: RTGS has a MINIMUM limit of ₹2 lakh (no maximum). NEFT has no minimum.
+
+[A-R] (Jun 2023) Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason R. / Assertion ‘A’: Payment banks - which can accept deposits but are prohibited from lending - need to be part of the UPI ecosystem. / Reason ‘R’: Loading fee on transactions through UPI, payment banks can widen the adoption of wallets among customers and merchants. / In the light of the above statements, choose the correct answer from the options given below:
+   OPTIONS: 1) Both A and R are true and R is the correct explanation of A  2) Both A and R are true but R is not the correct explanation of A  3) A is true but R is not false  4) A is false but R is true
+   ANSWER: (1) Both A and R are true and R is the correct explanation of A
+   WHY: Passage-based: payment banks cannot lend, so being part of UPI (and earning loading fees, widening wallet adoption) is necessary. R explains A.
+
+[A-R] (Jun 2023) Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason R. / Assertion ‘A’: SEBI has offered relief to brokerages that stand to lose float income on account of up streaming client money to clearing corporations. / Reason ‘R’: Brokerage have been allowed to upstream clients' fund in the form of fixed deposit lien or mutual fund units. / In the light of the above statements, choose the correct answer from the options given below:
+   OPTIONS: 1) Both A and R are true and R is the correct explanation of A  2) Both A and R are true but R is not the correct explanation of A  3) A is true but R is false  4) A is false but R is true
+   ANSWER: (2) Both A and R are true but R is not the correct explanation of A
+   WHY: Passage-based: both statements are true, but the permission to upstream funds as FD lien/MF units is not the reason for the relief as framed — per key, R does not explain A.
+
+[A-R] (Dec 2015 · Paper II) Assertion (A): Taking of deposits and granting of loans single out banks. Reasoning (R): Banks act as intermediaries when they mobilize savings from surplus units to shortage units in order to finance productive activities.
+   OPTIONS: 1) Assertion (A) is correct and Reasoning (R) is the correct explanation of (A).  2) Both Assertion (A) and Reasoning (R) are correct but (R) is not the correct explanation of (A).  3) Assertion (A) is correct but Reasoning (R) is incorrect.  4) Reasoning (R) is correct but Assertion (A) is incorrect.
+   ANSWER: (1) Assertion (A) is correct and Reasoning (R) is the correct explanation of (A).
+   WHY: Accepting deposits and lending are the core functions that define a bank (A). They follow from the bank's role as a financial intermediary that moves savings from surplus units to deficit units (R). So (R) explains (A).
+
+[A-R] (Jul 2016 · Paper II) Assertion (A): 'Banks globally are facing more challenges now, and macro sustainability is a necessity but not sufficient for sustainable economic growth.' / Reason (R): 'Putting regulations in place is only one part, and their implementation is equally important for achieving growth and sustainability.'
+   OPTIONS: 1) (A) and (R) both are true and (R) is the correct explanation of (A).  2) (A) and (R) both are true but (R) is not the correct explanation of (A).  3) (A) is true and (R) is false.  4) (A) is false and (R) is true.
+   ANSWER: (1) (A) and (R) both are true and (R) is the correct explanation of (A).
+   WHY: Macro stability alone is not enough for sustained growth; sound banking rules must also be enforced. (R) explains why: regulation on paper is only half the job, implementation is the other half.
+
+[A-R] (Jul 2018) Assertion (A): The Reserve Bank of India is entrusted with the management of the public debt and issue of new loans and treasury bills on behalf of the central and state Governments. Reasoning (R): The Governor and the Deputy Governors of Reserve Bank of India are appointed by the Central Government.
+   OPTIONS: 1) (A) is correct but (R) is not correct.  2) (A) and (R) both are correct but (R) is not the right explanation of (A).  3) (A) and (R) both are correct and (R) is the right explanation of (A).  4) (A) and (R) both are not correct.
+   ANSWER: (2) (A) and (R) both are correct but (R) is not the right explanation of (A).
+   WHY: As banker to government, RBI manages public debt and issues G-secs and T-bills. Its Governor and Deputy Governors are appointed by the Central Government (Sec 8, RBI Act). Both are true, but the appointment rule does not explain the debt-management role.
+
+[A-R] (Jun 2015 · Paper III) Assertion (A): A well developed money market is the basis for an effective monetary policy. It is in the money market that the Central Bank comes into contact with the financial sectors of the economy as a whole, and it is through the liquidity in the market that it influences the cost and availability of credit. Reasoning (R): A well organised money market is an essential condition for the successful operation of the Central Banking policies, and for holding the conditions of liquidity within the bounds of what the monetary authorities consider desirable.
+   OPTIONS: 1) (A) is true but (R) is false  2) (R) is true but (A) is false  3) (A) is true and (R) offers correct explanation to (A)  4) Both (A) and (R) are false
+   ANSWER: (3) (A) is true and (R) offers correct explanation to (A)
+   WHY: Monetary policy works through money-market rates and liquidity (repo, call money, T-bills). Because the central bank’s tools act through an organised money market, (R) explains why (A) holds.
+
+[A-R] (Nov 2017 · Paper II) Assertion (A): The future will see mostly the electronic money clearance through satellite networking. Reasoning (R): RBI is encouraging e-banking.
+   OPTIONS: 1) (A) is true but (R) is false.  2) (A) is false but (R) is true.  3) Both (A) and (R) are true and (R) is the correct explanation of (A).  4) Both (A) and (R) are true but (R) does not support (A).
+   ANSWER: (3) Both (A) and (R) are true and (R) is the correct explanation of (A).
+   WHY: RBI's push for e-banking (RTGS, NEFT, electronic clearing over networks such as INFINET/VSAT) is what drives the shift to electronic money clearance, so (R) explains (A).
+
+[TWO-STATEMENT] (Dec 2023) Given below are two statements: / Statement I: The ordinary treasury bills that are marketable and have a secondary market are issued to the public and financial institutions. / Statement II: Ad hoc treasury bills are issued only in favour of the Reserve Bank of India which is authorized to issue currency notes against them. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is true but Statement II is false  4) Statement I is false but Statement II is true
+   ANSWER: (1) Both Statement I and Statement II are true
+   WHY: Ordinary T-bills are marketable and issued to the public/FIs. Ad hoc T-bills (discontinued in 1997) were issued only to RBI to replenish cash, against which RBI could issue currency. Both true.
+
+[TWO-STATEMENT] (Jun 2023) Given below are two statements: / Statement I: Initial UPI adoption has surpassed the most optimistic expectations on account of the waiver of the merchant discount rate. / Statement II: The future growth of the UPI will be facilitated by providing solution for the conduct of business and to becoming a medium of commerce. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct but Statement II is incorrect  4) Statement I is incorrect but Statement II is correct.
+   ANSWER: (1) Both Statement I and Statement II are correct
+   WHY: Passage-based: initial UPI adoption beat expectations because of zero MDR, and future growth will come from becoming a medium of commerce. Both true.
+
+[TWO-STATEMENT] (Jul 2016 · Paper III) Read the following statements and choose the correct code: / Statement I: Small Industries Development Bank of India (SIDBI) was set up as a wholly owned subsidiary of RBI. / Statement II: SIDBI has taken over the responsibility of administering the Small Industry Development Fund managed by IDBI.
+   OPTIONS: 1) Only (I) is correct.  2) Only (II) is correct.  3) Both (I) and (II) are correct.  4) Both (I) and (II) are wrong.
+   ANSWER: (2) Only (II) is correct.
+   WHY: SIDBI was set up in 1990 as a wholly owned subsidiary of IDBI, not of RBI, so I is wrong. It took over the small-industry funds (SIDF) earlier run by IDBI, so II is correct.
+
+[MULTI-STATEMENT] (Jun 2026) Which of the following statements are correct? / A. The financial systems of most developing countries are characterized by coexistence and cooperation between the formal and informal financial sectors. / B. The RBI regulates the capital market and SEBI regulates the money market. / C. Formal financial systems consist of financial institutions, financial markets, financial instruments, and financial services. / D. The main organized financial markets in India are the money market and the capital market. / E. Primary markets are meant for trading in outstanding or existing securities while the secondary market deals in new issues. / Choose the most appropriate answer from the options given be
+   OPTIONS: 1) A, B, C, and D Only  2) B, D, and E Only  3) C, D, and E only  4) A, C, and D Only
+   ANSWER: (4) A, C, and D Only
+   WHY: A, C and D are true: developing countries have formal and informal finance side by side; the formal system = institutions, markets, instruments and services; India's main organised markets are money and capital markets. B is reversed (SEBI regulates the capita
+
+[MULTI-STATEMENT] (Jun 2026) Which of the following principles of Insurance are correct? / A. Principle of Causa Proxima. / B. Principle of Subrogation. / C. Principle of Premium Maximization. / D. Principle of Indemnity. / E. Principle of Guarantee. / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) A, and D Only  2) A, B and C Only  3) B, C and D Only  4) A, B and D Only
+   ANSWER: (4) A, B and D Only
+   WHY: Core insurance principles include utmost good faith, insurable interest, indemnity (D), subrogation (B), contribution and causa proxima, the nearest cause (A). 'Premium maximisation' and 'guarantee' are not insurance principles.
+
+[DIRECT] (Dec 2025) Process of ensuring access to appropriate financial products and services needed by all sections of the society in general and vulnerable group such as weaker sections and low-income groups in particular at an affordable cost in a fair and transparent manner by mainstream institutional players is referred to as :
+   OPTIONS: 1) Financial Integration  2) Financial Instability  3) Financial Inclusion  4) Monetary Instability
+   ANSWER: (3) Financial Inclusion
+   WHY: Financial inclusion (Rangarajan Committee, 2008) = ensuring access to appropriate financial products and timely, adequate credit for vulnerable/low-income groups at affordable cost, in a fair and transparent manner. Schemes: PMJDY, PMSBY, APY.
+
+[DIRECT] (Dec 2025) Which of the followings are the techniques of Monetary Control adopted by RBI ? / A. Loans and Advances to the Industries / B. Cash Reserve Ratio / C. Open Market Operations / D. Statutory Liquidity Ratio / E. Repo Rates / Choose the correct answer from the options given below :
+   OPTIONS: 1) A, B, C, D Only  2) A, B, D, E Only  3) B, C, D, E Only  4) A, C, D, E Only
+   ANSWER: (3) B, C, D, E Only
+   WHY: RBI's monetary tools: quantitative — CRR, SLR, OMO, repo/reverse repo, bank rate, MSF; qualitative — margin requirements, moral suasion, credit rationing. Direct loans to industries is not a monetary control tool.
+
+[DIRECT] (Dec 2025) Charge collected from the investors by a Mutual Fund Scheme when it sells its units to investors is called :
+   OPTIONS: 1) Exit Load  2) Entry Load  3) Switch  4) Sale Price
+   ANSWER: (2) Entry Load
+   WHY: Entry load = charge when an investor buys (fund sells) units; exit load = charge on redemption. SEBI abolished entry loads in August 2009.
+
+[DIRECT] (Dec 2025) Which one of the followings is not a component of formal (organized) financial system ?
+   OPTIONS: 1) Financial Markets  2) Financial Instruments  3) Chit-fund Companies  4) Financial Services
+   ANSWER: (3) Chit-fund Companies
+   WHY: The formal financial system = financial institutions, markets, instruments and services regulated by RBI/SEBI/IRDAI etc. Chit funds/moneylenders form the informal (or semi-organised) sector.
+
+[DIRECT] (Dec 2025) Non-receipt of dividend by Investors is categorised in which type of complaints received by the SEBI ?
+   OPTIONS: 1) Type I  2) Type II  3) Type III  4) Type IV
+   ANSWER: (2) Type II
+   WHY: SEBI classifies investor complaints into types; non-receipt of dividend is categorised as Type II (as per the official key).
+
+[DIRECT] (Dec 2025) The right of the insurer to stand in the place of insured after the settlement of a claim and it gives the insurer right to recover from an alternative source, the principle involved in this case is called :
+   OPTIONS: 1) Principle of Insurable Interest  2) Principle of Subrogation  3) Principle of Causa Proxima  4) Principle of Contribution
+   ANSWER: (2) Principle of Subrogation
+   WHY: Subrogation: after paying the claim, the insurer steps into the shoes of the insured and can recover from the third party responsible. Contribution = sharing loss among insurers; causa proxima = nearest cause.
+
+[DIRECT] (Jun 2025) An unsecured short term promissory note, negotiable and transferable by endorsement and delivery with a fixed maturity period, issued at a discount by creditworthy corporates, primary dealers and all-India financial institutions is known as:
+   OPTIONS: 1) Treasury Bill  2) Commercial Paper  3) Certificates of Deposit  4) Repo
+   ANSWER: (2) Commercial Paper
+   WHY: Commercial Paper (introduced 1990) = unsecured, short-term (7 days–1 year) promissory note issued at a discount by highly rated corporates, PDs and AIFIs. CDs are issued by banks; T-bills by Government.
+
+[DIRECT] (Jun 2024) The Narsimhan Committee 1991 recommended the reforms with respect to the banking sector. These reforms are also known as:
+   OPTIONS: 1) First generation reforms  2) Second generation reforms  3) Financial sector reforms  4) Third generation reforms
+   ANSWER: (1) First generation reforms
+   WHY: Narasimham Committee I (1991) reforms are called first-generation banking reforms; Narasimham II (1998) = second-generation reforms.
+
+[DIRECT] (Jun 2024) RBI permitted the issue of commercial papers within the framework of its guidelines. Which one of the following committee recommended these guidelines?
+   OPTIONS: 1) Verma Committee  2) Padmnabhan Committee  3) Kalia Committee  4) Vaghul Committee
+   ANSWER: (4) Vaghul Committee
+   WHY: Commercial paper was introduced in India in 1990 on the recommendation of the Vaghul Committee (1987) on the money market.
+
+[DIRECT] (Jun 2024) Which one of the following is Value Added Service of EXIM Bank?
+   OPTIONS: 1) Line of Credit  2) Pre-shipment Credit  3) Buyers Credit  4) Export Marketing Services
+   ANSWER: (4) Export Marketing Services
+   WHY: EXIM Bank's value-added services include export marketing services (helping identify buyers/markets). Lines of credit, buyer's credit and pre-shipment credit are its funded programmes.
+
+[DIRECT] (Jun 2024) Which of the following subsidiaries are fully owned by the Reserve Bank of India? / A. National Housing Bank / B. National Bank for Agriculture and Rural Development / C. The Deposit Insurance and Credit Guarantee Corporation of India / D. Bhartiya Reserve Bank Note Mudran Private Limited / E. Securities Trading Corporation of India / Choose the correct answer from the options given below:
+   OPTIONS: 1) C & D Only  2) A, D & E Only  3) B, D & E Only  4) B, C & E Only
+   ANSWER: (1) C & D Only
+   WHY: Fully owned subsidiaries of RBI: DICGC (1978) and Bharatiya Reserve Bank Note Mudran Pvt Ltd (BRBNMPL, 1995) (also ReBIT, RBIH). RBI divested its stakes in NHB (to Govt, 2019) and NABARD.
+
+[DIRECT] (Jun 2024) Which of the following are primary functions of Commercial Banks: / A. Accepting Deposits / B. Agency Service / C. Discounting Trade Bills / D. Financing Foreign Trade / E. General Utility Service / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, C & E only  2) A, B & D only  3) B, C & E only  4) A, C & D only
+   ANSWER: (4) A, C & D only
+   WHY: Primary functions of commercial banks: accepting deposits and granting loans/advances (including discounting bills and financing trade). Agency services and general utility services are secondary functions.
+
+[DIRECT] (Jun 2024) Which of the following are the instruments of qualitative Credit Control Methods in India's Monetary Policy? / A. Cash Reserve Ratio / B. Consumer Credit Regulation / C. Altering Margin Requirements / D. Statutory Liquidity Ratio / E. Differential Rate of Interest / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B & D only  2) B, C & E only  3) C, D & E only  4) D, E & A only
+   ANSWER: (2) B, C & E only
+   WHY: Qualitative (selective) credit control: consumer credit regulation, margin requirements, differential interest rates, moral suasion, direct action, rationing. CRR and SLR are quantitative tools.
+
+[DIRECT] (Jun 2024) Which of the following statement is true?
+   OPTIONS: 1) Industrial sector pollute more than coal based thermal power plants  2) The Chronic problem of coal shortage is likely to continue  3) Coal Reforms 3.0 is in synergy with green hydrogen pilot project  4) Coal Reforms 3.0 will bring down coal imports to zero in the coming two years
+   ANSWER: (4) Coal Reforms 3.0 will bring down coal imports to zero in the coming two years
+   WHY: Passage-based: the passage states Coal Reforms 3.0 aims to bring coal imports down to zero in the coming two years.
+
+[DIRECT] (Dec 2023) Which one of the following are disposed to promote financial inclusion?
+   OPTIONS: 1) Poor quality of services rendered  2) High transaction costs  3) Universal access to financial services  4) Lack of trust in the system
+   ANSWER: (3) Universal access to financial services
+   WHY: Universal access to financial services promotes financial inclusion. Poor service, high transaction costs and lack of trust are barriers.
+
+[DIRECT] (Dec 2023) Which one of the following digital payment systems is developed and managed by the National Payments Corporation of India?
+   OPTIONS: 1) Paytm  2) BharatPe  3) Mastercard  4) RuPay
+   ANSWER: (4) RuPay
+   WHY: RuPay (2012) is India's domestic card network developed by NPCI (also UPI, IMPS, NACH, BHIM). Paytm and BharatPe are private fintechs; Mastercard is a US network.
+
+[DIRECT] (Dec 2023) Which of the following are objectives of Immediate Payment Service (IMPS)? / a. To enable bank clients to use mobile instruments as a channel for accessing their bank accounts and remit funds / b. To build the foundation for a full range of mobile based banking services / c. To sub-serve the goal of Reserve Bank of India (RBI) in digital payments. / d. To make payments simpler with the mobile number of the beneficiary / e. To restrain a nation-wide payment system facilitating one-to-one funds transfer / Choose the most appropriate answer from the option given below:
+   OPTIONS: 1) a, c, d and e only  2) a, b, c and d only  3) b, c, d and e only  4) b, a, e and d only
+   ANSWER: (2) a, b, c and d only
+   WHY: IMPS (NPCI, 2010) objectives: mobile as a channel to access accounts and remit funds, foundation for mobile banking, support RBI's digital-payment goals, and pay using the beneficiary's mobile number (MMID). It ENABLES (not restrains) a nationwide 24×7 system.
+
+[DIRECT] (Dec 2023) Which of the following are functions of the Reserve Bank of India? / a. Bank of issue / b. Banker's bank and lender of the last resort / c. Regulator of fiscal policy / d. Controller of credit / e. Custodian of foreign exchange reserves / Choose the most appropriate answer from the option given below:
+   OPTIONS: 1) a, b, c and d only  2) a, b, d and e only  3) b, c, d and e only  4) a, b and d only
+   ANSWER: (2) a, b, d and e only
+   WHY: RBI functions: bank of issue, banker to Government, bankers' bank & lender of last resort, controller of credit, custodian of forex reserves, regulator. Fiscal policy is made by the Government (Ministry of Finance).
+
+[DIRECT] (Jun 2023) Which is the legal framework governing the Regional Rural Banks (RRBs)? / a) Regional Rural Banks Act, 1976 / b) Regional Rural Banks Act, 1966 / c) Small Industries Development Bank of India, 1989 / d) Banking Regulation Act, 1949 / e) Indian Partnership Act, 1932 / Choose the correct answer from the option given below:
+   OPTIONS: 1) a and d only  2) b and d only  3) a and c only  4) b and e only
+   ANSWER: (1) a and d only
+   WHY: RRBs are governed by the Regional Rural Banks Act, 1976 and (for banking operations) the Banking Regulation Act, 1949.
+
+[DIRECT] (Jun 2023) Mutual Funds in India are regulated by:
+   OPTIONS: 1) Unit Trust of India  2) Department for Promotion of Industries and Internal trade  3) The Securities and Exchange Board of India  4) Department of financial Services
+   ANSWER: (3) The Securities and Exchange Board of India
+   WHY: Mutual funds in India are regulated by SEBI under the SEBI (Mutual Funds) Regulations, 1996.
+
+[DIRECT] (Jun 2023) Which of the following are the characteristics of the Euro Currency Market? / a) The euro currency market does not have geographical limits / b) The euro currency market is unregulated / c) The euro currency market does not have deposit insurance / d) There are no restriction on the maximum interest payable or chargeable. / e) The euro currency market does not attract CRR and SLR restrictions. / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) a, b and c only  2) b, e and d only  3) e, c and a only  4) d, a and e only
+   ANSWER: (3) e, c and a only
+   WHY: Euro-currency market (as per key): has no geographical limit, no deposit insurance and no CRR/SLR requirements. (It is lightly regulated and has free interest rates as well.)
+
+[DIRECT] (Jun 2023) Which are the RBI notified domestic accredited credit rating agencies? / a) Brickwork Ratings / b) Acuite Ratings / c) CRISIL Ratings / d) Standard and Poor’s / e) Moody’s / Choose the correct answer from the options given below:
+   OPTIONS: 1) b and c only  2) c and d only  3) a and c only  4) c and e only
+   ANSWER: (1) b and c only
+   WHY: RBI-accredited domestic credit rating agencies: CRISIL, ICRA, CARE, India Ratings, Acuité and INFOMERICS (Brickwork's registration was cancelled by SEBI in 2022). S&P and Moody's are international.
+
+[DIRECT] (Jun 2023) Which one of the following is a fully owned subsidiary of the RBI?
+   OPTIONS: 1) Indian Institute of Bank Management (IIBM)  2) National Institute of Bank Management (NIBM)  3) Indian Institute of Banking and Finance (IIBF)  4) Indian Financial Technology and Allied Services (IFTAS)
+   ANSWER: (4) Indian Financial Technology and Allied Services (IFTAS)
+   WHY: IFTAS (Indian Financial Technology & Allied Services) is a wholly owned subsidiary of RBI providing IT infrastructure (INFINET, SFMS). NIBM, IIBF and IIBM are separate bodies.
+
+[DIRECT] (Jun 2023) In the context of banking sector, ‘Spread’ is defined as a function of the following: / a) Forex / b) Net Interest Income / c) Rate Sensitive Assets / d) Asset Ratio / e) Leverage Ratio / Choose the correct answer from the options given below:
+   OPTIONS: 1) c and e only  2) a and c only  3) b and d only  4) b and e only
+   ANSWER: (3) b and d only
+   WHY: Spread (bank's margin) is a function of net interest income and the asset (earning-asset) ratio — spread = (interest earned − interest paid)/average assets.
+
+[DIRECT] (Jun 2023) Which of the following use cases are expected to promote the growth of payment basses? / a) UPI integration with the digital rupee / b) Dislocation of payment banks from digital transactions / c) UPI facilitation of cross-border remittances / d) Keeping a safe distance from the contactless payment infrastructure / e) Consumer lending through Rupay Credit Cards. / Choose the most appropriate answer from the operations given below:
+   OPTIONS: 1) a, b and c only  2) c, d and e only  3) a, c and e only  4) b, d and e only
+   ANSWER: (3) a, c and e only
+   WHY: Passage-based: growth of payment banks is expected from UPI integration with the digital rupee, UPI cross-border remittances and consumer lending through RuPay credit cards on UPI.
+
+[DIRECT] (Jun 2023) Contactless payments infrastructure, as per the passage, will empower fin-techs for:
+   OPTIONS: 1) Interoperability with the UPI  2) Innovation in finance  3) Integration with the UPI ecosystem  4) Integration with the full-service banks
+   ANSWER: (2) Innovation in finance
+   WHY: Passage-based: contactless payment infrastructure will empower fintechs for innovation in finance.
+
+[DIRECT] (Jun 2023) As per the passage, why do the payment banks need to carve out a distinct business segment for themselves?
+   OPTIONS: 1) To be a part of the UPI ecosystem  2) Because payment banks are in competition with full service banks  3) Because payment banks are mandated to push innovation in finance  4) In order to entitle themselves for lending
+   ANSWER: (2) Because payment banks are in competition with full service banks
+   WHY: Passage-based: payment banks must carve out a distinct segment because they compete with full-service banks.
+
+[DIRECT] (Jun 2023) The money used for trading is allowed to be transferred directly to clearing corporation, through:
+   OPTIONS: 1) Escrow Arrangement  2) Unified Payments Interface  3) E-banking  4) Credit cards
+   ANSWER: (2) Unified Payments Interface
+   WHY: Passage-based: trading money can be transferred directly to the clearing corporation through UPI (UPI block mechanism for secondary market).
+
+[DIRECT] (Jun 2023) Which are reasons that make replication of ASBA for the secondary market complicated? / (a) Kinds of transactions / (b) Presence of large number of brokers / (c) Applicability of SEBI guideline / (d) Number of Parties / (e) Differing time horizon / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) c, d and e only  2) a, b and c only  3) a and d only  4) b and c only
+   ANSWER: (3) a and d only
+   WHY: Passage-based: replicating ASBA in the secondary market is complicated by the kinds of transactions and the number of parties involved.
+
+[DIRECT] (Jun 2023) The SEBI has acted on its regulatory remit of protecting investors cash and:
+   OPTIONS: 1) Securities  2) Dividend Income  3) Grievances of payment  4) Public Deposits
+   ANSWER: (1) Securities
+   WHY: Passage-based: SEBI acted to protect investors' cash and securities.
+
+[DIRECT] (Jun 2023) The Application Supported by Blocked Amount (ASBA) used in the passage refers to which of the following market?
+   OPTIONS: 1) Primary Market  2) Secondary Market  3) Money Market  4) Forex Market
+   ANSWER: (2) Secondary Market
+   WHY: Passage-based: here ASBA refers to its extension to the secondary market.
+
+[DIRECT] (Dec 2019) Which three of the following types of cyber-attacks may occur in the process of mobile banking? / (a) Backdoor attack / (b) Front door attack / (c) Denial of service attack / (d) Direct access attack / Choose the correct option from those below:
+   OPTIONS: 1) (a), (b) and (c)  2) (b), (c) and (d)  3) (a), (b) and (d)  4) (a), (c) and (d)
+   ANSWER: (4) (a), (c) and (d)
+   WHY: Cyber-attacks in mobile banking include backdoor attacks, denial of service and direct-access attacks. "Front door attack" is not a recognised category.
+
+[DIRECT] (Dec 2019) The National Housing Bank was established in 1987 as wholly owned subsidiary of which of the following?
+   OPTIONS: 1) State Bank of India  2) Life Insurance Corporation of India  3) Reserve Bank of India  4) Industrial Finance Corporation of India
+   ANSWER: (3) Reserve Bank of India
+   WHY: NHB was set up on 9 July 1988 under the NHB Act 1987 as a wholly owned subsidiary of RBI (ownership moved to Government of India in 2019).
+
+[DIRECT] (Dec 2019) Non-Banking Financial Companies can be classified as: / (a) Asset Finance Company (AFC) / (b) Investment Company (IC) / (c) Loan Company (LC) / (d) Foreign Trade Company (FTC) / Choose the correct option from the following options: Codes
+   OPTIONS: 1) (a), (b) and (c) only  2) (c), (b) and (d) only  3) (a), (c) and (d) only  4) (a), (b) and (d) only
+   ANSWER: (1) (a), (b) and (c) only
+   WHY: RBI's NBFC categories (then): Asset Finance Company, Investment Company, Loan Company (also IFC, CIC, NBFC-MFI, Factors). There is no "Foreign Trade Company" category.
+
+[DIRECT] (Dec 2019) Which among the following was later renamed as Bombay Life?
+   OPTIONS: 1) The Indian Mercantile General Assurance  2) The Oriental life Insurance Company  3) National Insurance  4) Swadeshi Life
+   ANSWER: (4) Swadeshi Life
+   WHY: Passage-based: Swadeshi Life was later renamed Bombay Life.
+
+[DIRECT] (Dec 2019) Which one among the following grew along with insurance business in India?
+   OPTIONS: 1) Pension Fund  2) Provident Fund  3) Gratuity  4) Arbitrage
+   ANSWER: (2) Provident Fund
+   WHY: Passage-based: provident fund business grew along with insurance in India.
+
+[DIRECT] (Dec 2019) The paragraph is about which of the following?
+   OPTIONS: 1) Genesis of insurance in India  2) Struggle of insurance business  3) Conflict of insurance business  4) Complications of insurance business
+   ANSWER: (1) Genesis of insurance in India
+   WHY: Passage-based: the paragraph is about the genesis (origin) of insurance in India.
+
+[DIRECT] (Dec 2019) The insurance business in India was started first by which one of the following.
+   OPTIONS: 1) Americans  2) Indian merchants  3) Europeans  4) Afro-Indians
+   ANSWER: (3) Europeans
+   WHY: Passage-based: insurance business in India was first started by Europeans (Oriental Life, 1818, Calcutta).
+
+[DIRECT] (Dec 2019) Identify the correct statement from the following
+   OPTIONS: 1) Initially, insurance companies used to discriminate Indian and European clients  2) Three was no discrimination in Indian and European clients by the insurance companies initially  3) Indian clients were charged lower premium by the insurance companies in the beginning  4) Indian insurance companies charged higher premium to Europeans at a later stage
+   ANSWER: (1) Initially, insurance companies used to discriminate Indian and European clients
+   WHY: Passage-based: early insurers discriminated between Indian and European clients (Indians were charged higher premiums).
+
+[DIRECT] (Dec 2024) Which one of the following is the developmental role of RBI?
+   OPTIONS: 1) Formulates, implements, and monitors monetary policy  2) Prescribes broad parameters of banking operations  3) Issues, exchanges, and destroys currency notes  4) Performs a wide range of promotional functions to support national objectives
+   ANSWER: (4) Performs a wide range of promotional functions to support national objectives
+   WHY: RBI's developmental (promotional) role: building financial institutions (NABARD, IDBI, SIDBI), financial inclusion, priority-sector credit — supporting national objectives. Option 1 is its monetary role; 2 regulatory; 3 currency management.
+
+[DIRECT] (Dec 2024) Which of the following are the features of Treasury Bills? / A. Negotiable Securities / B. Issued at par and repaid at premium on maturity. / C. High liquidity on account of short tenure / D. Assured Yield / E. High transaction cost / Choose the correct answer:
+   OPTIONS: 1) A, B, E Only  2) A, C, D Only  3) B, C, D Only  4) A, C, D, E Only
+   ANSWER: (2) A, C, D Only
+   WHY: Treasury bills: negotiable, highly liquid (91/182/364 days), assured (risk-free) yield, low transaction cost. They are issued at a DISCOUNT and redeemed at par.
+
+[DIRECT] (Dec 2024) Which one of the following is a value-added service of EXIM Bank?
+   OPTIONS: 1) Export Facilitation  2) Export Product Development  3) Workshops and Seminars  4) Export Marketing
+   ANSWER: (3) Workshops and Seminars
+   WHY: EXIM Bank's value-added services include workshops and seminars on export opportunities, along with research and advisory support, in addition to its lending programmes.
+
+[DIRECT] (Dec 2024) Which one of the following conditions is not true as per the IRDA Act, 1999, for the entry of private players into the insurance market?
+   OPTIONS: 1) The company’s sole purpose is to carry on life insurance business or general insurance business or reinsurance business.  2) The minimum paid-up equity capital for life insurance or general insurance business is ₹100 crore.  3) The minimum paid-up capital for carrying reinsurance business is ₹300 crore.  4) Insurance companies are required to invest not less than 15 percent of their funds in infrastructure and social sectors.
+   ANSWER: (3) The minimum paid-up capital for carrying reinsurance business is ₹300 crore.
+   WHY: Under IRDA Act 1999 the minimum paid-up capital was ₹100 crore for life/general insurers and ₹200 crore for reinsurers (not ₹300 crore). (Note: the 2015 amendment raised FDI limits; capital norms are now relaxed.)
+
+[DIRECT] (Dec 2024) The Securities Exchange Board of India (SEBI) regulates and supervises the securities through / A. Regulations / B. Rules / C. Guidelines / D. Scheme / E. Orders / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, E Only  2) B, C, D Only  3) A, B, C, D, E  4) A, C, D, E Only
+   ANSWER: (3) A, B, C, D, E
+   WHY: SEBI regulates through regulations, rules, guidelines, schemes, circulars and orders — all of these.
+
+[DIRECT] (Dec 2024) What is one of the major challenges in the digital banking landscape in India?
+   OPTIONS: 1) Lack of internet penetration  2) Overabundance of physical branches  3) Lack of standardization and interoperability  4) Over-regulation by the government
+   ANSWER: (3) Lack of standardization and interoperability
+   WHY: Passage-based: a major challenge in India's digital banking is lack of standardisation and interoperability among platforms.
+
+[DIRECT] (Dec 2024) What marked the beginning of the second phase of modern banking in India?
+   OPTIONS: 1) Nationalization of major banks  2) Liberalization of the economy  3) Emergence of fintech startups  4) Introduction of Internet banking
+   ANSWER: (2) Liberalization of the economy
+   WHY: Passage-based: the second phase of modern banking began with economic liberalisation (1991), which allowed new private banks.
+
+[DIRECT] (Dec 2024) How can artificial intelligence (AI) help digital banks to overcome challenges?
+   OPTIONS: 1) By reducing internet penetration  2) By increasing physical branches  3) By providing advanced analytics  4) By reducing customer base
+   ANSWER: (3) By providing advanced analytics
+   WHY: Passage-based: AI helps digital banks through advanced analytics — fraud detection, credit scoring, personalised services.
+
+[DIRECT] (Dec 2024) What is the primary focus of neo banks in India?
+   OPTIONS: 1) Offering physical branch services  2) Catering to the unbanked and underbanked segments  3) Providing traditional banking services  4) Emphasizing paper-based transactions
+   ANSWER: (2) Catering to the unbanked and underbanked segments
+   WHY: Passage-based: neo banks focus on the unbanked and underbanked segments using digital-only services.
+
+[DIRECT] (Jun 2026) Which committee recommended the establishment of Regional Rural Bank in India:
+   OPTIONS: 1) Narasimham Committee  2) Goiporia Committee  3) L. C. Gupta Committee  4) Tarapore Committee
+   ANSWER: (1) Narasimham Committee
+   WHY: The Working Group on Rural Banks under M. Narasimham (1975) recommended RRBs, which were set up from 2 October 1975 and then given legal backing by the RRB Act 1976. Goiporia dealt with customer service, L.C. Gupta with derivatives and Tarapore with capital ac
+
+[DIRECT] (Jun 2026) Which of the following technique of monetary control is conducted by way of repurchase agreements (repos and reverse repos) where RBI is the counter-party to all the transactions?
+   OPTIONS: 1) Moral Suasion  2) Selective Credit Controls  3) Liquidity Adjustment Facility  4) Open Market Operations
+   ANSWER: (3) Liquidity Adjustment Facility
+   WHY: The Liquidity Adjustment Facility uses repo (RBI lends) and reverse repo (RBI absorbs liquidity) with RBI as counter-party to every deal, adjusting day-to-day liquidity. OMOs are outright purchase/sale of G-secs; moral suasion and selective credit controls are
+
+[DIRECT] (Sep 2026 RE) Which of the following are the instruments of money market? / A. Call money market / B. Commercial bill market / C. Industrial securities market / D. Short-term loans market / E. Treasury bill market Codes:
+   OPTIONS: 1) A, B, D and E  2) A, B and E  3) A, B, C, D and E  4) A, B, C and D
+   ANSWER: (1) A, B, D and E
+   WHY: Sub-markets of the Indian money market (short-term funds, up to 1 year): call money market, commercial bill market, treasury bill market and short-term loan market (A, B, D, E). The industrial securities market deals with long-term shares and debentures, so it
+
+[DIRECT] (Dec 2014 · Paper II) As per the RBI Act, 1934, the following functions are described as the functions of a Central Bank: / (i) Banking functions / (ii) Advisory functions / (iii) Supervisory functions / (iv) Promotional functions Identify the correct combination:
+   OPTIONS: 1) (i), (iii) and (iv)  2) (i), (ii) and (iv)  3) (ii), (iii) and (iv)  4) Only (i) and (iii)
+   ANSWER: (1) (i), (iii) and (iv)
+   WHY: RBI's functions are usually grouped as banking (issuing notes, banker to government and banks), supervisory (regulating banks) and promotional or developmental. 'Advisory' is not one of the standard groups in this classification.
+
+[DIRECT] (Dec 2014 · Paper II) Phishing is an attempt to acquire:
+   OPTIONS: 1) Loan from unauthorized firms  2) Sensitive information such as username, password, etc.  3) Personal information from banks  4) None of the above
+   ANSWER: (2) Sensitive information such as username, password, etc.
+   WHY: Phishing uses fake emails, SMS or websites that pretend to be trusted entities. The aim is to trick people into revealing user IDs, passwords, card details or OTPs.
+
+[DIRECT] (Dec 2014 · Paper II) What is Call Money?
+   OPTIONS: 1) Money borrowed or lent for a day or overnight.  2) Money borrowed for more than one day but upto 3 days.  3) Money borrowed for more than one day but upto 7 days.  4) Money borrowed for more than one day but upto 14 days.
+   ANSWER: (1) Money borrowed or lent for a day or overnight.
+   WHY: Call money is borrowed or lent for one day (overnight). For more than 1 day up to 14 days it is notice money, and for 15 days to 1 year it is term money.
+
+[DIRECT] (Dec 2014 · Paper II) The Regulatory Authority of Regional Rural Banks is
+   OPTIONS: 1) NABARD  2) Central Government  3) State Government  4) Sponsor Bank
+   ANSWER: (1) NABARD
+   WHY: NABARD oversees RRBs: it supervises and inspects them and gives them refinance, so the exam key names NABARD. Now (FY 2025-26): strictly, RBI is the regulator of RRBs under the Banking Regulation Act, and NABARD is the supervising and inspecting body.
+
+[DIRECT] (Dec 2014 · Paper III) As per the Master Circular on "Prudential Norms on Capital Adequacy – Basel I Framework", elements of Tier I capital include: / (i) Authorised Capital (Ordinary shares), statutory reserves, all other free reserves (disclosed), if any. / (ii) Paid-up capital (Preference shares). / (iii) Perpetual Non-Cumulative Preference Shares (PNCPS). / (iv) Innovative Perpetual Debt Instruments (IPDI).
+   OPTIONS: 1) (i) and (ii) only  2) (ii) and (iii) only  3) (i) and (iii) only  4) (iii) and (iv) only
+   ANSWER: (4) (iii) and (iv) only
+   WHY: Tier I includes paid-up equity (not authorised capital), disclosed reserves, PNCPS and IPDI. Ordinary preference capital is not Tier I. Now (FY 2025-26): under Basel III, Tier 1 = Common Equity Tier 1 + Additional Tier 1, and PNCPS and perpetual debt (AT1 bond
+
+[DIRECT] (Dec 2014 · Paper III) What is true about the Basel Committee on Banking Supervision (BCBS)? / (i) BCBS is an Indian National Committee of banking supervisory authority. / (ii) BCBS was established by a group of 19 nationalized commercial banks. / (iii) BCBS was established in 1996. / (iv) It provides a forum for regular cooperation on banking supervisory matters.
+   OPTIONS: 1) (i) and (ii) only  2) (ii) and (iii) only  3) (iii) and (iv) only  4) (iv) only
+   ANSWER: (4) (iv) only
+   WHY: BCBS was set up in 1974 by the G-10 central bank governors and is housed at the BIS in Basel. It is an international forum for cooperation on banking supervision, so only (iv) is true.
+
+[DIRECT] (Dec 2014 · Paper III) Under the Cooperative Bank structure, the apex institution is
+   OPTIONS: 1) National Cooperative Bank  2) State Cooperative Bank  3) District Cooperative Bank  4) IDBI Bank
+   ANSWER: (2) State Cooperative Bank
+   WHY: The short-term rural cooperative credit structure has three tiers: the State Cooperative Bank at the apex (state level), District Central Cooperative Banks in the middle, and primary agricultural credit societies at the base.
+
+[DIRECT] (Dec 2014 · Paper III) What is SLR ratio of a bank?
+   OPTIONS: 1) Ratio of total deposits against total investments.  2) Amount deposited by the bank with the Central Bank in the form of cash, gold and securities.  3) Amount that commercial banks are required to maintain before providing credit to customers.  4) Amount that commercial banks deposit with the foreign banks.
+   ANSWER: (3) Amount that commercial banks are required to maintain before providing credit to customers.
+   WHY: SLR is the share of net demand and time liabilities that a bank must keep in liquid assets (cash, gold, approved government securities) before it lends. Those assets are held by the bank itself, not deposited with RBI; reserves kept with RBI are the CRR. Now (
+
+[DIRECT] (Dec 2014 · Paper III) Which of the following is not provided by EXIM Bank, for financing overseas investments?
+   OPTIONS: 1) Term loans to Indian Companies upto 80% of their equity investment in overseas JV/WOS.  2) Term loans to Indian Companies towards upto 100% of loan extended by them to the overseas JV/WOS.  3) Term loan to overseas JV/WOS towards part financing.  4) Guarantee facility to the overseas JV/WOS for raising term loan/working capital
+   ANSWER: (2) Term loans to Indian Companies towards upto 100% of loan extended by them to the overseas JV/WOS.
+   WHY: EXIM Bank's overseas investment finance covers term loans to Indian firms for part of their equity in an overseas JV or WOS, direct term loans to the JV or WOS, and guarantees. It does not fund 100% of a loan the Indian parent gives its overseas unit; such fin
+
+[DIRECT] (Dec 2015 · Paper II) "Skimming" in e-banking refers to:
+   OPTIONS: 1) Identifying fraudsters copying vital information from credit cards  2) Multiple transactions by one credit card  3) Conversion of a debit card into credit card  4) None of the above
+   ANSWER: (1) Identifying fraudsters copying vital information from credit cards
+   WHY: Skimming is a card fraud in which a hidden device (often on an ATM or POS machine) copies the data on a card's magnetic stripe so a clone card can be made. The option describes this copying of card data by fraudsters.
+
+[DIRECT] (Dec 2015 · Paper II) Which among the following is not a subsidiary of Reserve Bank of India? / (a) Deposit Insurance and Credit Guarantee Corporation of India. / (b) Bharatiya Reserve Bank Note Mudran Private Limited.
+   OPTIONS: 1) Only (a)  2) Only (b)  3) Both (a) and (b)  4) Neither (a) nor (b)
+   ANSWER: (4) Neither (a) nor (b)
+   WHY: Both are wholly owned subsidiaries of the RBI. DICGC insures bank deposits, and BRBNMPL prints currency notes at Mysuru and Salboni. So neither is outside the RBI group.
+
+[DIRECT] (Dec 2015 · Paper II) Which among the following is not associated with NABARD? / (a) NIEAF / (b) BIRD / (c) RIDF / (d) SHPI
+   OPTIONS: 1) (a) only  2) (b) only  3) (b) and (c) only  4) None of the above
+   ANSWER: (4) None of the above
+   WHY: All four are NABARD-linked. BIRD (Bankers Institute of Rural Development, Lucknow) is its training institute. RIDF is the rural infrastructure fund it manages. SHPIs (self-help promoting institutions) are supported by NABARD to form SHGs, and NIEAF is listed a
+
+[DIRECT] (Dec 2015 · Paper III) LIBOR term is used for:
+   OPTIONS: 1) Deposit rate in European market  2) Interest rate in Euro currency market  3) Deposit rate applicable to interbank loans in London  4) Interest rate in Euro bond market
+   ANSWER: (3) Deposit rate applicable to interbank loans in London
+   WHY: LIBOR (London Inter-Bank Offered Rate) was the rate at which banks in London lent to each other. Now: LIBOR was phased out (most settings ended in June 2023) and replaced by risk-free rates such as SOFR (USD) and SONIA (GBP). In India, MIBOR-linked products mo
+
+[DIRECT] (Dec 2015 · Paper III) Select the major principles which banks strive to incorporate in their working from the following: / (a) Profitability / (b) Labour welfare / (c) Social welfare / (d) Safety / (e) HRD (f) Liquidity
+   OPTIONS: 1) (a), (b), (d), (e)  2) (a), (c), (d), (f)  3) (c), (d), (e), (f)  4) (a), (b), (c), (d)
+   ANSWER: (2) (a), (c), (d), (f)
+   WHY: The classic principles of sound banking are liquidity, safety and profitability. Indian banks, especially after nationalisation, also aim at social welfare. Labour welfare and HRD are internal HR goals, not core banking principles.
+
+[DIRECT] (Dec 2015 · Paper III) Identify the years in which different phases of Bank Nationalisation took place in India: / (a) 1950 / (b) 1955 / (c) 1969 / (d) 1949 / (e) 1980
+   OPTIONS: 1) (a), (b), (c), (d)  2) (b), (c), (e)  3) (b), (d), (e)  4) (c), (d), (e)
+   ANSWER: (2) (b), (c), (e)
+   WHY: Imperial Bank became SBI in 1955. Fourteen major banks were nationalised in July 1969, and six more in April 1980. In 1949 the RBI itself was nationalised; that was not a phase of commercial bank nationalisation.
+
+[DIRECT] (Dec 2015 · Paper III) 'SWIFT' stands for:
+   OPTIONS: 1) Society for Worldwide Inter-bank Fund Transfer  2) Society for Worldwide Inter-bank Fast Transmission  3) Society for Worldwide Inter-bank Financial Telecommunications  4) None of the above
+   ANSWER: (3) Society for Worldwide Inter-bank Financial Telecommunications
+   WHY: SWIFT is the Society for Worldwide Interbank Financial Telecommunication, founded in 1973 and based in Belgium. It is a secure messaging network for cross-border payment instructions. It sends messages only; it does not move the money itself.
+
+[DIRECT] (Dec 2015 · Paper III) Select the techniques of monetary control adopted by RBI from the following: / (a) Cash Reserve Ratio / (b) Statutory Liquidity Ratio / (c) Bank Rate / (d) Currency Rate
+   OPTIONS: 1) (a), (b), (c), (d)  2) (b), (c), (d)  3) (a), (c), (d)  4) (a), (b), (c)
+   ANSWER: (4) (a), (b), (c)
+   WHY: CRR, SLR and bank rate are standard quantitative tools of credit control (along with repo/reverse repo and OMOs). "Currency rate" is not a monetary control instrument. Now: the policy repo rate is the main signal, and the Standing Deposit Facility is the floor
+
+[DIRECT] (Dec 2015 · Paper III) Which of the following is not a development banking institution?
+   OPTIONS: 1) IDBI  2) IFCI  3) EXIM Bank  4) ICICI
+   ANSWER: (3) EXIM Bank
+   WHY: IDBI, IFCI and ICICI were set up as industrial development banks, and the printed key treats EXIM Bank, a specialised trade-finance institution, as the odd one. Now (FY 2025-26): ICICI merged into ICICI Bank (2002) and IDBI became a commercial bank (IDBI Bank)
+
+[DIRECT] (Dec 2015 · Paper III) Identify the incorrect statement(s), regarding money market, among the following: / (a) The call money market deals in short term finance repayable on demand, with a maturity period varying from one day to 14 days. / (b) Treasury bills are instruments of short-term borrowing by the Government of India, issued as promissory notes under discount. / (c) A reduction in the repo rate helps banks to get money at a cheaper rate. / (d) Money market mutual funds invest money in specifically, high-quality and very short maturity-based money market instruments.
+   OPTIONS: 1) (a) and (c)  2) (b)  3) (d)  4) None of the above
+   ANSWER: (4) None of the above
+   WHY: The printed key treats all four as correct. The call/notice money market covers 1 to 14 days, T-bills are discounted government promissory notes, a repo cut makes RBI funds cheaper, and MMMFs hold high-quality, very short-term paper. Strictly, "call" is overni
+
+[DIRECT] (Dec 2015 · Paper III) Examine the following statements and choose the correct answer: Statement-I: FIIs do not invest in unlisted securities. They participate only through Stock Exchanges. Statement-II: FIIs cannot invest at the time of initial allotment.
+   OPTIONS: 1) Both the statements are wrong  2) Both the statements are correct  3) Statement-I is correct but the statement-II is wrong  4) Statement-I is wrong but the statement-II is correct
+   ANSWER: (1) Both the statements are wrong
+   WHY: FIIs were allowed to invest in unlisted securities as well, not only on exchanges, and they could subscribe in primary issues (IPOs) at initial allotment. So both statements are wrong. Now: FIIs/QFIs are regulated as Foreign Portfolio Investors (FPIs) under th
+
+[DIRECT] (Dec 2018) Which one of the following statements is correct?
+   OPTIONS: 1) The purpose of issuing different types of rules and regulations by SEBI is to bring monetary gains to investors  2) SEBI has been constituted under the Securities Contracts (Regulation) Act, 1956  3) One of the objectives of setting up SEBI is to protect the interests of investors  4) SEBI is constituted from amongst the directors of various stock exchanges
+   ANSWER: (3) One of the objectives of setting up SEBI is to protect the interests of investors
+   WHY: The SEBI Act, 1992 sets SEBI up to protect the interests of investors in securities and to develop and regulate the securities market. It was created under the SEBI Act, 1992 (not the SCRA, 1956), its board is appointed by the Government, and its rules exist t
+
+[DIRECT] (Dec 2018) "Skimming" in e-banking is a method of
+   OPTIONS: 1) stealing credit card information  2) transferring cash from one account to another account  3) converting Debit Card into Credit Card  4) intimating the customer about his heavy withdrawals
+   ANSWER: (1) stealing credit card information
+   WHY: Skimming is card fraud. A hidden device on an ATM or POS reader copies the magnetic-stripe data, often along with a camera for the PIN, so the card can be cloned.
+
+[DIRECT] (Dec 2018) When RBI reduces CRR, it results into
+   OPTIONS: 1) Increase in deposits  2) Increase in lendable resources  3) Decrease in lendable resources  4) Decrease in deposits
+   ANSWER: (2) Increase in lendable resources
+   WHY: CRR is the share of deposits that banks must keep as cash with RBI. Cutting it releases that cash, so banks have more money to lend. Deposits themselves do not change directly.
+
+[DIRECT] (Dec 2018) Which one of the following is not the fund based business of commercial banks?
+   OPTIONS: 1) RTGS/NEFT transactions  2) Issuance of Letters of Credit  3) Overdraft facility  4) Acceptance of deposits
+   ANSWER: (2) Issuance of Letters of Credit
+   WHY: A letter of credit is a non-fund-based facility: the bank only promises to pay if the buyer defaults, and no money leaves the bank at issue. Overdrafts and deposits involve actual funds. RTGS/NEFT are payment services, but the key treats the LC as the standard
+
+[DIRECT] (Dec 2018) Which one of the following is not the function of the Reserve Bank of India?
+   OPTIONS: 1) Custodian of cash reserves of commercial banks  2) Controller of credit  3) Accepting deposits and advancing loans to public  4) Issue of bank notes
+   ANSWER: (3) Accepting deposits and advancing loans to public
+   WHY: RBI is a bankers' bank and the government's bank. It holds banks' cash reserves, controls credit and issues notes. It does not take deposits from, or lend to, the general public; commercial banks do that.
+
+[DIRECT] (Dec 2018) Banks are required to classify Non-Performing Assets into
+   OPTIONS: 1) Doubtful assets, bad debts and loss assets  2) Standard assets and sub-standard assets  3) Sub-standard assets, doubtful assets and loss assets  4) Doubtful assets and bad debts
+   ANSWER: (3) Sub-standard assets, doubtful assets and loss assets
+   WHY: Under RBI's prudential norms, NPAs are sub-standard (NPA up to 12 months), doubtful (sub-standard for more than 12 months) or loss assets. Standard assets are performing assets, not NPAs.
+
+[DIRECT] (Dec 2018) 'Finance for exporting companies' as part of major programmes of the Exim Bank of India does not include
+   OPTIONS: 1) Post-shipment credit  2) Overseas investment finance  3) Term loans  4) Working capital
+   ANSWER: (1) Post-shipment credit
+   WHY: Exim Bank's "finance for exporting companies" covers term loans for export-oriented units, working capital and overseas investment finance for Indian firms setting up ventures abroad. Post-shipment credit is mainly provided by commercial banks.
+
+[DIRECT] (Jan 2017 · Paper II) SIDBI was set up as a subsidiary of IDBI to:
+   OPTIONS: 1) Take over the functions of small business financing of IDBI  2) Take over the venture capital operations of ICICI  3) Reconstruct and rehabilitate the sick and closed industrial units financed by IDBI  4) Facilitate, finance and promote India's foreign trade
+   ANSWER: (1) Take over the functions of small business financing of IDBI
+   WHY: SIDBI was set up in 1990 as a wholly owned subsidiary of IDBI to take over its small-industry financing. Rehabilitation of sick units was IRBI's job, and foreign trade is EXIM Bank's. SIDBI was delinked from IDBI in 2000.
+
+[DIRECT] (Jan 2017 · Paper II) Letters of credit, guarantees, forward contracts etc. come under which one of the following?
+   OPTIONS: 1) Liabilities of a bank  2) Assets of a bank  3) Foreign exchange items of a bank  4) Off-balance sheet items of a bank
+   ANSWER: (4) Off-balance sheet items of a bank
+   WHY: These are contingent commitments: they become a liability only if a future event happens, so they are shown off the balance sheet (as contingent liabilities).
+
+[DIRECT] (Jan 2017 · Paper III) With a view to encourage newer classes of entrepreneurs and bring about wider dispersal of ownership and control of industrial undertakings, IDBI operated a special scheme for supplementing the equity contribution to projects made by small and new entrepreneurs. This scheme is known as:
+   OPTIONS: 1) Bridge Loan Scheme  2) Soft Loan Scheme for Modernisation  3) Technical Development Fund Scheme  4) Seed Capital Assistance Scheme
+   ANSWER: (4) Seed Capital Assistance Scheme
+   WHY: Seed capital assistance helps a new entrepreneur meet the promoter's share of equity, which he cannot raise himself. Bridge loans cover gaps until sanctioned funds arrive; soft loans fund modernisation. (This is a historical scheme; IDBI is now a commercial ba
+
+[DIRECT] (Jan 2017 · Paper III) Which one of the following is not an objective of UTI?
+   OPTIONS: 1) To give everyone a chance to indirectly own shares and securities in a large number of select companies  2) To maximise mobilisation of people's savings by making insurance-linked savings adequately attractive  3) To channelize the pooled savings into productive outlets  4) To mobilise savings of the community by offering savers the triple benefits of safety, liquidity and profitability
+   ANSWER: (2) To maximise mobilisation of people's savings by making insurance-linked savings adequately attractive
+   WHY: Insurance-linked savings is LIC's area. UTI was set up (1964) as a mutual fund to pool savings and invest them in securities. Now: UTI was split in 2003 into UTI Mutual Fund and SUUTI.
+
+[DIRECT] (Jul 2016 · Paper II) Banking on telephone service includes: / (i) Automatic balance voice out / (ii) Inquiry on all term deposit accounts / (iii) Direct cash withdrawal / (iv) Utility bill payment / (v) Voice out of last five transactions
+   OPTIONS: 1) (i), (ii), (iii) and (v)  2) (i), (ii), (iv) and (v)  3) (ii), (iii), (iv) and (v)  4) All (i), (ii), (iii), (iv) and (v)
+   ANSWER: (2) (i), (ii), (iv) and (v)
+   WHY: Phone banking gives balance and transaction information, deposit enquiries and bill payment. You cannot physically withdraw cash over the telephone; that needs an ATM or branch.
+
+[DIRECT] (Jul 2016 · Paper II) Which one of the following banks currently ranks number one in India in terms of market capitalization?
+   OPTIONS: 1) State Bank of India  2) I.C.I.C.I. Bank  3) U.T.I. Bank  4) I.D.B.I. Bank
+   ANSWER: (1) State Bank of India
+   WHY: Among the four options, SBI (the largest public sector bank) had the highest market capitalisation. UTI Bank is the old name of Axis Bank. Now (FY 2025-26): HDFC Bank (not in the options) is India's most valuable bank by market capitalisation.
+
+[DIRECT] (Jul 2016 · Paper III) Identify the correct combination of statements with regard to banking in India. / (a) For many years the presidency banks had acted as quasi-central banks. / (b) The Bank of Hindustan was liquidated during 1829-32. / (c) General Bank of India was an unsuccessful bank and was dissolved in 1791. / (d) Bank of Calcutta was renamed as Bank of Bengal in 1921.
+   OPTIONS: 1) (a), (b) and (c)  2) (b), (c) and (d)  3) (a), (b) and (d)  4) (a), (b), (c) and (d)
+   ANSWER: (1) (a), (b) and (c)
+   WHY: The presidency banks did some central-bank work; Bank of Hindustan failed in 1829-32; General Bank of India (1786) closed in 1791. But Bank of Calcutta became Bank of Bengal in 1809; 1921 is when the presidency banks merged into the Imperial Bank, so (d) is wr
+
+[DIRECT] (Jul 2016 · Paper III) Which combination of the following methods indicates quantitative methods of credit control practised by the Reserve Bank of India? / (a) Bank Rate / (b) Open Market Operations / (c) Variable Reserve Ratios / (d) Credit Rationing
+   OPTIONS: 1) (a), (b) and (c)  2) (a), (b) and (d)  3) (b), (c) and (d)  4) (a), (c) and (d)
+   ANSWER: (1) (a), (b) and (c)
+   WHY: Quantitative (general) tools control the total volume of credit: bank rate, OMOs and reserve ratios (CRR/SLR). Credit rationing is a qualitative (selective) tool that directs credit to particular uses.
+
+[DIRECT] (Jul 2016 · Paper III) Which one of the following development financial institutions in India started the special refinance scheme for the resettlement and rehabilitation of voluntarily retired workers of the National Textile Corporation of India?
+   OPTIONS: 1) IDBI  2) SIDBI  3) ICICI  4) None of the above
+   ANSWER: (1) IDBI
+   WHY: The key gives IDBI, which ran this special refinance scheme to help NTC workers who took voluntary retirement set up self-employment ventures.
+
+[DIRECT] (Jul 2018) Which one of the following is not the function of NABARD?
+   OPTIONS: 1) To provide refinance assistance by way of short term credit to state cooperative banks and regional rural banks, etc., approved by the RBI for some specific purposes.  2) To undertake inspection of cooperative societies other than primary cooperative societies and RRBs.  3) To promote research in various aspects of the problems of urban development.  4) To subscribe to share capital or invest in securities of any institution concerned with agricultural and rural development.
+   ANSWER: (3) To promote research in various aspects of the problems of urban development.
+   WHY: NABARD (1982) is the apex body for agriculture and rural development. It refinances, inspects and invests in rural institutions; urban development research is outside its mandate.
+
+[DIRECT] (Jul 2018) Which one of the following financial institutions co-ordinates the functions and operations of all the financial institutions into a single integrated financial structure so that each may contribute to the growth of the economy?
+   OPTIONS: 1) IFCI  2) UTI  3) IDBI  4) SIDBI
+   ANSWER: (3) IDBI
+   WHY: Under the IDBI Act, 1964, IDBI was set up as the apex development finance institution to coordinate the working of other term-lending institutions. Note: the book's printed key says (2); the correct answer is (3) because UTI was a mutual fund, not a coordinati
+
+[DIRECT] (Jul 2018) __________ refers to the process of removing or stripping the legal status of a currency.
+   OPTIONS: 1) Digitisation  2) Financial Inclusion  3) Demonetisation  4) Micro finance
+   ANSWER: (3) Demonetisation
+   WHY: Demonetisation withdraws the legal tender status of a currency unit, as India did with old Rs 500 and Rs 1,000 notes on 8 November 2016.
+
+[DIRECT] (Jul 2018) Which one of the following is not the objective of UTI?
+   OPTIONS: 1) To mobilise savings of the community by offering savers the triple benefits of safety, liquidity and profitability of investments.  2) To channelise the pooled savings into productive outlets.  3) To provide finance under hire purchase finance and housing finance to its members.  4) To give every one a chance to indirectly own shares and securities in a large number of select companies.
+   ANSWER: (3) To provide finance under hire purchase finance and housing finance to its members.
+   WHY: UTI (1964) was set up to pool small savings, invest them in securities, and give small investors safety, liquidity, returns and indirect ownership of many companies. Note: the book's printed key says (4); the correct answer is (3) because hire-purchase and hou
+
+[DIRECT] (Jul 2018) Which one of the following is the main objective of IFCI?
+   OPTIONS: 1) To offer both small and large investors the means of acquiring shares in the widening prosperity resulting from the steady industrial growth of the country.  2) To upgrade technology, modernization and to promote marketing of products of small scale sector.  3) To serve as the apex institution for term finance for industry with coordination, regulation and supervision of the working of other financial institution.  4) To provide medium and long term financial assistance to industrial undertakings, particularly in those circumstances in which banking accommodation is inappropriate or resort to capital market is impracticable.
+   ANSWER: (4) To provide medium and long term financial assistance to industrial undertakings, particularly in those circumstances in which banking accommodation is inappropriate or resort to capital market is impracticable.
+   WHY: IFCI (1948), India's first DFI, was set up to give medium and long-term loans to industry where bank credit was unsuitable or capital-market funding was impractical. Note: the book's printed key says (3); the correct answer is (4) because (3) describes IDBI's 
+
+[DIRECT] (Jun 2014 · Paper II) Which of the following committees is intended to review the working of the monetary system in India?
+   OPTIONS: 1) Narasimham Committee  2) Tandon Committee  3) Sukhamoy Chakravarty Committee  4) Dehejia Committee
+   ANSWER: (3) Sukhamoy Chakravarty Committee
+   WHY: The Sukhamoy Chakravarty Committee (report 1985) reviewed the working of the monetary system. Narasimham dealt with the financial/banking system, Tandon with working-capital bank credit, and Dehejia with credit needs of industry and trade.
+
+[DIRECT] (Jun 2014 · Paper III) The profitability of public-sector banks is low due to / (i) Over-cautious approach to lending / (ii) Reserve Bank policies / (iii) High overhead costs / (iv) Social-sector lending
+   OPTIONS: 1) (i) and (ii)  2) (i) and (iv)  3) (i), (iii) and (iv)  4) (ii) and (iii)
+   ANSWER: (3) (i), (iii) and (iv)
+   WHY: PSB profits were hit by conservative lending (idle funds), high staff and establishment costs, and large low-yield/priority and social-sector lending. RBI policy applies to all banks alike, so it is not a PSB-specific cause.
+
+[DIRECT] (Jun 2014 · Paper III) Which of the following financial institutions is not within the supervisory purview of the Reserve Bank of India?
+   OPTIONS: 1) Foreign commercial banks operating in India  2) Regional Rural Banks  3) Mutual Funds  4) State Co-operative Banks
+   ANSWER: (3) Mutual Funds
+   WHY: Mutual funds are regulated by SEBI. Foreign banks, RRBs (with NABARD) and state co-operative banks fall under RBI supervision for their banking business.
+
+[DIRECT] (Jun 2014 · Paper III) The Repo and Reverse Repo rates are resorted to by the RBI as a tool of
+   OPTIONS: 1) Credit control  2) Settlement systems  3) Currency management  4) Liquidity control
+   ANSWER: (4) Liquidity control
+   WHY: Repo and reverse repo operate through the Liquidity Adjustment Facility (LAF): RBI injects liquidity via repo and absorbs it via reverse repo. Now (FY 2025-26): the Standing Deposit Facility (since April 2022) has replaced the fixed-rate reverse repo as the fl
+
+[DIRECT] (Jun 2014 · Paper III) Which one of the following institutions is promoted by the IFCI?
+   OPTIONS: 1) Credit Analysis and Research Ltd (CARE)  2) Rashtriya Gramin Vikas Nidhi (RGVN)  3) Clearing Corporation of India Ltd (CCIL)  4) Small Industries Development Bank of India (SIDBI)
+   ANSWER: (2) Rashtriya Gramin Vikas Nidhi (RGVN)
+   WHY: IFCI promoted the Rashtriya Gramin Vikas Nidhi (1990), an NGO for rural development and micro-finance. CARE was promoted mainly by IDBI, CCIL by SBI and other banks, and SIDBI was set up as a subsidiary of IDBI.
+
+[DIRECT] (Jun 2015 · Paper II) In 1992, the banking sector reforms were introduced as per
+   OPTIONS: 1) C. Rangarajan Committee Report  2) M. Narasimham Committee Report  3) Suresh Tendulkar Committee Report  4) Sukhamoy Chakravarty Committee Report
+   ANSWER: (2) M. Narasimham Committee Report
+   WHY: The first Narasimham Committee (report 1991) recommended cutting CRR/SLR, deregulating interest rates, prudential norms and entry of private banks, which started the banking reforms. A second Narasimham Committee followed in 1998.
+
+[DIRECT] (Jun 2015 · Paper II) For the purpose of extending rural banking and agro finance, the NABARD
+   OPTIONS: 1) Directly lends and monitors the rural borrowers  2) Refinances the banks extending rural finance  3) Refinances the rural borrowers obtaining credit from banks  4) Directly finances the rural borrowers and gets refinance from government
+   ANSWER: (2) Refinances the banks extending rural finance
+   WHY: NABARD is an apex development bank: it mainly gives refinance to cooperative banks, RRBs and commercial banks that lend to agriculture and rural sectors. It does not normally lend directly to farmers.
+
+[DIRECT] (Jun 2015 · Paper II) When RBI grants loan to commercial banks and charges interest on it, it is called
+   OPTIONS: 1) Repo rate  2) Reverse repo rate  3) Sweep stack rate, basic rate  4) Bank rate
+   ANSWER: (4) Bank rate
+   WHY: Bank rate is the rate at which the RBI lends to (or rediscounts bills of) banks without a repurchase agreement. Repo is short-term borrowing against government securities, and reverse repo is the rate RBI pays to banks. Now (FY 2025-26): the bank rate is align
+
+[DIRECT] (Jun 2015 · Paper II) E-banking business is essentially regulated by the Information Technology Act, 2000, under which personal signature is replaced by
+   OPTIONS: 1) Encrypted signature  2) Image signature  3) Digital signature  4) Online signature
+   ANSWER: (3) Digital signature
+   WHY: The IT Act, 2000 gave legal recognition to digital signatures (based on asymmetric crypto and hash functions) to authenticate electronic records. Now (FY 2025-26): after the 2008 amendment the Act uses the wider term "electronic signature", of which the digita
+
+[DIRECT] (Jun 2015 · Paper II) In order to control inflation and ensure stability in money market
+   OPTIONS: 1) The RBI works under the direction of ministry of finance, government of India.  2) The RBI acts independently and can refuse the government directive.  3) The RBI acts under the board of directors.  4) The RBI’s board of governors shall abide by the government directive.
+   ANSWER: (2) The RBI acts independently and can refuse the government directive.
+   WHY: The key treats the RBI as the independent monetary authority that decides interest-rate and liquidity policy to control inflation. Now (FY 2025-26): under the 2016 inflation-targeting framework the Monetary Policy Committee sets the repo rate to keep CPI infla
+
+[DIRECT] (Jun 2015 · Paper III) Interest earned by a depositor against a deposit with a commercial bank for custodial service
+   OPTIONS: 1) is a fund based income  2) is a fee based income  3) is a combination of fund and fee based gain  4) is a commitment based gain
+   ANSWER: (1) is a fund based income
+   WHY: Interest arises because funds are placed with (lent to) the bank, so it is fund-based income. Fee-based income comes from services such as lockers, guarantees or advisory work where no funds are lent.
+
+[DIRECT] (Jun 2015 · Paper III) The operations of banks and financial institutions are regulated by:
+   OPTIONS: 1) The RBI Act 1934 only  2) The Banking Regulation Act 1949 only  3) Information Technology Act 2000 only  4) All of the above
+   ANSWER: (4) All of the above
+   WHY: Banks are governed together by the RBI Act, 1934 (central bank powers, CRR), the Banking Regulation Act, 1949 (licensing, management, prudential rules) and the IT Act, 2000 for electronic records and e-banking. The word "only" makes options 1–3 wrong.
+
+[DIRECT] (Jun 2015 · Paper III) To operationalise online, internet, mobile banking, debit card and credit card tools, some of the essential ingredients are:
+   OPTIONS: 1) Compliance with the Information Technology Act 2000  2) Satellite connection  3) Selection of a portal and server  4) All of the above
+   ANSWER: (4) All of the above
+   WHY: Electronic banking needs legal compliance (IT Act for e-records and signatures) as well as technology: network/satellite connectivity and a portal and server. All are needed.
+
+[DIRECT] (Jun 2019) Which of the following are included in the digital payment system? / (a) RTGS / (b) Demand draft / (c) NEFT / (d) Cheque / Choose the correct option from the following:
+   OPTIONS: 1) (a), (c) and (d)  2) (b) and (d) only  3) (a) and (c) only  4) (b), (c) and (d)
+   ANSWER: (3) (a) and (c) only
+   WHY: RTGS and NEFT are electronic fund transfer systems run by RBI. A demand draft and a cheque are paper-based instruments.
+
+[DIRECT] (Jun 2019) The Chalapathi Rao Committee was constituted for restructuring of:
+   OPTIONS: 1) State Financial Corporations in India  2) Commercial Banks in India  3) Co-operative Banks in India  4) Regional Rural Banks in India
+   ANSWER: (4) Regional Rural Banks in India
+   WHY: As per the official key, the Chalapathi Rao Committee looked at restructuring of Regional Rural Banks. RRBs were the subject of several such committees (e.g. Kelkar, Bhandari) because many were loss-making.
+
+[DIRECT] (Jun 2019) New reforms in the Indian banking system include: / (a) Digitization of bank operations / (b) Banking consolidation / (c) Borrowing from Government / (d) Agency work / Choose the correct option from the following:
+   OPTIONS: 1) (a) and (b)  2) (c) and (d)  3) (b), (d) and (c)  4) (a), (c) and (d)
+   ANSWER: (1) (a) and (b)
+   WHY: Recent reforms are digitisation (core banking, digital payments) and consolidation (mergers of public sector banks, e.g. 2019–20 mergers). Agency work is an old traditional function, and borrowing from government is not a reform.
+
+[DIRECT] (Jun 2019) Which among the following is NOT a correct statement?
+   OPTIONS: 1) Hedge funds are not mutual funds.  2) Hedge funds can be sold to the public.  3) Investors in mutual funds must pay various fees and expenses.  4) Mutual funds provide economies of scale to investment decisions.
+   ANSWER: (2) Hedge funds can be sold to the public.
+   WHY: Hedge funds are lightly regulated pools for wealthy/accredited investors and cannot be offered to the general public (in India they are Category III AIFs with a high minimum investment). Mutual funds are public schemes that charge fees and give small investors
+
+[DIRECT] (Jun 2019) SIDBI was set up as a subsidiary of IDBI to:
+   OPTIONS: 1) Take over the functions of small business financing of IDBI  2) Take over the venture capital operations of IDBI  3) Reconstruct and rehabilitate the sick and closed industrial units financed by IDBI  4) Facilitate, finance and promote India's foreign trade
+   ANSWER: (1) Take over the functions of small business financing of IDBI
+   WHY: SIDBI (1990) took over IDBI's small-scale industry financing to be the principal institution for MSMEs. Foreign trade is EXIM Bank's job; sick-unit revival was IRBI's. (SIDBI was delinked from IDBI in 2000.)
+
+[DIRECT] (Jun 2019) Which one of the following is used for international money transfer?
+   OPTIONS: 1) RTGS  2) NEFT  3) SWIFT  4) DD
+   ANSWER: (3) SWIFT
+   WHY: SWIFT is the global messaging network banks use for cross-border payment instructions. RTGS and NEFT are domestic Indian systems.
+
+[DIRECT] (Jun 2019) Which one is NOT true regarding the Market Stabilisation Scheme (MSS)?
+   OPTIONS: 1) It absorbs surplus liquidity of an enduring nature arising out of large capital flows.  2) It absorbs surplus liquidity through sale of short-dated government securities and treasury bills.  3) Mobilised surplus liquidity is held in the MSS account with the Reserve Bank of India.  4) MSS account liquidity can be used for normal government expenditure of a capital nature.
+   ANSWER: (4) MSS account liquidity can be used for normal government expenditure of a capital nature.
+   WHY: Under MSS (2004) the government issues T-bills/dated securities to soak up liquidity from capital inflows, and the money is kept in a separate MSS account with RBI. It is sterilised: it cannot be used for normal government expenditure.
+
+[DIRECT] (Jun 2019) Which of the following committees is related to investor protection?
+   OPTIONS: 1) Bhagwati Committee  2) N.K. Mitra Committee  3) J.R. Varma Committee  4) L.C. Gupta Committee
+   ANSWER: (2) N.K. Mitra Committee
+   WHY: The N.K. Mitra Committee (2001) reported on investor protection. Bhagwati – takeovers; J.R. Varma – risk containment in derivatives; L.C. Gupta – introduction of derivatives trading.
+
+[DIRECT] (Jun 2019) Which among the following is NOT true about BASEL (Basel Committee)?
+   OPTIONS: 1) Initially it was named the Committee on Banking Regulations and Supervisory Practices  2) BASEL was established by the Central Bank Governors of fifteen countries  3) It was established by the end of 1974  4) Disturbances in international currency and banking markets were responsible for its establishment
+   ANSWER: (2) BASEL was established by the Central Bank Governors of fifteen countries
+   WHY: The Basel Committee was set up at the end of 1974 by the central bank governors of the G10 countries (after the Herstatt Bank failure), first called the Committee on Banking Regulations and Supervisory Practices. It was not fifteen countries.
+
+[DIRECT] (Nov 2017 · Paper II) Statement (I): Capital adequacy norms help banks in strengthening their capital base. Statement (II): Capital adequacy norms help banks in sanctioning more loans.
+   OPTIONS: 1) Both the Statements (I) and (II) are correct.  2) Both the Statements (I) and (II) are incorrect.  3) Statement (I) is correct but (II) is incorrect.  4) Statement (I) is incorrect but (II) is correct.
+   ANSWER: (3) Statement (I) is correct but (II) is incorrect.
+   WHY: Capital adequacy norms require capital in proportion to risk-weighted assets, so banks must build capital. They restrict, rather than expand, lending relative to capital.
+
+[DIRECT] (Nov 2017 · Paper II) What is Hawala?
+   OPTIONS: 1) Tax evasion  2) Illegal trading in stock exchanges  3) Bank robbery  4) Illegal transactions of foreign exchange
+   ANSWER: (4) Illegal transactions of foreign exchange
+   WHY: Hawala is an informal, unrecorded channel for transferring money (often across borders) outside the banking system, which is illegal under FEMA and anti-money-laundering law.
+
+[DIRECT] (Nov 2017 · Paper III) 'RWA' with regard to capital adequacy stands for which one of the following?
+   OPTIONS: 1) Risk Withdrawal Adjustments  2) Risk Withdrawal Arrangements  3) Risk Weighted Assets  4) Risk-free Weighted Assets
+   ANSWER: (3) Risk Weighted Assets
+   WHY: Capital adequacy ratio = Capital ÷ Risk Weighted Assets. Each asset is weighted by its credit (and market/operational) risk under the Basel norms.
+
+[DIRECT] (Nov 2017 · Paper III) Which of the following are the forms of e-banking? / (a) Internet Banking / (b) Telephone Banking / (c) Electronic Cheque Conversion / (d) Electronic Bill Payment / (e) Direct Fund Transfer Through RTGS
+   OPTIONS: 1) (a), (c) and (d)  2) (a), (b), (c) and (d)  3) (b), (c) and (d)  4) (a), (b), (c), (d) and (e)
+   ANSWER: (4) (a), (b), (c), (d) and (e)
+   WHY: E-banking covers every banking service delivered through electronic channels: internet and phone banking, electronic cheque conversion, e-bill payment and RTGS/NEFT transfers. So all five count.
+
+[DIRECT] (Nov 2017 · Paper III) Which of the following statements are False? / (a) RBI has prescribed guidelines for the operations of credit rating agencies in India. / (b) All venture capital funds in India have been promoted by Government. / (c) A mutual fund can operate as venture capital fund. / (d) Credit rating is an authoritative guarantee regarding the credit position of a person.
+   OPTIONS: 1) (a), (b), (c) and (d)  2) (a), (b) and (d)  3) (a), (b) and (c)  4) (a) and (c)
+   ANSWER: (2) (a), (b) and (d)
+   WHY: (a) False: credit rating agencies are regulated by SEBI (CRA Regulations, 1999). (b) False: many VC funds are private. (d) False: a rating is only an opinion, not a guarantee. (c) is accepted as true, so (a), (b), (d).

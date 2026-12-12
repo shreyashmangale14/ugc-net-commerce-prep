@@ -1,0 +1,546 @@
+UNIT p1u10 — 109 PYQs. Formats: {"DIRECT":66,"TWO-STATEMENT":9,"ORDER":5,"MATCH":16,"NUMERIC":10,"A-R":3}
+
+[ORDER] (Jun 2025) Arrange the following components in the context of “Effective Learning Environment”: / A. Continuous Formative Assessment / B. Adequate Student Support / C. Appropriate Curriculum / D. Engaging Pedagogy / E. Providing suitable resources and infrastructure / Choose the correct answer from the options given below:
+   OPTIONS: 1) E, B, A, C, D  2) B, A, C, D, E  3) C, D, A, B, E  4) A, B, C, D, E
+   ANSWER: (3) C, D, A, B, E
+   WHY: Per NEP 2020, an effective learning environment needs: appropriate curriculum → engaging pedagogy → continuous formative assessment → adequate student support → suitable resources & infrastructure.
+
+[ORDER] (Dec 2025) Arrange the following developments of education in the chronological order: SWAYAM MOOCs / B. Open education / C. Distance Education / D. Correspondence Education / E. Credit Transfer through Academic Bank of Credit / Choose the correct answer from the options given below:
+   OPTIONS: 1) C, B, D, A, E  2) D, C, A, B, E  3) B, D, C, E, A  4) D, C, B, A, E
+   ANSWER: (4) D, C, B, A, E
+   WHY: Chronology: Correspondence education (1962, Delhi Univ.) → Distance education → Open education (IGNOU 1985) → SWAYAM MOOCs (2017) → Credit transfer through Academic Bank of Credit (2021). D, C, B, A, E.
+
+[ORDER] (2026) Arrange in increasing order of entry eligibility: / A. IITs / B. Jan Shiksha Sansthan / C. ITIs / D. Polytechnics
+   OPTIONS: 1) B, C, D, A  2) C, D, A, B  3) B, D, C, A  4) C, B, A, D
+   ANSWER: (1) B, C, D, A
+   WHY: Entry level rises from Jan Shikshan Sansthan (non- or neo-literates) to ITI (after Class 8/10) to polytechnic (after Class 10) to IIT (after Class 12 plus JEE). So B, C, D, A.
+
+[ORDER] (2026) Arrange the following in chronological order: / A. RPWD ACT / B. RTE ACT / C. RCI ACT / D. PWD ACT / E. SDG Adoption by India
+   OPTIONS: 1) A, B, C, D, E  2) C, D, E, A, B  3) C, D, B, E, A  4) E, A, C, D, B
+   ANSWER: (3) C, D, B, E, A
+   WHY: RCI Act 1992, PWD Act 1995, RTE Act 2009, SDG adoption 2015, RPWD Act 2016. So C, D, B, E, A.
+
+[ORDER] (Dec 2024) Identify the correct chronological order of the establishment of the following universities: / A. SNDT Women's University / B. Allahabad University / C. Patna University / D. Calcutta University / E. Panjab University / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) A, B, C, D, E  2) B, C, E, D, A  3) C, D, B, A, E  4) D, E, B, C, A
+   ANSWER: (4) D, E, B, C, A
+   WHY: Calcutta 1857, Panjab 1882, Allahabad 1887, Patna 1917, so option 4 (D, E, B, C, A) is the official key. Note: SNDT was founded by D.K. Karve in 1916, a year before Patna; it got statutory status only in 1951, which is presumably why the key puts it last.
+
+[MATCH] (Jun 2025) Match the List-I with / List-II / List-I (Author) / A. Sankara / B. Ramanuja / C. Vijnanabhikshu / D. Bhalukasna / List-II (Area) / I. Vedanta Sutras / II. Algebra and Astronomy / III. Dialect of Behar / IV. Vedanta Sutras and the Bhagavadgita / Choose the correct answer from the options given below:
+   OPTIONS: 1) A–I, B–II, C–III, D–IV  2) A–IV, B–I, C–III, D–II  3) A–IV, B–III, C–II, D–I  4) A–I, B–III, C–IV, D–II
+   ANSWER: (2) A–IV, B–I, C–III, D–II
+   WHY: Shankara wrote commentaries on the Vedanta (Brahma) Sutras and Gita (IV); Ramanuja on the Vedanta Sutras (Sri Bhashya) (I); Vijnanabhikshu — dialect of Bihar (III, as per key); Bhalukasna — algebra & astronomy (II).
+
+[MATCH] (Dec 2025) Match the LIST-I with / LIST-II: / LIST-I (Commission on Education) / A. The Education Commission / B. University Education Commission / C. The Knowledge Commission / D. Secondary Education Commission / LIST-II (Major Recommendation) / I. Setting up of the University Grants Commission / II. 12th Class should be attached to the university / III. Creation of Indian Educational Services / IV. Establishing an independent Regulatory Authority for Higher Education / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-III, B-I, C-IV, D-II  2) A-II, B-III, C-IV, D-I  3) A-III, B-I, C-II, D-IV  4) A-I, B-IV, C-II, D-III
+   ANSWER: (1) A-III, B-I, C-IV, D-II
+   WHY: Education (Kothari) Commission 1964–66 → Indian Educational Service (III); University Education (Radhakrishnan) Commission 1948–49 → UGC (I); National Knowledge Commission 2005 → independent regulator IRAHE (IV); Secondary Education (Mudaliar) Commission 1952–
+
+[MATCH] (Jun 2026) Match the LIST-I with / LIST-II / LIST-I – (Five year Plan) / A. First Five Year Plan / B. Second Five Year Plan / C. Fourth Five Year Plan / D. Fifth Five Year Plan / LIST-II – (Objective) / I. Provide assistance to affiliated colleges / II. Set up programs of Faculty Development / III. Set up UGC / IV. Set up Tata Institute of Fundamental Research / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-II, B-I, C-III, D-IV  2) A-IV, B-III, C-II, D-I  3) A-III, B-IV, C-I, D-II  4) A-I, B-II, C-III, D-IV
+   ANSWER: (3) A-III, B-IV, C-I, D-II
+   WHY: The UGC was set up during the First Plan (inaugurated 1953, statutory body in 1956) — A-III. Second Plan: support for the Tata Institute of Fundamental Research (B-IV). Fourth Plan: assistance to affiliated colleges (C-I). Fifth Plan: faculty development progr
+
+[MATCH] (Sep 2026) Match the LIST-I with / LIST-II, according to School Education (NEP 2020) : / LIST-I – (Education level) / A. SECONDARY / B. MIDDLE / C. PREPARATORY / D. FOUNDATIONAL / LIST-II – (Age group) / I. 3–8 years / II. 8–11 years / III. 14–18 years / IV. 11–14 years / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-IV, B-III, C-II, D-I  3) A-II, B-IV, C-I, D-III  4) A-III, B-IV, C-II, D-I
+   ANSWER: (4) A-III, B-IV, C-II, D-I
+   WHY: NEP 2020's 5+3+3+4 structure: Foundational 3–8 years (I), Preparatory 8–11 (II), Middle 11–14 (IV), Secondary 14–18 (III). So A-III, B-IV, C-II, D-I.
+
+[MATCH] (2026) Match the / LIST-I (Purpose) with / LIST-II (Scheme): / LIST-I (Purpose) / LIST-II (Scheme) / A. For disabled students / I. DIKSHA / B. Performance Assessment / II. NISHTHA / C. Digital Infrastructure / III. PARAKH / D. In-service training for teachers / IV. SAKSHAM / Choose the correct answer:
+   OPTIONS: 1) a–i, b–iii, c–iv, d–ii  2) a–ii, b–i, c–iii, d–iv  3) a–iii, b–ii, c–iv, d–i  4) a–iv, b–iii, c–i, d–ii
+   ANSWER: (4) a–iv, b–iii, c–i, d–ii
+   WHY: SAKSHAM supports differently-abled students (A-IV). PARAKH is the national performance assessment centre (B-III). DIKSHA is the digital infrastructure for teachers and learners (C-I). NISHTHA is in-service teacher training (D-II).
+
+[MATCH] (2026) Match the / LIST-I (University) with / LIST-II (Association): / LIST-I (University) / LIST-II (Association) / A. Takshshila / I. Gopala of Pala dynasty / B. Nalanda / II. Vajrayana Buddhism / C. Vikramshila / III. Chanakya / D. Odantpuri / IV. First residential university
+   OPTIONS: 1) a–iii, b–iv, c–ii, d–i  2) a–iv, b–iii, c–i, d–ii  3) a–iii, b–i, c–ii, d–iv  4) a–i, b–ii, c–iv, d–iii
+   ANSWER: (1) a–iii, b–iv, c–ii, d–i
+   WHY: Takshashila is linked with Chanakya (A-III). Nalanda is seen as the first great residential university (B-IV). Vikramshila was a centre of Vajrayana Buddhism (C-II). Odantapuri was founded by Gopala of the Pala dynasty (D-I).
+
+[MATCH] (Dec 2024) Match List I with / List II: / List I (Scholar) | / List II (Field) / A. Aryabhatta | / I. Atomic theory / B. Kanada | / II. Surgery / C. Sushruta | / III. Alchemy / D. Nagarjuna | / IV. Astronomy / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–ii, b–iii, c–iv, d–i  3) a–iii, b–iv, c–i, d–ii  4) a–iv, b–i, c–ii, d–iii
+   ANSWER: (4) a–iv, b–i, c–ii, d–iii
+   WHY: Aryabhata: astronomy (A-IV). Kanada: atomic theory (B-I). Sushruta: surgery (C-II). Nagarjuna: alchemy and rasa-shastra (D-III).
+
+[MATCH] (2024 · Shift 2) Match List I with / List II: / List I (Commission/Committee) | / List II (Chairperson) / (A) University Education Commission (1948-49) | (I) / D. S. Kothari / (B) Sanskrit Commission | (II) K. L. Shrimali / (C) Education Commission (1964-66) | (III) S. Radhakrishnan / (D) Committee on Higher Education for Rural Areas (1954) | (IV) Suniti Kumar Chatterji / Choose the correct answer from the options given below:
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–ii, b–iii, c–iv, d–i  3) a–iii, b–iv, c–i, d–ii  4) a–iv, b–i, c–ii, d–iii
+   ANSWER: (3) a–iii, b–iv, c–i, d–ii
+   WHY: University Education Commission 1948–49: S. Radhakrishnan (A-III). Sanskrit Commission 1956: Suniti Kumar Chatterji (B-IV). Education Commission 1964–66: D.S. Kothari (C-I). Committee on Higher Education for Rural Areas 1954: K.L. Shrimali (D-II).
+
+[MATCH] (Jun 2023 · Shift 1) Match / List I WITH / List II LIST - 1 LIST -2 A Lord Ripon I Sarvapalli Radhakrishnan B Lord Curzon II Thomas Babington Macaulay C William Bentick III W.W. Hunter d Government of India IV T. Raleigh / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) a–ii, b–iii, c–i, d–iv  2) a–i, b–ii, c–iv, d–iii  3) a–iii, b–iv, c–ii, d–i  4) a–iv, b–ii, c–iii, d–i
+   ANSWER: (3) a–iii, b–iv, c–ii, d–i
+   WHY: Ripon: Hunter Commission, 1882 (A-III). Curzon: Raleigh Commission, 1902 (B-IV). Bentinck: Macaulay's Minute, 1835 (C-II). Government of India after independence: Radhakrishnan Commission, 1948 (D-I).
+
+[MATCH] (2021 · Shift 2) Match List I with / List II / LIST I / LIST II A NAD I Reduce dependency on proprietary software in educational institutions. B NDL II Learn various free and open source software all by oneself C Spoken Tutorial III Issuance, storage, access and verification of academic awards D FOSSEE IV Framework of virtual repository of learning resources / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) a–iii, b–iv, c–ii, d–i  2) a–iv, b–iii, c–i, d–ii  3) a–iv, b–iii, c–ii, d–i  4) a–ii, b–i, c–iii, d–iv
+   ANSWER: (1) a–iii, b–iv, c–ii, d–i
+   WHY: NAD handles issuing, storing and verifying academic awards (A-III). NDL (National Digital Library) is a virtual repository (B-IV). Spoken Tutorial is self-learning of free and open-source software (C-II). FOSSEE promotes FOSS to cut dependence on proprietary s
+
+[MATCH] (2021 · Shift 2) Match List I with / List II / LIST I / LIST II A Stage I- Value collection I Provides predictability of human behaviour B Stage II- Value assessment II When there are gaps between practices and preached values C Stage III- Value clarification III Helps the individual learn to choose and imbibe the values one cherishes D Stage IV- Value consolidation IV These are acquired from the members of the community / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) a–iv, b–iii, c–ii, d–i  2) a–i, b–ii, c–iii, d–iv  3) a–ii, b–i, c–iv, d–iii  4) a–iii, b–iv, c–i, d–ii
+   ANSWER: (1) a–iv, b–iii, c–ii, d–i
+   WHY: Values are first collected from the community (A-IV). Assessment exposes gaps between practised and preached values (B-II). Clarification helps one choose and adopt cherished values (C-III). Consolidated values make behaviour predictable (D-I).
+
+[MATCH] (2021 · Shift 1) Match List I with / List II / List I (Digital Initiatives in Higher Education) / List II (Purpose) / (A) SWAYAM (I) Online store and access of academic awards namely degrees, mark‐sheets etc. / (B) SWAYAM PRABHA (II) Store and access personal e‐documents irrespective of physical location. / (C) Digilocker (III) MOOCs for high‐quality education anywhere and anytime. / (D) NAD (IV) Free DTH channel for high‐quality education. / Choose the Correct Answer from the options given below :
+   OPTIONS: 1) a–iii, b–iv, c–ii, d–i  2) a–iv, b–iii, c–i, d–ii  3) a–iv, b–iii, c–ii, d–i  4) a–ii, b–i, c–iii, d–iv
+   ANSWER: (1) a–iii, b–iv, c–ii, d–i
+   WHY: SWAYAM provides MOOCs (A-III). SWAYAM Prabha is a set of free DTH education channels (B-IV). DigiLocker stores personal e-documents (C-II). NAD is the online store of degrees and mark-sheets (D-I).
+
+[MATCH] (Dec 2021) Match the / List-I containing name of the Commissions with / List-II containing the recommendation of that commission. / LIST I Commission / LIST II Recommendation A Radhakrishnan Commission I Introduction of 3 years of secondary and 4 years of higher education B Mudaliar Commission II Restructuring curriculum for multi-disciplinary professional C Kothari Commission III Integrating secondary and higher education D Sam Pitroda Commission IV Three years of degree and 4 years of honours degree courses / Choose the correct option from those given below:
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–ii, b–iv, c–i, d–iii  3) a–iii, b–i, c–iv, d–ii  4) a–iv, b–iii, c–i, d–ii
+   ANSWER: (3) a–iii, b–i, c–iv, d–ii
+   WHY: The official key gives A-III, B-I, C-IV, D-II: Radhakrishnan with integrating secondary and higher education, Mudaliar with 3-year secondary plus 4-year higher education, Kothari with 3-year degree and honours courses, Pitroda (NKC) with restructuring the curr
+
+[MATCH] (Dec 2021) Match List-I with List-Il / LIST I / LIST II A SWAYAM I Integrated library management software B Spoken tutorial II Robotics competition C e-Granthalaya III Promotes IT literacy through open source software D e-Yantra IV Personalized and adaptive learning / Choose the correct option:
+   OPTIONS: 1) a–i, b–iv, c–ii, d–iii  2) a–ii, b–i, c–iii, d–iv  3) a–iii, b–ii, c–iv, d–i  4) a–iv, b–iii, c–i, d–ii
+   ANSWER: (4) a–iv, b–iii, c–i, d–ii
+   WHY: SWAYAM offers personalised and adaptive learning (A-IV). Spoken Tutorial promotes IT literacy through open-source software (B-III). e-Granthalaya is library management software (C-I). e-Yantra runs robotics competitions (D-II).
+
+[MATCH] (Dec 2021) Below are given two columns. Column - A presents the stream of courses and column – B presents the name of courses. Match the two columns Column A Column B A Professional I Engineering, architecture B Academic II Carpentering, sewing C Technical III Medicine, law D Skill based IV Arts, commerce Choose your Answer from the options given below:
+   OPTIONS: 1) a–iii, b–ii, c–i, d–iv  2) a–ii, b–iii, c–iv, d–i  3) a–i, b–ii, c–iii, d–iv  4) a–iii, b–iv, c–i, d–ii
+   ANSWER: (4) a–iii, b–iv, c–i, d–ii
+   WHY: Professional: medicine and law (A-III). Academic: arts and commerce (B-IV). Technical: engineering and architecture (C-I). Skill-based: carpentry and sewing (D-II).
+
+[MATCH] (2021) Which one of the following is incorrectly matched between the proponent and the theory of education advocated by him?
+   OPTIONS: 1) Plato – Naturalism  2) Rousseau - Naturalism  3) Plato – Idealism  4) Dewey – Pragmatism
+   ANSWER: (1) Plato – Naturalism
+   WHY: Plato was an idealist, not a naturalist. Rousseau is the father of naturalism and Dewey is the leading pragmatist, so 'Plato – Naturalism' is the wrong pair.
+
+[NUMERIC] (Dec 2025) For the purpose of credit calculations under National Credit Framework (NCrF), overall, one Credit is equivalent to:
+   OPTIONS: 1) 30 notional learning hours  2) 40 notional learning hours  3) 45 notional learning hours  4) 60 notional learning hours
+   ANSWER: (1) 30 notional learning hours
+   WHY: Under the National Credit Framework (NCrF), 1 credit = 30 notional learning hours (UGC says 15 contact hours of teaching = 1 credit).
+
+[NUMERIC] (Jun 2026) According to NEP (2020), all higher education institutions, through their Institutional Development Plans, will aim to attain the highest level of accreditation over the next:
+   OPTIONS: 1) 10 years  2) 15 years  3) 20 years  4) 25 years
+   ANSWER: (2) 15 years
+   WHY: NEP 2020 says all HEIs, through their Institutional Development Plans, will aim to attain the highest level of accreditation over the next 15 years, and eventually become self-governing degree-granting institutions.
+
+[NUMERIC] (Sep 2026) Prior to NEP (2020), which act laid down legal underpinnings for achieving universal elementary education ?
+   OPTIONS: 1) Right to Education Act (2003)  2) Right of Children to Free and Compulsory Education Act (2009)  3) Right of Children to Compulsory Education Act (2000)  4) Right of all Indians to Free and Compulsory Education Act (2010)
+   ANSWER: (2) Right of Children to Free and Compulsory Education Act (2009)
+   WHY: The Right of Children to Free and Compulsory Education Act, 2009 (RTE, in force from 2010) gave the legal basis for universal elementary education for ages 6–14. NEP 2020 notes it as the legal underpinning.
+
+[NUMERIC] (2026) According to NEP 2020, what % of learners in school and higher education should have exposure to vocational education by 2025?
+   OPTIONS: 1) 30%  2) 35%  3) 40%  4) 50%
+   ANSWER: (4) 50%
+   WHY: NEP 2020 aims for at least 50% of learners in school and higher education to have exposure to vocational education by 2025.
+
+[NUMERIC] (Jun 2023 · Shift 1) According to NEP, All higher education Institutions shall aim to become multidisciplinary institutions and shall aim to have larger student enrolment by the year?
+   OPTIONS: 1) 2040  2) 2035  3) 2025  4) 2045
+   ANSWER: (1) 2040
+   WHY: NEP 2020: all HEIs should aim to become large multidisciplinary institutions by 2040, with at least one such institution in or near every district by 2030.
+
+[NUMERIC] (2022 · Shift 2) The National Knowledge Commission recommended the establishment of
+   OPTIONS: 1) 50 National Universities  2) 50 technological universities  3) 50 universities of science education  4) 50 universities yoga and naturopathy
+   ANSWER: (1) 50 National Universities
+   WHY: The National Knowledge Commission (2006–09, Sam Pitroda) recommended setting up up to 50 National Universities as models of excellence.
+
+[NUMERIC] (2021 · Shift 2) For continuous professional development and self-improvement every teacher is supposed to at least devote how many hours every year.
+   OPTIONS: 1) 20 hrs  2) 30 hrs  3) 40 hrs  4) 50 hrs
+   ANSWER: (4) 50 hrs
+   WHY: NEP 2020 expects every teacher to take part in at least 50 hours of continuous professional development (CPD) each year.
+
+[NUMERIC] (2021 · Shift 1) The open university system needs to be introduced in order to expand opportunity of access to higher education. It was emphasized by:
+   OPTIONS: 1) The University Education Commission (1948-49)  2) The Education Commission 1964-66)  3) The National Policy on Education (1968)  4) The National Policy on Education (1986)
+   ANSWER: (4) The National Policy on Education (1986)
+   WHY: The official key gives NPE 1986. It stressed the open university system to widen access to higher education and led to IGNOU (1985).
+
+[NUMERIC] (2021) In which year Secondary Education Commission was appointed under the chairmanship of Dr. A.L. Mudaliar?
+   OPTIONS: 1) 1950  2) 1951  3) 1952  4) 1962
+   ANSWER: (3) 1952
+   WHY: The Secondary Education Commission under Dr A. Lakshmanaswami Mudaliar was appointed in 1952 and reported in 1953.
+
+[NUMERIC] (2021) The national education day is celebrated every year on:
+   OPTIONS: 1) November 5  2) November 11  3) November 14  4) November 25
+   ANSWER: (2) November 11
+   WHY: National Education Day is 11 November, the birth anniversary of Maulana Abul Kalam Azad, India's first Education Minister.
+
+[A-R] (Dec 2025) Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R. / Assertion A: Leaders in higher education institutions set the tone for academic and research excellence. / Reason R: Effective leadership is essential for the effective allocation and management of resources in higher education. / In the light of the above statements, choose the most appropriate answer from the options given below
+   OPTIONS: 1) Both A and R are correct and R is the correct explanation of A  2) Both A and R are correct but R is NOT the correct explanation of A  3) A is correct but R is not correct  4) A is not correct but R is correct
+   ANSWER: (1) Both A and R are correct and R is the correct explanation of A
+   WHY: Good leadership manages and allocates resources well, which is why leaders set the tone for academic and research excellence. R explains A.
+
+[A-R] (2026) Assertion A: Education is the most important pillar of a civilized society. / Reason R: Educational institutions do not represent values and ethics.
+   OPTIONS: 1) Both A and R are correct and R explains A  2) Both A and R are correct but R does not explain A  3) A is true, R is false  4) A is false, R is true
+   ANSWER: (3) A is true, R is false
+   WHY: A is true: education underpins a civilised society. R is false: educational institutions do represent and pass on values and ethics.
+
+[A-R] (Jun 2023 · Shift 1) Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason R. / Assertion A: It is expected that a meaningful partnership will be formed between the states and the union Government in managing Education. / Reason R: Education is concurrent subject as per the constitutional amendment of 1976. / In the light of the above statements, choose the correct answer from the options given below:
+   OPTIONS: 1) Both A and R are true and R is the correct Explanation of A  2) Both A and R are true but R IS not the correct Explanation of A  3) A is true but R is false  4) A is false but R is true
+   ANSWER: (1) Both A and R are true and R is the correct Explanation of A
+   WHY: Both are true and R explains A. The 42nd Amendment (1976) moved education to the Concurrent List, so the Union and the states share responsibility, which needs a real partnership.
+
+[TWO-STATEMENT] (Dec 2023) Given below are two statements. / Statement I: The Nalanda University of Ancient India attracted students from various parts of Asia. / Statement II: The Nalanda University was overshadowed by the universities in Europe and Arabia immediately after its establishment. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both statement I and II are correct.  2) Both statement I and statement II are incorrect.  3) Statement I is correct, but statement II is incorrect.  4) Statement I is incorrect, but statement II is correct.
+   ANSWER: (3) Statement I is correct, but statement II is incorrect.
+   WHY: Nalanda (5th century CE) attracted students from China, Korea, Tibet, Central Asia etc. It flourished for centuries until destroyed in 1193; it was not overshadowed immediately — Statement II is false.
+
+[TWO-STATEMENT] (Jun 2023 · Shift 2) Given below are two statements: / Statement I: Indira Gandhi National Open University (IGNOU) was setup by an act of Parliament (1965) / Statement II: IGNOU adopted the strategy of using integrated multimedia instructions through Gyan Darshan and Gyanvani. / In the light of the above statements, choose the Correct Answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is true but Statement II is false  4) Statement I is false but Statement II is true
+   ANSWER: (4) Statement I is false but Statement II is true
+   WHY: Statement I is false: IGNOU was set up by an Act of Parliament in 1985, not 1965. Statement II is true: IGNOU uses integrated multimedia, including the Gyan Darshan TV channel and Gyan Vani FM radio.
+
+[TWO-STATEMENT] (Jun 2023 · Shift 1) Given below are two statements: / Statement I: Curriculum at Taxila was varied and included technical sciences. / Statement II: Curriculum of Nalanda excluded technical sciences. / In the light of the above statements, choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct but Statement II is incorrect  4) Statement I is incorrect but Statement II is correct
+   ANSWER: (1) Both Statement I and Statement II are correct
+   WHY: Both are taken as correct. Taxila's curriculum included technical and practical subjects such as medicine, surgery, archery and military science. Nalanda focused on Buddhist philosophy, logic, grammar and theology, and the official key treats it as excluding t
+
+[TWO-STATEMENT] (Jun 2023 · Shift 1) Given below are two statements: / Statement I: NCERT is the main governing body at the tertiary level of education in India. / Statement II: Tertiary education includes both higher education and vocational education and training in India. In light of the above statements, choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both statement I and statement II are correct.  2) Both statement I and statement II are incorrect.  3) Statement I is correct but statement II is incorrect.  4) Statement I is incorrect but statement II is correct.
+   ANSWER: (4) Statement I is incorrect but statement II is correct.
+   WHY: Statement I is false: NCERT deals with school education, while the UGC (and AICTE and others) regulate tertiary or higher education. Statement II is true: tertiary education covers both higher education and vocational education and training.
+
+[TWO-STATEMENT] (Jun 2023 · Shift 1) Given below are two statements: / Statement I: in 1917 Engineering classes were started in the Hindu University, Banaras. / Statement II: in 1917 Engineering colleges were established at Patna, Lahore and Karachi. In light of the above statements, choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both statement I and statement II are correct.  2) Both statement I and statement II are incorrect.  3) Statement I is correct but statement II is incorrect.  4) Statement I is incorrect but statement II is correct.
+   ANSWER: (1) Both statement I and statement II are correct.
+   WHY: The official key treats both as correct. Engineering classes began at Banaras Hindu University around 1917, and engineering colleges were opened in that period in places such as Patna, Lahore and Karachi.
+
+[TWO-STATEMENT] (Jun 2023 · Shift 1) Given below are two statements: / Statement I: In Ancient India only informal system of education was in existence. / Statement II: In Ancient India the indigenous education was imparted at home, in temples, pathshalas and gurukuls. In light of the above statements, choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both statement I and statement II are correct.  2) Both statement I and statement II are incorrect.  3) Statement I is correct but statement II is incorrect.  4) Statement I is incorrect but statement II is correct.
+   ANSWER: (4) Statement I is incorrect but statement II is correct.
+   WHY: Statement I is false: ancient India also had formal institutions such as Takshashila and Nalanda. Statement II is true: education was given at home, in temples, pathshalas and gurukuls.
+
+[TWO-STATEMENT] (Mar 2023 · Shift 1) Given below are two statements: / Statement I: Central University is established under an act of Parliament. / Statement II: The Prime Minister of India acts as the visitor of the Central University. / In the light of the above statements, choose the Correct Answer from the options given below:
+   OPTIONS: 1) Both statement I and Statement II are correct  2) Both statement I and Statement II are incorrect  3) Statement I is correct but statement II is incorrect  4) Statement I is incorrect but statement II is correct
+   ANSWER: (3) Statement I is correct but statement II is incorrect
+   WHY: Statement I is true: a central university is created by an Act of Parliament. Statement II is false: the President of India, not the Prime Minister, is the Visitor of central universities.
+
+[TWO-STATEMENT] (2022 · Shift 2) Given below are two statements / Statement I: Skill based education is focused on the idea that it may be learned better if it is practised in real life. / Statement II: Non- conventional higher education is totally based on the teaching- learning activities that are offered on campus with fixed- time classes. In light of the above statements, choose the Correct Answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is true but Statement II is false  4) Statement I is false but Statement Il, is true
+   ANSWER: (3) Statement I is true but Statement II is false
+   WHY: Statement I is true: skill-based education is learned best by real-life practice. Statement II is false: non-conventional education (open or distance) is flexible and not tied to fixed-time, on-campus classes.
+
+[TWO-STATEMENT] (2021 · Shift 1) Given below are two statements: / Statement I: Institutional autonomy guarantees academic freedom. / Statement II: Academic freedom is not possible without institutional autonomy. / In the light of the above statements. choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement Il are incorrect  3) Statement I is correct but Statement II is incorrect.  4) Statement I is incorrect but Statement Il is correct.
+   ANSWER: (3) Statement I is correct but Statement II is incorrect.
+   WHY: The official key accepts Statement I: institutional autonomy guarantees academic freedom. It rejects Statement II, so academic freedom is treated as possible without full institutional autonomy.
+
+[DIRECT] (Jun 2024) An important feature of the third five-year plan was:
+   OPTIONS: 1) Abolition of Education Commission.  2) Reduction in the number of colleges  3) Setting up examination research units in some universities  4) More emphasis on open book examination.
+   ANSWER: (3) Setting up examination research units in some universities
+   WHY: In the Third Five-Year Plan, UGC set up examination reform/research units in some universities to improve evaluation.
+
+[DIRECT] (Jun 2024) The National Education Policy, 2020 aims to create:
+   OPTIONS: 1) Fragmented universities  2) Online universities  3) Knowledge hubs  4) Corporate clusters of education
+   ANSWER: (3) Knowledge hubs
+   WHY: NEP 2020 aims to turn HEIs into large multidisciplinary universities and clusters — "knowledge hubs" — and end the fragmentation of higher education.
+
+[DIRECT] (Jun 2024) Dr. Baba Saheb Ambedkar was associated with: / a. Presidency College, Kolkata / b. Khalsa College, Mumbai / c. Siddharth College, Mumbai / d. Milind College, Aurangabad / e. National College, Bengaluru / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) only a, b, c  2) only b, c, d  3) only c, d, e  4) only a, d, e
+   ANSWER: (2) only b, c, d
+   WHY: Dr. B.R. Ambedkar was associated with Siddharth College (Mumbai, 1946, People's Education Society), Milind College (Aurangabad, 1950) and Khalsa College, Mumbai (as per the official key).
+
+[DIRECT] (Jun 2024) Which of the following universities were multi-disciplinary in ancient India? / a. Banaras Hindu University / b. Takshashila / c. Nalanda / d. Vallabhi / e. Vikramshila / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) only a, b, c  2) only a, c, e  3) only a, d, e  4) only b, c, d, e
+   ANSWER: (4) only b, c, d, e
+   WHY: Ancient multidisciplinary seats of learning: Takshashila, Nalanda, Vallabhi and Vikramshila. BHU was founded in 1916 (modern).
+
+[DIRECT] (Jun 2024) The National Education Policy, 2020 recommended the integration of humanities at the undergraduate level with subjects of: / a. Science / b. Technology / c. Engineering / d. Mathematics / e. Propaganda techniques / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) only a, b, c, d  2) only b, c, e  3) only a, c, d, e  4) only a, b, d, e
+   ANSWER: (1) only a, b, c, d
+   WHY: NEP 2020 recommends integrating humanities and arts with STEM — Science, Technology, Engineering and Mathematics — for holistic, multidisciplinary education.
+
+[DIRECT] (Dec 2023) Which of the following was recommended by the Hunter Commission?
+   OPTIONS: 1) Abolition of higher education in India  2) Restricting women's entry into colleges  3) Participation of private enterprise and higher education  4) Encouraging establishment of more and more public universities in rural India
+   ANSWER: (3) Participation of private enterprise and higher education
+   WHY: The Hunter Commission (1882), the first Indian Education Commission, recommended encouraging private enterprise in education with grants-in-aid and gradual withdrawal of the government from direct management.
+
+[DIRECT] (Dec 2023) The university of Punjab was established at Lahore in 1882 to reduce the burden of the university of:
+   OPTIONS: 1) Bombay  2) Calcutta  3) Madras  4) Himachal Pradesh
+   ANSWER: (2) Calcutta
+   WHY: Punjab University (Lahore, 1882) was the 4th university of India, set up to reduce the burden on the University of Calcutta (1857), which had a huge jurisdiction.
+
+[DIRECT] (Dec 2023) Which of the following steps were taken by the University Grants Commission during the second five-year plan? / A. Introduction of three-year degree course. / B. Improvement in Libraries and Laboratories / C. Increase in the salaries of university teachers / D. No new departments were approved in the universities. E Hindi was made the optional medium of instruction beside local languages in all Indian universities. / Choose the correct answer from the options given below.
+   OPTIONS: 1) A, B and C only  2) B, C and D only  3) C, D and E only  4) A, D and E only
+   ANSWER: (1) A, B and C only
+   WHY: During the Second Five-Year Plan the UGC introduced the three-year degree course, improved libraries/laboratories and raised teachers' salaries. D and E are incorrect.
+
+[DIRECT] (Dec 2023) Which of the following research institutes were established between the first and third five-year plans? / A. Indian Institute of Science / B. Saha Institute of Nuclear Physics / C. Lok Bharati / D. Gandhi Gram Rural Institute / E. Raman Research Institute / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C only  2) A, D and E only  3) B, C and E only  4) B, C and D only
+   ANSWER: (4) B, C and D only
+   WHY: Saha Institute of Nuclear Physics (1949), Lok Bharati (1953) and Gandhigram Rural Institute (1956) were set up in the Plan era. IISc (1909) and Raman Research Institute (1948) were earlier.
+
+[DIRECT] (Jun 2025) Which of the following are five guiding principles in the development of higher education in India?
+   OPTIONS: 1) Access, Equity, Quality, Affordability and Accountability  2) Equality, Equity, Liberty, Affordability and Accountability  3) Access, Equity, Quality, Affordability and Research Oriented  4) Access, Equity, Equality, Affordability and Accountability
+   ANSWER: (1) Access, Equity, Quality, Affordability and Accountability
+   WHY: NEP 2020 is built on five pillars: Access, Equity, Quality, Affordability and Accountability. Trick: "AEQAA".
+
+[DIRECT] (Jun 2025) The full form of AICTE is —
+   OPTIONS: 1) Academic Institutions Council for Teacher Education  2) All India Council for Technical Education  3) All India Constitution for Teacher Education  4) All India Institute for Teacher Education
+   ANSWER: (2) All India Council for Technical Education
+   WHY: AICTE = All India Council for Technical Education (set up 1945, statutory under AICTE Act 1987) — regulates technical and management education.
+
+[DIRECT] (Jun 2025) In the Buddhist Period, which educational centres were established along with monasteries? / A. Ballabhi / B. Baba Mastnath University / C. Nalanda / D. Vikramashila / E. Taxila / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, C and E Only  2) A, B, C and D Only  3) A, C, D and E Only  4) B, D and E Only
+   ANSWER: (3) A, C, D and E Only
+   WHY: Buddhist-period centres linked to monasteries: Vallabhi (Ballabhi), Nalanda, Vikramashila and Taxila. Baba Mastnath University is modern (Haryana).
+
+[DIRECT] (Dec 2025) Which among the following is NOT a fundamental principle of National Education Policy, 2020?
+   OPTIONS: 1) Highest priority to foundational literacy and numeracy  2) Emphasis on conceptual understanding  3) Promoting translingualism and the power of language  4) Respect for diversity and local context
+   ANSWER: (3) Promoting translingualism and the power of language
+   WHY: NEP 2020 principles include foundational literacy & numeracy, conceptual understanding, respect for diversity and local context, and multilingualism — not "translingualism".
+
+[DIRECT] (Jun 2026) According to NEP (2020) in the Higher Education System, the academic standard setting will be the responsibility of _____.
+   OPTIONS: 1) National Accreditation Council  2) Higher Education Grants Council  3) General Education Council  4) National Higher Education Regulatory Council
+   ANSWER: (3) General Education Council
+   WHY: Under NEP 2020's HECI, there are four verticals: NHERC (regulation), NAC (accreditation), HEGC (funding) and GEC (standard setting). The General Education Council frames expected learning outcomes, e.g. the National Higher Education Qualification Framework.
+
+[DIRECT] (Jun 2026) Select the facts that are NOT true about the Sarkar Committee : / A. It was set up in 1945 / B. Its objective was to upgrade technical education in South India / C. It followed the model of the Massachusetts Institute of Technology / D. It led to the establishment of Ten IITs (Indian Institute of Technology) / Choose the correct answer from the options given below:
+   OPTIONS: 1) A & D only  2) A & B only  3) B & C only  4) B & D only
+   ANSWER: (4) B & D only
+   WHY: The N.R. Sarkar Committee was set up in 1945 (A true) to plan higher technical institutions for post-war industrial development of India as a whole — not South India only (B false). It recommended institutions on the model of MIT (C true), but suggested four r
+
+[DIRECT] (Jun 2026) The number of students from a given country studying abroad, expressed as a percentage of total tertiary enrolment in that country is the definition of : / A. Overall Mobility Ratio / B. Outbound Mobility Ratio / C. Country Mobility Ratio / D. Inbound Mobility Ratio / Choose the correct answer from the options given below:
+   OPTIONS: 1) A only  2) B only  3) C & D only  4) A & D only
+   ANSWER: (2) B only
+   WHY: UNESCO's Outbound Mobility Ratio = students from a country studying abroad as a percentage of that country's total tertiary enrolment. Inbound mobility ratio counts foreign students coming into the country.
+
+[DIRECT] (Sep 2026) An institute which “serves as a pivotal player in developing highly skilled personnel within the specified region” is called :
+   OPTIONS: 1) Public University  2) Private Aided Institution  3) Deemed University  4) Institute of National Importance
+   ANSWER: (4) Institute of National Importance
+   WHY: Institutes of National Importance (IITs, AIIMS, NITs etc.) are declared by an Act of Parliament and serve as pivotal players in developing highly skilled personnel in their specified region/field.
+
+[DIRECT] (Sep 2026) In pre–colonial India, Higher Education was taught in these languages : / A. Arabic / B. Punjabi / C. Persian / D. Hindi / E. Sanskrit / Choose the correct answer from the options given below :
+   OPTIONS: 1) A, B and C Only  2) B, C and D Only  3) A, C and E Only  4) B, D and E Only
+   ANSWER: (3) A, C and E Only
+   WHY: In pre-colonial India, higher learning was given in Sanskrit (pathshalas, tols), and Arabic and Persian (madrasas). Regional languages like Punjabi or Hindi were not the medium of higher learning. So A, C and E.
+
+[DIRECT] (Sep 2026) As per NEP 2020, an Autonomous Degree-granting College is an institution that : / A. grants undergraduate degrees / B. is a co–educational one / C. has a good canteen / D. is mainly focused on undergraduate teaching / E. is smaller than a typical university / Choose the correct answer from the options given below :
+   OPTIONS: 1) B, C and D Only  2) A, B and E Only  3) A, D and E Only  4) C, D and E Only
+   ANSWER: (3) A, D and E Only
+   WHY: NEP 2020 (para 10.3) describes an Autonomous degree-granting College as a large multidisciplinary institution that grants undergraduate degrees, is primarily focused on undergraduate teaching, and is generally smaller than a typical university. Co-education an
+
+[DIRECT] (2026) Select the correct statements regarding Indian Education Policy: / A. Navodaya Vidyalayas were envisaged by the NPE 1986. / B. NEP 2020 suggests opening of PM-Viksit Bharat Schools in each district by 2047. / C. Operation Blackboard was launched to improve school infrastructure. / D. NEP 2020 was written under the chairpersonship of a scientist K. Kasturirangan. / E. Right of Children to Free and Compulsory Education Act, was given by Prime Minister Atal Behari Vajpayee. / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, D and E Only  2) A and B Only  3) A, B, C, D and E  4) A, C and D Only
+   ANSWER: (4) A, C and D Only
+   WHY: A is true: Navodaya Vidyalayas came from NPE 1986. C is true: Operation Blackboard (1987) improved school infrastructure. D is true: NEP 2020 was drafted under space scientist K. Kasturirangan. B is not in NEP. E is wrong: the RTE Act (2009) came under the Man
+
+[DIRECT] (2026) A new central institute of higher education like a central university can be established by:
+   OPTIONS: 1) The Parliament  2) The President of India  3) The legislative Assembly of the respective state  4) The UGC
+   ANSWER: (1) The Parliament
+   WHY: A central university is created by an Act of Parliament. A state legislature creates state universities. The UGC and the President cannot set one up on their own.
+
+[DIRECT] (2026) Which one of the following is NOT a National Coordinator for Higher Education Courses on SWAYAM?
+   OPTIONS: 1) Indira Gandhi National Open University (IGNOU)  2) Consortium for Educational Communication (CEC)  3) National Institute of Technical Teacher Training and Research (NITTTR)  4) National Institute for Open Schooling (NIOS)
+   ANSWER: (4) National Institute for Open Schooling (NIOS)
+   WHY: SWAYAM's national coordinators for higher education include IGNOU, CEC (UG), NITTTR (teacher training), NPTEL, UGC, AICTE and IIM-B. NIOS coordinates school-level (Class 9–12) courses, not higher education.
+
+[DIRECT] (2026) Which one is NOT the role of Higher Education Institutions for promoting inclusive practices?
+   OPTIONS: 1) To ensure a barrier-free admission process.  2) To ensure universal accessibility in infrastructure.  3) To make compulsory provisions for teacher training based on Universal Design of Learning (UDL).  4) To facilitate participation in corporate life.
+   ANSWER: (3) To make compulsory provisions for teacher training based on Universal Design of Learning (UDL).
+   WHY: Barrier-free admission, accessible infrastructure and inclusive participation in the institution's 'corporate' (collective campus) life are roles of an HEI. Making teacher training based on Universal Design of Learning compulsory is a regulatory or policy mand
+
+[DIRECT] (Dec 2024) What recommendations were made by UGC regarding quality assurance? / A. Demolishing unprofitable colleges and universities / B. Establishing a parallel accreditation agency for private universities / C. Adopting total quality management practices / D. Maintaining quality through innovation and creativity / E. Establishing appropriate assessment and accreditation systems / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) A, B, C Only  2) B, C, D Only  3) C, D, E Only  4) A, D, E Only
+   ANSWER: (3) C, D, E Only
+   WHY: UGC's quality push stresses total quality management, innovation and creativity, and proper assessment and accreditation systems (NAAC). Closing institutions or setting up a parallel accreditor for private universities are not among its recommendations.
+
+[DIRECT] (Dec 2024) The Hunter Commission was the brainchild of whom?
+   OPTIONS: 1) Lord Curzon  2) Lord Ripon  3) Lord Auckland  4) Lord Dufferin
+   ANSWER: (2) Lord Ripon
+   WHY: The Indian Education Commission of 1882 (Hunter Commission) was appointed by Viceroy Lord Ripon and chaired by Sir William Hunter.
+
+[DIRECT] (Dec 2024) Shri Dhanyakataka University attained a prestigious position during the lifetime of whom?
+   OPTIONS: 1) Saint Nagarjuna  2) Saint Shankaracharya  3) Saint Ramanuja  4) Saint Prabhakara
+   ANSWER: (1) Saint Nagarjuna
+   WHY: Dhanyakataka (Amaravati, Andhra Pradesh) was a Buddhist learning centre linked with the Mahayana philosopher Acharya Nagarjuna, and it flourished in his lifetime.
+
+[DIRECT] (2024 · Shift 2) Identify the public sector universities from the following that have the highest number of collaboration with foreign universities. / (A) Indian Institute of Technology, Kanpur / (B) Indian Institute of Science, Bengaluru / (C) Pondicherry University, Pondicherry / (D) North-Eastern Hill University, Shillong / (E) Gujarat Vidyapeeth, Gujarat / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) (A), (B), (C) Only  2) (B), (C), (D) Only  3) (C), (D), (E) Only  4) (A), (D), (E) Only
+   ANSWER: (1) (A), (B), (C) Only
+   WHY: The official key names IIT Kanpur, IISc Bengaluru and Pondicherry University as the public universities with the most foreign collaborations. NEHU and Gujarat Vidyapith have far fewer international MoUs.
+
+[DIRECT] (2024 · Shift 2) The National Education Policy 2020 recommended moving towards.
+   OPTIONS: 1) Suburban Universities  2) Single discipline Universities  3) Multi-disciplinary Universities  4) Specialised Universities
+   ANSWER: (3) Multi-disciplinary Universities
+   WHY: NEP 2020 calls for moving away from single-discipline institutions to large multidisciplinary universities and HEI clusters, with 3,000 or more students each.
+
+[DIRECT] (2024 · Shift 2) The contents of Swayamprabha Channel-11 with the theme 'Social Sciences and Humanities' are provided by
+   OPTIONS: 1) CEC, New Delhi  2) IGNOU, New Delhi  3) IIT, Delhi  4) IIT, Madras
+   ANSWER: (2) IGNOU, New Delhi
+   WHY: The official key says IGNOU provides the content for SWAYAM Prabha channel 11 (social sciences and humanities). SWAYAM Prabha's 24x7 DTH education channels are run by different providers: CEC, IGNOU, NPTEL/IITs, NIOS and others.
+
+[DIRECT] (2024 · Shift 2) The first foreign university to set up its campus at GIFT City, Gujarat, is:
+   OPTIONS: 1) London University, Britain  2) Queen's University, Ireland  3) Deakin University, Australia  4) Moscow University, Russia
+   ANSWER: (3) Deakin University, Australia
+   WHY: Deakin University (Australia) was the first foreign university to open a campus in GIFT City, Gujarat (2024). The University of Wollongong followed it.
+
+[DIRECT] (2024 · Shift 2) Which of the following come under the category of stand-alone professional universities? / (A) Universities of Journalism / (B) Law Universities / (C) Health Science Universities / (D) Technical Universities / (E) Homeopathy Universities / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) (A), (B), (C) Only  2) (A), (B), (D) Only  3) (C), (D), (E) Only  4) (B), (C), (D) Only
+   ANSWER: (4) (B), (C), (D) Only
+   WHY: NEP 2020 lists stand-alone professional universities in law, health sciences and technical fields (and agriculture). It wants them to become multidisciplinary over time.
+
+[DIRECT] (Jun 2023 · Shift 2) What were the recommendations of the Hunter Commission on higher education in India? / A. The government should leave the management of higher education to Indians themselves. / B. Government colleges should be established only where the demand existed. / C. The government should provide grants to non-government colleges generously. / D. Students should study the prescribed subjects without any option. / E. There was no need for moral education in colleges. / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) A, B, C  2) B, C, D  3) C, D, E  4) A, D, E
+   ANSWER: (1) A, B, C
+   WHY: The Hunter Commission (1882) wanted the government to withdraw gradually and leave higher education to Indian enterprise (A). It recommended opening government colleges only where needed (B) and giving liberal grants-in-aid to private colleges (C). It favoured
+
+[DIRECT] (Jun 2023 · Shift 2) Who among the following thinkers observed that light and heat are only different forms of the same essential substance and also speaks of gravity as the cause of falling?
+   OPTIONS: 1) Nagarjuna  2) Jivaka  3) Kanad  4) Ramanu
+   ANSWER: (3) Kanad
+   WHY: Kanada, founder of the Vaisheshika school, taught that light and heat are forms of the same substance (tejas). He also described gurutva (gravity) as the cause of falling.
+
+[DIRECT] (Jun 2023 · Shift 2) The Asian scholar who like Aristotle supported the ethical concept of ‘Golden Mean’ as applied in communication, was?
+   OPTIONS: 1) Ananda Coomaraswamy  2) Patanjali  3) Dao tsu (Lao Tzu)  4) Confucius
+   ANSWER: (4) Confucius
+   WHY: Confucius taught the 'Doctrine of the Mean' (moderation), the Eastern counterpart of Aristotle's Golden Mean. In media ethics it means avoiding extremes.
+
+[DIRECT] (Jun 2023 · Shift 2) Which education commission suggested the development of some universities into 'senior universities'?
+   OPTIONS: 1) Sargent commission  2) Radhakrishna commission  3) Mudaliar commission  4) Kothari commission
+   ANSWER: (4) Kothari commission
+   WHY: The official key gives the Kothari Commission (1964–66). It proposed developing a few 'major' or senior universities as centres of excellence with top staff and facilities.
+
+[DIRECT] (Jun 2023 · Shift 2) The committee for evolution of the New Education Policy (2016) proposed the establishment of a council for?
+   OPTIONS: 1) Private universities  2) Foreign universities  3) Educational innovations  4) Excellence in higher education
+   ANSWER: (4) Excellence in higher education
+   WHY: The T.S.R. Subramanian Committee (2016) on the new education policy proposed a council (and fund) for excellence in higher education to raise quality and research.
+
+[DIRECT] (Jun 2023 · Shift 1) What are the important observations of Education Commission (Pre- Independence) 1882-83? / A. There is a need to replace the dispatch of 1854. / B. It is necessary to refashion the general working of Indian universities / C. There is also a need for local governments to extend the facilities of general education. / D. It is important to fund each college depending upon staff strength, maintenance expenses and locality requirements / E. Special grants should be made available to improve the infrastructure of colleges. / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) A, B, C only  2) C, D only  3) C, D, E only  4) A, D. E only
+   ANSWER: (3) C, D, E only
+   WHY: The official key gives C, D and E: extending general education through local governments, grants based on staff, maintenance and local needs, and special infrastructure grants. Replacing the 1854 Despatch and recasting universities were not among the points it
+
+[DIRECT] (Jun 2023 · Shift 1) Raja Ram Mohan Roy was responsible for the establishment of
+   OPTIONS: 1) Agra college, Agra  2) Hindu College, Kolkata  3) Banaras Sanskrit College, Banaras  4) Serampore College, Serampore
+   ANSWER: (2) Hindu College, Kolkata
+   WHY: Raja Ram Mohan Roy, with David Hare and others, helped set up Hindu College, Calcutta (1817), which later became Presidency College.
+
+[DIRECT] (Jun 2023 · Shift 1) What is the full form of STRIDE?
+   OPTIONS: 1) Scheme for Technical Review of Institutions Direct Establishment  2) Scheme for Trans-Disciplinary Research for India’s Developing Economy  3) Sensitization for Trans-Disciplinary Research for Information and Digital Education  4) School for Technological Research for Institutions Development and Entrepreneurship
+   ANSWER: (2) Scheme for Trans-Disciplinary Research for India’s Developing Economy
+   WHY: STRIDE is the UGC 'Scheme for Trans-disciplinary Research for India's Developing Economy' (2019). It funds research relevant to society and the economy.
+
+[DIRECT] (Mar 2023 · Shift 1) Which among the following served as centers of learning and teaching during the ancient period in southern parts of India? / A. Agraharas / B. Ghatika / C. Brahmapuri / D. Maktabas / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) A and B only  2) A and C only  3) A, B,C and D  4) A, B and C
+   ANSWER: (4) A, B and C
+   WHY: In south India, agraharas (Brahmin settlements), ghatikas (colleges attached to temples) and brahmapuris were centres of learning. Maktabs were Islamic primary schools from the medieval period, not ancient south India.
+
+[DIRECT] (Mar 2023 · Shift 1) Which commission of Education in India expressed the opinion that to avoid famine in the country, the production of Food must be doubled in the next 15 years and maintain an adequate growth thereafter?
+   OPTIONS: 1) Kothari Commission  2) National Education Commission  3) Hartog Commission  4) University Education Commission
+   ANSWER: (4) University Education Commission
+   WHY: The Kothari Commission (1964–66) linked education to productivity. It warned that food production had to double within about 15 years to avoid famine, and pushed science-based agricultural education.
+
+[DIRECT] (Mar 2023 · Shift 1) Which of the following major initiatives have been taken by UGC, with a mission to address ethical practices in research and publications. / A. Jeevan Kaushal / B. Mulya Prawah / C. GARP- Guidance Document on Good Academic and Research Practices / D. CARE- Consortium for Academic Research and Ethics / E. DIKSHA- Digital Infrastructure for knowledge sharing / Choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) A.C and E only  2) A.B, C and D only  3) B, C and D only  4) B and E only
+   ANSWER: (3) B, C and D only
+   WHY: UGC's initiatives on research and publication ethics include Mulya Pravah (human values and professional ethics), the Good Academic Research Practices guidance, and CARE (Consortium for Academic and Research Ethics). Jeevan Kaushal is a life-skills curriculum,
+
+[DIRECT] (Mar 2023 · Shift 1) Which of the following education commission of India noted that- “It is obvious that if higher education is not radically improved, our administration and technical progress, our intellectual standards and social advance, will all be most seriously handicapped?
+   OPTIONS: 1) Kothari commission  2) Radhakrishnan commission  3) Hunter commission  4) None
+   ANSWER: (1) Kothari commission
+   WHY: The official key credits the Kothari Commission (1964–66) with this warning. Its report stressed that a radical improvement in higher education was vital for national development.
+
+[DIRECT] (2022 · Shift 2) According to UGC, which of the following are objectives of community colleges? / A. To provide skill-based education to the students of higher education. / B. To make higher education relevant to the learner and communities. / C. To provide vertical mobility for pursuers of higher education. / D. To open vistas of employment. / E. To train youngsters in traditional skill sectors / Choose the Correct Answer from the options given below;
+   OPTIONS: 1) A, B, C only  2) B. C, D only  3) C, D, E only  4) A, D. E only
+   ANSWER: (1) A, B, C only
+   WHY: UGC community colleges aim to give skill-based education (A), make higher education relevant to learners and communities (B), and allow vertical mobility into higher studies (C).
+
+[DIRECT] (2022 · Shift 2) Which of the following ancient universities developed connection with the viharas? / A. Nalanda / B. Valabhi / C. Takshashila / D. Navadeep / E. Odantapuri / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) A and C Only  2) A, C and D only  3) A, B, C and E only  4) A, B and C only
+   ANSWER: (3) A, B, C and E only
+   WHY: Nalanda, Valabhi, Odantapuri and (per the official key) Takshashila grew around or alongside Buddhist viharas (monasteries). Navadvipa was a later centre of Hindu Nyaya learning, not a vihara-based one.
+
+[DIRECT] (2022 · Shift 2) Modern universities were established in India in 1857 at?
+   OPTIONS: 1) Calcutta, Madras and Hyderabad  2) Calcutta, Madras and Bombay  3) Calcutta, Bombay and Hyderabad  4) Calcutta, Banaras and Hyderabad
+   ANSWER: (2) Calcutta, Madras and Bombay
+   WHY: In 1857 the first three modern universities were set up at Calcutta, Bombay and Madras, modelled on the University of London.
+
+[DIRECT] (2022 · Shift 2) Which among the following is not related to the ranking of World Universities?
+   OPTIONS: 1) Times Higher ranking  2) QS Ranking  3) Madrid ranking  4) Shanghai Ranking
+   ANSWER: (3) Madrid ranking
+   WHY: Well-known world rankings are Times Higher Education, QS and Shanghai (ARWU). The official key treats 'Madrid ranking' as not a world university ranking.
+
+[DIRECT] (2022 · Shift 2) Which among the following are related to the quality of research articles? / A. Number of research articles / B. Impact factor / C. Citation index / D. Frequency of their publication / E. H-index / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) A, B, C  2) B, C, D, E  3) B, C, E  4) A, B, C, E
+   ANSWER: (3) B, C, E
+   WHY: Research quality is judged by impact factor, citation index and h-index. The number of articles and how often they are published measure quantity, not quality.
+
+[DIRECT] (2022 · Shift 2) Which of the following were important aspects of the Ninth Five Year Plan (1997-2002) pertaining to higher education in India? / A. Improvement in quality and systemic efficiency / B. Conferring autonomous status by UGC on selected colleges / C. Encouraging research in higher education / D. Vocationalisation of higher education / E. Improvement of quality and relevance of technical education / Choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) B, C, D, E  2) A, B, D, E  3) A, E  4) C, D
+   ANSWER: (2) A, B, D, E
+   WHY: The Ninth Plan (1997–2002) aimed at quality and systemic efficiency, autonomy for selected colleges, vocationalisation, and better quality and relevance in technical education (A, B, D, E).
+
+[DIRECT] (2021 · Shift 2) The central motivational goal as evident in personal success through demonstrating competence according to social standards takes the form of a basic value called,
+   OPTIONS: 1) Self - direction value  2) Hedonistic value  3) Achievement value  4) Power value
+   ANSWER: (3) Achievement value
+   WHY: In Schwartz's value theory, Achievement means personal success through showing competence by social standards. Power is about status and control, and Hedonism is about pleasure.
+
+[DIRECT] (2021 · Shift 1) The NEP‐ 2020 proposes to prepare which of the curriculum frameworks? / (A) National Curriculum Framework for School Education / (B) National Curriculum Framework for Adult Education / (C) National Curriculum Framework for Teacher Education / (D) National Curriculum Framework for Technical Education / (E) National Curriculum Framework for Vocational Education / Choose the Correct Answer from the options given below :
+   OPTIONS: 1) (A), (C), (E) only  2) (B), (C), (D) only  3) (A), (B), (C) only  4) (C), (D), (E) only
+   ANSWER: (3) (A), (B), (C) only
+   WHY: NEP 2020 asks for national curriculum frameworks for school education (NCFSE), adult education and teacher education (NCFTE), along with ECCE. Separate frameworks for technical or vocational education are not listed.
+
+[DIRECT] (2021 · Shift 1) Which of the following values is related to self‐ transcendance?
+   OPTIONS: 1) Security value  2) Value of Universalism  3) Value of freedom  4) Value of conformity
+   ANSWER: (2) Value of Universalism
+   WHY: In Schwartz's model, Self-transcendence covers universalism and benevolence (concern for others and nature). Security and conformity belong to conservation, and freedom belongs to self-direction (openness).
+
+[DIRECT] (2021 · Shift 1) NEP‐ 2020 proposes to establish which of the following new bodies? / (A) SSSA / (B) PARAKH / (C) IITI / (D) NITI / (E) NTA / Choose the Correct Answer from the options given below :
+   OPTIONS: 1) (A), (C), (D) only  2) (B), (C), (E) only  3) (A), (B), (C) only  4) (B), (C), (D) only
+   ANSWER: (3) (A), (B), (C) only
+   WHY: NEP 2020 proposes a State School Standards Authority (SSSA), PARAKH (national assessment centre) and an Indian Institute of Translation and Interpretation (IITI). NITI Aayog and the NTA already existed.
+
+[DIRECT] (2021 · Shift 1) Which of the following is an apex advisory and non-statutory body?
+   OPTIONS: 1) NITI Aayog  2) NCTE  3) AICTE  4) MCI
+   ANSWER: (1) NITI Aayog
+   WHY: NITI Aayog (2015) was set up by an executive resolution and is a non-statutory apex advisory 'think tank'. NCTE and AICTE are statutory bodies, as was MCI.
+
+[DIRECT] (2021 · Shift 1) Who among the following was the first Chairman of UGC?
+   OPTIONS: 1) Sh Humayun Kabir  2) Sh C.D. Deshmukh  3) Sh M. Moolgaokar  4) Moolchand Sharma
+   ANSWER: (2) Sh C.D. Deshmukh
+   WHY: C.D. Deshmukh was the first Chairman of the UGC once it was formally set up (1953, statutory body in 1956).
+
+[DIRECT] (2021 · Shift 1) Which of the following has been the main aim of education during Ancient India?
+   OPTIONS: 1) Emancipation or liberation  2) Material development  3) Fulfilment of vocational needs  4) Inculcation of social values
+   ANSWER: (1) Emancipation or liberation
+   WHY: In ancient India the highest aim of education was moksha: emancipation, self-realisation and liberation.
+
+[DIRECT] (2021 · Shift 1) Which of the following systems of Indian Philosophy are antithetical to the Vedas? / (A) Purva Mimasa / (B) Uttar Mimasa / (C) Buddhism / (D) Jainism / (E) Charvaks / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) (A), (B,), (C) only  2) (B), (C), (D) only  3) (C), (D), (E) only  4) (D), (E), (A) only
+   ANSWER: (3) (C), (D), (E) only
+   WHY: Buddhism, Jainism and Charvaka are nastika schools that reject the authority of the Vedas. Purva Mimamsa and Uttara Mimamsa (Vedanta) are orthodox, Veda-based schools.
+
+[DIRECT] (Dec 2021) Identify the form of education having high potential for providing optimism, self- esteem and commitment to personal fulfilment, ethical judgement and social responsibility from the following:
+   OPTIONS: 1) Formal education  2) Technical education  3) Moral education  4) Value education
+   ANSWER: (4) Value education
+   WHY: Value education builds optimism, self-esteem, commitment to personal fulfilment, ethical judgement and social responsibility. It is broader than moral instruction.
+
+[DIRECT] (Dec 2021) Choose the oriental learning institutes in India from the following: / (a) Asiatic Society / (b) Madras Sanskrit College / (c) Tezpur University / (d) Mythic Society / Choose the correct option:
+   OPTIONS: 1) (a), (b) and (d) only  2) (a). (b) and (c) only  3) (a), (c) and (d) only  4) (b). (c) and (d) only
+   ANSWER: (1) (a), (b) and (d) only
+   WHY: The Asiatic Society (1784), Madras Sanskrit College (1906) and the Mythic Society, Bangalore (1909) promote oriental (Indological) learning. Tezpur University is a modern central university.
+
+[DIRECT] (Dec 2021) Generally, who is the visitor of central universities of India?
+   OPTIONS: 1) Prime Minister of India  2) Minister of MHRD  3) President of India  4) UGC Chairman
+   ANSWER: (3) President of India
+   WHY: The President of India is the Visitor of central universities. That is why central universities are created by Parliament.
+
+[DIRECT] (Dec 2021) Which discipline has the highest percentage of enrolment in the higher education of India?
+   OPTIONS: 1) Arts  2) Science  3) Commerce  4) Technology and Engineering
+   ANSWER: (1) Arts
+   WHY: According to AISHE, Arts, Humanities and Social Sciences has the largest share of enrolment (about a third), ahead of science, commerce and engineering.
+
+[DIRECT] (Dec 2021) Which of the following statements explains the concept of gross enrolment ratio?
+   OPTIONS: 1) Total number of students divided by the total population  2) Total number of enrolled students of a particular age group divided by total population of that age group  3) Total number of students divided by the total number of children not admitted to the institution  4) Total number of students not admitted to the institution divided by the total number children of that age-group
+   ANSWER: (2) Total number of enrolled students of a particular age group divided by total population of that age group
+   WHY: GER compares enrolment with the population of the official age group (18–23 for higher education). Note: strictly, GER counts all enrolled students whatever their age; counting only the age-group students is the Net Enrolment Ratio. Option 2 is the official ke
+
+[DIRECT] (2021) Which one of the following is known as fourth estate?
+   OPTIONS: 1) Media  2) Judiciary  3) Office of the President of India  4) Parliament
+   ANSWER: (1) Media
+   WHY: The press or media is called the 'fourth estate' (or fourth pillar of democracy), alongside the legislature, executive and judiciary.
+
+[DIRECT] (2021) The Washington Accord, an international agreement for engineering accreditation bodies, has Indian representation through:
+   OPTIONS: 1) UGC  2) NAAC  3) Higher Education Council of India  4) NBA
+   ANSWER: (4) NBA
+   WHY: India became a full (permanent) signatory to the Washington Accord in 2014 through the National Board of Accreditation (NBA), which accredits engineering programmes.
+
+[DIRECT] (2021) Which among the following envisaged a common educational structure like 10+2+3 as a Common core in the curricular programme?
+   OPTIONS: 1) Kothari Commission  2) Sinha Committee  3) National Policy on Edu. (NPE), 1986  4) All India Council of Technical Education
+   ANSWER: (1) Kothari Commission
+   WHY: The Kothari Commission (1964–66) recommended a uniform 10+2+3 structure across India. NPE 1968 accepted it and NPE 1986 carried it forward.
+
+[DIRECT] (2021) Which scheme of Govt. of India was launched for the development of secondary education in public schools?
+   OPTIONS: 1) Sarva Shiksha Abhiyan  2) Rashtriya Uchchatar Shiksha Abhiyan  3) Global initiative of Academic Network  4) Rashtriya Madhyamik Shiksha Abhiyan
+   ANSWER: (4) Rashtriya Madhyamik Shiksha Abhiyan
+   WHY: Rashtriya Madhyamik Shiksha Abhiyan (2009) aimed to make good-quality secondary education widely available. SSA was for elementary education and RUSA for higher education. Now: RMSA and SSA were merged into Samagra Shiksha in 2018.

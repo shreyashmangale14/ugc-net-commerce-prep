@@ -1,0 +1,20 @@
+# Brief: compile MASTER revision lists for a unit (no per-question copy-paste)
+
+The learner wants last-day revision lists. For each unit, compile COMPLETE, DE-DUPLICATED, SORTED master lists covering the whole syllabus topic + everything the question bank asks — NOT one block per question. Example: not "the 2023 question about 5 banks" but ONE table of ALL Indian banking/financial institutions with year of establishment, oldest → newest (RBI 1935, SBI 1955, IDBI 1964, NABARD 1982, EXIM 1982, NHB 1988, SIDBI 1990, MUDRA 2015…). Same for every family.
+
+Inputs: `/Users/shreyashmangale/Desktop/automate/ugc net/tools/pattern/digest_<unit>.txt` (all PYQs of the unit with answers — read all of it to find every family that is asked) and the unit's notes (list them as in `tools/EXTRA_BRIEF.md`). Use your knowledge to COMPLETE each family beyond what was asked (syllabus-level), but only facts you are sure of.
+
+Write `/Users/shreyashmangale/Desktop/automate/ugc net/tools/pattern/compiled/<unit>.json`:
+```json
+{"sequences": "<html>", "matches": "<html>", "numbers": "<html>", "traps": "<html>"}
+```
+- **sequences**: every ORDER family as one sorted table or ordered list each, grouped under `<h3>` headings: chronology (years of establishment / Acts / committees / policies / summits / theories with years), process steps (e.g. IPO/book-building steps, research process, NPD, consumer buying process, audit process, capital budgeting steps), ascending/descending value ladders (e.g. elasticity, money-supply measures, liquidity order, levels of Bloom). Columns like Year | Item | One-line note. Add a short memory hook per family.
+- **matches**: every MATCH family consolidated into one table each (author ↔ theory/book, Act ↔ year/section, section ↔ provision, institution ↔ HQ/function, committee ↔ subject, term ↔ meaning, test ↔ use, model ↔ proponent, etc.), sorted sensibly (alphabetical or by year), complete for the syllabus.
+- **numbers**: rates, limits, thresholds, percentages, time limits, formulas — one table per family (e.g. for Income Tax: slab rates both regimes, every TDS/TCS section in section-number order with rate & threshold, deductions with limits, capital-gains rates & holding periods, due dates, carry-forward years; for Banking: CRR/SLR/policy rates (mark "verify, changes often"), Basel ratios, NPA days; for Maths/DI/Stats/Finance/Accounting: formula sheet tables). Law must be current (FY 2025-26); where PYQs used an old value add a column "old (asked in PYQ)". Leave "" if the unit has no numeric content.
+- **traps**: the recurring true/false statements and assertion–reason twists of the unit, compiled into one de-duplicated list (statement → TRUE/FALSE → why), grouped by topic. "" if none.
+
+HTML: only `<h3> <p> <table><tr><th><td> <ol><li> <ul><li> <b>` and `<div class="box tip"><b>…</b><p>…</p></div>`. Tables ≤ 4 columns. Simple English. No `${`. Validate the JSON parses (`node -e "JSON.parse(require('fs').readFileSync('<file>'))"`). Final report: families compiled per part (names + counts of rows).
+
+## ADDENDUM (important — the learner clarified)
+The examples above are only references. Be EXHAUSTIVE for the unit: every sequence that must be learned (what comes first/later — years, events, stages, steps, levels, ascending/descending values, evolution of theories/thought/policies/technology/models), every year that must be memorised, every pair family, for BOTH Paper 1 and Paper 2 units. Aim for completeness over brevity (many families per unit).
+Add a FIFTH key to the JSON: **"keywords"**: "keyword → answer" cue tables — the trigger words/phrases in a question that immediately point to the answer (e.g. "invisible hand" → Adam Smith; "hygiene factors" → Herzberg; "satisficing" → Herbert Simon; "red herring" → prospectus with price band; "Section 80C" → ₹1.5 lakh deduction (old regime); "Gyan Vani" → FM radio; "Snowball" → referral sampling; "Ad hominem" → attacking the person). Group by topic, ≥ 40 cues per unit where the unit allows, columns: Keyword / phrase | Points to | One-line why.

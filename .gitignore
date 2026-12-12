@@ -1,0 +1,12 @@
+.DS_Store
+.claude/
+dist/
+site/node_modules/
+site/.netlify/
+site/public/
+node_modules/
+# copyrighted source material used only as a private checklist — never publish
+tools/books/*.pdf
+tools/books/*.txt
+tools/books/out/book_pyq.json
+*.log

@@ -1,0 +1,561 @@
+UNIT p1u6 — 112 PYQs. Formats: {"DIRECT":77,"TWO-STATEMENT":7,"MULTI-STATEMENT":14,"ORDER":3,"MATCH":5,"A-R":5,"NUMERIC":1}
+
+[ORDER] (Jun 2025) Arrange the following terms in order of increasing denotation. / A. Chess / B. Board games / C. Sports / D. Indoor games / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D  2) C, D, A, B  3) C, D, B, A  4) A, B, D, C
+   ANSWER: (4) A, B, D, C
+   WHY: Increasing denotation = from narrow class to wide class: Chess ⊂ Board games ⊂ Indoor games ⊂ Sports → A, B, D, C. (Connotation increases in the opposite direction.)
+
+[ORDER] (2026) Arrange the following in order of decreasing denotation: / A. Periodicals / B. Library / C. Footnote / D. Article
+   OPTIONS: 1) B, A, D, C  2) A, B, D, C  3) D, C, A, B  4) C, D, A, B
+   ANSWER: (1) B, A, D, C
+   WHY: Each item contains the next: a library holds periodicals, a periodical holds articles, and an article holds footnotes. From widest to narrowest: B, A, D, C.
+
+[ORDER] (2026) Arrange the following in terms of increasing connotation: / A. Prime number / B. Positive integer / C. Real number / D. Integer
+   OPTIONS: 1) A, B, D, C  2) B, A, D, C  3) D, C, B, A  4) C, D, B, A
+   ANSWER: (4) C, D, B, A
+   WHY: Connotation (attributes) rises as denotation shrinks. Real number is the widest class with the fewest attributes, then integer, positive integer and prime number: C, D, B, A.
+
+[MATCH] (Dec 2025) Match the LIST-I with / LIST-II: / LIST-I (Syllogism) / A. All M are P Some M are S ∴ Some S are P / B. No M are P Some S are not M ∴ Some S are not P / C. All P are M All S are M ∴ All S are P / D. Some P are M Some S are M ∴ Some S are P / LIST-II (Mood and Figure) / I. EOO-1 / II. AAA-2 / III. III-2 / IV. AII-3 / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-II, B-III, C-IV, D-I  2) A-III, B-I, C-IV, D-II  3) A-I, B-II, C-III, D-IV  4) A-IV, B-I, C-II, D-III
+   ANSWER: (4) A-IV, B-I, C-II, D-III
+   WHY: A: middle term is subject in both premises → Figure 3, AII-3 (Datisi). B: E, O, O with M as subject of major/predicate of minor → EOO-1. C: M is predicate in both → AAA-2. D: III-2. Answer A-IV, B-I, C-II, D-III.
+
+[MATCH] (Jun 2026) Match the LIST-I with / LIST-II / LIST-I – (Name of Fallacy) / A. The Red Herring / B. Division / C. Begging the Question / D. False Cause / LIST-II – (Type of Fallacy) / I. Fallacy of Ambiguity / II. Fallacy of Presumption / III. Fallacy of Relevance / IV. Fallacy of defective induction / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-IV, B-II, C-I, D-III  2) A-III, B-I, C-II, D-IV  3) A-I, B-III, C-IV, D-II  4) A-II, B-I, C-IV, D-III
+   ANSWER: (2) A-III, B-I, C-II, D-IV
+   WHY: Copi's classification: Red Herring diverts attention, so it is a fallacy of relevance (III). Division misuses words about whole and parts — fallacy of ambiguity (I). Begging the question assumes what it should prove — fallacy of presumption (II). False cause w
+
+[MATCH] (Sep 2026) Match the LIST-I with / LIST-II / LIST-I – (Fallacy) / A. Sādhārana / B. Svarūpāsiddha / C. Asādhārana / D. Anupsamhari / LIST-II – (Reason) / I. The middle term is non–exclusive. / II. The middle term is too wide. / III. The minor term is not real. / IV. The middle term is too narrow. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-II, B-III, C-IV, D-I  2) A-IV, B-I, C-II, D-III  3) A-IV, B-II, C-I, D-III  4) A-III, B-II, C-I, D-IV
+   ANSWER: (1) A-II, B-III, C-IV, D-I
+   WHY: Sadharana (savyabhicara) – the middle term is too wide (II); Asadharana – too narrow (IV); Anupasamhari – non-exclusive, the subject covers everything so no example exists (I); Svarupasiddha (a kind of asiddha, unproved middle) is left with III. Strictly, "min
+
+[MATCH] (2026) Match / List I (relation between propositions) with / List II (propositions) based on the traditional Square of Opposition: / List I: / (A) Contradictories | / (B) Contraries | / (C) Subcontraries | / (D) Subalternation / List II: (I) A and E | (II) A and I | (III) E and I | (IV) I and O
+   OPTIONS: 1) A–I, B–II, C–III, D–IV  2) A–II, B–I, C–IV, D–III  3) A–III, B–I, C–IV, D–II  4) A–IV, B–III, C–II, D–I
+   ANSWER: (3) A–III, B–I, C–IV, D–II
+   WHY: E and I are contradictories (III), A and E are contraries (I), I and O are subcontraries (IV), and A and I are a subalternation pair (II).
+
+[MATCH] (Oct 2021) List I gives the four valid means of knowledge as given by Gautama while / List II gives their description. Match List I with / List II: / List I: / (A) Perception | / (B) Inference | / (C) Comparison | / (D) Verbal testimony / List II: (I) Cognition which presupposes some other cognition | (II) Knowledge of the relation between a word and its denotation | (III) Statement of a trustworthy person and consists in understanding its meaning | (IV) Non-erroneous cognition produced by the interaction of sense organs with the objects
+   OPTIONS: 1) A–I, B–IV, C–III, D–II  2) A–IV, B–I, C–II, D–III  3) A–III, B–II, C–I, D–IV  4) A–II, B–III, C–IV, D–I
+   ANSWER: (2) A–IV, B–I, C–II, D–III
+   WHY: Perception comes from sense–object contact (IV). Inference depends on prior knowledge such as vyapti (I). Comparison (upamana) gives the word–object relation, e.g. 'gavaya' (II). Testimony is the word of a trustworthy person (III).
+
+[NUMERIC] (Jun 2023 · Shift 2) There are six persons in a room namely A, B, C, D, E and F. A and E are brothers, B and D are daughters of the brother of C's father. F is the sister of E and C is the only son of A's uncle. How many male and female members, respectively, are there in the room?
+   OPTIONS: 1) 3 and 3  2) 4 and 2  3) 2 and 4  4) 5 and 1
+   ANSWER: (1) 3 and 3
+   WHY: Males: A and E (brothers) and C (son of A's uncle). Females: F (sister) and B, D (daughters). So 3 males and 3 females.
+
+[A-R] (Dec 2025) Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R. / Assertion A: In Indian logic, a material fallacy is called hetvābhāsa. / Reason R: In a fallacious inference (anumāna), the middle term appears to be a reason but is not a valid reason. / In the light of the above statements, choose the correct answer from the options given below
+   OPTIONS: 1) Both A and R are correct and R is the correct explanation of A  2) Both A and R are correct but R is NOT the correct explanation of A  3) A is correct but R is false  4) A is false but R is correct
+   ANSWER: (1) Both A and R are correct and R is the correct explanation of A
+   WHY: Hetvabhasa (fallacy of the hetu/middle term) = a reason that only looks like a reason. R directly explains A.
+
+[A-R] (Dec 2025) Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R. / Assertion A: AAA-2 is an invalid categorical syllogism. / Reason R: AAA-2 commits the fallacy of exclusive premises. / In the light of the above statements, choose the correct answer from the options given below
+   OPTIONS: 1) Both A and R are correct and R is the correct explanation of A  2) Both A and R are correct but R is NOT the correct explanation of A  3) A is correct but R is false  4) A is false but R is correct
+   ANSWER: (3) A is correct but R is false
+   WHY: AAA-2 (All P are M; All S are M; so All S are P) is invalid because the middle term is undistributed. Exclusive premises means two negative premises — not the case here. So A true, R false.
+
+[A-R] (2026) Assertion (A): The argument that sound is eternal because it is produced is fallacious according to the classical Indian school of logic. / Reason (R): In the above argument, the middle term is too narrow.
+   OPTIONS: 1) Both (A) and (R) are true and (R) is the correct explanation of (A)  2) Both (A) and (R) are true but (R) is not the correct explanation of (A)  3) (A) is true but (R) is false  4) (A) is false but (R) is true
+   ANSWER: (3) (A) is true but (R) is false
+   WHY: The argument is fallacious, but the defect is Viruddha: 'produced' proves non-eternality. A 'too narrow' middle (Asadharana) is a different fallacy, e.g. 'sound is eternal because it is audible'. So A is correct and R is not.
+
+[A-R] (2026) Assertion (A): As per the classical Indian school of logic, the argument "wherever there is fire, there is smoke" is fallacious. / Reason (R): In the above argument the middle term is non-exclusive.
+   OPTIONS: 1) Both (A) and (R) are true and (R) is the correct explanation of (A)  2) Both (A) and (R) are true but (R) is not the correct explanation of (A)  3) (A) is true but (R) is false  4) (A) is false but (R) is true
+   ANSWER: (3) (A) is true but (R) is false
+   WHY: The claim is fallacious: fire without smoke exists (a red-hot iron ball), because fire yields smoke only with wet fuel, a condition (upadhi). The defect is this conditional concomitance, not a non-exclusive (Anupasamhari) middle, so R is wrong.
+
+[A-R] (2026) Assertion (A): The terms validity and invalidity apply only to deductive arguments. / Reason (R): In a deductive argument, the conclusion follows from its premises with absolute necessity.
+   OPTIONS: 1) Both (A) and (R) are true and (R) is the correct explanation of (A)  2) Both (A) and (R) are true but (R) is not the correct explanation of (A)  3) (A) is true but (R) is false  4) (A) is false but (R) is true
+   ANSWER: (1) Both (A) and (R) are true and (R) is the correct explanation of (A)
+   WHY: Validity means the conclusion follows necessarily, and only deductive arguments claim that. Inductive arguments are judged as strong or weak instead. So R explains A.
+
+[TWO-STATEMENT] (Dec 2023) Given below are 2 statements: / Statement I: According to classical Indian school of logic (Nyaya) the argument, “Sound is eternal because it is audible” is fallacious. / Statement II: According to classical Indian school of logic the argument “Sound is eternal because it is audible” commits the fallacy of irregular middle term where the middle term is too wide. / In the light of the above statements, choose the most appropriate answer for the options given below:
+   OPTIONS: 1) Both statement I and II are correct.  2) Both statement I and statement II are incorrect.  3) Statement I is correct, but statement II is incorrect.  4) Statement I is incorrect, but statement II is correct.
+   ANSWER: (3) Statement I is correct, but statement II is incorrect.
+   WHY: The argument is fallacious (Statement I true). But in Nyaya, "audible" belongs only to sound — the middle term is TOO NARROW (asadharana savyabhichara), not too wide. Statement II is wrong.
+
+[TWO-STATEMENT] (2022 · Shift 2) Given below are two statements: / Statement I: Indian Logic makes a distinction between deduction and induction. / Statement II: Indian Logic studies thought as such and not the forms of thought.
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct but Statement II is incorrect  4) Statement I is incorrect but Statement II is correct
+   ANSWER: (4) Statement I is incorrect but Statement II is correct
+   WHY: Indian logic (anumana) blends deduction and induction in one process and does not separate them sharply, so I is false. It is concerned with the content and validity of knowledge rather than bare formal structure, so II is true.
+
+[TWO-STATEMENT] (2022 · Shift 1) Given below are two statements: / Statement I: The intensional meaning consists of the qualities or attributes that the term denotes. / Statement II: The extensional meaning consists of the members of the class that the term denotes.
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct but Statement II is incorrect  4) Statement I is incorrect but Statement II is correct
+   ANSWER: (4) Statement I is incorrect but Statement II is correct
+   WHY: Intension is the set of attributes a term connotes, not denotes, so Statement I is wrong as worded. Extension (denotation) is the members of the class the term applies to, so Statement II is right.
+
+[TWO-STATEMENT] (2022 · Shift 1) Given below are two statements: / Statement I: According to Nyaya philosophy an argument does not proceed on issues that are well established. / Statement II: According to Nyaya philosophy an argument can proceed only on those issues that are completely and absolutely unknown.
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct but Statement II is incorrect  4) Statement I is incorrect but Statement II is correct
+   ANSWER: (3) Statement I is correct but Statement II is incorrect
+   WHY: Nyaya says inference and debate start from doubt (samsaya). They cannot start on what is already settled, nor on what is wholly unknown. So I is correct and II is wrong.
+
+[TWO-STATEMENT] (2021 · Shift 1) Given below are two statements: / Statement I: According to Nyaya philosophy an argument proceeds only on those issues that are completely unknown. / Statement II: According to Nyaya philosophy an argument does not proceed on those issues that are well established.
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct but Statement II is incorrect  4) Statement I is incorrect but Statement II is correct
+   ANSWER: (4) Statement I is incorrect but Statement II is correct
+   WHY: Nyaya says argument starts from doubt, so it does not proceed on issues that are completely unknown (I is wrong) or on issues already well established (II is right).
+
+[TWO-STATEMENT] (2021 · Shift 1) Given below are two statements: / Statement I: Mimamsakas and Vedantins agree with the Naiyayikas that the syllogism consists of five members or propositions. / Statement II: Mimamsakas and Vedantins agree with the Naiyayikas that the syllogism is necessary only for pararthanumana (demonstrative inference) and not for svarthanumana (inference for oneself).
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct but Statement II is incorrect  4) Statement I is incorrect but Statement II is correct
+   ANSWER: (4) Statement I is incorrect but Statement II is correct
+   WHY: Mimamsakas and Vedantins hold that three members are enough (either the first three or the last three), so I is wrong. All of them agree that the formal syllogism is needed only when proving to others (pararthanumana), so II is right.
+
+[TWO-STATEMENT] (2021 · Shift 1) Given below are two statements: / Statement I: A formal fallacy is one that may be identified through mere inspection of the form or structure of an argument. / Statement II: Formal fallacies are found only in deductive arguments that have identifiable forms.
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is true but Statement II is false  4) Statement I is false but Statement II is true
+   ANSWER: (1) Both Statement I and Statement II are true
+   WHY: Both are Copi's definitions: a formal fallacy can be spotted from the argument's form alone, and it occurs only in deductive arguments with identifiable forms (e.g. affirming the consequent).
+
+[MULTI-STATEMENT] (Jun 2025) Which of the following propositions are so related that they cannot both be false, though they can both be true? / A. Some poems are artworks. / B. All poems are artworks. / C. Some poems are not artworks. / D. Some artworks are poems. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A and D Only  2) A and C Only  3) B and C Only  4) A and B Only
+   ANSWER: (2) A and C Only
+   WHY: Sub-contraries (I and O) cannot both be false but can both be true: "Some poems are artworks" (I) and "Some poems are not artworks" (O).
+
+[MULTI-STATEMENT] (Dec 2025) Which of the following is/are TRUE: / A. The categorical syllogism AAA-2 commits the fallacy of exclusive premises. / B. The categorical syllogism EIO-3 commits the fallacy of four terms. / C. The categorical syllogism AAA-1 commits no fallacy. / D. The categorical syllogism EAA-1 commits no fallacy. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A only  2) B and C only  3) C only  4) A and D only
+   ANSWER: (3) C only
+   WHY: AAA-1 (Barbara) is valid — no fallacy. AAA-2 = undistributed middle; EIO-3 (Ferison) is valid; EAA-1 has a negative premise with an affirmative conclusion — fallacy. Only C is true.
+
+[MULTI-STATEMENT] (Jun 2026) Which of the following statements are true? / A. Aristotelian syllogism has only five propositions. / B. Nyāya syllogism has three terms. / C. Aristotelian syllogism has four terms. / D. Aristotelian syllogism has three propositions. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and D only  2) A and D only  3) B and D only  4) B and C only
+   ANSWER: (3) B and D only
+   WHY: Aristotelian syllogism has three propositions (two premises + conclusion) and three terms (major, minor, middle), so A and C are false and D is true. Nyāya syllogism has five members (propositions) but only three terms (pakṣa, sādhya, hetu), so B is true. Answ
+
+[MULTI-STATEMENT] (Jun 2026) “He walked into my office like a centipede with two legs.” Which of the following statements are true regarding the above statement? / A. It represents an analogy. / B. It represents a deduction. / C. It represents the relation of identity between two objects. / D. It represents an argument. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A only  2) B only  3) A and D only  4) A and C only
+   ANSWER: (1) A only
+   WHY: The sentence compares the man to a centipede to describe how he walked — a comparison (analogy/simile). It gives no premises and draws no conclusion, so it is neither an argument nor a deduction, and it does not say the two things are identical. Only A.
+
+[MULTI-STATEMENT] (Sep 2026) Which of the following statements are true ? / A. Aristotelian syllogism is deductive and formal. / B. Nyāya syllogism is deductive–inductive. / C. Nyāya philosophy regards deduction and induction as separate processes. / D. Aristotelian logic has five propositions. / Choose the correct answer from the options given below :
+   OPTIONS: 1) A and B Only  2) B and C Only  3) A and C Only  4) B and D Only
+   ANSWER: (1) A and B Only
+   WHY: Aristotle's syllogism is purely deductive and formal (A true). The Nyaya five-membered syllogism combines deduction and induction (B true) through the example (udaharana); Nyaya treats them as inseparable, not separate (C false). Aristotle's syllogism has thre
+
+[MULTI-STATEMENT] (Sep 2026) Which of the following statements are true ? / A. A necessary condition for an event refers to a circumstance in whose absence the event cannot occur. / B. A sufficient condition for an event is a circumstance in whose presence the event must occur. / C. A necessary condition for an event is a circumstance in whose presence the event must occur. / D. A sufficient condition for an event refers to a circumstance in whose absence the event cannot occur. / Choose the correct answer from the options given below :
+   OPTIONS: 1) B and C Only  2) B Only  3) C and D Only  4) A and B Only
+   ANSWER: (4) A and B Only
+   WHY: A necessary condition is one without which the event cannot occur (oxygen for fire) – A true. A sufficient condition is one whose presence guarantees the event (beheading for death) – B true. C and D swap the definitions, so false.
+
+[MULTI-STATEMENT] (2026) Which of the following propositions are so related that they cannot both be false though they can both be true? / A. All pitcher-plants are carnivores / B. No pitcher-plants are carnivores / C. Some pitcher-plants are carnivores / D. Some pitcher-plants are not carnivores
+   OPTIONS: 1) A and C only  2) A and D only  3) B and C only  4) C and D only
+   ANSWER: (4) C and D only
+   WHY: These are subcontraries, the I form (C) and the O form (D).
+
+[MULTI-STATEMENT] (2026) Which of the following is/are NOT true? / A. The presence of the middle term in the minor term is paksadharmata. / B. The knowledge of paksadharmata as qualified by vyapti is upamiti. / C. Indian logic does not separate deduction from induction. / D. Paksata is the nature of the subject.
+   OPTIONS: 1) D only  2) A and B only  3) A and C only  4) B only
+   ANSWER: (4) B only
+   WHY: The knowledge of paksadharmata as qualified by vyapti is paramarsa (consideration), not upamiti (the result of comparison). So only B is false, and A, C and D are standard Nyaya positions.
+
+[MULTI-STATEMENT] (2026) Which of the following is/are TRUE? / A. Appeal to Populace is a formal fallacy. / B. Red Herring uses distraction. / C. Appeal to Force uses personalized criticism. / D. Strawman uses force.
+   OPTIONS: 1) A and B only  2) B only  3) A, C and D only  4) B and D only
+   ANSWER: (2) B only
+   WHY: Only B is right. Appeal to the populace is an informal fallacy of relevance. Appeal to force uses threats (personal attack is ad hominem), and a straw man distorts the opponent's view rather than using force.
+
+[MULTI-STATEMENT] (Dec 2024) Which of the following are not forms of the fallacy of defective induction? / A. Argument from Ignorance / B. Complex Question / C. False Cause / D. Hasty Generalization / E. Begging the Question
+   OPTIONS: 1) A and C only  2) B and E only  3) D and E only  4) A and B only
+   ANSWER: (2) B and E only
+   WHY: In Copi's classification, defective induction covers appeal to ignorance, appeal to inappropriate authority, false cause and hasty generalization. Complex question and begging the question are fallacies of presumption, so B and E are the ones that are not defe
+
+[MULTI-STATEMENT] (2024 · Shift 2) Which of the following propositions cannot both be false, though they can both be true? / (A) All cows are herbivores. / (B) No cows are herbivores. / (C) Some cows are herbivores. / (D) Some cows are not herbivores.
+   OPTIONS: 1) (A) and (D) only  2) (C) and (D) only  3) (B) and (C) only  4) (A) and (C) only
+   ANSWER: (2) (C) and (D) only
+   WHY: 'Cannot both be false but can both be true' describes subcontraries, the I and O forms. Here those are (C) and (D).
+
+[MULTI-STATEMENT] (Jun 2023 · Shift 2) Which of the following statements are so related that they cannot both be false, although they can both be true? / A. Some professors are spiritualists. / B. All professors are spiritualists. / C. No professors are spiritualists. / D. Some professors are not spiritualists.
+   OPTIONS: 1) B and C  2) B and D  3) A and D  4) A and C
+   ANSWER: (3) A and D
+   WHY: These are subcontraries: the I form (A, 'Some are') and the O form (D, 'Some are not'). At least one of them must be true.
+
+[MULTI-STATEMENT] (Jun 2023 · Shift 1) Which of the following statements are so related that they cannot both be false, though they can both be true? / A. Some saints are materialists. / B. All saints are materialists. / C. No saints are materialists. / D. Some saints are not materialists.
+   OPTIONS: 1) A and C only  2) A and D only  3) C and D only  4) B and D only
+   ANSWER: (2) A and D only
+   WHY: Subcontraries are the I and O forms: A ('Some are') and D ('Some are not').
+
+[MULTI-STATEMENT] (2021 · Shift 2) Given below are two statements: Statement A: All physicians whose licenses have been revoked are physicians ineligible to practise. Statement B: All physicians eligible to practise are physicians whose licenses are intact. Which of the following is true with regard to the above two statements?
+   OPTIONS: 1) Statement B is the contrapositive of statement A and these statements are not logically equivalent  2) Statement B is the contrapositive of statement A and these two statements are logically equivalent  3) Statement B is the converse of statement A and these two statements are not logically equivalent  4) Statement B is the obverse of statement A and these two statements are not logically equivalent
+   ANSWER: (2) Statement B is the contrapositive of statement A and these two statements are logically equivalent
+   WHY: A is 'All revoked are ineligible'. B is 'All non-ineligible (eligible) are non-revoked (intact)', which swaps the terms and negates both. That is the contrapositive, and for an A proposition it is equivalent.
+
+[DIRECT] (Jun 2024) “Molecules are in random motion. Qutub Minar is composed of Molecules. Therefore, Qutub Minar is in constant random motion.” Identify the fallacy committed in the above statement.
+   OPTIONS: 1) Equivocation  2) Slippery slope  3) Hasty generalization  4) Fallacy of composition
+   ANSWER: (4) Fallacy of composition
+   WHY: Fallacy of composition: assuming that what is true of the parts (molecules in random motion) must be true of the whole (Qutub Minar).
+
+[DIRECT] (Jun 2024) If the statement “Some birds are not mammals” is given as true, which of the following statements can be immediately inferred to be false?
+   OPTIONS: 1) Some mammals are not birds.  2) Some birds are mammals.  3) No birds are mammals.  4) All birds are mammals.
+   ANSWER: (4) All birds are mammals.
+   WHY: "Some birds are not mammals" (O) is true → its contradictory "All birds are mammals" (A) must be false. Others remain doubtful.
+
+[DIRECT] (Jun 2024) Which of the following statements are logically equivalent? / a. Some non-birds are mammals. / b. Some birds are not mammals. / c. Some non-mammals are non-birds. / d. Some non-mammals are not non-birds. / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) a, b and c only  2) a and c only  3) c and d only  4) b and d only
+   ANSWER: (4) b and d only
+   WHY: b "Some birds are not mammals" and d "Some non-mammals are not non-birds" are equivalent — d is the contraposition of the O-proposition (valid for O). The others are not equivalent.
+
+[DIRECT] (Jun 2024) Which of the following is correct in the context of Syllogism? / a. With two negative premise; affirmative conclusion can be drawn. / b. Predicate of the conclusion is the minor term. / c. Middle term must be distributed at least once in the premises. / d. With two universal premises, particular conclusion can be drawn. / e. The term distributed in the conclusion must be distributed in the premises. / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) b and c only  2) a and c only  3) d and e only  4) c and e only
+   ANSWER: (4) c and e only
+   WHY: Valid syllogism rules: the middle term must be distributed at least once (c); a term distributed in the conclusion must be distributed in the premises (e). Two negative premises give no conclusion; the predicate of the conclusion is the MAJOR term; two univers
+
+[DIRECT] (Jun 2024) According to classical Indian school of logic (Nyāya) which fallacy is committed in the following argument “Anything that is thinkable is nameable because it is thinkable”?
+   OPTIONS: 1) Asādhāraṇa  2) Sādhāraṇa  3) Āśrayāsiddha  4) Svarupāsiddha
+   ANSWER: (1) Asādhāraṇa
+   WHY: Asadharana (too narrow / uncommon) hetu: "thinkability" exists only in the subject (paksha) itself and cannot be found in any other example, so it fails to prove anything. Sadharana is too wide.
+
+[DIRECT] (Dec 2023) As per square of opposition which of the following propositions are so related that if one of them is true, the other must be false, and vice-versa? / A. All mammals are vertebrates. / B. No mammals are vertebrates. / C. Some non-mammals are not vertebrates. / D. Some mammals are not vertebrates. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A and D only  2) A and C only  3) A and B only  4) C and D only
+   ANSWER: (1) A and D only
+   WHY: Contradictory propositions: if one is true the other must be false and vice versa. A-proposition "All mammals are vertebrates" and O-proposition "Some mammals are not vertebrates" (same S and P) are contradictories. A and B (All/No) are contraries — both can b
+
+[DIRECT] (Dec 2023) Which of the following statements are logically equivalent? / A. No liquids are beverages / B. No beverages are liquids / C. All non-beverages are non-liquids / D. All non-liquids are non-beverages / Choose the correct answer from the options given below:
+   OPTIONS: 1) A and B only  2) A and C only  3) B and D only  4) C and D only
+   ANSWER: (1) A and B only
+   WHY: E-propositions convert simply: "No liquids are beverages" ≡ "No beverages are liquids" (A and B). C and D are invalid contrapositions of E. So A and B only.
+
+[DIRECT] (Dec 2023) If the statement “Some rectangles are not squares” is given as true, then according to the square of opposition which of the following statements can be immediately inferred to be false?
+   OPTIONS: 1) All rectangles are squares.  2) Some rectangles are squares.  3) No rectangles are squares.  4) Some squares are not rectangles
+   ANSWER: (1) All rectangles are squares.
+   WHY: "Some rectangles are not squares" is an O-proposition. Its contradictory, the A-proposition "All rectangles are squares", must therefore be false. The I and E forms remain undetermined.
+
+[DIRECT] (Dec 2023) “More laws have been added on the books in past five years than ever before, yet the number of crimes committed during the same period has significantly increased. Therefore, to bring the crime rate down, we must eliminate the laws.” Which fallacy is committed in the above statement?
+   OPTIONS: 1) Red herring  2) Straw man  3) Slippery slope  4) False cause
+   ANSWER: (4) False cause
+   WHY: False cause (post hoc/non causa pro causa): it wrongly assumes that adding laws caused the rise in crime and concludes laws must be eliminated.
+
+[DIRECT] (Jun 2025) Which fallacy is committed in the following statement — “I can expect that you would not find my moral issue in making abortion illegal, since your ability to feel sympathy for the rights of women in general is very limited”?
+   OPTIONS: 1) Begging the question  2) Ad Hominem  3) Hasty generalisation  4) Slippery slope
+   ANSWER: (2) Ad Hominem
+   WHY: Ad hominem: the argument attacks the person's character ("your sympathy is limited") instead of the argument itself.
+
+[DIRECT] (Jun 2025) Which of the following statements are logically equivalent? / A. No soaps are writing-tools. / B. All soaps are non-writing tools. / C. No non-writing tools are soaps. / D. No writing-tools are soaps. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A and D Only  2) A, B and D Only  3) B and C Only  4) A and C Only
+   ANSWER: (2) A, B and D Only
+   WHY: A "No soaps are writing-tools" (E) = D (its converse) = B (its obverse: "All soaps are non-writing tools"). C is not equivalent. So A, B and D.
+
+[DIRECT] (Jun 2025) “The world is an effect and hence it must have an efficient and intelligent cause. That efficient and intelligent cause is God.” Which means of knowledge is used in this argument as per classical Indian School of Logic (Nyāya)?
+   OPTIONS: 1) Perception  2) Inference  3) Analogy  4) Verbal authority
+   ANSWER: (2) Inference
+   WHY: Reasoning from an effect (the world) to its cause (God) is anumana (inference) — the Nyaya cosmological argument. Pratyaksha = perception, Upamana = comparison, Shabda = testimony.
+
+[DIRECT] (Dec 2025) Contraposition is not valid in the case of which categorical proposition?
+   OPTIONS: 1) A  2) O  3) I  4) E
+   ANSWER: (3) I
+   WHY: Conversion is valid for E and I; contraposition is valid for A and O; obversion for all. Contraposition is NOT valid for I (and E only by limitation).
+
+[DIRECT] (Jun 2026) Which of the following schools of Classical Indian Philosophy accept arthāpatti (postulation) as a means of knowledge? / A. Nyāya / B. Mīmāṁsā / C. Jaina / D. Advaita / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C only  2) B and C only  3) A and C only  4) B and D only
+   ANSWER: (4) B and D only
+   WHY: Arthāpatti (postulation) is accepted as a separate pramāṇa by the Mīmāṁsā school (both Bhāṭṭa and Prābhākara) and by Advaita Vedānta. Nyāya and Jaina treat it as a form of inference, not a separate means. So B and D.
+
+[DIRECT] (Jun 2026) “No doctors are artists. Some accountants are doctors. Therefore, some accountants are artists.” Which fallacy is involved in the above argument?
+   OPTIONS: 1) Exclusive premises  2) Four terms  3) Existential Fallacy  4) Drawing an affirmative conclusion from a negative premise.
+   ANSWER: (4) Drawing an affirmative conclusion from a negative premise.
+   WHY: Premise 1 ("No doctors are artists") is negative (E). Syllogism rule: if a premise is negative, the conclusion must be negative. Here the conclusion "Some accountants are artists" is affirmative, so the fallacy is drawing an affirmative conclusion from a negat
+
+[DIRECT] (Sep 2026) In a certain code language ‘DEVELOPMENT’ is written as ‘CFUFKPONDOS’. How ‘REVOLUTION’ shall be coded in that language ?
+   OPTIONS: 1) QFUKPVJSNO  2) QFKUPVJSNO  3) QFUPKVSJNO  4) QFPUKSVNJO
+   ANSWER: (3) QFUPKVSJNO
+   WHY: DEVELOPMENT → CFUFKPONDOS: letters alternately go back 1 and forward 1 (D−1=C, E+1=F, V−1=U, E+1=F ...). REVOLUTION: R−1=Q, E+1=F, V−1=U, O+1=P, L−1=K, U+1=V, T−1=S, I+1=J, O−1=N, N+1=O = QFUPKVSJNO.
+
+[DIRECT] (Sep 2026) In which of the following types of fallacies, the premises of the argument are simply not relevant to the conclusion ? / A. Ad Hominem / B. False Cause / C. Hasty Generalization / D. The Red Herring / Choose the correct answer from the options given below :
+   OPTIONS: 1) A and D Only  2) B and C Only  3) A and C Only  4) B and D Only
+   ANSWER: (1) A and D Only
+   WHY: Fallacies of relevance have premises that are irrelevant to the conclusion: Ad Hominem attacks the person, and Red Herring diverts to another issue. False cause and hasty generalisation are fallacies of weak induction (premises relevant but insufficient). So A
+
+[DIRECT] (Sep 2026) Which fallacy is involved in the following argument ? “All household pets are animals. No unicorns are animals. Therefore, some unicorns are not household pets”
+   OPTIONS: 1) Illicit minor  2) Existential Fallacy  3) Exclusive premises  4) Four terms
+   ANSWER: (2) Existential Fallacy
+   WHY: Both premises are universal (All, No) but the conclusion is particular ("some unicorns..."), which asserts that unicorns exist. Drawing an existential conclusion from universal premises is the existential fallacy (Boolean view).
+
+[DIRECT] (Mar 2023 · Shift 2) In a certain coding language: 'Ot fao sa ty' means 'Hot food is tasty' 'ty fao sa digo' means 'tasty food is good' 'tubo sa digo' means 'mushroom is good' Which of the following means 'hot' and 'mushroom', respectively, in that language?
+   OPTIONS: 1) Tubo & ty  2) Ra & sa  3) Ot & tubo  4) Fao & ty
+   ANSWER: (3) Ot & tubo
+   WHY: Sentences 1 and 2 share 'fao sa ty' = 'food is tasty', so 'Ot' = hot. Sentences 2 and 3 share 'sa digo' = 'is good', so 'tubo' = mushroom.
+
+[DIRECT] (2021) Pointing to the photograph of a girl Sukanya said, "She is the daughter of the only daughter of my mother". How is Sukanya related to the girl in the photograph?
+   OPTIONS: 1) Sister  2) Aunt  3) Mother  4) Information incomplete
+   ANSWER: (3) Mother
+   WHY: 'The only daughter of my mother' is Sukanya herself, so the girl is Sukanya's daughter and Sukanya is her mother.
+
+[DIRECT] (2026) If the statement "No lotuses are roses" is given as false, then which of the following statements can be inferred to be true?
+   OPTIONS: 1) Some lotuses are not roses  2) All lotuses are roses  3) Some roses are not lotuses  4) Some lotuses are roses
+   ANSWER: (4) Some lotuses are roses
+   WHY: E and I are contradictories, so a false E ('No lotuses are roses') makes I ('Some lotuses are roses') true. A and O remain undetermined.
+
+[DIRECT] (2026) Which of the following statements are logically equivalent? / A. Some non-sedans are cars / B. Some cars are not non-sedans / C. Some cars are sedans / D. Some sedans are cars
+   OPTIONS: 1) B, C and D only  2) A and B only  3) A, B and C only  4) A, C and D only
+   ANSWER: (1) B, C and D only
+   WHY: C converts validly to D (I propositions convert simply), and B is the obverse of C. A talks about non-sedans, a different class, so it is not equivalent.
+
+[DIRECT] (2026) Which of the following statements are logically equivalent? / A. All pens are non-pencils. / B. All non-pencils are pens. / C. No pencils are pens. / D. No pens are pencils.
+   OPTIONS: 1) B and D only  2) A and B only  3) B, C and D only  4) A, C and D only
+   ANSWER: (4) A, C and D only
+   WHY: D converts simply to C (an E proposition), and A is the obverse of D. B says everything that is not a pencil is a pen, which is a different claim.
+
+[DIRECT] (2026) Which of the following propositions are such that the truth of one entails the falsity of the other but not vice versa? / A. All bananas are fruits. / B. No bananas are fruits. / C. Some bananas are fruits. / D. Some bananas are not fruits.
+   OPTIONS: 1) A and D only  2) C and D only  3) A and B only  4) C and D only
+   ANSWER: (3) A and B only
+   WHY: For contraries (A and E), if one is true the other must be false, but both can be false. Here those are A and B. (Contradictories would run both ways.) Note: the printed options 2 and 4 both read 'C and D only'.
+
+[DIRECT] (2026) If the statement "All whales are mammals" is given as false, which of the following statements can be immediately inferred to be true?
+   OPTIONS: 1) All mammals are whales  2) Some whales are not mammals  3) Some whales are mammals  4) All mammals are non-whales
+   ANSWER: (2) Some whales are not mammals
+   WHY: A and O are contradictories, so a false A makes O ('Some whales are not mammals') true.
+
+[DIRECT] (2026) "The sky-lotus is fragrant, because it has lotusness in it like a natural lotus" commits the fallacy (hetvabhasa) of:
+   OPTIONS: 1) Asiddha  2) Satpratipaksa  3) Savyabhicara  4) Viruddha
+   ANSWER: (1) Asiddha
+   WHY: The subject, a sky-lotus, does not exist, so the hetu has no locus. That is Asiddha (asrayasiddha, the unproved middle).
+
+[DIRECT] (Dec 2024) Which of the following is an example of an empty term?
+   OPTIONS: 1) Pen  2) Book  3) God  4) Bag
+   ANSWER: (3) God
+   WHY: An empty term is one whose class has no members that can be empirically found. Pens, books and bags plainly exist. 'God' is the textbook example used for a term with no empirically verifiable members.
+
+[DIRECT] (Dec 2024) Select the correct code based on the following argument: All actors are players. Some actors are clowns. Therefore, some clowns are players.
+   OPTIONS: 1) AII; First Figure  2) AIA; Second Figure  3) AII; Third Figure  4) IAI; Fourth Figure
+   ANSWER: (3) AII; Third Figure
+   WHY: The premises are A (All M are P) and I (Some M are S), and the conclusion is I, so the mood is AII. The middle term 'actors' is the subject of both premises, which is the Third Figure (the valid mood Datisi).
+
+[DIRECT] (Dec 2024) Read this passage and select the correct claims: "Therefore its name was called Babel; because the Lord confused the language of all the earth" / A. This is an argument / B. This is an explanation / C. "Therefore" in this context is a conclusion indicator / D. 'because' in this context indicates that what follows will explain the naming of Babel / E. The phrases in this statement are not premises
+   OPTIONS: 1) A, B and C only  2) B, D and E only  3) B, C and D only  4) A, C and E only
+   ANSWER: (2) B, D and E only
+   WHY: The passage does not try to prove that the place was called Babel. It accepts the name and gives the reason for it, so it is an explanation. 'Because' introduces that reason, and in an explanation the parts are not premises. So B, D and E are correct, and 'the
+
+[DIRECT] (Dec 2024) Which of the following is incorrect?
+   OPTIONS: 1) For Jainism, Sabda (verbal testimony) is reduced to Anumana (inference)  2) For Buddhism, Sabda is not an independent Pramana  3) For Mimamsa, Sabda is an independent Pramana  4) For Vedantins, Sabda is a source of valid knowledge
+   ANSWER: (1) For Jainism, Sabda (verbal testimony) is reduced to Anumana (inference)
+   WHY: Jainism accepts Agama/Sabda (testimony of reliable persons) as a pramana of its own, so statement 1 is incorrect. Buddhists accept only perception and inference. Mimamsa and Vedanta both treat Sabda (the Veda) as independent. (It is Vaisesika that reduces Sabd
+
+[DIRECT] (2024 · Shift 2) Identify the fallacy committed in the statement given below: "People who lack arrogance are intelligent because intelligent people do not have arrogance"
+   OPTIONS: 1) Equivocation  2) Fallacy of division  3) Begging the question  4) Fallacy of composition
+   ANSWER: (3) Begging the question
+   WHY: The 'reason' only restates the conclusion in other words, so it assumes what it should prove. That is begging the question (circular reasoning).
+
+[DIRECT] (2024 · Shift 2) Which of the following statements are logically equivalent? / (A) All cows are herbivores. / (B) All herbivores are cows. / (C) Some herbivores are cows. / (D) No cows are non-herbivores.
+   OPTIONS: 1) (A) and (B) only  2) (B) and (D) only  3) (B) and (C) only  4) (A) and (D) only
+   ANSWER: (4) (A) and (D) only
+   WHY: (D) is the obverse of (A): change the quality and negate the predicate. An obverse is always equivalent. (B) is an illegitimate simple converse of an A proposition, and (C) is only implied by A (conversion by limitation), not equivalent to it.
+
+[DIRECT] (2024 · Shift 2) Which of the following propositions is contrary to the proposition "All cows are herbivores"?
+   OPTIONS: 1) All herbivores are cows  2) Some cows are herbivores  3) Some cows are not herbivores  4) No cows are herbivores
+   ANSWER: (4) No cows are herbivores
+   WHY: Contraries are the A and E forms with the same terms: 'All S are P' and 'No S are P'. 'Some cows are not herbivores' is the contradictory, not the contrary.
+
+[DIRECT] (2024 · Shift 2) According to classical Indian philosophy, the source of knowledge based on cognition of an object similar to another one which is already known to the cognizer is known as:
+   OPTIONS: 1) Sabda  2) Pratyaksa  3) Anumana  4) Upamana
+   ANSWER: (4) Upamana
+   WHY: Upamana (comparison) gives knowledge of a thing through its similarity to something already known. The classic example is recognising a gavaya (wild ox) because it resembles a cow.
+
+[DIRECT] (Jun 2023 · Shift 2) According to the classical Indian school of logic, which fallacy is committed in the following statement: "Fire is eternal because it is produced"?
+   OPTIONS: 1) Viruddha  2) Sadharana  3) Badhita  4) Anupasamhari
+   ANSWER: (1) Viruddha
+   WHY: Whatever is produced is non-eternal, so the reason proves the opposite of the conclusion. That is Viruddha (contradictory hetu).
+
+[DIRECT] (Jun 2023 · Shift 2) If the statement "Some professors are spiritualists" is given as true, which of the following statements could be immediately inferred to be false?
+   OPTIONS: 1) All professors are spiritualists  2) Some professors are not spiritualists  3) Some spiritualists are not professors  4) No professors are spiritualists
+   ANSWER: (4) No professors are spiritualists
+   WHY: A true I proposition makes its contradictory E ('No professors are spiritualists') false. The truth values of A and O stay undetermined.
+
+[DIRECT] (Jun 2023 · Shift 1) "All things are visible because they are knowable" — which fallacy is committed according to the classical Indian school of logic (Nyaya)?
+   OPTIONS: 1) Sadharana  2) Anupasamhari  3) Asadharana  4) Viruddha
+   ANSWER: (2) Anupasamhari
+   WHY: When the paksha is 'all things', no example outside it (for or against) is left, so the vyapti cannot be tested. That is Anupasamhari (non-exclusive hetu).
+
+[DIRECT] (Jun 2023 · Shift 1) If the statement "All saints are materialists" is given as true, which of the following statements could be inferred to be true?
+   OPTIONS: 1) No saints are materialists  2) Some saints are materialists  3) Some saints are not materialists  4) Some materialists are not saints
+   ANSWER: (2) Some saints are materialists
+   WHY: By subalternation, a true A ('All S are P') makes its I ('Some S are P') true. E and O become false, and 'Some materialists are not saints' is undetermined.
+
+[DIRECT] (Jun 2023 · Shift 1) "Of course, XYZ political party is going to sweep the polls in the coming elections. Everybody is saying so." Which informal fallacy is committed in the above statement?
+   OPTIONS: 1) Appeal to Emotion  2) Begging the Question  3) Slippery slope  4) Appeal to Majority
+   ANSWER: (4) Appeal to Majority
+   WHY: The claim rests only on how many people believe it. That is appeal to the majority (ad populum, bandwagon).
+
+[DIRECT] (Jun 2023 · Shift 1) Which of the following statements are logically equivalent? / A. All saints are materialists. / B. No saints are non-materialists. / C. All non-materialists are non-saints. / D. No materialists are saints.
+   OPTIONS: 1) B, C and D  2) A and C  3) A and B  4) A, B and C
+   ANSWER: (4) A, B and C
+   WHY: B is the obverse of A and C is its contrapositive, and both are equivalent to an A proposition. D is an E proposition that contradicts the spirit of A, so it is not equivalent.
+
+[DIRECT] (Mar 2023 · Shift 2) Which fallacy is committed in the following argument? "Grades awarded to a student are not truly reflective of the subtle nuances of the student's performance. Therefore, students' work should not be graded at all."
+   OPTIONS: 1) Equivocation  2) Slippery slope  3) Hasty generalisation  4) Begging the question
+   ANSWER: (1) Equivocation
+   WHY: The key treats this as equivocation: 'grading' shifts from 'grading that captures every nuance' in the premise to 'any grading at all' in the conclusion. (It also has the feel of a non sequitur, but among the options the key picks equivocation.)
+
+[DIRECT] (Mar 2023 · Shift 2) Which of the following statements are so related that they both cannot be false, although they may both be true? / A. All animals are birds. / B. Some animals are birds. / C. No animals are birds. / D. Some animals are not birds.
+   OPTIONS: 1) A and C only  2) A and B only  3) C and D only  4) B and D only
+   ANSWER: (4) B and D only
+   WHY: Subcontraries are the I form (B) and the O form (D). They can both be true, but they cannot both be false.
+
+[DIRECT] (Mar 2023 · Shift 2) According to Nyaya (classical Indian school of logic), which of the following arguments involves the fallacy of Viruddha?
+   OPTIONS: 1) The hill has smoke because it has fire  2) Sound is eternal because it is produced  3) The hill has fire because it is knowable  4) Sound is eternal because it is audible
+   ANSWER: (2) Sound is eternal because it is produced
+   WHY: 'Produced' goes with non-eternality, so the hetu proves the opposite of 'eternal'. That is Viruddha. 'Knowable' is too wide (Sadharana), and 'audible' belongs only to sound (Asadharana).
+
+[DIRECT] (Mar 2023 · Shift 1) According to the classical Indian school of logic (Nyaya), which of the following arguments involves the fallacy of Sadharana (middle term being too wide)?
+   OPTIONS: 1) The hill has smoke because it has fire  2) Sound is eternal because it is audible  3) The hill has fire because it is knowable  4) All things are non-eternal because they are knowable
+   ANSWER: (3) The hill has fire because it is knowable
+   WHY: 'Knowable' is found both where there is fire and where there is none (a lake), so it is too wide to prove fire. That is Sadharana. 'Audible' is Asadharana, and 'all things … knowable' is Anupasamhari.
+
+[DIRECT] (Mar 2023 · Shift 1) Which of the following statements are so related that one is the denial or negation of the other? / A. All aeroplanes are polluting vehicles / B. No aeroplanes are polluting vehicles / C. Some aeroplanes are polluting vehicles / D. Some aeroplanes are not polluting vehicles
+   OPTIONS: 1) C and D  2) B and D  3) A and D  4) A and B
+   ANSWER: (3) A and D
+   WHY: Contradictories (one is exactly the denial of the other) are A–O and E–I. The A–O pair, A and D, is among the options. (B and C would also be contradictories.)
+
+[DIRECT] (Mar 2023 · Shift 1) If the statement 'No aeroplanes are electric vehicles' is given as true, then which of the following statements can be immediately inferred to be true?
+   OPTIONS: 1) All aeroplanes are electric vehicles  2) Some aeroplanes are electric vehicles  3) Some aeroplanes are not electric vehicles  4) Some aeroplanes are non-polluting vehicles
+   ANSWER: (3) Some aeroplanes are not electric vehicles
+   WHY: By subalternation, a true E makes its O ('Some S are not P') true. A and I become false, and option 4 brings in a new term.
+
+[DIRECT] (Mar 2023 · Shift 1) The soft drinks sector has shown good growth in profit over the past few years; therefore we can conclude that each individual soft drinks company is making good profits. The above argument is an example of which of the following fallacies?
+   OPTIONS: 1) Hasty generalization  2) Slippery slope  3) Begging the question  4) The fallacy of division
+   ANSWER: (4) The fallacy of division
+   WHY: The argument assumes that what is true of the whole sector is true of each company in it. Reasoning from whole to parts is the fallacy of division.
+
+[DIRECT] (2022 · Shift 2) Which of the following statements are sub-contraries? / A. All nurses are caring human beings / B. No nurses are caring human beings / C. Some nurses are caring human beings / D. Some nurses are not caring human beings
+   OPTIONS: 1) A and B only  2) A and D only  3) B and C only  4) C and D only
+   ANSWER: (4) C and D only
+   WHY: Subcontraries are the two particular forms, I (C) and O (D).
+
+[DIRECT] (2022 · Shift 2) Which of the following steps of inference states the reason for the establishment of the proposition according to the classical Indian school of logic? / A. The hill has fire / B. Because it has smoke / C. Whatever has smoke has fire, e.g. oven / D. This hill has smoke which is invariably associated with fire / E. Therefore, this hill has fire
+   OPTIONS: 1) C only  2) D and E only  3) B only  4) C and D only
+   ANSWER: (3) B only
+   WHY: In the five-membered Nyaya syllogism, A is pratijna, B is hetu (the reason), C is udaharana, D is upanaya and E is nigamana. The reason is the hetu, B.
+
+[DIRECT] (2022 · Shift 1) The secretaries have asked us to provide lounge areas where they can spend their office breaks. This request will have to be refused. If we give them lounge areas, next they will ask for spas and swimming pools. Then it will be yoga centres and fitness gyms. Expenditures for these facilities will drive us into bankruptcy. Which fallacy is committed in the above argument?
+   OPTIONS: 1) Strawman  2) Hasty generalization  3) Red herring  4) Slippery slope
+   ANSWER: (4) Slippery slope
+   WHY: The argument rejects a modest step by claiming, without evidence, that it will set off a chain ending in disaster. That is the slippery slope.
+
+[DIRECT] (2022 · Shift 1) Which of the following is true regarding the Nyaya view of invariable concomitance? / A. It is determined by an inductive process of reasoning which corresponds to Mill's method of agreement and method of difference. / B. It is based on concomitance of affirmatives — wherever a product exists the material cause thereof exists. / C. It is based on the concomitance of negatives — wherever a material cause does not exist the product thereof does not exist. / D. The Nyaya view of the inductive process does not correspond to Mill's method of agreement and method of difference.
+   OPTIONS: 1) A, C, D  2) B, C, D  3) B, C  4) A, B, C
+   ANSWER: (4) A, B, C
+   WHY: Nyaya establishes vyapti through anvaya (agreement in presence) and vyatireka (agreement in absence), which parallel Mill's methods of agreement and difference. So A, B and C hold and D contradicts A.
+
+[DIRECT] (2022 · Shift 1) If Sneha tampered with the examination script, then she is guilty of a crime. Sneha did not tamper with the examination script. Therefore, Sneha is not guilty of a crime. Which fallacy is committed in the above argument?
+   OPTIONS: 1) Fallacy of affirming the antecedent  2) Fallacy of composition  3) Fallacy of denying the antecedent  4) Fallacy of affirming the consequent
+   ANSWER: (3) Fallacy of denying the antecedent
+   WHY: The form is 'If P then Q; not P; so not Q', which is denying the antecedent. She could be guilty for some other reason. (Affirming the antecedent is valid modus ponens.)
+
+[DIRECT] (2021 · Shift 2) Sagarika is never seen reading any Mathematics book during the day time. Yet she scored 98% marks in Mathematics. Therefore, she must be studying during the night. Which of the following means of knowledge is used in this argument?
+   OPTIONS: 1) Upamana (analogy)  2) Pratyaksa (perception)  3) Anumana (inference)  4) Arthapatti (implication)
+   ANSWER: (4) Arthapatti (implication)
+   WHY: Two facts seem to clash (no daytime study, top marks), and we postulate the only thing that reconciles them (night study). That is arthapatti (postulation), like the classic 'fat Devadatta does not eat by day'.
+
+[DIRECT] (2021 · Shift 2) Which of the following Indian thought systems holds that the universal relation in the case of inference (anumana) cannot be determined because there is always room for doubt about the unobserved cases?
+   OPTIONS: 1) Buddhists  2) Naiyayikas  3) Mimamsa  4) Lokayata
+   ANSWER: (4) Lokayata
+   WHY: The Lokayata/Carvaka school accepts only perception. It argues that vyapti can never be established because unobserved cases may differ, so it rejects inference.
+
+[DIRECT] (2021 · Shift 2) The statement 'a sense organ that perceives a property also perceives the propertyness as well as the absence of that property' can be attributed to which of the following schools of classical Indian philosophy?
+   OPTIONS: 1) Lokayata / Carvaka  2) Nyaya  3) Buddhism  4) Uttara Mimamsa
+   ANSWER: (2) Nyaya
+   WHY: Nyaya holds that the sense organ that grasps a quality also grasps its universal (jati) and its absence (abhava). That is why Nyaya does not need a separate pramana for absence.
+
+[DIRECT] (2021 · Shift 2) Which fallacy is committed in the following statement? Nobody has ever proved that immoral behaviour by elected officials erodes public morality. Therefore, we must conclude that such behaviour does not erode public morality.
+   OPTIONS: 1) Appeal to Force  2) Appeal to Pity  3) Appeal to Ignorance  4) Appeal to the People
+   ANSWER: (3) Appeal to Ignorance
+   WHY: Treating 'not proved true' as 'proved false' is the appeal to ignorance (ad ignorantiam).
+
+[DIRECT] (2021 · Shift 1) With reference to Nyaya philosophy, which of the following statements is true?
+   OPTIONS: 1) The linga or the middle term is not the karana or operative cause of inference  2) The middle term may be a thing of the present but not of the past or the future  3) The middle term can function in an inference when past or future  4) The middle term can lead to the conclusion apart from the knowledge of vyapti or the universal relation between it and the major term
+   ANSWER: (1) The linga or the middle term is not the karana or operative cause of inference
+   WHY: For the Naiyayikas, the karana of inference is the knowledge of the linga as pervaded by the sadhya (vyapti-jnana/paramarsa), not the linga itself. An inference can never work without vyapti.
+
+[DIRECT] (2021 · Shift 1) "Whoever thrusts a knife into another person should be arrested. Surgeons thrust a knife into another person when operating. Therefore, surgeons should be arrested." Which fallacy is committed in the argument given above?
+   OPTIONS: 1) Hasty generalization  2) Fallacy of accident  3) Red Herring  4) Appeal to unqualified authority
+   ANSWER: (2) Fallacy of accident
+   WHY: A general rule is applied to a special case that its intent clearly excludes (surgery). That is the fallacy of accident. Reasoning from a special case to a rule would be hasty generalization.
+
+[DIRECT] (Oct 2021) The inherent cause (Samavayi) of Indian philosophy corresponds to which of the causes given by Aristotle?
+   OPTIONS: 1) Material Cause  2) Formal Cause  3) Efficient Cause  4) Final Cause
+   ANSWER: (1) Material Cause
+   WHY: The samavayi karana is the cause in which the effect inheres, as threads are for cloth. That is Aristotle's material cause.
+
+[DIRECT] (Oct 2021) Consider the following syllogism: / (A) This hill has fire / (B) Because it has smoke / (C) Whatever has smoke has fire / (D) This hill has smoke which is invariably associated with fire / (E) Therefore, this has fire Which will be designated as 'Upanaya' in this syllogism?
+   OPTIONS: 1) (A) and (B) only  2) (B) and (C) only  3) (D) only  4) (E) only
+   ANSWER: (3) (D) only
+   WHY: Upanaya is the application step, which applies the universal rule to the case at hand ('this hill has smoke, which is pervaded by fire'). That is (D).
+
+[DIRECT] (Oct 2021) In Indian logic, the presence of the middle term in the minor term is called:
+   OPTIONS: 1) Vyapti  2) Paksha-dharmata  3) Linga  4) Paramarsha
+   ANSWER: (2) Paksha-dharmata
+   WHY: Paksha-dharmata means that the hetu (smoke) is present in the paksha (hill). Vyapti is the hetu–sadhya relation, and paramarsha combines the two.
+
+[DIRECT] (Oct 2021) Alive Devadatta is either in his house or elsewhere. Alive Devadatta is not in his house. Therefore alive Devadatta is elsewhere. The above is an example of which kind of pramana?
+   OPTIONS: 1) Perception and inference (Pratyaksha and Anumana)  2) Comparison (Upamana)  3) Verbal testimony (Shabda)  4) Implication (Arthapatti)
+   ANSWER: (4) Implication (Arthapatti)
+   WHY: He is known to be alive and is not found at home. Only 'he is elsewhere' reconciles the two facts, which is the classic Mimamsa example of arthapatti (postulation).
+
+[DIRECT] (Dec 2021) Consider the example of anumana given below: / (a) The mountain is fiery / (b) Because it has smoke / (c) Wherever there is smoke, there is fire Which one of the following expresses Vyapti (relation of invariable concomitance)?
+   OPTIONS: 1) The relation of invariable concomitance between mountain and fire  2) The relation of invariable concomitance between mountain and smoke  3) The relation of invariable concomitance between fire and smoke  4) The relation of invariable concomitance between perceiver and the smoke
+   ANSWER: (3) The relation of invariable concomitance between fire and smoke
+   WHY: Vyapti is the universal relation between the hetu (smoke) and the sadhya (fire), as stated in (c). The mountain is only the paksha.
+
+[DIRECT] (Dec 2021) 'Fire is cold, because it is a substance' is an instance of which one of the hetvabhasas (fallacies of inference)?
+   OPTIONS: 1) Asiddha (unproved middle term)  2) Badhita (non-inferential contradicted middle)  3) Viruddha (contradictory middle)  4) Savyabhicara (irregular middle)
+   ANSWER: (2) Badhita (non-inferential contradicted middle)
+   WHY: Perception directly shows that fire is hot, so the conclusion is overturned by a stronger pramana. That is Badhita (kalatita).
+
+[DIRECT] (Dec 2021) Which one of the following statements is correct with reference to a deductive argument?
+   OPTIONS: 1) The relation between premises and conclusion is one of matter of fact  2) The relation between premises and conclusion is one of logical necessity  3) The relation between premises and conclusion is that of empirical necessity  4) The relation between premises and conclusion is a matter of ascertainment of probability
+   ANSWER: (2) The relation between premises and conclusion is one of logical necessity
+   WHY: A deductive argument claims that its conclusion follows necessarily from its premises. Probability and matters of fact belong to induction.
+
+[DIRECT] (Dec 2021) If two propositions are related in such a way that they cannot both be true together, although both may be false together, then such a relation is considered to be:
+   OPTIONS: 1) Contrary  2) Contradictory  3) Subaltern  4) Sub-contrary
+   ANSWER: (1) Contrary
+   WHY: Contraries (A and E) cannot both be true but can both be false. Contradictories cannot be both true or both false, and subcontraries cannot both be false.
+
+[DIRECT] (Dec 2021) Which one of the following is true with respect to the first figure of categorical syllogism?
+   OPTIONS: 1) The middle term is the subject of the major premise and the predicate of the minor premise  2) The middle term is the predicate of the major premise and the subject of the minor premise  3) The middle term is the subject of the major premise and the predicate of the conclusion  4) The middle term is the subject of the minor premise and the predicate of the conclusion
+   ANSWER: (1) The middle term is the subject of the major premise and the predicate of the minor premise
+   WHY: Figure 1 is M–P, S–M: the middle term is the subject of the major premise and the predicate of the minor premise. (Option 2 describes Figure 4, and the middle term never appears in the conclusion.)
+
+[DIRECT] (2021) If the proposition 'Students are serious' is taken to be false, then which of the following propositions can be true? / (a) All students are serious / (b) All students are not serious / (c) Some students are not serious / (d) Some serious ones are not students
+   OPTIONS: 1) (a) only  2) (b) and (d)  3) (d) only  4) (b) and (c)
+   ANSWER: (4) (b) and (c)
+   WHY: If no student is serious, then 'All students are not serious' (E) and 'Some students are not serious' (O) can be true, while 'All students are serious' must be false. (d) has different terms, so it cannot be inferred.
+
+[DIRECT] (2021) Given below are two premises with four conclusions drawn from them. Which of the following conclusions could be validly drawn from the premises? Premises: / (a) Some rings are bells; / (b) No ring is ornament
+   OPTIONS: 1) All bells are ornaments  2) Some ornaments are not bells  3) No ring is bell  4) All bells are not ornaments
+   ANSWER: (4) All bells are not ornaments
+   WHY: The rings that are bells are not ornaments, so some bells are not ornaments (EIO, Ferison). Option 4 must be read as 'not all bells are ornaments', which is that O proposition. The others do not follow.
+
+[DIRECT] (2021) When the subject and predicate of both propositions are the same but they differ in quality as well as quantity, it is known as:
+   OPTIONS: 1) Superaltern  2) Contraries  3) Contradictories  4) Subaltern
+   ANSWER: (3) Contradictories
+   WHY: A–O and E–I differ in both quantity and quality, and these pairs are contradictories. Contraries and subcontraries differ only in quality, and subalterns only in quantity.
+
+[DIRECT] (2021) Identify the reasoning in the following argument: Method of teaching in the classroom can be compared to the architectural plan of a building.
+   OPTIONS: 1) Analogical  2) Hypothetical  3) Inductive  4) Deductive
+   ANSWER: (1) Analogical
+   WHY: It explains one thing by its likeness to another (teaching method ~ building plan), which is reasoning by analogy.
+
+[DIRECT] (2021) The proposition 'All birds are cows' is equivalent to which of the following propositions? / (a) Some cows are birds / (b) Some cows are not non-birds / (c) Some birds are cows / (d) Many birds are cows
+   OPTIONS: 1) (a) only  2) (c) and (d)  3) (a), (b), (c) and (d)  4) (d) only
+   ANSWER: (3) (a), (b), (c) and (d)
+   WHY: In traditional logic (with existential import), 'All birds are cows' implies 'Some birds are cows' (subalternation), 'Some cows are birds' (conversion by limitation) and its obverse 'Some cows are not non-birds'. 'Many' is read as 'some'. Note: strictly these 
+
+[DIRECT] (2021) Given below are two premises (a and b). Four conclusions are drawn from them. Select the code that states validly drawn conclusion(s), taking the premises individually or jointly. Premises: / (a) All mammals are warm-blooded animals. / (b) No lizards are warm-blooded animals. Conclusions: / (i) No lizards are mammals. / (ii) Some lizards are not mammals. / (iii) No warm-blooded animals are lizards. / (iv) All warm-blooded animals are mammals.
+   OPTIONS: 1) (i) and (ii)  2) (ii) and (iii)  3) (i) and (iii)  4) (iii) and (iv)
+   ANSWER: (3) (i) and (iii)
+   WHY: Jointly, the premises give (i) 'No lizards are mammals' (Camestres). (iii) is the simple converse of premise (b). (iv) is an illegal converse of an A proposition. The key takes (i) and (iii) as the intended pair.
+
+[DIRECT] (2021) Among the following, there are two statements which can't be true together but can be false together. Select the code that represents them: / (a) All bats are mammals. / (b) Some bats are mammals. / (c) Some bats are not mammals. / (d) No bats are mammals.
+   OPTIONS: 1) (a) and (b)  2) (a) and (d)  3) (a) and (c)  4) (b) and (c)
+   ANSWER: (2) (a) and (d)
+   WHY: That description fits contraries, the A form (a) and the E form (d).
+
+[DIRECT] (2021) Which of the following statements are correct with regard to truth and validity in logical reasoning? / (a) Truth and falsity are attributes of individual propositions. / (b) Validity and invalidity are attributes of individual propositions. / (c) Truth and falsity are attributes of arguments. / (d) Validity and invalidity are attributes of arguments.
+   OPTIONS: 1) (a) and (b)  2) (b) and (d)  3) (a) and (c)  4) (a) and (d)
+   ANSWER: (4) (a) and (d)
+   WHY: Propositions are true or false, and arguments are valid or invalid. A single proposition is never 'valid', and an argument is never 'true'.
+
+[DIRECT] (2021) Among the following, which one of the arguments is rooted in empirical investigation?
+   OPTIONS: 1) Hypothetical  2) Deductive  3) Inductive  4) Implicative
+   ANSWER: (3) Inductive
+   WHY: Induction moves from observed cases to general conclusions, so it rests on empirical observation. Deduction rests on logical form.
+
+[DIRECT] (2021) Identify the correct reasoning in the following argument: An English woman lecturing Americans on semicolons is a little like an American lecturing the French on sauces.
+   OPTIONS: 1) Analogical  2) Deductive  3) Inductive  4) Hypothetical
+   ANSWER: (1) Analogical
+   WHY: It compares two situations ('is a little like') to say something about one through the other, which is an analogy.

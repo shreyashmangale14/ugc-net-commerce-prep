@@ -1,0 +1,531 @@
+UNIT p1u8 — 106 PYQs. Formats: {"DIRECT":52,"ORDER":14,"MATCH":17,"NUMERIC":3,"TWO-STATEMENT":10,"MULTI-STATEMENT":7,"A-R":3}
+
+[ORDER] (Jun 2024) Identify the sequence of words A–E that correctly fills the blanks in the following paragraph: The ________ is the ‘brain’ of the computer and the ________ processor made by Intel is an example of this. The speed of the processor is measured in ________. ________ is a volatile memory whereas ________ is used in most computers to hold a small special piece of software known as the ‘boot up’ program. / a. ROM / b. CPU / c. RAM / d. Pentium / e. Hertz / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) b, d, e, c, a  2) d, b, c, e, a  3) c, d, e, a, b  4) b, e, d, a, c
+   ANSWER: (1) b, d, e, c, a
+   WHY: CPU is the "brain"; Pentium is an Intel CPU; processor speed is measured in Hertz (GHz); RAM is volatile; ROM holds the boot-up program (BIOS). Order: b, d, e, c, a.
+
+[ORDER] (Jun 2025) Identify the sequence of appropriate words A–D that correctly fills the blanks in the following paragraph: Radio _______ Identification Systems use radio waves to read and capture information stored on a tag, which can be read from several metres away. The tag is made up of a(n) _______ to store and process data, and a(n) _______ to receive and transmit data. / A. tag / B. frequency / C. antenna / D. microchip / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, D, A, C  2) C, A, D, B  3) B, A, D, C  4) A, C, B, D
+   ANSWER: (3) B, A, D, C
+   WHY: RFID = Radio Frequency Identification. The tag consists of a microchip (stores/processes data) and an antenna (receives/transmits). Order: frequency, tag, microchip, antenna = B, A, D, C.
+
+[ORDER] (Dec 2025) Arrange the following in decreasing order of processing power: / A. Mainframe Computer / B. Super Computer / C. Mini Computer / D. Micro Computer / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, C, A, D  2) B, A, C, D  3) A, B, C, D  4) A, B, D, C
+   ANSWER: (2) B, A, C, D
+   WHY: Processing power: Supercomputer > Mainframe > Minicomputer > Microcomputer (B, A, C, D).
+
+[ORDER] (Jun 2026) Identify the correct order of the following devices (A-D) from highest portability to lowest portability. / A. Tablet / B. Desktop / C. Smartphone / D. Laptop / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, C, B, D  2) B, A, C, D  3) B, D, A, C  4) C, A, D, B
+   ANSWER: (4) C, A, D, B
+   WHY: Portability = how easily you can carry it. Smartphone (fits in a pocket) > Tablet > Laptop > Desktop (fixed on a table). So C, A, D, B.
+
+[ORDER] (Jun 2026) Identify the correct order of (A-D) to fill in the missing terms in the paragraph given below. _____ is often referred to as the “brain” of the computer. _____ is used for temporary data storage while the computer is running. A _____ is the main device used for long-term data storage. The physical, touchable parts of a computer system are called _____. / A. Hard Disk / B. CPU / C. Hardware / D. RAM / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, A, D, C  2) C, B, A, D  3) D, C, B, A  4) B, D, A, C
+   ANSWER: (4) B, D, A, C
+   WHY: CPU is the brain (B); RAM is temporary working memory while the computer runs (D); the hard disk stores data long term (A); the physical, touchable parts are hardware (C). So B, D, A, C.
+
+[ORDER] (Sep 2026) Identify the correct order of the digital communication “Platforms” (A–D) based on the “Actions” (I–IV) given below : / I. “I am attending a live department meeting and sharing my screen.” / II. “I am writing a 1000–word tutorial on how to bake bread.” / III. “I am updating my work experience to attract new recruiters.” / IV. “I am posting a 200–characters thought on a trending news story.” / A. Twitter(X) / B. Blog / C. MS–Teams / D. LinkedIn / Choose the correct answer from the options given below :
+   OPTIONS: 1) C, B, D, A  2) D, C, A, B  3) A, D, B, C  4) B, A, C, D
+   ANSWER: (1) C, B, D, A
+   WHY: I live meeting with screen sharing → MS Teams (C); II long tutorial → Blog (B); III updating work experience for recruiters → LinkedIn (D); IV short post on trending news → Twitter/X (A). Order: C, B, D, A.
+
+[ORDER] (2026) If [L]M represents a number L in base-M number system, then identify the correct descending order of the following numbers A–D when converted to decimal. / A. [22]4 / B. [1101]2 / C. [15]8 / D. [E]16
+   OPTIONS: 1) B, C, D, A  2) D, A, B, C  3) C, D, B, A  4) D, C, B, A
+   ANSWER: (4) D, C, B, A
+   WHY: A = 2×4 + 2 = 10; B = 8+4+0+1 = 13; C = 1×8 + 5 = 13; D = E = 14. Descending: D (14), C (13) = B (13), A (10) → D, C, B, A.
+
+[ORDER] (2026) Arrange the following in ascending order of physical size: / A. Mini Computer / B. Notebook Computer / C. Desktop Computer / D. Tablet
+   OPTIONS: 1) D, B, A, C  2) A, B, D, C  3) D, B, C, A  4) B, A, D, C
+   ANSWER: (3) D, B, C, A
+   WHY: Tablet < notebook < desktop < minicomputer (a multi-user mid-range machine, much bigger than a PC). So D, B, C, A.
+
+[ORDER] (Dec 2024) If (L)M represents the number L in base-M number system, then identify the ascending order of the following numbers A–D when converted to the decimal number system: / A. (11101.11)2 / B. (130.2)4 / C. (34.5)8 / D. (15.6)16
+   OPTIONS: 1) A, D, B, C  2) B, A, C, D  3) C, A, D, B  4) D, B, C, A
+   ANSWER: (4) D, B, C, A
+   WHY: A = 16+8+4+1+0.5+0.25 = 29.75; B = 16+12+0+2/4 = 28.5; C = 24+4+5/8 = 28.625; D = 16+5+6/16 = 21.375. Ascending: D, B, C, A. Note: the book's printed key says (1) A, D, B, C; by calculation the answer is (4) D, B, C, A.
+
+[ORDER] (2024 · Shift 2) Identify the sequence of words A–E that correctly fills the blanks in the following paragraph: _____ is small amount of memory located on the CPU itself. _____ is a form of ROM that is commonly used in embedded devices such as washing machines, smart phones, etc. _____ is mainly used in a PC to store the tiny OS called the BIOS. _____ is a storage allocation scheme in which secondary memory can be addressed as though it were part of the main memory. _____ is a type of very fast memory that is used to temporarily hold data about currently running programs. / A. ROM / B. RAM / C. Cache memory / D. Flash memory / E. Virtual memory
+   OPTIONS: 1) D, C, A, E, B  2) C, D, A, E, B  3) C, D, B, E, A  4) B, D, A, C, E
+   ANSWER: (2) C, D, A, E, B
+   WHY: On-CPU memory = cache (C); ROM-type memory in gadgets = flash (D); holds BIOS = ROM (A); disk used as if it were main memory = virtual memory (E); fast temporary memory for running programs = RAM (B).
+
+[ORDER] (Mar 2023 · Shift 2) Identify the correct chronological order of the following computers based on their release date from earliest to most recent. / A. IBM 701 / B. Altair 8800 / C. Apple Macintosh / D. IBM 1620 / E. Apple iMac
+   OPTIONS: 1) C, E, B, A, D  2) B, A, D, C, E  3) C, B, D, A, E  4) A, D, B, C, E
+   ANSWER: (4) A, D, B, C, E
+   WHY: IBM 701 (1952) → IBM 1620 (1959) → Altair 8800 (1975) → Apple Macintosh (1984) → Apple iMac (1998).
+
+[ORDER] (2021 · Shift 2) Identify the correct order in which the following computer memories are ranked from largest to smallest in terms of storage capacity: / A. Cache / B. RAM / C. Hard Disk / D. Register
+   OPTIONS: 1) C, B, D, A  2) D, A, B, C  3) B, D, C, A  4) C, B, A, D
+   ANSWER: (4) C, B, A, D
+   WHY: Hard disk (TB) > RAM (GB) > cache (MB) > registers (a few bytes inside the CPU).
+
+[ORDER] (2021 · Shift 1) The next number P in the sequence of binary numbers 0, 10, 100, 110, P ….., is:
+   OPTIONS: 1) 111  2) 1000  3) 1010  4) 1001
+   ANSWER: (2) 1000
+   WHY: In decimal the series is 0, 2, 4, 6 — even numbers. Next is 8 = 1000 in binary.
+
+[ORDER] (2021 · Shift 1) Identify the correct order of following computer memory types ranked from slowest to fastest in terms of access time. / A. Cache / B. CDROM / C. Hard Disk / D. RAM / E. Register
+   OPTIONS: 1) C, B, A, D, E  2) E, A, D, C, B  3) B, C, D, A, E  4) D, A, E, B, C
+   ANSWER: (3) B, C, D, A, E
+   WHY: Slowest to fastest: CD-ROM (optical) < hard disk < RAM < cache < registers.
+
+[MATCH] (Jun 2024) Match List – I with / List – II: / List I (Malware types) / a. Trojan Horse / b. Worm / c. Logic Bomb / d. Rootkit / List II (Characteristics) / i. Propagates copies of itself through a network / ii. Triggers action when certain condition occurs / iii. Hooks standard OS calls to hide the existence of malware / iv. Contains unexpected covert effect / Choose the correct answer from the options given below:
+   OPTIONS: 1) a–i, b–iv, c–iii, d–ii  2) a–iv, b–ii, c–i, d–iii  3) a–ii, b–i, c–iii, d–iv  4) a–iv, b–i, c–ii, d–iii
+   ANSWER: (4) a–iv, b–i, c–ii, d–iii
+   WHY: Trojan horse = hidden/unexpected covert effect (iv); Worm = self-replicates through networks (i); Logic bomb = triggers on a condition (ii); Rootkit = hooks OS calls to hide malware (iii).
+
+[MATCH] (Dec 2023) Match List-I with / List-II / List-I (Graphical user interface term) / A. Window / B. Icon / C. Menu / D. Pointer / List-II (Description) / I. Represents a folder or a program-can be seen within a window or free standing on screen. / II. Contains lists of options for a certain program. / III. Used to select menu options/icons/close/open windows. / IV. Represents an area on the screen that displays information for a specific program. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-III, B-I, C-II, D-IV  2) A-I, B-IV, C-II, D-III  3) A-IV, B-I, C-II, D-III  4) A-II, B-I, C-IV, D-III
+   ANSWER: (3) A-IV, B-I, C-II, D-III
+   WHY: Window = area on screen showing a program (IV); Icon = small picture representing a folder/program (I); Menu = list of options (II); Pointer = used to select options/icons (III). Remember WIMP = Window, Icon, Menu, Pointer.
+
+[MATCH] (Jun 2025) Match the List-I with / List-II / List-I (Recognition System) / A. MICR / B. OCR / C. OMR / D. Barcode Reader / List-II (Application) / I. Reading the car number plates / II. Capturing product information so that it can be added to the restaurateur’s purchase total. / III. Reading the numbers found on a bank cheque. / IV. Reading marks written using special ink or pen on a specially printed paper. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A–IV, B–I, C–III, D–II  2) A–II, B–I, C–IV, D–III  3) A–III, B–IV, C–I, D–II  4) A–III, B–I, C–IV, D–II
+   ANSWER: (4) A–III, B–I, C–IV, D–II
+   WHY: MICR → bank cheque numbers (III); OCR → reading car number plates/printed text (I); OMR → marks on specially printed sheets (IV); Barcode reader → product information at billing (II).
+
+[MATCH] (Dec 2025) Match the LIST-I with / LIST-II: / LIST-I / A. Digit keys / B. Special character keys / C. Non-printable keys / D. Function keys / LIST-II / I. Backspace, return, spacebar / II. Numeric keypad / III. F1, F2, ......, F12 / IV. +, @, & / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-IV, B-II, C-I, D-III  3) A-II, B-I, C-III, D-IV  4) A-II, B-IV, C-I, D-III
+   ANSWER: (4) A-II, B-IV, C-I, D-III
+   WHY: Digit keys → numeric keypad (II); Special characters → +, @, & (IV); Non-printable keys → backspace, return, spacebar (I); Function keys → F1–F12 (III).
+
+[MATCH] (Jun 2026) Match the LIST-I with / LIST-II / LIST-I – (Technology corporation) / A. Cray (now a subsidiary of HP Enterprise) / B. IBM / C. Lenovo / D. Microsoft / LIST-II – (Contribution) / I. Windows OS / II. Mainframe Computers / III. Super computers / IV. Biggest Desktop PC Market share globally (2020-2024) / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-III, B-II, C-IV, D-I  2) A-II, B-III, C-I, D-IV  3) A-IV, B-I, C-III, D-II  4) A-III, B-IV, C-I, D-II
+   ANSWER: (1) A-III, B-II, C-IV, D-I
+   WHY: Cray is famous for supercomputers (III); IBM for mainframe computers (II); Lenovo had the largest global desktop/PC market share in 2020-2024 (IV); Microsoft makes the Windows OS (I).
+
+[MATCH] (Sep 2026) Which of the following pairs of ICT acronyms and their expansions are correctly matched ? / A. OCR – Optical Character Recognition / B. GPS – Global Positioning Sensor / C. GUI – Graphical User Interface / D. RAM – Rapid Access Memory / Choose the correct answer from the options given below :
+   OPTIONS: 1) A, B and C Only  2) B, C and D Only  3) B and D Only  4) A and C Only
+   ANSWER: (4) A and C Only
+   WHY: OCR = Optical Character Recognition and GUI = Graphical User Interface are correct. GPS = Global Positioning System and RAM = Random Access Memory, so B and D are wrong.
+
+[MATCH] (Sep 2026) Match the LIST-I with / LIST-II / LIST-I – (Hardware / Software) / A. CPU / B. Windows–11 / C. Safari / D. Router / LIST-II – (Description) / I. System Software / II. Brain of the Computer / III. Network Traffic Device / IV. Web Browser / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-III, B-IV, C-II, D-I  2) A-II, B-I, C-IV, D-III  3) A-IV, B-II, C-III, D-I  4) A-II, B-III, C-I, D-IV
+   ANSWER: (2) A-II, B-I, C-IV, D-III
+   WHY: CPU – brain of the computer (II); Windows 11 – system software/operating system (I); Safari – web browser (IV); Router – device that directs network traffic (III).
+
+[MATCH] (2026) Which of the following pair of acronym and its expansion is incorrectly matched?
+   OPTIONS: 1) FTP - File Transfer Protocol  2) SMTP - Simple Mail Technology Protocol  3) UDP - User Datagram Protocol  4) ROM - Read Only Memory
+   ANSWER: (2) SMTP - Simple Mail Technology Protocol
+   WHY: SMTP stands for Simple Mail Transfer Protocol (used to send e-mail). The other three expansions are correct.
+
+[MATCH] (2026) Match List I with / List II: / List I (Task) | / List II (Appropriate Software) / A. Producing a letter to send out to patients | / I. Database / B. Creating graphs to show attendance statistics | / II. Word Processing / C. Creating queries from patients' details | / III. Presentation / D. Creating an interactive display of services offered | / IV. Spreadsheet
+   OPTIONS: 1) A–III, B–IV, C–I, D–II  2) A–II, B–IV, C–I, D–III  3) A–I, B–III, C–II, D–IV  4) A–IV, B–II, C–I, D–III
+   ANSWER: (2) A–II, B–IV, C–I, D–III
+   WHY: Letter → word processor (A–II); graphs from figures → spreadsheet (B–IV); queries on records → database (C–I); interactive display → presentation software (D–III).
+
+[MATCH] (2026) Match / LIST-I (Cell Reference in MS-Excel) with / LIST-II (Definition and Feature): / A. $E$5 | / I. Absolute reference. Column and row are fixed when fill handle is used. / B. E$5 | / II. Mixed reference. Row is fixed and column is changeable when fill handle is used. / C. E5 | / III. Relative reference. Column and row are changeable when fill handle is used. / D. $E5 | / IV. Mixed reference. Column is fixed and row is changeable when fill handle is used.
+   OPTIONS: 1) A–I, B–II, C–III, D–IV  2) A–IV, B–II, C–III, D–I  3) A–I, B–III, C–II, D–IV  4) A–III, B–IV, C–I, D–II
+   ANSWER: (1) A–I, B–II, C–III, D–IV
+   WHY: A $ sign locks whatever follows it. $E$5 locks both (absolute); E$5 locks the row only; E5 locks nothing (relative); $E5 locks the column only.
+
+[MATCH] (2026) Which of the following pair of acronym and its expansion is incorrectly matched?
+   OPTIONS: 1) CPU — Central Processing Unit  2) UPS — Uninterruptible Power Software  3) DVD — Digital Versatile Disc  4) MAN — Metropolitan Area Network
+   ANSWER: (2) UPS — Uninterruptible Power Software
+   WHY: UPS is Uninterruptible Power Supply — a hardware battery backup, not software.
+
+[MATCH] (2026) Match / LIST-I (Transmission Mode) with / LIST-II (Description): / A. Simplex | / I. Multiple bits are sent simultaneously along multiple channels. / B. Serial | / II. Data flows in one direction only. / C. Full-duplex | / III. Bits are sent one after another along a single channel. / D. Parallel | / IV. Data flows in both directions simultaneously.
+   OPTIONS: 1) A–II, B–I, C–IV, D–III  2) A–II, B–III, C–IV, D–I  3) A–III, B–II, C–I, D–IV  4) A–III, B–II, C–IV, D–I
+   ANSWER: (2) A–II, B–III, C–IV, D–I
+   WHY: Simplex = one direction only (II); serial = one bit after another on one channel (III); full-duplex = both directions at once (IV); parallel = many bits at once on many lines (I).
+
+[MATCH] (Dec 2024) Match List I with / List II: / List I (Examples of Automated Data Capture) | / List II (Appropriate Direct Data Entry Device) / A. Contactless credit card | / I. Bar Code Reader / B. Multiple-choice answers on an exam paper | / II. RFID Reader / C. Scanning items at a computerized till | / III. OCR / D. Converting printed or handwritten documents into editable electronic format | / IV. OMR
+   OPTIONS: 1) A–II, B–I, C–IV, D–III  2) A–III, B–IV, C–I, D–II  3) A–I, B–III, C–II, D–IV  4) A–II, B–IV, C–I, D–III
+   ANSWER: (4) A–II, B–IV, C–I, D–III
+   WHY: Contactless card → RFID (A–II); OMR sheets → OMR (B–IV); till items → barcode reader (C–I); printed/handwritten text to editable text → OCR (D–III).
+
+[MATCH] (2024 · Shift 2) Match List-I with / List-II: / List-I (Computer Terms) | / List-II (Purpose) / A. Motherboard | / I. Stores the date, time and system configuration for BIOS / B. BIOS | / II. Allows processor and other hardware to function and communicate with each other / C. CMOS | / III. Transfers the contents of web pages into a web browser for viewing / D. HTTP | / IV. Initializes and tests the system hardware components and loads an OS when a computer is turned on
+   OPTIONS: 1) A–II, B–I, C–IV, D–III  2) A–III, B–IV, C–I, D–II  3) A–II, B–IV, C–I, D–III  4) A–IV, B–III, C–II, D–I
+   ANSWER: (3) A–II, B–IV, C–I, D–III
+   WHY: Motherboard links all parts (A–II); BIOS runs the start-up self-test and loads the OS (B–IV); battery-backed CMOS keeps date, time and settings (C–I); HTTP carries web pages to the browser (D–III).
+
+[MATCH] (Jun 2023 · Shift 2) Which of the following pairs of acronyms and its expanded form is incorrectly matched?
+   OPTIONS: 1) CMOS - Consistent Metal Oxide Semiconductor  2) DRAM - Dynamic Random Access Memory  3) MICR - Magnetic Ink Character Reader  4) VLSI - Very Large-Scale Integration
+   ANSWER: (1) CMOS - Consistent Metal Oxide Semiconductor
+   WHY: CMOS = Complementary Metal-Oxide-Semiconductor, not "Consistent". The other expansions are right.
+
+[MATCH] (Jun 2023 · Shift 1) Which of the following pair of acronyms and its expansion is incorrectly matched?
+   OPTIONS: 1) GPS - Global Positioning System  2) GSM - Global System for Management  3) SIM - Subscriber Identity Module  4) WiMAX - Worldwide Interoperability for Microwave Access
+   ANSWER: (2) GSM - Global System for Management
+   WHY: GSM = Global System for Mobile Communications, not "Management".
+
+[MATCH] (Oct 2021) Match List I with / List II: / List I (Computer Components) | / List II (Description) / A. RAM | / I. Brain of the Computer / B. DVD-ROM | / II. Performs all computations and comparison operations / C. ALU | / III. Can be written only once / D. CPU | / IV. Holds programmes currently being run on the computer
+   OPTIONS: 1) A–II, B–IV, C–I, D–III  2) A–I, B–IV, C–II, D–III  3) A–IV, B–III, C–II, D–I  4) A–III, B–IV, C–II, D–I
+   ANSWER: (3) A–IV, B–III, C–II, D–I
+   WHY: RAM holds running programs (IV); DVD-ROM data is written once at manufacture (III); the ALU does arithmetic and comparisons (II); the CPU is the brain (I).
+
+[NUMERIC] (Dec 2023) A security system records video footage. One minute of video requires 180 megabytes of storage. The recording system can store several hours of video footage. How much storage would be needed for 2 hours of video footage? (1k =1024)
+   OPTIONS: 1) 19.2 Giga Bytes  2) 20.3 Giga Bytes  3) 21.1 Giga Bytes  4) 22.4 Giga Bytes
+   ANSWER: (3) 21.1 Giga Bytes
+   WHY: 2 hours = 120 minutes × 180 MB = 21,600 MB. In GB = 21,600/1024 ≈ 21.1 GB.
+
+[NUMERIC] (Dec 2023) If (𝑃)8 represents the number P in base – 8, then (144)8 + (175)8 =
+   OPTIONS: 1) (225)8  2) (341)8  3) (441)8  4) (314)8
+   ANSWER: (2) (341)8
+   WHY: (144)₈ = 64 + 32 + 4 = 100. (175)₈ = 64 + 56 + 5 = 125. Sum = 225 = 3×64 + 4×8 + 1 = (341)₈.
+
+[NUMERIC] (Jun 2023 · Shift 1) What does the following MS-EXCEL formula do? =SUM(Sheet1:Sheet4!D18)
+   OPTIONS: 1) It adds data from all D18 cells in sheet 1, sheet 2, sheet 3 and sheet 4  2) It adds data from cell D18 of sheet 1 and cell D18 of Sheet4  3) It adds all data in the range A1:D18 in sheet 1, sheet 2, sheet 3 and sheet 4  4) It adds data from cell A1 of Sheet 1 and cell D18 of Sheet 4
+   ANSWER: (1) It adds data from all D18 cells in sheet 1, sheet 2, sheet 3 and sheet 4
+   WHY: Sheet1:Sheet4 is a 3-D reference covering every sheet from Sheet1 to Sheet4 (including Sheets 2 and 3), so it adds cell D18 on all four sheets.
+
+[A-R] (Dec 2025) Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R. / Assertion A: ROM is a non-volatile memory. / Reason R: ROM does not lose its contents when power is switched off. / In the light of the above statements, choose the most appropriate answer from the options given below
+   OPTIONS: 1) Both A and R are correct and R is the correct explanation of A  2) Both A and R are correct but R is NOT the correct explanation of A  3) A is correct but R is not correct  4) A is not correct but R is correct
+   ANSWER: (1) Both A and R are correct and R is the correct explanation of A
+   WHY: ROM is non-volatile precisely because it does not lose its contents when power is switched off. R correctly explains A.
+
+[A-R] (2026) Given below are two statements: / Assertion (A): Search Engine is a hardware device that searches for any website on the World Wide Web. / Reason (R): Google and Microsoft's Bing are two popular search engines. / In the light of the above statements, choose the most appropriate answer:
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A)  2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)  3) (A) is correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (4) (A) is not correct but (R) is correct
+   WHY: A search engine is web-based software, not hardware, so (A) is false. Google and Bing are indeed popular search engines, so (R) is true.
+
+[A-R] (2026) Given below are two statements: / Assertion A: Random Access Memory (RAM) is a volatile memory. / Reason R: RAM does not need power supply continuously to retain data.
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A)  2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)  3) (A) is correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (3) (A) is correct but (R) is not correct
+   WHY: RAM is volatile — it loses its contents when power is cut — so A is true. R is false, because RAM needs continuous power to keep data.
+
+[TWO-STATEMENT] (Dec 2023) Given below are two statements: / Statement I: IPv6 address in computer networking is 4 times larger than an IPv4 address. / Statement II: The IP address gives the location of a device on the internet, whereas the MAC address identifies the device connected to the internet.
+   OPTIONS: 1) Both statement I and II are correct.  2) Both statement I and statement II are incorrect.  3) Statement I is correct, but statement II is incorrect.  4) Statement I is incorrect, but statement II is correct.
+   ANSWER: (1) Both statement I and II are correct.
+   WHY: IPv4 = 32 bits, IPv6 = 128 bits → 4 times larger (Statement I correct). IP address = logical location on a network; MAC address = physical identity of the device's network card (Statement II correct).
+
+[TWO-STATEMENT] (Jun 2023 · Shift 2) Given below are two statements: / Statement I: The tool which is used to insert decorative text in a document is called clipart. / Statement II: The purpose of using keyboard shortcut CTRL + X followed by CTRL + V for a selected text paragraph in a document is to cut and paste.
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is true but Statement II is false  4) Statement I is false but Statement II is true
+   ANSWER: (4) Statement I is false but Statement II is true
+   WHY: Decorative text is inserted with WordArt; Clip Art means ready-made pictures, so I is false. Ctrl+X cuts and Ctrl+V pastes, so II is true.
+
+[TWO-STATEMENT] (Mar 2023 · Shift 2) Given below are two statements: / Statement I: An Intranet is a private network accessible only to an organisation's staff. / Statement II: The Internet is one super computer.
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct but Statement II is incorrect  4) Statement I is incorrect but Statement II is correct
+   ANSWER: (3) Statement I is correct but Statement II is incorrect
+   WHY: An intranet is a private network for an organisation's members, so I is correct. The Internet is a global network of networks, not one supercomputer, so II is wrong.
+
+[TWO-STATEMENT] (Mar 2023 · Shift 1) Given below are two statements: / Statement I: In an email system, Bcc: allows recipients to be visible to all other recipients of the message. / Statement II: VoIP is the use of Internet to make phone calls.
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct but Statement II is incorrect  4) Statement I is incorrect but Statement II is correct
+   ANSWER: (4) Statement I is incorrect but Statement II is correct
+   WHY: Bcc (blind carbon copy) HIDES those addresses from other recipients, so I is wrong. VoIP (Voice over Internet Protocol) carries phone calls over the Internet, so II is right.
+
+[TWO-STATEMENT] (2022 · Shift 1) Given below are two statements: / Statement I: Privacy refers to attempt to gain information from otherwise undisclosed areas. / Statement II: Hacking refers to the unauthorized duplication of computer software.
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct and Statement II is incorrect  4) Statement I is incorrect and Statement II is correct
+   ANSWER: (2) Both Statement I and Statement II are incorrect
+   WHY: Privacy is the right to control one's personal information; trying to get hidden information is an intrusion. Unauthorised copying of software is piracy; hacking is unauthorised access. Both are wrong.
+
+[TWO-STATEMENT] (2022 · Shift 1) Given below are two statements: / Statement I: SWAYAM is study web of active learning for young aspiring mind. / Statement II: SWAYAM is source with active young aspirational mindfulness.
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct and Statement II is incorrect  4) Statement I is incorrect and Statement II is correct
+   ANSWER: (3) Statement I is correct and Statement II is incorrect
+   WHY: SWAYAM = Study Webs of Active-Learning for Young Aspiring Minds, India's MOOC platform. Statement II is made up.
+
+[TWO-STATEMENT] (2021 · Shift 2) Given below are two statements: / Statement I: The largest decimal number that can be represented using a 7-bit binary number is 128. / Statement II: Minimum number of bits required to store largest 2 digit decimal number is 7.
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is true but Statement II is false  4) Statement I is false but Statement II is true
+   ANSWER: (4) Statement I is false but Statement II is true
+   WHY: 7 bits give 2^7 = 128 values, 0 to 127, so the largest is 127 and I is false. 99 needs 7 bits (6 bits reach only 63), so II is true.
+
+[TWO-STATEMENT] (2021 · Shift 1) Given below are two statements: / Statement I: CPU executes software directly from secondary memory. / Statement II: A software is termed as Open Source Software if it can be downloaded from the Internet.
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is true but Statement II is false  4) Statement I is false but Statement II is true
+   ANSWER: (2) Both Statement I and Statement II are false
+   WHY: Programs must be loaded into RAM before the CPU runs them, so I is false. Open source means the source code is available under a licence that allows study, change and sharing; being downloadable is not enough, so II is false.
+
+[TWO-STATEMENT] (Oct 2021) Given below are two statements: / Statement I: 'SWAYAM', an initiative of Government of India, aims at promoting the self-help groups in rural areas. / Statement II: 'e-Tantra' is an initiative to spread education in Embedded systems and Robotics by IIT, Mumbai through MHRD-NMEICT.
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is true but Statement II is false  4) Statement I is false but Statement II is true
+   ANSWER: (2) Both Statement I and Statement II are false
+   WHY: SWAYAM is a MOOC platform for online courses, not a self-help-group scheme, so I is false. The IIT Bombay robotics and embedded-systems project is called e-Yantra, not "e-Tantra", so II as written is false. (If "e-Tantra" was only a misprint, II would describe
+
+[TWO-STATEMENT] (Oct 2021) Given below are two statements: / Statement I: Search engines are known as web browsers. / Statement II: 189.365.250.2 is an example of a valid IP address.
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is true but Statement II is false  4) Statement I is false but Statement II is true
+   ANSWER: (2) Both Statement I and Statement II are false
+   WHY: A search engine (Google) is a website; a browser (Chrome) is the program that shows web pages, so I is false. Each part of an IPv4 address must be 0–255, and 365 is too big, so II is false.
+
+[MULTI-STATEMENT] (Jun 2025) Which of the following statements are correct? / A. Worm can be hardware and software. / B. Cookies are used to store browsing information. / C. Sandbox detection is malware identification method. / D. HTTP has better security than HTTPS. / E. Trojan is an antivirus. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C Only  2) C and E Only  3) B and C Only  4) B and D Only
+   ANSWER: (3) B and C Only
+   WHY: Cookies store browsing information (B ✔) and sandboxing is a malware-detection method (C ✔). A worm is software only; HTTPS is more secure than HTTP; a Trojan is malware, not antivirus.
+
+[MULTI-STATEMENT] (Sep 2026) In the context of computers, which of the following statements A–D are true ? / A. CPU stands for Computer Processing Unit and Control Unit is part of CPU. / B. Solid State Drive (SSD) is a fast storage device that uses flash memory and has no moving parts. / C. Hard Disk Drive (HDD) is a storage device that uses spinning disks to store and retrieve data. / D. A touch screen is a unique device that functions as both an input and output device. / Choose the correct answer from the options given below :
+   OPTIONS: 1) B, C and D Only  2) A, C and D Only  3) A and B Only  4) A, B, C, D
+   ANSWER: (1) B, C and D Only
+   WHY: A is false: CPU means Central Processing Unit (the control unit is indeed part of it). B (SSD uses flash memory, no moving parts), C (HDD uses spinning platters) and D (touch screen is both input and output) are true. So B, C and D.
+
+[MULTI-STATEMENT] (Jun 2023 · Shift 2) Which of the following statements A–C is/are correct about cyber attacks? / A. Spyware prevents access to a website / B. Virus is self-replicating malicious code on a computer / C. Denial of service (DoS) captures all data entered using a keyboard to obtain personal data
+   OPTIONS: 1) A only  2) B only  3) C only  4) A and B only
+   ANSWER: (2) B only
+   WHY: Only B is right: a virus copies itself and spreads. Spyware secretly collects information (it does not block websites); DoS floods a server to deny service; capturing keystrokes is a keylogger.
+
+[MULTI-STATEMENT] (Jun 2023 · Shift 1) One component of the internal memory of a computer is Random Access Memory. Which of the following statements are correct about characteristics of RAM? / A. RAM can be read from and written to / B. RAM is volatile memory / C. RAM is temporary storage / D. Modern PCs typically have from 2TB up to 32 TB
+   OPTIONS: 1) C and D only  2) A, B and C only  3) A and B only  4) A, B, C and D
+   ANSWER: (2) A, B and C only
+   WHY: RAM is read-write, volatile and temporary (A, B, C). PC RAM is measured in GB (e.g. 8–32 GB), not TB — terabytes describe disks, so D is wrong.
+
+[MULTI-STATEMENT] (Mar 2023 · Shift 1) Which of the following statements about networked computers are true? / A. Network users can communicate by email and instant messenger. / B. Files can easily be shared between users. / C. Viruses cannot be spread to other computers throughout a computer network. / D. It is possible for many users to access and share one printer on a network.
+   OPTIONS: 1) A, B and D  2) A and C  3) B, C and D  4) A and B
+   ANSWER: (1) A, B and D
+   WHY: Networks allow messaging, file sharing and shared printers (A, B, D). They also let viruses spread, so C is false.
+
+[MULTI-STATEMENT] (Mar 2023 · Shift 1) Using broadband to connect to the internet has many benefits. Which of the following statements are TRUE in this context? / A. This connection does not allow you to use the land phone at the same time as being connected to the internet. / B. This connection allows a wireless connection. / C. You are always connected to the Internet.
+   OPTIONS: 1) A and B  2) A and C  3) B and C  4) A, B and C
+   ANSWER: (3) B and C
+   WHY: Broadband is always on and can be shared over Wi-Fi (B, C). Blocking the phone line while online was a dial-up limitation, so A is false.
+
+[MULTI-STATEMENT] (2021 · Shift 1) Which of the following statements about wikis are True? / A. Wiki pages can be locked by moderators to prevent vandalism. / B. Every change that is made to a wiki page is logged and can be viewed in a history list. / C. A wiki is designed to allow people to collaborate easily.
+   OPTIONS: 1) A and B only  2) B and C only  3) A and C only  4) A, B and C
+   ANSWER: (4) A, B and C
+   WHY: All three are true: wikis exist for easy collaborative editing, keep a full page history, and let moderators protect pages from vandalism.
+
+[DIRECT] (Jun 2024) A history teacher wants to create an interactive timeline showcasing the evolution of different art movements over centuries? Which tool would best support the creation of this multimedia presentation?
+   OPTIONS: 1) Prezi  2) Adobe Illustrator  3) Flipgrid  4) Google forms
+   ANSWER: (1) Prezi
+   WHY: Prezi is a zooming, non-linear presentation tool — ideal for interactive timelines and multimedia storytelling. Illustrator is for vector graphics, Flipgrid for video discussions, Google Forms for surveys.
+
+[DIRECT] (Jun 2024) Which of the following electronic technologies is the key technology for making the first generation electronic computer?
+   OPTIONS: 1) Transistor based  2) Integrated Circuit based  3) Vacuum Tube based  4) Dual Core CPU based
+   ANSWER: (3) Vacuum Tube based
+   WHY: First generation (1940–56) computers used vacuum tubes; 2nd = transistors; 3rd = ICs; 4th = microprocessors (VLSI); 5th = AI/ULSI.
+
+[DIRECT] (Jun 2024) Which of the following statements best describes a blog?
+   OPTIONS: 1) A website that allows multiple users to collaborate and create information.  2) A chronological list of posts on a website typically written by a single author about a subject.  3) A series of audio or video episodes that subscribers download or stream to their devices.  4) A standardised format that allows users to subscribe to view content updates from a creator.
+   ANSWER: (2) A chronological list of posts on a website typically written by a single author about a subject.
+   WHY: A blog (weblog) is a chronological (reverse-chronological) list of posts, usually by one author on a subject. Option 1 is a wiki, 3 is a podcast, 4 is RSS feed.
+
+[DIRECT] (Jun 2024) If (𝐿) 𝑀 represents a number L in base-M number system, then which of the following equalities are true? / (a) (127.125) 10= (1111111.001)2 / (b) (127.125) 10= (1333.02)4 / (c) (127.125) 10 = (177.1)8 / (d) (127.125) 10 = (7𝐹. 2)16 / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) a only  2) a and b only  3) a, b and c only  4) a, b, c and d
+   ANSWER: (4) a, b, c and d
+   WHY: 127 = 1111111₂ = 1333₄ = 177₈ = 7F₁₆, and 0.125 = 1/8 = 0.001₂ = 0.02₄ = 0.1₈ = 0.2₁₆. All four equalities are true.
+
+[DIRECT] (Dec 2023) In comparison to secondary computer storage, primary storage is:
+   OPTIONS: 1) Slower, more expensive per unit of storage and persistent  2) Faster, less expensive per unit of storage and persistent.  3) Faster, more expensive per unit of storage and not persistent  4) Faster, less expensive per unit of storage and not persistent.
+   ANSWER: (3) Faster, more expensive per unit of storage and not persistent
+   WHY: Primary memory (RAM) is faster and more expensive per unit than secondary storage, and it is volatile (not persistent) — data is lost when power goes off.
+
+[DIRECT] (Jun 2025) In _______ each communicating device is connected with every other device in the computer network.
+   OPTIONS: 1) Star topology  2) Mesh topology  3) Bus topology  4) Ring topology
+   ANSWER: (2) Mesh topology
+   WHY: Mesh topology: every device has a dedicated link to every other device — most reliable, most cabling (n(n−1)/2 links). Star uses a central hub; bus a single backbone; ring a closed loop.
+
+[DIRECT] (Jun 2025) Which of the following is not a web browser?
+   OPTIONS: 1) Opera  2) Safari  3) Firefox  4) Google
+   ANSWER: (4) Google
+   WHY: Opera, Safari and Firefox are web browsers. Google is a search engine/company (its browser is Chrome).
+
+[DIRECT] (Dec 2025) Which is NOT a valid file format for images?
+   OPTIONS: 1) .bmp  2) .tiff  3) .jpg  4) .wav
+   ANSWER: (4) .wav
+   WHY: .wav is an audio file format. .bmp, .tiff and .jpg are image formats (others: .png, .gif).
+
+[DIRECT] (Dec 2025) Which of the following is a scripting language?
+   OPTIONS: 1) FORTRAN 95  2) COBOL  3) C++  4) Visual Basic
+   ANSWER: (4) Visual Basic
+   WHY: Visual Basic (VBScript/VBA) is used as a scripting language. FORTRAN, COBOL and C++ are compiled general-purpose languages.
+
+[DIRECT] (Jun 2026) Charles Babbage is universally recognized as the “Father of the Computer” because he _____.
+   OPTIONS: 1) developed the first electronic, general-purpose digital computer (the ENIAC)  2) designed the first mechanical, general-purpose programmable computer concept (the Analytical Engine)  3) invented the first mechanical adding machine (the Pascaline)  4) invented the first commercially successful microcomputer and coined the term “Personal Computer” (the Altair 8800)
+   ANSWER: (2) designed the first mechanical, general-purpose programmable computer concept (the Analytical Engine)
+   WHY: Charles Babbage designed the Analytical Engine (1830s), a mechanical, general-purpose, programmable machine with a 'mill' (processor), 'store' (memory) and punched-card input — the basic plan of modern computers. ENIAC, Pascaline and Altair were made by others
+
+[DIRECT] (Jun 2026) In the context of digital security, which of the following are the primary pillars of a digital signature? / A. Redundancy / B. Authentication / C. Integrity / D. Non-repudiation / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, C and D only  2) B, C and D only  3) A and B only  4) A, B, C and D
+   ANSWER: (2) B, C and D only
+   WHY: A digital signature provides authentication (proves who signed), integrity (shows the message was not changed) and non-repudiation (signer cannot deny signing). Redundancy is a backup/reliability idea, not a pillar of digital signatures. B, C and D.
+
+[DIRECT] (Sep 2026) Seymour Cray is widely celebrated as the “Father of supercomputing” because he __________.
+   OPTIONS: 1) designed the first commercial microprocessor (the INTEL 4004) in 1971.  2) developed the first electronic, general–purpose digital computer (the ENIAC) in 1945.  3) invented the fundamental technologies that allow us to navigate the Internet today.  4) Designed a series of machines that remained the fastest in the world for over three decades, roughly from 1964 to 1996.
+   ANSWER: (4) Designed a series of machines that remained the fastest in the world for over three decades, roughly from 1964 to 1996.
+   WHY: Seymour Cray designed the CDC 6600 (1964) and later the Cray-1 and successors, which held the title of the world's fastest computers for decades, hence "Father of supercomputing". Intel 4004 was by Intel's team; ENIAC by Eckert and Mauchly.
+
+[DIRECT] (2026) Which of the following made a significant contribution to growth of ICT usage? / A. Exponential progress of the semiconductor technology paving the way for low-cost hardware. / B. Introduction of user-friendly software and interfaces to computers. / C. Merging of computer and communication technology to produce smart and mobile devices. / D. Rise of cloud computing leading to services like Google Docs and Microsoft 365, without the need for large investments in hardware.
+   OPTIONS: 1) A, B, C and D  2) B, C and D Only  3) A and B Only  4) A and C Only
+   ANSWER: (1) A, B, C and D
+   WHY: All four drove ICT growth: cheap chips made hardware affordable, GUIs made computers easy, convergence of computing and telecom gave smartphones, and cloud services removed the need for costly hardware.
+
+[DIRECT] (2026) Which of the following computer devices are computer networking devices only? / A. CD-RW / B. Hub / C. Hard Disk / D. Switch / E. Router
+   OPTIONS: 1) A and C Only  2) B, D and E Only  3) A, B and C Only  4) A, B, D and E Only
+   ANSWER: (2) B, D and E Only
+   WHY: Hub, switch and router connect devices and move data across networks. CD-RW and hard disk are storage devices.
+
+[DIRECT] (2026) Which of the following is related to computer software?
+   OPTIONS: 1) Spreadsheet  2) Mouse  3) Stylus  4) Pen drive
+   ANSWER: (1) Spreadsheet
+   WHY: A spreadsheet (e.g. MS Excel) is a program. Mouse, stylus and pen drive are physical hardware.
+
+[DIRECT] (2026) Which of the following are system software? / A. Compiler / B. Word Processor / C. Interpreter / D. Linker / E. Assembler
+   OPTIONS: 1) A, C, D and E only  2) A, B and D only  3) A, B, C and E only  4) B, C and D only
+   ANSWER: (1) A, C, D and E only
+   WHY: Compiler, interpreter, assembler (language translators) and linker are system software. A word processor is application software.
+
+[DIRECT] (2026) A person who uses his expertise to gain access to other people's computers to get information illegally or to cause damage, is a:
+   OPTIONS: 1) Hacker  2) Analyst  3) Messenger  4) Spammer
+   ANSWER: (1) Hacker
+   WHY: A hacker (in the malicious sense) exploits weaknesses to break into systems. A spammer sends bulk unwanted messages; an analyst designs systems.
+
+[DIRECT] (Dec 2024) Which of the following is the first fully open-source mobile operating system developed by Google, i.e., it is free for any cellphone mobile network?
+   OPTIONS: 1) Symbian  2) iOS  3) Android  4) Windows
+   ANSWER: (3) Android
+   WHY: Android (bought by Google and released as open source) is Google's open mobile OS. iOS and Windows Phone are proprietary; Symbian was Nokia's.
+
+[DIRECT] (Dec 2024) In the context of cybersecurity, which of the following is a threat of phishing for targeted users?
+   OPTIONS: 1) Combination defect  2) Data deletion  3) Fraudulent activity  4) Power reduction
+   ANSWER: (3) Fraudulent activity
+   WHY: Phishing tricks users into revealing passwords or card details by pretending to be a trusted sender; the aim is fraud (identity or money theft).
+
+[DIRECT] (2024 · Shift 2) Which of the following electronic technologies is the key technology for making the fourth generation electronic computer?
+   OPTIONS: 1) Transistor based  2) Integrated Circuit (IC) based  3) Vacuum Tube based  4) Microprocessor based
+   ANSWER: (4) Microprocessor based
+   WHY: Generations: 1st vacuum tubes, 2nd transistors, 3rd ICs, 4th microprocessors (whole CPU on one chip, from 1971).
+
+[DIRECT] (2024 · Shift 2) Many websites require the following to be confirmed: I AM NOT A ROBOT. This is an example of which data issue?
+   OPTIONS: 1) Accuracy  2) Matching  3) Quality  4) Security
+   ANSWER: (4) Security
+   WHY: The "I am not a robot" check (CAPTCHA) blocks bots from abusing forms and accounts — it is a security measure.
+
+[DIRECT] (2024 · Shift 2) If (L)M represents a number L in base-M number system, then which of the following numbers are equivalent to (19)16? / A. (11001)2 / B. (201)4 / C. (121)3 / D. (101)5 / E. (25)10
+   OPTIONS: 1) A, C and E Only  2) B and D Only  3) A, B and D Only  4) A, B, C, D and E
+   ANSWER: (1) A, C and E Only
+   WHY: (19)16 = 16 + 9 = 25. (11001)2 = 25 ✓ and (25)10 ✓. (201)4 = 33 and (101)5 = 26, so B and D are out. Note: (121)3 actually equals 9+6+1 = 16 (25 would be (221)3), so strictly only A and E match; the printed key (1) treats C as correct, probably a misprint for 
+
+[DIRECT] (Jun 2023 · Shift 2) Which MS-EXCEL formulas are equivalent to each other? / A. =A3 + A4 + A5 + A6 / B. =SUM(A3:A6) / C. =SUM(A3, A6) / D. =SUM(A3, A4, A5, A6)
+   OPTIONS: 1) A, B and C  2) A, B and D  3) B and D  4) C and D
+   ANSWER: (2) A, B and D
+   WHY: A, B and D all add A3, A4, A5 and A6 (B uses the range A3:A6). C uses a comma, so it adds only A3 and A6. (In the paper D is printed with the last comma missing, a typo.)
+
+[DIRECT] (Jun 2023 · Shift 1) Which of the following ICT tools are associated with mind mapping? / A. MindMeister / B. XMind / C. CmapTools / D. Screencast-O-Matic / E. Adobe Photoshop
+   OPTIONS: 1) B and D  2) A, B and C  3) A, C and E  4) D and E
+   ANSWER: (2) A, B and C
+   WHY: MindMeister, XMind and CmapTools (concept maps) are mapping tools. Screencast-O-Matic records screens; Photoshop edits images.
+
+[DIRECT] (Mar 2023 · Shift 2) A website hosts videos that users can stream. The company uploads new videos to the website. The videos are compressed before they are uploaded to the website. Which statement is a benefit of compressing the videos?
+   OPTIONS: 1) Data is encrypted.  2) Duration of each video will be reduced.  3) Less storage space on the web server is required  4) More bandwidth is required when viewing the videos.
+   ANSWER: (3) Less storage space on the web server is required
+   WHY: Compression shrinks file size, so the server needs less storage (and viewers need less bandwidth). It does not encrypt the data or shorten the video.
+
+[DIRECT] (Mar 2023 · Shift 2) Anita is buying a new computer that has an LED display. Which of the following statements about LED displays are true? / A. It is a flat panel display. / B. It creates images using red, green and blue diodes. / C. It is not very energy efficient and gives off heat. / D. It can be used in mobile devices such as smart phones and tablets. / E. It is a front-lit display.
+   OPTIONS: 1) A, B, D  2) C, E  3) B, D, E  4) D, E
+   ANSWER: (1) A, B, D
+   WHY: LED displays are flat panels that use red, green and blue diodes and are common in phones and tablets (A, B, D). They are energy-efficient and run cool, and they are back-lit or self-lit, not front-lit.
+
+[DIRECT] (Mar 2023 · Shift 1) Which of the following are features that allow you to manage the Windows desktop environment? / A. Creating folders / B. Renaming folders / C. Videoconferencing / D. Creating auto shapes / E. Adjusting icon size
+   OPTIONS: 1) C and D  2) D and E  3) A, B and E  4) A and B
+   ANSWER: (3) A, B and E
+   WHY: Creating and renaming folders and changing icon size organise the desktop itself. Videoconferencing and AutoShapes belong to particular applications.
+
+[DIRECT] (Mar 2023 · Shift 1) What exactly is cloud computing?
+   OPTIONS: 1) A way to organise desktop computers  2) Software that takes up little space on a hard drive  3) Computing resources that can be accessed on demand, like electricity from a utility  4) The world wide web
+   ANSWER: (3) Computing resources that can be accessed on demand, like electricity from a utility
+   WHY: Cloud computing delivers servers, storage and software over the Internet on demand, usually pay-as-you-use — like a utility.
+
+[DIRECT] (2022 · Shift 2) In Microsoft Office PowerPoint, 'SmartArt' provides predefined sets of diagrams for users to use. Which of the following are types of diagrams provided by the SmartArt feature? / A. Layer / B. Process / C. Hierarchy / D. Cycle / E. Relationship
+   OPTIONS: 1) A, B, C and D only  2) B, C, D and E only  3) C and D only  4) A, B and D only
+   ANSWER: (2) B, C, D and E only
+   WHY: SmartArt categories include List, Process, Cycle, Hierarchy, Relationship, Matrix, Pyramid and Picture. "Layer" is not a category.
+
+[DIRECT] (2022 · Shift 2) Which of the following storage media from A–E given below are optical storage media only? / A. DVD RAM / B. Pen drive / C. Magnetic tape / D. SSD / E. Blu-ray disc
+   OPTIONS: 1) B, C and D only  2) A and B only  3) D and E only  4) A and E only
+   ANSWER: (4) A and E only
+   WHY: Optical media are read by laser: DVD-RAM and Blu-ray. Pen drive and SSD use flash memory; tape is magnetic.
+
+[DIRECT] (2022 · Shift 2) Which of the following are examples of fraudulent use of the Internet? / A. Blogging / B. Booking a cinema ticket / C. Pharming / D. Phishing
+   OPTIONS: 1) A and B only  2) C and D only  3) B and C only  4) A and D only
+   ANSWER: (2) C and D only
+   WHY: Pharming (redirecting users to fake sites) and phishing (fake messages to steal details) are frauds. Blogging and online ticket booking are normal uses.
+
+[DIRECT] (2022 · Shift 1) What is the full form of CAD and CAM?
+   OPTIONS: 1) Control Aided Data and Computer Aided Man  2) Computer Aided Design and Computer Aided Manufacturing  3) Computer Aided Design and Computer Aided Maintenance  4) Computer Aided Design and Computer Aided Man
+   ANSWER: (2) Computer Aided Design and Computer Aided Manufacturing
+   WHY: CAD = Computer-Aided Design; CAM = Computer-Aided Manufacturing (software controlling machine tools).
+
+[DIRECT] (2022 · Shift 1) Which two of the following tasks are carried out by all operating systems? / A. Repairing mouse / B. Data Logging / C. Managing system resources including memory / D. Transferring data to printer / E. Drawing image
+   OPTIONS: 1) A, D  2) B, C  3) C, D  4) C, E
+   ANSWER: (3) C, D
+   WHY: Every OS manages resources such as memory and handles input/output, including sending data to the printer. Repairing hardware, data logging and drawing are not core OS jobs.
+
+[DIRECT] (2022 · Shift 1) The functional components of a digital computer are: / A. Input device / B. Printer / C. Central Processing Unit / D. Memory / E. Output Device
+   OPTIONS: 1) A, B, C, D  2) A, D, E  3) A, C, D, E  4) C, D, E
+   ANSWER: (3) A, C, D, E
+   WHY: The basic functional units are input, CPU (processing), memory and output. A printer is just one example of an output device, not a separate unit.
+
+[DIRECT] (2021 · Shift 2) With respect to Computer Virus, which one of the following statements is True?
+   OPTIONS: 1) It is a kind of physical impurity which when present in the CPU causes it to malfunction.  2) It is a computer program that infects a computer and thereby sends unsolicited bulk email.  3) It is a computer program which copies itself to infect a computer without the permission/knowledge of the user.  4) It is an accumulation of dust on the hard disk causing it to malfunction.
+   ANSWER: (3) It is a computer program which copies itself to infect a computer without the permission/knowledge of the user.
+   WHY: A virus is a self-copying malicious program that infects files and computers without the user knowing. Sending bulk spam is what some bots do; it is not the definition.
+
+[DIRECT] (2021 · Shift 2) Which of the following group of statements, with respect to World Wide Web (WWW) is correct? / A. A web server is a software used to access and view content on the WWW / B. A web browser is a computer system that makes files available on the WWW. / C. Tim Berners-Lee created the WWW. / D. Mosaic was the first widely used web browser.
+   OPTIONS: 1) A and B only  2) C and D only  3) B and C only  4) A and D only
+   ANSWER: (2) C and D only
+   WHY: A and B swap the roles: the browser views content and the server makes files available. Tim Berners-Lee created the WWW (1989) and Mosaic (1993) was the first popular browser.
+
+[DIRECT] (Oct 2021) To differentiate a primary storage from a secondary storage in a computer system, which of the following statements is correct?
+   OPTIONS: 1) Primary storage is slower, more expensive and persistent.  2) Primary storage is faster, more expensive and persistent.  3) Primary storage is faster, less expensive and not persistent.  4) Primary storage is faster, more expensive and not persistent.
+   ANSWER: (4) Primary storage is faster, more expensive and not persistent.
+   WHY: Primary storage (RAM) is faster and costlier per byte than disks, and it is volatile — it loses data without power (not persistent).
+
+[DIRECT] (Oct 2021) Consider the following incomplete sentences: 3G is a ____ range wireless technology. Some activities that require ____ bandwidth cannot be carried out by using 3G. Bluetooth is a ____ range wireless technology which is used to connect devices together for data transfer. Bluetooth is a ____ cost means of data transfer. Complete the sentences by choosing the correct words in order: / A. Long / B. Low / C. Short / D. High
+   OPTIONS: 1) A, D, C, B  2) C, D, A, B  3) C, B, A, D  4) A, B, C, D
+   ANSWER: (1) A, D, C, B
+   WHY: 3G is a long-range cellular technology that struggles with high-bandwidth tasks; Bluetooth is short-range and a low-cost way to transfer data. So Long, High, Short, Low.
+
+[DIRECT] (Dec 2021) In a developing country like India which among the following statements is indicative of challenges in the context of computer-based testing?
+   OPTIONS: 1) Many teachers do not have knowledge of computer  2) Computer will destroy guru-shishya relationship  3) Indian government can't afford to buy a large number of computers  4) In remote locations availability of computer and electricity is not feasible
+   ANSWER: (4) In remote locations availability of computer and electricity is not feasible
+   WHY: The real barrier to computer-based testing is infrastructure: computers, power and connectivity are hard to ensure in remote areas. The other options are weaker or opinion-based.
+
+[DIRECT] (Dec 2021) With regard to DigiLocker, which of the following statements are correct? / (a) It is a digital locker system offered by the Government under Digital India Programme / (b) It provides financial and technical assistance to young start-up entrepreneurs / (c) It allows users to access their e-documents irrespective of physical location
+   OPTIONS: 1) (a) and (b) only  2) (a) and (c) only  3) (b) and (c) only  4) (a), (b) and (c)
+   ANSWER: (2) (a) and (c) only
+   WHY: DigiLocker (MeitY, Digital India) is a cloud wallet for official documents, available anywhere. It does not fund start-ups, so (b) is wrong.
+
+[DIRECT] (Dec 2021) Which of the following statements are correct? / (a) Google's web browser is called Chrome / (b) Apple's web browser is called Safari / (c) Mozilla Firefox is an open-source web browsing software
+   OPTIONS: 1) (a) and (b) only  2) (a) and (c) only  3) (b) and (c) only  4) (a), (b) and (c)
+   ANSWER: (4) (a), (b) and (c)
+   WHY: All three are true: Chrome (Google), Safari (Apple), and Firefox (Mozilla) is open source.
+
+[DIRECT] (Dec 2021) Which of the following statements is/are correct? / (a) It is usually faster to access data stored in RAM than that in hard drive / (b) The hexadecimal number 99 is the same as the decimal number 99
+   OPTIONS: 1) (a) only  2) (b) only  3) Both (a) and (b)  4) Neither (a) nor (b)
+   ANSWER: (1) (a) only
+   WHY: RAM is much faster than a hard disk, so (a) is true. (99)16 = 9×16 + 9 = 153 in decimal, so (b) is false.
+
+[DIRECT] (Dec 2021) Select the option that contains only computer input devices.
+   OPTIONS: 1) Keyboard, Mouse, Joystick, Printer  2) Mouse, Monitor, Joystick, Keyboard  3) Joystick, Keyboard, Digitiser, Monitor  4) Joystick, Keyboard, Mouse, Digitiser
+   ANSWER: (4) Joystick, Keyboard, Mouse, Digitiser
+   WHY: Joystick, keyboard, mouse and digitiser (graphics tablet) are all input devices. Printer and monitor are output devices.
+
+[DIRECT] (Jun 2021) Which of the following hardware was used by the first-generation computers?
+   OPTIONS: 1) Transistors  2) Vacuum tubes  3) VLSI  4) Integrated circuits
+   ANSWER: (2) Vacuum tubes
+   WHY: 1st generation = vacuum tubes; 2nd = transistors; 3rd = ICs; 4th = VLSI microprocessors.
+
+[DIRECT] (Jun 2021) Computer uses which number system to store data and perform calculations?
+   OPTIONS: 1) Binary  2) Octal  3) Decimal  4) Hexadecimal
+   ANSWER: (1) Binary
+   WHY: Circuits have two states (on/off), so all data and arithmetic inside a computer use binary (0 and 1). Octal and hex are just short ways for humans to write binary.
+
+[DIRECT] (Jun 2021) What is meant by the term RAM?
+   OPTIONS: 1) Memory which can only be read  2) Memory which can only be written to  3) Memory which is used for permanent storage  4) Memory which can be both read and written to
+   ANSWER: (4) Memory which can be both read and written to
+   WHY: RAM (Random Access Memory) is read-write working memory. Read-only memory is ROM, and RAM is volatile, not permanent.
+
+[DIRECT] (Jun 2021) Which of the following is an address that specifies the location of a web page?
+   OPTIONS: 1) URL  2) DNS  3) HTML  4) HTTP
+   ANSWER: (1) URL
+   WHY: A URL (Uniform Resource Locator) is the web address. DNS turns names into IP addresses, HTML builds pages, HTTP transfers them.
+
+[DIRECT] (Jun 2021) Which of the following mobile payment application is developed by the National Payments Corporation of India based on UPI?
+   OPTIONS: 1) MYGOV  2) BHIM  3) UMANG  4) PhonePe
+   ANSWER: (2) BHIM
+   WHY: BHIM (Bharat Interface for Money) is NPCI's own UPI app. PhonePe is a private UPI app; MyGov and UMANG are government service platforms.
+
+[DIRECT] (2021) SIM means:
+   OPTIONS: 1) Special Identity Module  2) Subscriber Identity Module  3) Subscriber Information Module  4) System Information Module
+   ANSWER: (2) Subscriber Identity Module
+   WHY: SIM = Subscriber Identity Module, the chip that identifies a subscriber to the mobile network.
+
+[DIRECT] (2021) Which of the following printers use dry ink powder?
+   OPTIONS: 1) Dot Matrix Printer  2) Thermal Printer  3) Laser Printer  4) Ink Jet Printer
+   ANSWER: (3) Laser Printer
+   WHY: Laser printers use toner — dry ink powder fused onto paper by heat. Inkjets spray liquid ink; dot-matrix printers strike a ribbon; thermal printers use heat.
+
+[DIRECT] (2021) Firewalls are used to protect a computer on a network against:
+   OPTIONS: 1) Fire attacks  2) Authorized attacks  3) Unauthorized attacks  4) Internal attacks
+   ANSWER: (3) Unauthorized attacks
+   WHY: A firewall filters network traffic by rules and blocks unauthorised access from outside.
+
+[DIRECT] (2021) Internet Explorer, Mozilla Firefox and Opera are referred to as:
+   OPTIONS: 1) Web Servers  2) System Software  3) Application Software  4) Browsers
+   ANSWER: (4) Browsers
+   WHY: They are web browsers, the most specific answer. They are also application software, but "browsers" names them exactly.

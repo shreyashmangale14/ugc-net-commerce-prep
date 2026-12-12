@@ -1,0 +1,1507 @@
+{
+ "paper": 2,
+ "source": "book.pdf pp.1041-1057 (UGC NET Commerce July 2018 Paper II)",
+ "passages": {},
+ "q": [
+  {
+   "n": 1,
+   "label": "Jul 2018",
+   "q": "The central bank can significantly influence the savings, investments and consumer spending in the economy through which of the following policy?",
+   "o": [
+    "Fiscal Policy",
+    "Monetary Policy",
+    "Industrial Policy",
+    "Foreign Exchange Policy"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "The central bank (RBI) controls money supply, interest rates and credit through monetary policy, which shapes saving, investment and spending. Fiscal policy (tax and spending) belongs to the government, not the central bank.",
+   "pid": null
+  },
+  {
+   "n": 2,
+   "label": "Jul 2018",
+   "q": "Which one of the following is not the characteristic of capitalism?",
+   "o": [
+    "Individuals and associations behave with economic motive of maximising their profit with least sacrifice or cost.",
+    "The country's major means of production are either owned by the Government or their use is controlled by the Government.",
+    "Producers, consumers and employees compete among themselves, as the resources and opportunities are limited.",
+    "Price, the invisible hand, plays a predominant role in the flow of the factors of production and consumption."
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "Under capitalism the means of production are privately owned and guided by the price mechanism and profit motive. State ownership or control of major means of production is a feature of socialism, not capitalism.",
+   "pid": null
+  },
+  {
+   "n": 3,
+   "label": "Jul 2018",
+   "q": "Which of the following is not the salient feature of the industrial policy developments since 1991?",
+   "o": [
+    "The scope of the private sector has been enormously expanded.",
+    "Public sector has been withdrawing partially or fully from several of the enterprises by divestment.",
+    "The Indian industry is increasingly exposed to foreign competition.",
+    "Monopoly or dominant position for the public sector in most of the industries and control of the commanding heights of the economy by the public sector."
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "The 1991 New Industrial Policy (LPG reforms) shrank the reserved list for the public sector, opened industries to private and foreign firms, and started disinvestment. Public sector dominance of the 'commanding heights' was the pre-1991 (1956 policy) approach.",
+   "pid": null
+  },
+  {
+   "n": 4,
+   "label": "Jul 2018",
+   "q": "Which of the following does not form the part of the important information to be incorporated in the Memorandum of Association as specified in the Companies Act, 2013?",
+   "o": [
+    "The name of the company and the state in which it is situated.",
+    "The objects for which the company is proposed to be incorporated.",
+    "The rules, regulations and bye-laws for the internal management of the company.",
+    "The liability of the members of the company, whether limited or unlimited."
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "Under Section 4 the MoA contains the name, registered-office state, objects, liability and capital clauses. Rules and bye-laws for internal management belong in the Articles of Association, not the MoA.",
+   "pid": null
+  },
+  {
+   "n": 5,
+   "label": "Jul 2018",
+   "q": "Assertion (A): The volume of imports tends to be very high when there is a conjecture of high rate of economic growth and a sharp fall in the relative price of imports and vice versa.\nReason (R): High rate of growth, ceteris paribus, is associated with rise in imports and increase in the imports, ceteris paribus, is associated with a fall in the relative price of imports.",
+   "o": [
+    "Both (A) and (R) are correct and (R) is the right explanation of (A).",
+    "Both (A) and (R) are correct but (R) is not the right explanation of (A).",
+    "(A) is correct but (R) is not correct.",
+    "(R) is correct but (A) is not correct."
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Imports rise with income (higher growth raises demand) and rise when imports become relatively cheaper. R states these two links (growth and relative price), so it explains why imports peak when both happen together, as A says.",
+   "pid": null
+  },
+  {
+   "n": 6,
+   "label": "Jul 2018",
+   "q": "Which of the following statements is not correct relating to consumerism?",
+   "o": [
+    "Consumerism is a manifestation of the failure of the business to guarantee and ensure consumer legitimate rights.",
+    "The government does not have any role in consumer protection as it is the part of business organisations alone.",
+    "The consumers should accept consumerism as a means of asserting and enjoying their rights.",
+    "Consumerism evolution is not a set-back for marketing but rather points to the next stage in the evolution of enlightened marketing."
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "Government plays a central role in consumer protection through laws (e.g. the Consumer Protection Act, 2019), regulators and consumer commissions. So saying it is the job of business alone is wrong.",
+   "pid": null
+  },
+  {
+   "n": 7,
+   "label": "Jul 2018",
+   "q": "Which one of the following is not covered in the approach adopted by \"Niti Aayog\"?",
+   "o": [
+    "Five year planning approach",
+    "Three year action agenda",
+    "Seven year strategy",
+    "Fifteen year vision"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "NITI Aayog (2015) replaced the Planning Commission and dropped Five Year Plans after the 12th Plan (2012-17). It instead proposed a 15-year vision, 7-year strategy and 3-year action agenda.",
+   "pid": null
+  },
+  {
+   "n": 8,
+   "label": "Jul 2018",
+   "q": "Assertion (A): Personal transactions of the owners of the business are not recorded in the books.\nReasoning (R): According to the business entity concept, each business enterprise is considered as an accounting unit separate from owners.",
+   "o": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are correct but (R) is not the correct explanation of (A).",
+    "(A) is correct but (R) is not correct.",
+    "(A) is wrong but (R) is correct."
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "The business entity concept treats the business as separate from its owner. That is exactly why the owner's personal transactions are kept out of the business books, so R explains A.",
+   "pid": null
+  },
+  {
+   "n": 9,
+   "label": "Jul 2018",
+   "q": "Which one of the following is not an example of 'financing activities' with reference to cash flow statement?",
+   "o": [
+    "Repayment of bank loan",
+    "Interest on debentures/Dividend paid",
+    "Cash proceeds from public deposits",
+    "Sale of fixed assets"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "Financing activities change the size of owners' capital and borrowings (loans, debentures, deposits, interest and dividend paid by a non-financial company). Sale of fixed assets is an investing activity.",
+   "pid": null
+  },
+  {
+   "n": 10,
+   "label": "Jul 2018",
+   "q": "Which one of the following statements is true about estimated costs and standard costs?",
+   "o": [
+    "Standard costs are based on scientific analysis and engineering studies while estimated costs are based on historical basis.",
+    "Standard cost emphasis is on \"what cost will be\" while estimated cost emphasis is on \"what cost should be\".",
+    "Standard costs are more frequently revised compared to estimated cost.",
+    "Estimated costs are more stable than standard costs."
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "Standard costs are predetermined 'what cost should be' figures set by scientific and engineering study, while estimated costs are 'what cost will be' guesses based on past data. Estimates are revised often, while standards stay fixed for a period. Note: the book's printed key says (3); the correct answer is (1) because standards come from scientific analysis and estimates from historical data, and it is estimated costs, not standard costs, that are revised more often.",
+   "pid": null
+  },
+  {
+   "n": 11,
+   "label": "Jul 2018",
+   "q": "Which one of the following statements is not true?",
+   "o": [
+    "An expenditure intended to benefit current year is revenue expenditure.",
+    "Amount paid for acquiring goodwill is capital expenditure.",
+    "Wages paid for installation of a new machine is usually debited to wages account.",
+    "Revenue expenditure is not intended to benefit future period."
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Revenue expenditure benefits only the current period, and buying goodwill is capital expenditure. Note: the book's printed key says (4); the correct answer is (3) because wages spent installing a new machine are capitalised (debited to Machinery account), not to Wages account, whereas (4) is a true statement.",
+   "pid": null
+  },
+  {
+   "n": 12,
+   "label": "Jul 2018",
+   "q": "X Ltd. forfeited 20 shares of Rs. 10 each, Rs. 8 called up, on which John had paid application and allotment money of Rs. 5 per share. Of these, 15 shares were reissued to Parker as fully paid up for Rs. 6 per share. What is the balance in the Share Forfeiture Account after the relevant amount has been transferred to Capital Reserve Account?",
+   "o": [
+    "NIL",
+    "Rs. 5",
+    "Rs. 25",
+    "Rs. 100"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Forfeiture A/c gets 20 x 5 = Rs. 100. On reissue of 15 shares at Rs. 6 (paid-up 10), discount = 15 x 4 = Rs. 60. Forfeited amount on these 15 = 75; 75 - 60 = Rs. 15 goes to Capital Reserve. Balance left = 5 unissued shares x 5 = Rs. 25.",
+   "pid": null
+  },
+  {
+   "n": 13,
+   "label": "Jul 2018",
+   "q": "X and Y sharing profits in the ratio of 7 : 3, admit Z for 3/7 share in the new firm in which he takes 2/7 from X and 1/7 from Y. The new ratio of X, Y and Z will be:",
+   "o": [
+    "7 : 3 : 3",
+    "4 : 2 : 3",
+    "14 : 6 : 15",
+    "29 : 11 : 30"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "X = 7/10 - 2/7 = 49/70 - 20/70 = 29/70; Y = 3/10 - 1/7 = 21/70 - 10/70 = 11/70; Z = 3/7 = 30/70. New ratio = 29 : 11 : 30.",
+   "pid": null
+  },
+  {
+   "n": 14,
+   "label": "Jul 2018",
+   "q": "Assertion (A): A high operating ratio indicates a favourable position.\nReasoning (R): A high operating ratio leaves a high margin to meet non operating expenses.",
+   "o": [
+    "(A) and (R) both are correct and (R) correctly explains (A).",
+    "Both (A) and (R) are correct but (R) does not explain (A).",
+    "Both (A) and (R) are incorrect.",
+    "(A) is correct but (R) is incorrect."
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Operating ratio = (COGS + operating expenses) / net sales. A high ratio means costs eat up most of sales, leaving a small margin for non-operating expenses, so it is unfavourable. Both A and R are wrong.",
+   "pid": null
+  },
+  {
+   "n": 15,
+   "label": "Jul 2018",
+   "q": "The following are the two statements regarding concept of profit. Indicate the correct code of the statements being correct or incorrect.\nStatement (I): Accounting profit is a surplus of total revenue over and above all paid-out costs, including both manufacturing and overhead expenses.\nStatement (II): Economic or pure profit is a residual left after all contractual costs have been met, including the transfer costs of management, insurable risks, depreciation and payments to shareholders sufficient to maintain investment at its current level.",
+   "o": [
+    "Both the statements are correct.",
+    "Both the statements are incorrect.",
+    "Statement (I) is correct while Statement (II) is incorrect.",
+    "Statement (I) is incorrect while Statement (II) is correct."
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "Accounting profit = revenue minus explicit (paid-out) costs. Economic profit also deducts implicit costs such as normal return to owners, management and risk, so it is the residual after all such costs. Both are standard definitions.",
+   "pid": null
+  },
+  {
+   "n": 16,
+   "label": "Jul 2018",
+   "q": "Which one of the following sets is incorrect to show the inter-relationships among price elasticity coefficient, change in price and change in total revenue?\n(Price elasticity coefficient / Change in price / Change in Total Revenue)",
+   "o": [
+    "Zero: Increase -> Increase; Decrease -> Decrease",
+    "Less than 1: Increase -> Decrease; Decrease -> Increase",
+    "Equal to 1: Increase -> No change; Decrease -> No change",
+    "More than 1: Increase -> Decrease; Decrease -> Increase"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "When demand is inelastic (e < 1), price and total revenue move in the same direction: a price rise raises TR. Set (2) shows the elastic pattern instead, so it is wrong. Zero elasticity also gives same-direction moves, unitary gives no change, elastic gives opposite moves.",
+   "pid": null
+  },
+  {
+   "n": 17,
+   "label": "Jul 2018",
+   "q": "Which one of the following is not the basic property of indifference curves?",
+   "o": [
+    "Indifference curves have a negative slope.",
+    "Indifference curves of imperfect substitutes are concave to the origin.",
+    "Indifference curves do not intersect nor are they tangent to one another.",
+    "Upper indifference curves indicate higher level of satisfaction."
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "Because of diminishing MRS, indifference curves for imperfect substitutes are convex to the origin, not concave. The other three are standard properties.",
+   "pid": null
+  },
+  {
+   "n": 18,
+   "label": "Jul 2018",
+   "q": "When labour is plotted on X-axis and capital is plotted on Y-axis and an iso-quant is prepared, then which of the following statements is/are false?\n(a) Marginal rate of technical substitution of labour for capital is equal to the slope of the iso-quant.\n(b) Marginal rate of technical substitution of labour for capital is equal to change in the units of capital divided by the change in the units of labour.\n(c) Marginal rate of technical substitution of labour for capital is the ratio of marginal productivity of capital to marginal productivity of labour.",
+   "o": [
+    "(a) and (b) statements",
+    "Only (c) statement",
+    "Only (a) statement",
+    "Only (b) statement"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "MRTS(L,K) = -dK/dL = MPL/MPK, i.e. the (absolute) slope of the isoquant. The key treats (a) as false because the slope is negative while MRTS is stated as a positive number. Note: (c) inverts the ratio (it should be MPL/MPK), so 'only (c)' is arguably the better answer; the printed key says (3).",
+   "pid": null
+  },
+  {
+   "n": 19,
+   "label": "Jul 2018",
+   "q": "Match the items of List-II with the items of List-I. The items relate to economies of scale/scope.\nList I: (a) Economies of scale | (b) Internal economies | (c) External economies | (d) Economies of scope\nList II: (i) Arise with lower average costs of manufacturing a product when two complementary products are produced by a single firm | (ii) Mean lowering of costs of production by producing in bulk | (iii) Arise when cost per unit depends on size of the firm | (iv) Arise when cost per unit depends on the size of the industry, not the firm",
+   "o": [
+    "a–ii, b–iv, c–i, d–iii",
+    "a–i, b–ii, c–iii, d–iv",
+    "a–ii, b–iii, c–iv, d–i",
+    "a–iv, b–iii, c–ii, d–i"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "Economies of scale = cost saving from bulk output (ii); internal economies depend on the firm's own size (iii); external economies depend on the industry's size (iv); economies of scope come from producing related products together (i).",
+   "pid": null
+  },
+  {
+   "n": 20,
+   "label": "Jul 2018",
+   "q": "A firm that produces highly substitute goods can adopt which one of the following pricing strategies?",
+   "o": [
+    "Transfer pricing",
+    "Going Rate pricing",
+    "Product bundling",
+    "Full cost pricing"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "The key's reasoning: with many close substitutes the firm cannot charge above rivals, so it sets price to cover full cost plus a normal margin. Note: textbooks usually link highly substitutable/homogeneous products with going-rate pricing (following the market price), so (2) is arguably better; the printed key says (4).",
+   "pid": null
+  },
+  {
+   "n": 21,
+   "label": "Jul 2018",
+   "q": "In a perfectly competitive market, a firm in the long run operates at the level of output where:",
+   "o": [
+    "AC = MC when MC is lowest",
+    "MC = AR = MR when MC is lowest",
+    "MR = MC",
+    "AR = MR = AC = MC"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "In long-run equilibrium price = MR = AR, MR = MC, and price equals minimum average cost, so only normal profit is earned. Note: the full standard condition is AR = MR = AC = MC (at minimum AC, not minimum MC), so option (4) is the textbook answer; the printed key says (2).",
+   "pid": null
+  },
+  {
+   "n": 22,
+   "label": "Jul 2018",
+   "q": "Assignment of numerals to the objects to represent their attributes is known as:",
+   "o": [
+    "Nominal data",
+    "Ordinal data",
+    "Interval data",
+    "Ratio data"
+   ],
+   "a": 1,
+   "u": 5,
+   "e": "The key treats this as ordinal: numbers are assigned to objects to show the order or degree of an attribute (rank 1, 2, 3...), without equal intervals. Trap: nominal numbers are only labels for categories and show no amount of the attribute.",
+   "pid": null
+  },
+  {
+   "n": 23,
+   "label": "Jul 2018",
+   "q": "A graph of a cumulative frequency distribution is called:",
+   "o": [
+    "Frequency polygon",
+    "Frequency curve",
+    "Ogive",
+    "Pie diagram"
+   ],
+   "a": 2,
+   "u": 5,
+   "e": "An ogive plots cumulative frequencies (less-than or more-than) against class limits. It is used to find the median and quartiles graphically.",
+   "pid": null
+  },
+  {
+   "n": 24,
+   "label": "Jul 2018",
+   "q": "In the case of classification of data, the class having its upper limit is treated as the lower limit of its next class is called:",
+   "o": [
+    "Open ended class",
+    "Close ended class",
+    "Exclusive class",
+    "Inclusive class"
+   ],
+   "a": 2,
+   "u": 5,
+   "e": "When the upper limit of one class is the lower limit of the next (10-20, 20-30), the upper limit is excluded from the class, so this is the exclusive method. Note: the book's printed key says (4); the correct answer is (3) because the inclusive method (10-19, 20-29) includes both limits and does not repeat them.",
+   "pid": null
+  },
+  {
+   "n": 25,
+   "label": "Jul 2018",
+   "q": "For a standard normal probability distribution, the mean (m) and the standard deviation (s) are:",
+   "o": [
+    "m = 0, s = 1",
+    "m = 16, s = 4",
+    "m = 25, s = 5",
+    "m = 100, s = 10"
+   ],
+   "a": 0,
+   "u": 5,
+   "e": "The standard normal (Z) distribution is a normal curve converted by Z = (X - mean)/SD, so it always has mean 0 and standard deviation 1.",
+   "pid": null
+  },
+  {
+   "n": 26,
+   "label": "Jul 2018",
+   "q": "Match the items of List-II with the items of List-I.\nList I: (a) Standard error of mean | (b) Base of point estimate of the mean of the population | (c) Non-specific hypothesis | (d) Parameter value of descriptive statistics\nList II: (i) Ha: µ1 ≠ µ2 | (ii) Values based on all the observations of the population | (iii) Mean of the sampling distribution of mean | (iv) Standard deviation of the sampling distribution of mean",
+   "o": [
+    "a–iv, b–iii, c–i, d–ii",
+    "a–i, b–ii, c–iii, d–iv",
+    "a–iv, b–iii, c–ii, d–i",
+    "a–iii, b–iv, c–i, d–ii"
+   ],
+   "a": 0,
+   "u": 5,
+   "e": "Standard error is the SD of the sampling distribution (iv); the population mean is estimated from the mean of the sampling distribution (iii); a non-directional alternative is µ1 ≠ µ2 (i); a parameter is computed from the whole population (ii).",
+   "pid": null
+  },
+  {
+   "n": 27,
+   "label": "Jul 2018",
+   "q": "There is a very high inverse relationship between measures of 'Overweight' and 'life expectancy'. Which one of the following value of the coefficient of correlation is consistent with the statement?",
+   "o": [
+    "0.80",
+    "0.20",
+    "-0.20",
+    "-0.80"
+   ],
+   "a": 3,
+   "u": 5,
+   "e": "Inverse means a negative sign, and 'very high' means a value close to -1. So -0.80 fits; -0.20 is only weak.",
+   "pid": null
+  },
+  {
+   "n": 28,
+   "label": "Jul 2018",
+   "q": "Match the items of List-II with the items of List-I.\nList I: (a) Chi-square test | (b) ANOVA (F-test) | (c) Z-test | (d) t-test\nList II: (i) Testing the significance of the differences of the mean values among more than two sample groups | (ii) Testing the goodness of fit of a distribution | (iii) Testing the significance of the difference of the mean values between two large sized samples | (iv) Testing the significance of the difference of the mean values between two small sized samples when population standard deviation is not available",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–iv, b–iii, c–ii, d–i",
+    "a–i, b–ii, c–iv, d–iii",
+    "a–ii, b–i, c–iii, d–iv"
+   ],
+   "a": 3,
+   "u": 5,
+   "e": "Chi-square tests goodness of fit (ii); ANOVA compares means of more than two groups (i); Z-test compares means of large samples (iii); t-test compares means of small samples when population SD is unknown (iv).",
+   "pid": null
+  },
+  {
+   "n": 29,
+   "label": "Jul 2018",
+   "q": "Match the items of List-II with List-I.\nList I: (a) Sales Executive | (b) Branch Manager | (c) Foreman | (d) Production Manager\nList II: (i) Top-middle Management | (ii) Middle Management | (iii) Lower Management | (iv) Operating Force",
+   "o": [
+    "a–iv, b–ii, c–iii, d–i",
+    "a–ii, b–iii, c–iv, d–i",
+    "a–iii, b–iv, c–ii, d–i",
+    "a–i, b–ii, c–iii, d–iv"
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "A sales executive works in the operating force (iv), a branch manager is middle management (ii), a foreman/supervisor is lower management (iii), and a production (functional) manager sits at top-middle level (i).",
+   "pid": null
+  },
+  {
+   "n": 30,
+   "label": "Jul 2018",
+   "q": "Select the correct code of the statements being correct or incorrect.\nStatement (I): It is a significant feature of human that he plans.\nStatement (II): A plan is a trap to capture the future.",
+   "o": [
+    "Statement (I) is correct but (II) is incorrect.",
+    "Statement (II) is correct but (I) is incorrect.",
+    "Both the statements (I) and (II) are correct.",
+    "Both the statements (I) and (II) are incorrect."
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "Planning (deciding in advance) is a distinctly human activity, and a plan is often described as a 'trap to capture the future' because it tries to shape future events. Both statements are accepted management sayings.",
+   "pid": null
+  },
+  {
+   "n": 31,
+   "label": "Jul 2018",
+   "q": "Assertion (A): Management is a set of principles relating to its functions.\nReasoning (R): Management is essential to run all types of organizations.",
+   "o": [
+    "(A) and (R) both are correct; and (R) is the right explanation of (A).",
+    "(A) and (R) both are correct; but (R) is not the right explanation of (A).",
+    "Both (A) and (R) are incorrect.",
+    "(A) is correct; but (R) is incorrect."
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Management has a body of principles about planning, organising, directing and controlling, and these are universal, so management is needed in every kind of organisation. The key links the two as cause and explanation.",
+   "pid": null
+  },
+  {
+   "n": 32,
+   "label": "Jul 2018",
+   "q": "Match the items of List-II with List-I.\nList I (Critical Control Standards): (a) Physical standards | (b) Cost standards | (c) Revenue standards | (d) Program standards\nList II (Critical Points): (i) Material cost per unit | (ii) Labour hours per unit of output | (iii) Timing of production | (iv) Average sales per customer",
+   "o": [
+    "a–ii, b–i, c–iv, d–iii",
+    "a–ii, b–i, c–iii, d–iv",
+    "a–i, b–ii, c–iv, d–iii",
+    "a–iv, b–i, c–iii, d–ii"
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Physical standards are non-money measures such as labour hours per unit (ii); cost standards are money costs like material cost per unit (i); revenue standards attach money to sales, e.g. average sales per customer (iv); program standards relate to schedules and timing (iii).",
+   "pid": null
+  },
+  {
+   "n": 33,
+   "label": "Jul 2018",
+   "q": "Which among the following is not a correct statement with regard to Corporate Governance in India?",
+   "o": [
+    "Every company must appoint an individual or firm as auditor.",
+    "The independent directors must attend at least three meetings a year.",
+    "One or more women directors are recommended for certain classes of companies.",
+    "The maximum number of permissible directors cannot exceed 15 in a public limited company."
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "Under Section 149 of the Companies Act, 2013, a company may have up to 15 directors, but it can appoint more by passing a special resolution. So 15 is not an absolute ceiling, which makes option (4) the incorrect statement. (Women directors are in fact mandatory for listed companies and certain large public companies.)",
+   "pid": null
+  },
+  {
+   "n": 34,
+   "label": "Jul 2018",
+   "q": "The popular statement, \"if all you have is a hammer, everything looks like a nail\", is given by:",
+   "o": [
+    "A.H. Maslow (Hierarchy of Needs)",
+    "Henry Fayol (Industrial and General Administration)",
+    "F.W. Taylor (Scientific Management)",
+    "Fredrick Herzberg (Hygiene Theory)"
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "This line, known as the 'law of the instrument' or 'Maslow's hammer', comes from Abraham Maslow (1966). It warns against over-relying on one familiar tool or approach.",
+   "pid": null
+  },
+  {
+   "n": 35,
+   "label": "Jul 2018",
+   "q": "Functional Leadership Theory is associated with:",
+   "o": [
+    "Hackman and Walton and McGrath",
+    "Bernard and Ordway Tead",
+    "Koontz and O'Donnell",
+    "Alford and Beatty"
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Functional leadership theory (Hackman & Walton, McGrath) says a leader's job is to see that whatever is needed for the group's needs gets done. It looks at leadership functions, not traits.",
+   "pid": null
+  },
+  {
+   "n": 36,
+   "label": "Jul 2018",
+   "q": "When two separate companies or two divisions within the same company agree to place both of their respective brands on a particular product or enterprise, this arrangement is termed as:",
+   "o": [
+    "Differential Branding",
+    "Cobranding",
+    "Dual Branding",
+    "Both Cobranding and Dual Branding"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "Putting two brands together on one product is called co-branding, and it is also known as dual branding. Since the question allows both terms, option (4) is the answer.",
+   "pid": null
+  },
+  {
+   "n": 37,
+   "label": "Jul 2018",
+   "q": "The tangible goods for which a consumer wants to compare quality, price and perhaps style in several stores before making a purchase are called:",
+   "o": [
+    "Convenience Goods",
+    "Shopping Goods",
+    "Speciality Goods",
+    "Unsought Goods"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "Shopping goods (clothes, appliances) are bought only after comparing quality, price and style across stores. Convenience goods are bought quickly with little effort, and speciality goods are bought for their unique brand with little comparison.",
+   "pid": null
+  },
+  {
+   "n": 38,
+   "label": "Jul 2018",
+   "q": "When a company treats each single customer as a separate segment, this is called:",
+   "o": [
+    "Niche Marketing",
+    "Nano Marketing",
+    "Single Marketing",
+    "Micro Marketing"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "Micromarketing tailors offers to local groups and, at its extreme, to individuals (individual or one-to-one marketing). The key takes micro marketing as the answer, since individual marketing is its most extreme form.",
+   "pid": null
+  },
+  {
+   "n": 39,
+   "label": "Jul 2018",
+   "q": "Under which of the following conditions, the level of consumer's involvement will not be high?",
+   "o": [
+    "The consumer considers the amount of money involved to be large.",
+    "The product is seen as having low potential for providing significant benefits.",
+    "The consumer lacks information about alternatives for satisfying the need.",
+    "The product has considerable social importance."
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "Involvement is high when the money, risk, social importance or uncertainty is high. If the product offers little benefit, the buyer does not care much, so involvement stays low.",
+   "pid": null
+  },
+  {
+   "n": 40,
+   "label": "Jul 2018",
+   "q": "The statements relate to concepts of marketing.\nStatement (I): The mindset which is commonly associated with a long-ago era when the demand for goods generally exceeded the supply, and the primary focus in business was to effectively produce medium quantities of products; finding the customers was viewed as a relatively major function.\nStatement (II): The firms with product orientation typically focus on the quality and quantity of offerings while assuming that customers will seek out and buy reasonably priced, well made products.\nIndicate the correct code of the statements being correct or incorrect.",
+   "o": [
+    "Both the statements (I) and (II) are not correct.",
+    "Both the statements (I) and (II) are correct.",
+    "Statement (I) is correct but statement (II) is not correct.",
+    "Statement (I) is not correct but statement (II) is correct."
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "In the production era, firms aimed to produce large quantities efficiently and finding customers was seen as a minor task, so Statement I is distorted. Statement II correctly describes product orientation.",
+   "pid": null
+  },
+  {
+   "n": 41,
+   "label": "Jul 2018",
+   "q": "Match the items of List-II with List-I which are related to legal forces affecting international marketers.\nList I: (a) Tariff | (b) Import Quota | (c) Local-content Law | (d) Local-operating Law | (e) Standards and Certification | (f) Boycott\nList II: (i) A regulation specifying the proportion of a finished product's components and labour that must be provided by importing country | (ii) Tax imposed on product entering a country and used to protect domestic producers and/or raise revenue | (iii) A requirement that a product contain or exclude certain ingredients or that it be tested and certified as meeting certain restrictive standards | (iv) Limiting amount of a particular product that can be brought into a country, to protect domestic industry or broadening access to its markets | (v) A refusal to buy products from a particular company or country | (vi) A constraint on how, when or where retailing can be conducted",
+   "o": [
+    "a–iii, b–iv, c–ii, d–i, e–vi, f–v",
+    "a–vi, b–ii, c–i, d–iv, e–iii, f–v",
+    "a–ii, b–iv, c–i, d–vi, e–iii, f–v",
+    "a–iv, b–vi, c–i, d–ii, e–iii, f–v"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "Tariff = tax on imports (ii); import quota = limit on quantity (iv); local-content law = share of local parts and labour (i); local-operating law = limits on how, when or where retailing is done (vi); standards = certification rules (iii); boycott = refusal to buy (v). Note: the book's printed key says (2); the correct answer is (3) because only it gives a–ii, b–iv, c–i, d–vi, e–iii, f–v. Option (2) even matches tariff to retail constraints.",
+   "pid": null
+  },
+  {
+   "n": 42,
+   "label": "Jul 2018",
+   "q": "Match the items of List-II with List-I which are related to personal selling process.\nList I: (a) Prospecting | (b) Preapproach | (c) Presentation | (d) Post sales services\nList II: (i) Attention, Interest, Desire, Action | (ii) Identifying profiles, leads, records and qualifying capability and willingness | (iii) Reduce dissonance, build goodwill | (iv) Information, habits, preferences",
+   "o": [
+    "a–i, b–iii, c–iv, d–ii",
+    "a–iii, b–iv, c–ii, d–i",
+    "a–ii, b–iv, c–i, d–iii",
+    "a–iv, b–iii, c–ii, d–i"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "Prospecting = finding and qualifying leads (ii); preapproach = learning the prospect's information, habits and preferences (iv); presentation follows the AIDA model (i); post-sale service reduces dissonance and builds goodwill (iii). Note: the book's printed key says (2); the correct answer is (3) because it is the only code with a–ii, b–iv, c–i, d–iii.",
+   "pid": null
+  },
+  {
+   "n": 43,
+   "label": "Jul 2018",
+   "q": "Which of the following is not an approach to the Capital Structure?",
+   "o": [
+    "Gross Profit Approach",
+    "Net Operating Income Approach",
+    "Net Income Approach",
+    "Modigliani and Miller Approach"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "The capital structure theories are Net Income, Net Operating Income, Traditional and Modigliani-Miller. There is no 'Gross Profit Approach'.",
+   "pid": null
+  },
+  {
+   "n": 44,
+   "label": "Jul 2018",
+   "q": "Which one of the following methods of Capital Budgeting assumes that cash-inflows are reinvested at the project's rate of return?",
+   "o": [
+    "Net Present Value",
+    "Accounting Rate of Return",
+    "Internal Rate of Return",
+    "Discounted Pay Back Period"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "IRR implicitly assumes interim cash flows are reinvested at the IRR itself. NPV assumes reinvestment at the cost of capital, which is why NPV is considered more realistic.",
+   "pid": null
+  },
+  {
+   "n": 45,
+   "label": "Jul 2018",
+   "q": "Cost of Equity Share Capital is more than cost of Debt because:",
+   "o": [
+    "Equity shares are not easily saleable.",
+    "Equity shares do not provide the fixed dividend rate.",
+    "Generally the face value of equity shares is less than the face value of debentures.",
+    "Equity shares have high risk than debts."
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "Equity holders are paid last and get no fixed return, so they bear more risk and demand a higher return. Debt is also cheaper because interest is tax-deductible.",
+   "pid": null
+  },
+  {
+   "n": 46,
+   "label": "Jul 2018",
+   "q": "Negative Net Working Capital implies that:",
+   "o": [
+    "Long-term funds have been used for fixed assets.",
+    "Short-term funds have been used for fixed assets.",
+    "Long-term funds have been used for current assets.",
+    "Short-term funds have been used for current assets."
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Negative NWC means current liabilities exceed current assets. So part of the short-term funds has gone into long-term (fixed) assets, which is a risky mismatch.",
+   "pid": null
+  },
+  {
+   "n": 47,
+   "label": "Jul 2018",
+   "q": "Which of the following is an implicit cost of increasing proportion of debt of a company?",
+   "o": [
+    "P.E. Ratio of the company would increase.",
+    "Rate of return of the company would decrease.",
+    "Tax-shield would not be available on new debts.",
+    "Equity shareholders would demand higher return."
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "Explicit cost of debt is its interest. The hidden (implicit) cost is that more debt raises financial risk, so equity holders demand a higher return, pushing up the cost of equity.",
+   "pid": null
+  },
+  {
+   "n": 48,
+   "label": "Jul 2018",
+   "q": "Profitability Index of a Project is the ratio of present value of cash inflows to:",
+   "o": [
+    "Total cash inflows",
+    "Total cash outflows",
+    "Present value of cash outflows",
+    "Initial cost minus Depreciation"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "PI = PV of cash inflows / PV of cash outflows. Accept the project if PI > 1.",
+   "pid": null
+  },
+  {
+   "n": 49,
+   "label": "Jul 2018",
+   "q": "Which one of the following statements is false?",
+   "o": [
+    "Effective dividend policy is an important tool to achieve the goal of wealth maximisation.",
+    "According to Walter, the optimal pay-out ratio for a growth firm is 100%.",
+    "MM model asserts that the value of the firm is not affected whether the firm pays dividend or not.",
+    "'Bird-in-the-hand theory' in reference to dividend decision has been developed by Myron Gordon."
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "In Walter's model a growth firm (r > k) maximises value by retaining everything, so its optimal payout is 0%, not 100%. 100% payout is optimal for a declining firm (r < k).",
+   "pid": null
+  },
+  {
+   "n": 50,
+   "label": "Jul 2018",
+   "q": "Which one of the following statements defines the correct meaning of the term \"boundary spanning\"?",
+   "o": [
+    "It refers to an obligation of an individual, firm or institution to account for its activities and accept responsibility for them.",
+    "It refers to the process that helps the organization and its employees to link with their external environment through specific activities/functions.",
+    "It refers to the science of morals, principles and rules of conduct.",
+    "It refers to multiculturism management."
+   ],
+   "a": 1,
+   "u": 6,
+   "e": "Boundary spanning means roles and activities (purchasing, PR, sales, liaison) that connect the organisation with its external environment. Option (1) is accountability and (3) is ethics.",
+   "pid": null
+  },
+  {
+   "n": 51,
+   "label": "Jul 2018",
+   "q": "The VRIO framework, used in HR function in today's era, refers to four criteria. Identify the correct code which stands as correct explanation to VRIO as proposed by Barney.",
+   "o": [
+    "Valence - Recruiting - Industrial relations - Opportunities",
+    "Vision - Rewards - Improvements - Options",
+    "Value - Rarity - Imitability - Organization",
+    "Versatile - Resource - Information - Outsourcing"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "Barney's VRIO tests whether a resource (including human capital) is Valuable, Rare, costly to Imitate and supported by the Organisation. Only then does it give sustained competitive advantage.",
+   "pid": null
+  },
+  {
+   "n": 52,
+   "label": "Jul 2018",
+   "q": "Assertion (A): Induction is an informal information sharing session on miscellaneous issues in an organization.\nReasoning (R): The rationale of induction is to ensure effective integration of staff into or across the organization for their mutual benefit.",
+   "o": [
+    "Assertion (A) and Reasoning (R) both are correct and (R) is correct explanation of (A).",
+    "Assertion (A) and Reasoning (R) both are correct but (R) is not the correct explanation of (A).",
+    "Assertion (A) is correct statement but Reasoning (R) is an incorrect statement.",
+    "Assertion (A) is an incorrect statement but Reasoning (R) is a correct statement."
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "R is right: induction is meant to integrate new staff into the organisation. Note: induction is usually described as a planned, formal programme rather than an informal session, so A is doubtful and (4) is arguably better; the printed key says (1).",
+   "pid": null
+  },
+  {
+   "n": 53,
+   "label": "Jul 2018",
+   "q": "Match the items of List-II with the items of List-I pertaining to the ranking methods used in performance management systems.\nList I (Ranking methods): (a) Simple ranking | (b) Alternation ranking | (c) Paired comparison | (d) Forced distribution\nList II (Methodology): (i) Based on overall performance | (ii) Ends up with predetermined number of people in each group | (iii) Based on particular trait only for quantity/quality of work | (iv) Based on a trait or a set of trait and avoids central tendency",
+   "o": [
+    "a–ii, b–iii, c–iv, d–i",
+    "a–i, b–iv, c–iii, d–ii",
+    "a–iv, b–ii, c–i, d–iii",
+    "a–iii, b–i, c–ii, d–iv"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "Simple ranking orders employees on overall performance (i), and forced distribution puts a set number of people into each group (ii). Note: on these two anchors option (2) fits best; the printed key says (3), which gives forced distribution (iii), so treat the key with caution.",
+   "pid": null
+  },
+  {
+   "n": 54,
+   "label": "Jul 2018",
+   "q": "Assertion (A): Compensation has two vital domains economic concept and psychological concept.\nReasoning (R): Compensation basically represents an employment contract.",
+   "o": [
+    "(A) is correct and (R) is right explanation of (A).",
+    "(A) is correct but (R) is not the right explanation of (A).",
+    "(A) is correct but (R) is incorrect.",
+    "(A) is incorrect but (R) is correct."
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Compensation is an economic exchange (pay for work) and also a psychological contract (expectations, fairness, recognition). Because it is an employment contract it carries both economic and psychological terms, so the key treats R as explaining A.",
+   "pid": null
+  },
+  {
+   "n": 55,
+   "label": "Jul 2018",
+   "q": "Which of the following is not the primary objective of industrial relations and labour laws?",
+   "o": [
+    "Maintaining social equity",
+    "Providing credit facilities to industries",
+    "International uniformity",
+    "Promoting economic growth"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "Labour laws aim at social justice/equity, national economic growth and, through ILO conventions, a degree of international uniformity in labour standards. Note: providing credit to industries has nothing to do with labour law, so (2) is the more defensible answer; the printed key says (3).",
+   "pid": null
+  },
+  {
+   "n": 56,
+   "label": "Jul 2018",
+   "q": "Assertion (A): In real terms, workers' participation in management has failed in India.\nReasoning (R): There is lack of attitudinal change, multiplicity of unions and absence of a procedure to determine a sole bargaining agent in an organization.",
+   "o": [
+    "(A) is correct and (R) is correct explanation of (A).",
+    "(A) is correct but (R) is not the correct explanation of (A).",
+    "(A) is correct but (R) is incorrect.",
+    "(A) is incorrect but (R) is correct."
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Schemes like works committees and joint management councils have largely remained on paper in India. The usual reasons given are poor attitudes on both sides, many rival unions and no system to choose a sole bargaining agent, so R explains A.",
+   "pid": null
+  },
+  {
+   "n": 57,
+   "label": "Jul 2018",
+   "q": "Which one of the following is not the function of NABARD?",
+   "o": [
+    "To provide refinance assistance by way of short term credit to state cooperative banks and regional rural banks, etc., approved by the RBI for some specific purposes.",
+    "To undertake inspection of cooperative societies other than primary cooperative societies and RRBs.",
+    "To promote research in various aspects of the problems of urban development.",
+    "To subscribe to share capital or invest in securities of any institution concerned with agricultural and rural development."
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "NABARD (1982) is the apex body for agriculture and rural development. It refinances, inspects and invests in rural institutions; urban development research is outside its mandate.",
+   "pid": null
+  },
+  {
+   "n": 58,
+   "label": "Jul 2018",
+   "q": "Which one of the following financial institutions co-ordinates the functions and operations of all the financial institutions into a single integrated financial structure so that each may contribute to the growth of the economy?",
+   "o": [
+    "IFCI",
+    "UTI",
+    "IDBI",
+    "SIDBI"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "Under the IDBI Act, 1964, IDBI was set up as the apex development finance institution to coordinate the working of other term-lending institutions. Note: the book's printed key says (2); the correct answer is (3) because UTI was a mutual fund, not a coordinating apex body. Now (FY 2025-26): IDBI became a bank in 2004 and is no longer the apex DFI.",
+   "pid": null
+  },
+  {
+   "n": 59,
+   "label": "Jul 2018",
+   "q": "Assertion (A): The Reserve Bank of India is entrusted with the management of the public debt and issue of new loans and treasury bills on behalf of the central and state Governments.\nReasoning (R): The Governor and the Deputy Governors of Reserve Bank of India are appointed by the Central Government.",
+   "o": [
+    "(A) is correct but (R) is not correct.",
+    "(A) and (R) both are correct but (R) is not the right explanation of (A).",
+    "(A) and (R) both are correct and (R) is the right explanation of (A).",
+    "(A) and (R) both are not correct."
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "As banker to government, RBI manages public debt and issues G-secs and T-bills. Its Governor and Deputy Governors are appointed by the Central Government (Sec 8, RBI Act). Both are true, but the appointment rule does not explain the debt-management role.",
+   "pid": null
+  },
+  {
+   "n": 60,
+   "label": "Jul 2018",
+   "q": "__________ refers to the process of removing or stripping the legal status of a currency.",
+   "o": [
+    "Digitisation",
+    "Financial Inclusion",
+    "Demonetisation",
+    "Micro finance"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "Demonetisation withdraws the legal tender status of a currency unit, as India did with old Rs 500 and Rs 1,000 notes on 8 November 2016.",
+   "pid": null
+  },
+  {
+   "n": 61,
+   "label": "Jul 2018",
+   "q": "Which one of the following is not the objective of UTI?",
+   "o": [
+    "To mobilise savings of the community by offering savers the triple benefits of safety, liquidity and profitability of investments.",
+    "To channelise the pooled savings into productive outlets.",
+    "To provide finance under hire purchase finance and housing finance to its members.",
+    "To give every one a chance to indirectly own shares and securities in a large number of select companies."
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "UTI (1964) was set up to pool small savings, invest them in securities, and give small investors safety, liquidity, returns and indirect ownership of many companies. Note: the book's printed key says (4); the correct answer is (3) because hire-purchase and housing finance to members was never UTI's objective, while (4) is one of its stated aims. Now (FY 2025-26): UTI was split in 2003 into SUUTI and UTI Mutual Fund (UTI AMC).",
+   "pid": null
+  },
+  {
+   "n": 62,
+   "label": "Jul 2018",
+   "q": "Which one of the following is the main objective of IFCI?",
+   "o": [
+    "To offer both small and large investors the means of acquiring shares in the widening prosperity resulting from the steady industrial growth of the country.",
+    "To upgrade technology, modernization and to promote marketing of products of small scale sector.",
+    "To serve as the apex institution for term finance for industry with coordination, regulation and supervision of the working of other financial institution.",
+    "To provide medium and long term financial assistance to industrial undertakings, particularly in those circumstances in which banking accommodation is inappropriate or resort to capital market is impracticable."
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "IFCI (1948), India's first DFI, was set up to give medium and long-term loans to industry where bank credit was unsuitable or capital-market funding was impractical. Note: the book's printed key says (3); the correct answer is (4) because (3) describes IDBI's apex coordinating role, while (1) is UTI and (2) is SIDBI.",
+   "pid": null
+  },
+  {
+   "n": 63,
+   "label": "Jul 2018",
+   "q": "Match the items of List-II with the items of List-I.\nList I: (a) Term finance | (b) Refinance | (c) Financial inclusion | (d) Venture capital\nList II: (i) Providing finance to new or existing industrial units for encouraging commercial application of technology/expansion | (ii) Delivering of banking services at affordable cost to the vast sections of disadvantaged and low income groups | (iii) Providing replenishment finance to eligible institutions for their loans to industrial concerns | (iv) Providing finance to the borrowers for expansion and modernization of plant and equipment",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–i, b–ii, c–iv, d–iii",
+    "a–iv, b–iii, c–ii, d–i",
+    "a–iv, b–iii, c–i, d–ii"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "Term finance funds expansion and modernisation (iv); refinance replenishes lenders for loans already given (iii); financial inclusion brings affordable banking to the poor (ii); venture capital backs new technology ventures (i).",
+   "pid": null
+  },
+  {
+   "n": 64,
+   "label": "Jul 2018",
+   "q": "Assertion (A): An export processing zone is different from free trade zone as it promotes units primarily devoted to exports.\nReasoning (R): Goods imported to a free trade zone may be re-exported without any processing, in the same form. But, goods exported by units in an EPZ are expected to have undergone some value addition by manufacturing/processing.",
+   "o": [
+    "(A) is correct and (R) is correct explanation of (A).",
+    "(A) is correct but (R) is not the correct explanation of (A).",
+    "(A) is correct but (R) is incorrect.",
+    "(A) is incorrect but (R) is correct."
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "A free trade zone allows goods to be stored and re-exported as they are, whereas EPZ units must manufacture/process for export (value addition). That difference is exactly why EPZs are export-production zones, so R explains A. (India later converted EPZs into SEZs.)",
+   "pid": null
+  },
+  {
+   "n": 65,
+   "label": "Jul 2018",
+   "q": "Match the items of List-II with the items of List-I relating to liberalisation of agricultural trade.\nList I: (a) Tariffication | (b) Prohibited subsidies | (c) Actionable subsidies | (d) Non-actionable subsidies\nList II: (i) They have demonstrably adverse effects on other member countries | (ii) They act on goods which are contingent upon export performance | (iii) Replacement of existing non-tariff restrictions | (iv) For industrial research in disadvantaged regions",
+   "o": [
+    "a–ii, b–iii, c–i, d–iv",
+    "a–iv, b–i, c–ii, d–iii",
+    "a–iii, b–ii, c–i, d–iv",
+    "a–ii, b–iv, c–iii, d–i"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Tariffication converts non-tariff barriers into tariffs (iii); prohibited (red) subsidies are tied to export performance (ii); actionable (amber) subsidies are those shown to harm other members (i); non-actionable (green) subsidies covered research and regional aid (iv).",
+   "pid": null
+  },
+  {
+   "n": 66,
+   "label": "Jul 2018",
+   "q": "Match the items of List-II with the items of List-I relating to WTO impact.\nList I: (a) NAMA | (b) GATS | (c) TRIMs | (d) TRIPs\nList II: (i) Liberalisation of international investments | (ii) Includes industrial goods, textile, jewellery, fish and fisheries product manufacturing industries | (iii) Liberalisation of trade in goods and services | (iv) Provides monopoly power to owners of intellectual property",
+   "o": [
+    "a–ii, b–i, c–iv, d–iii",
+    "a–iv, b–ii, c–iii, d–i",
+    "a–ii, b–iii, c–i, d–iv",
+    "a–iii, b–ii, c–iv, d–i"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "NAMA (Non-Agricultural Market Access) covers industrial goods, textiles, jewellery and fish products (ii); GATS liberalises trade in services (iii); TRIMs deals with trade-related investment measures (i); TRIPs gives exclusive rights to IP owners (iv).",
+   "pid": null
+  },
+  {
+   "n": 67,
+   "label": "Jul 2018",
+   "q": "The statements relate to the type of transactions recorded in the current/capital accounts of the Balance of Payments. Indicate the correct code of the statements being correct or incorrect.\nStatement (I): The capital account consists of long-term capital transactions only.\nStatement (II): The current account includes all transactions which give rise to or use up national income.",
+   "o": [
+    "Both the statements are correct.",
+    "Both the statements are incorrect.",
+    "Statement (I) is correct while Statement (II) is incorrect.",
+    "Statement (I) is incorrect while Statement (II) is correct."
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "The capital account records both short-term and long-term capital flows, so I is wrong. The key also rejects II because the current account covers trade, services, income and transfers, and unilateral transfers do not create or use national income. Trap: II looks right at first sight, so many treat (4) as the answer.",
+   "pid": null
+  },
+  {
+   "n": 68,
+   "label": "Jul 2018",
+   "q": "Select the correct code of the following statements being correct or incorrect.\nStatement (I): International liquidity encompasses the international reserves only.\nStatement (II): International liquidity covers only official holdings of gold, foreign exchange, SDRs and reserve position in the IMF available for the settlement of the international transactions.",
+   "o": [
+    "Both the statements are correct.",
+    "Both the statements are incorrect.",
+    "Statement (I) is correct while Statement (II) is incorrect.",
+    "Statement (I) is incorrect while Statement (II) is correct."
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "In the narrow (IMF) sense, international liquidity means a country's official reserves: gold, foreign exchange, SDRs and its reserve position in the IMF. Statement II simply lists those reserves, so both statements say the same thing.",
+   "pid": null
+  },
+  {
+   "n": 69,
+   "label": "Jul 2018",
+   "q": "Match the items of List-II with the items of List-I. The items relate to International Trade Theories.\nList I: (a) Comparative Cost Theory | (b) Opportunity Cost Theory | (c) Factor Endowment Theory | (d) Absolute Cost Theory\nList II: (i) Adam Smith | (ii) Gottfried Haberler | (iii) David Ricardo | (iv) Eli Heckscher and Bertil Ohlin",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–iii, b–ii, c–iv, d–i",
+    "a–iv, b–iii, c–ii, d–i",
+    "a–i, b–iv, c–iii, d–ii"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "Ricardo gave comparative cost (iii), Haberler restated it as opportunity cost (ii), Heckscher-Ohlin gave factor endowment (iv), and Adam Smith gave absolute advantage (i).",
+   "pid": null
+  },
+  {
+   "n": 70,
+   "label": "Jul 2018",
+   "q": "Which one of the following is not the guiding principle of the World Bank regarding its lending operations?",
+   "o": [
+    "Proper assessment of the repayment prospects of loans.",
+    "Lending should be only for specific projects which are economically and technically sound and of a high priority nature.",
+    "The lending should be to enable a country to meet foreign exchange content of the project cost.",
+    "The bank does expect the borrowing country to spend the loan in a particular country."
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "The World Bank does not tie its loans: borrowers may spend the proceeds in any member country (through competitive bidding). The other three are its stated lending principles.",
+   "pid": null
+  },
+  {
+   "n": 71,
+   "label": "Jul 2018",
+   "q": "Total return on a security is equal to the following:",
+   "o": [
+    "(Periodic cash receipts + Capital gains) / Purchase price of the security",
+    "(Periodic cash receipts + Capital gains) / Current market price of the security",
+    "Periodic cash receipts / Current market price of the security",
+    "(Periodic cash receipts - Capital gains) / Purchase price of the security"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Total return combines income (dividend/interest) and price change, divided by the investment value. Note: the standard holding-period formula divides by the purchase (beginning) price, i.e. option (1); the printed key says (2).",
+   "pid": null
+  },
+  {
+   "n": 72,
+   "label": "Jul 2018",
+   "q": "Risk of a portfolio can be minimised by which one of the following?",
+   "o": [
+    "Combining two securities having perfect positive correlation in their expected returns.",
+    "Combining two securities having perfect negative correlation in their expected returns.",
+    "Combining two securities having partially positive correlation in their expected returns.",
+    "Combining two securities having partially negative correlation in their expected returns."
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "With correlation = -1, gains in one security exactly offset losses in the other, so with the right weights portfolio risk can be brought to zero. Perfect positive correlation gives no diversification benefit.",
+   "pid": null
+  },
+  {
+   "n": 73,
+   "label": "Jul 2018",
+   "q": "The certificate which evidences an unsecured corporate debt of short-term maturity, is known as:",
+   "o": [
+    "Certificate of Deposit",
+    "Short-term loan certificate",
+    "Treasury Bill",
+    "Commercial paper"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "Commercial paper is an unsecured short-term promissory note issued by companies. A CD is issued by banks and a T-bill by the government.",
+   "pid": null
+  },
+  {
+   "n": 74,
+   "label": "Jul 2018",
+   "q": "Which of the following statements are false? Indicate the correct code.\n(a) Grey market is a market for dealing in listed securities.\n(b) OTCEI is mainly intended for big investors.\n(c) Insider Trading is legally permitted in the capital market.\n(d) The device adopted to make profit out of the differences in prices of a security in two different markets is called 'arbitrage'.",
+   "o": [
+    "(a), (b), (c)",
+    "(a), (b), (d)",
+    "(a), (b), (c), (d)",
+    "(b), (c), (d)"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "(a) is false: the grey market deals in shares before they are listed. (b) is false: OTCEI was meant for small companies and investors. (c) is false: insider trading is banned by SEBI. (d) correctly defines arbitrage.",
+   "pid": null
+  },
+  {
+   "n": 75,
+   "label": "Jul 2018",
+   "q": "Which of the following statements are false? Indicate the correct code.\n(a) Share capital issued by a company for the first time is known as venture capital.\n(b) All Venture Capital Funds in India are promoted by the Government.\n(c) In addition to capital, venture capitalists provide managerial and technical support also to the assisted firms.\n(d) Benefits from venture capital financing can be realised in long run only.",
+   "o": [
+    "(a), (b) and (d)",
+    "(a) and (b)",
+    "(b), (c) and (d)",
+    "(c) and (d)"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "(a) is false: the first issue of shares is an IPO, not venture capital. (b) is false: many Indian VC funds are private or foreign. (c) and (d) are true because VCs offer hands-on support and their returns come after several years.",
+   "pid": null
+  },
+  {
+   "n": 76,
+   "label": "Jul 2018",
+   "q": "Match the items of List-II with the items of List-I.\nList I: (a) Liquidity Risk | (b) Business Risk | (c) Financial Risk | (d) Inflation Risk\nList II: (i) Risk related to purchasing power of income | (ii) Risk related to firm's capital structure | (iii) Risk related to inability to pay its dues on time | (iv) Risk related to fluctuation in profits",
+   "o": [
+    "a–ii, b–iii, c–iv, d–i",
+    "a–i, b–iv, c–iii, d–ii",
+    "a–iii, b–ii, c–iv, d–i",
+    "a–iii, b–iv, c–ii, d–i"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "Liquidity risk = inability to pay dues on time (iii); business risk = variability of operating profit (iv); financial risk comes from debt in the capital structure (ii); inflation risk = loss of purchasing power (i).",
+   "pid": null
+  },
+  {
+   "n": 77,
+   "label": "Jul 2018",
+   "q": "These statements relate to channel strategies of products/services.\nStatement (I): Designing a distribution system for a service (for-profit or non-business context) involves to select the parties only through which ownership will pass.\nStatement (II): The ownership channel for most of the services is long and quite complex because of inseparability characteristic.\nStatement (III): Short channels usually mean more control on the part of the seller.\nIdentify the correct code of the statements being correct or incorrect.",
+   "o": [
+    "Statements (I) and (II) are correct but (III) is not correct.",
+    "Statements (I) and (III) are correct but (II) is not correct.",
+    "Statements (I) and (II) are not correct but (III) is correct.",
+    "Statements (I), (II) and (III) all are not correct."
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "Because services are inseparable (produced and consumed together), their channels are usually short and direct, so II is wrong; service distribution also involves location and access, not only ownership transfer, so I is doubtful. Short channels do give the seller more control, so III is right. Note: on this reasoning (3) fits best; the printed key says (1).",
+   "pid": null
+  },
+  {
+   "n": 78,
+   "label": "Jul 2018",
+   "q": "An enormous collection of data on various topics from a variety of internal and external sources, compiled by a firm for its own use or for use by its clients, is called:",
+   "o": [
+    "Data-base",
+    "Data warehouse",
+    "Data mining",
+    "M.I.S."
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "A huge store of data from many internal and external sources, built for analysis, is a data warehouse; data mining is the analysis of it. Note: the book's printed key says (4); the correct answer is (2) because an MIS is a system that delivers reports to managers, not the large data collection itself.",
+   "pid": null
+  },
+  {
+   "n": 79,
+   "label": "Jul 2018",
+   "q": "Statement (I): A form of non-store retailing that uses advertising to contact consumers who, in turn, purchase products without visiting a retail store is called Direct selling.\nStatement (II): A form of non-store retailing in which personal contact between a sales person and a consumer occurs away from a retail store is called Direct Marketing.\nIn the light of above statements, identify the correct code of statements being correct or incorrect.",
+   "o": [
+    "Statement (I) is correct but Statement (II) is not correct.",
+    "Statement (I) is not correct but Statement (II) is correct.",
+    "Both the statements are correct.",
+    "Both the statements are not correct."
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "The two definitions are swapped. Using advertising so that people buy without visiting a store is direct marketing, and face-to-face selling away from a store is direct selling. Note: the book's printed key says (3); the correct answer is (4) because each statement attaches the wrong name to the definition, so both are incorrect.",
+   "pid": null
+  },
+  {
+   "n": 80,
+   "label": "Jul 2018",
+   "q": "34% of the customers who fall in one of the categories of diffusion process who are deliberate customers to accept an innovation just before the average adopter in a social system. Such customers who are above average in social and economic measures, rely quite a bit on advertisements and salesmen are known as:",
+   "o": [
+    "Early Adopters",
+    "Early Majority",
+    "Late Majority",
+    "Late Adopters"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "In Rogers' diffusion model the 'deliberate' 34% who adopt just before the average member are the early majority. Note: the book's printed key says (1); the correct answer is (2) because early adopters are only 13.5% and are respected opinion leaders, not deliberate buyers.",
+   "pid": null
+  },
+  {
+   "n": 81,
+   "label": "Jul 2018",
+   "q": "The G. E. Business Model is explained on which one of the following parameters?",
+   "o": [
+    "Market Attractiveness and Business Position.",
+    "Business Attractiveness and Market Position.",
+    "Industry Growth rate and Company's Market share.",
+    "Company's Growth rate and Industry's Position."
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "The GE-McKinsey nine-cell matrix uses industry (market) attractiveness and business strength or competitive position. Note: the book's printed key says (3); the correct answer is (1) because industry growth rate and market share are the axes of the BCG matrix, not the GE model.",
+   "pid": null
+  },
+  {
+   "n": 82,
+   "label": "Jul 2018",
+   "q": "A reduction from the list price that is offered by a seller to buyers in payment for marketing functions the buyers will perform is known as:",
+   "o": [
+    "Trade Discount",
+    "Functional Discount",
+    "Cash Discount",
+    "Both Trade and Functional Discount"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "A discount given to channel members (wholesalers, retailers) for performing functions like selling, storing and record-keeping is a trade discount. Note: Kotler says the same discount is 'also called' a functional discount, so (4) is arguably better; the printed key says (1).",
+   "pid": null
+  },
+  {
+   "n": 83,
+   "label": "Jul 2018",
+   "q": "Match the items of List-II with the items of List-I relating to Personnel Management (PM) and Human Resource Management (HRM).\nList I: (a) Focus of PM | (b) Focus of HRM | (c) Philosophy of PM | (d) Philosophy of HRM\nList II: (i) Development attitude by making people contribute their best | (ii) Exercising it as a functional area of management | (iii) Exercising it as humane management | (iv) Profit maximization by controlling people",
+   "o": [
+    "a–ii, b–iii, c–iv, d–i",
+    "a–iii, b–ii, c–i, d–iv",
+    "a–iv, b–i, c–ii, d–iii",
+    "a–i, b–iii, c–iv, d–ii"
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "PM is run as one functional area (ii) with a control-for-profit philosophy (iv). HRM is run as humane management of people (iii) with a developmental philosophy that helps people give their best (i).",
+   "pid": null
+  },
+  {
+   "n": 84,
+   "label": "Jul 2018",
+   "q": "Select the correct code of the following statements being correct or incorrect.\nI. Strategic HRM focuses on specific organizational intentions about what needs to be done while HR strategies focus on long-term issues only.\nII. Strategic HRM focuses on macro concerns such as structure and culture while HR strategy focuses on specific issues assigned.\nIII. Human Resource strategy decisions are derived from strategic HRM.",
+   "o": [
+    "Statements I and II are correct while III is incorrect.",
+    "Statements II and III are correct while I is incorrect.",
+    "Statements I and III are correct while II is incorrect.",
+    "All the statements are correct."
+   ],
+   "a": 3,
+   "u": 6,
+   "e": "Strategic HRM is the broad, macro approach (structure, culture, fit with business strategy); specific HR strategies flow from it and deal with particular issues. The key accepts all three statements. Trap: statement I's 'long-term issues only' wording looks odd, but the key still marks it correct.",
+   "pid": null
+  },
+  {
+   "n": 85,
+   "label": "Jul 2018",
+   "q": "Which of the following code represents the full form of the term \"BARS\" in performance management systems?",
+   "o": [
+    "Business Appraisal & Rating Systems.",
+    "Balanced Assessment Reviewing Scorecard.",
+    "Behaviourally Anchored Rating Scale.",
+    "Benchmarking Appraisal Reviewing Strategy."
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "BARS = Behaviourally Anchored Rating Scale. It combines critical incidents with rating scales, so each scale point is tied to a specific example of behaviour.",
+   "pid": null
+  },
+  {
+   "n": 86,
+   "label": "Jul 2018",
+   "q": "Match the items of List-II with the items of List-I relating to training.\nList I: (a) Andragogy | (b) Pedagogy | (c) Terminal behaviour | (d) Training impediments\nList II: (i) Strategies or styles of instructions | (ii) Ultimate knowledge level with which trainee leaves the training sessions | (iii) Lack of commitment of management and scarcity of resources in training | (iv) Art and science of training the adults",
+   "o": [
+    "a–i, b–iv, c–iii, d–ii",
+    "a–ii, b–iii, c–i, d–iv",
+    "a–iv, b–i, c–ii, d–iii",
+    "a–iii, b–ii, c–iv, d–i"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "Andragogy is the art and science of teaching adults (iv); pedagogy concerns instructional strategies/styles (i); terminal behaviour is what the trainee knows at the end (ii); impediments are barriers like weak management support and few resources (iii).",
+   "pid": null
+  },
+  {
+   "n": 87,
+   "label": "Jul 2018",
+   "q": "Which of the following statements does not stand as a principle of compensation administration?",
+   "o": [
+    "An enterprise should have a clear-cut plan to determine differential pay level in terms of divergent job requirements.",
+    "People and jobs should never be mingled.",
+    "The compensation system should be designed with subjectivity with respect to individual skill sets exercised from time to time.",
+    "There should be established wage grievance handling procedures."
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "Sound compensation administration should be objective, based on job evaluation, with clear differentials and a grievance system. Designing pay 'with subjectivity' contradicts this.",
+   "pid": null
+  },
+  {
+   "n": 88,
+   "label": "Jul 2018",
+   "q": "Match the items of List-II with the items of List-I relating to industrial relations.\nList I: (a) Healthy labour-management relations | (b) Industrial Peace Law | (c) Industrial Democracy | (d) National Commission on Labour, 1969\nList II: (i) Industrial Disputes Act | (ii) Guiding principles for a grievance procedure | (iii) Workers' participation in management | (iv) Voluntary arbitration and responsible trade union",
+   "o": [
+    "a–iv, b–i, c–iii, d–ii",
+    "a–ii, b–iii, c–iv, d–i",
+    "a–iii, b–i, c–iv, d–ii",
+    "a–ii, b–iv, c–i, d–iii"
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Healthy relations rest on strong, responsible unions and voluntary arbitration (iv); the Industrial Disputes Act, 1947 is the industrial peace law (i); industrial democracy means workers' participation (iii); the First National Commission on Labour (1969) set out grievance-procedure guidelines (ii). Now (FY 2025-26): the ID Act has been replaced by the Industrial Relations Code, 2020, in force since 21 November 2025.",
+   "pid": null
+  },
+  {
+   "n": 89,
+   "label": "Jul 2018",
+   "q": "In recent years which among the following countries has been the largest source of foreign investment in India?",
+   "o": [
+    "Australia",
+    "Japan",
+    "China",
+    "Mauritius"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "Thanks to the India-Mauritius tax treaty, Mauritius was the largest source of FDI equity inflows for many years up to the time of this paper. Now (FY 2025-26): Singapore has been the top source in recent years, with Mauritius and the USA close behind, and the treaty route was tightened from 2017.",
+   "pid": null
+  },
+  {
+   "n": 90,
+   "label": "Jul 2018",
+   "q": "Assertion (A): The Government of India has been opening up domestic market to foreign players in baby steps.\nReasoning (R): Allowing foreign firms free play in India's retail sector has always been a political hot potato.",
+   "o": [
+    "(A) and (R) both are correct; and (R) is the right explanation of (A).",
+    "(A) and (R) both are correct; but (R) is not the right explanation of (A).",
+    "(A) and (R) both are incorrect.",
+    "(A) is correct; but (R) is incorrect."
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Retail FDI was opened step by step (single-brand first, multi-brand later with conditions) because foreign entry in retail is politically sensitive owing to fears for small traders. So R explains the gradual pace in A. Now (FY 2025-26): single-brand retail allows 100% FDI (automatic route), while multi-brand retail is capped at 51% with government approval.",
+   "pid": null
+  },
+  {
+   "n": 91,
+   "label": "Jul 2018",
+   "q": "Select the correct code of the following statements being correct or incorrect.\nStatement (I): A Global Depositary Receipt (GDR) is a bank certificate issued in more than one country for shares in a foreign company.\nStatement (II): A GDR is very similar to American Depositary Receipt (ADR).\nStatement (III): GDRs are called EDRs when private markets are attempting to obtain Euros.",
+   "o": [
+    "Statements (I), (II) and (III) are correct.",
+    "Statements (I) and (II) are correct but (III) is incorrect.",
+    "Statements (I) and (III) are correct but (II) is incorrect.",
+    "Statements (II) and (III) are correct but (I) is incorrect."
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "A GDR is a depositary bank's certificate representing a foreign company's shares, traded in several markets. It works like an ADR (which trades only in the US), and when issued to raise euros it is called a European Depositary Receipt (EDR).",
+   "pid": null
+  },
+  {
+   "n": 92,
+   "label": "Jul 2018",
+   "q": "In December 1999, European commission members signed a treaty that committed them to adopting a common currency known as Euro. This is better known as:",
+   "o": [
+    "Treaty of Rome",
+    "Treaty of Maastricht",
+    "Treaty of Lisbon",
+    "Treaty of London"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "The Maastricht Treaty (Treaty on European Union) set up economic and monetary union and the euro. Note: it was agreed in December 1991 and signed in February 1992, so the question's '1999' is a misprint (the euro itself was launched in January 1999). Rome (1957) created the EEC and Lisbon (2007) reformed the EU.",
+   "pid": null
+  },
+  {
+   "n": 93,
+   "label": "Jul 2018",
+   "q": "Select the correct code of the following statements being correct or incorrect.\nStatement (I): The 'law of one price' states that in competitive markets free of transportation costs and barriers to trade, identical products sold in different countries must sell for the same price when their price is expressed in terms of the same currency.\nStatement (II): An 'Efficient market' has no impediments to the free flow of goods and services, such as trade barriers.",
+   "o": [
+    "Statement (I) is correct but (II) is incorrect.",
+    "Statement (II) is correct but (I) is incorrect.",
+    "Both statements (I) and (II) are correct.",
+    "Both statements (I) and (II) are incorrect."
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "The law of one price (the basis of PPP) says identical goods cost the same everywhere in a common currency when there are no transport costs or barriers. In this international-trade sense an efficient market is one with no such impediments, so both statements are correct.",
+   "pid": null
+  },
+  {
+   "n": 94,
+   "label": "Jul 2018",
+   "q": "Which among the following is not a correct statement regarding patent?",
+   "o": [
+    "A patent is a legal protection granted for an invention that is new, non-obvious and useful.",
+    "The patent grants the patent holder the exclusive right to make use or sell the patented products or process.",
+    "The exclusive purpose of the patent system is to benefit the patent holder.",
+    "The Indian Patent Act, 1970, was amended and made effective from January 1, 2005."
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "A patent system also serves the public: the inventor gets a limited monopoly in exchange for disclosing the invention, which spreads technology and encourages innovation. So it is not meant only to benefit the patent holder. The 2005 amendment (product patents) came into effect from 1 January 2005.",
+   "pid": null
+  },
+  {
+   "n": 95,
+   "label": "Jul 2018",
+   "q": "Which one of the following is agricultural income under the Income Tax Act, 1961?",
+   "o": [
+    "Interest on arrears of rent in respect of agricultural land.",
+    "Interest received by a money-lender in the form of agricultural produce.",
+    "Income from sale of trees of forest which are of spontaneous growth and in relation to which forestry operations alone are performed.",
+    "Interest on capital received by a partner from the firm engaged in agricultural operations."
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "Agricultural income must come directly from agricultural land or operations on it. Interest received in produce and sale of spontaneously grown forest trees are not agricultural income. Note: the book's printed key says (1); the correct answer is (4) because a partner's interest, salary or share from a firm earning agricultural income is treated as agricultural income, whereas courts have held that interest on arrears of rent is not (CIT v. Kamakhya Narain Singh).",
+   "pid": null
+  },
+  {
+   "n": 96,
+   "label": "Jul 2018",
+   "q": "Under the Income Tax Act, 1961 \"block of assets\" for the purpose of charging depreciation means:",
+   "o": [
+    "Value of all the assets after depreciation",
+    "Value of all tangible assets after charging depreciation",
+    "Value of all those assets to which one rate of depreciation is applicable",
+    "Gross value of machinery and plant less accumulated depreciation"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "Under Section 2(11), a block of assets is a group of assets of the same class (tangible or intangible) on which the same rate of depreciation applies. Depreciation is charged on the WDV of the whole block, not asset by asset.",
+   "pid": null
+  },
+  {
+   "n": 97,
+   "label": "Jul 2018",
+   "q": "The maximum amount of exemption of compensation received at the time of voluntary retirement U/S 10(10C) of the Income Tax Act, 1961, is:",
+   "o": [
+    "Rs. 1,00,000",
+    "Rs. 2,50,000",
+    "Rs. 5,00,000",
+    "Rs. 10,00,000"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "Section 10(10C) exempts VRS compensation up to Rs 5,00,000, and the exemption can be claimed only once in a lifetime. Now (FY 2025-26): the limit is still Rs 5 lakh.",
+   "pid": null
+  },
+  {
+   "n": 98,
+   "label": "Jul 2018",
+   "q": "Which one of the following statements is not correct with reference to the assessment of firms?",
+   "o": [
+    "All partnership firms formed under the Indian Partnership Act, 1932, are assessed as firms under the Income Tax Act, 1961.",
+    "Income of a firm is taxable at a flat rate of 30% without any exemption.",
+    "Partners' share in the income of a firm is not chargeable to tax in the hands of partners.",
+    "Remuneration paid to partners of a firm (assessed as such) is allowed as deduction subject to statutory limit."
+   ],
+   "a": 1,
+   "u": 10,
+   "e": "A firm pays a flat 30% (plus surcharge and cess) on its total income, but only after allowable deductions and exemptions, so 'without any exemption' is wrong. A partner's share of profit is exempt under Section 10(2A), and remuneration is deductible within the Section 40(b) limits. Now (FY 2025-26): the firm rate is still 30%.",
+   "pid": null
+  },
+  {
+   "n": 99,
+   "label": "Jul 2018",
+   "q": "The due date of first instalment of advance tax by assessees other than companies is:",
+   "o": [
+    "15th April",
+    "15th June",
+    "15th September",
+    "15th December"
+   ],
+   "a": 1,
+   "u": 10,
+   "e": "Advance tax instalments fall on 15 June (15%), 15 September (45%), 15 December (75%) and 15 March (100%). Since 2016-17 the same schedule applies to companies and non-companies alike, so the first instalment is on 15 June.",
+   "pid": null
+  },
+  {
+   "n": 100,
+   "label": "Jul 2018",
+   "q": "Which one of the following items is not allowed as deduction while computing income from business and profession?",
+   "o": [
+    "Fees paid to the lawyer for drafting partnership deed",
+    "Loss due to embezzlement by an employee",
+    "Legal expenses paid to protect the building of the business",
+    "Cost of installing a new telephone"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "Loss from embezzlement by an employee and legal costs to protect existing business assets are revenue expenses and are allowed. The key treats the cost of installing a new telephone as capital expenditure (it creates an asset), so it is not deductible as a revenue expense.",
+   "pid": null
+  }
+ ]
+}

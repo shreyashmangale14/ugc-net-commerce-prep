@@ -1,0 +1,100 @@
+1|9|Sec 4, Contract Act: acceptance is complete against the offeror once the letter is put into the course of transmission (postal rule) — a valid contract arises.
+2|2|Operating profit (before interest & tax, excluding investment income) = 1,00,000 + 1,00,000 tax + 10,000 interest − 10,000 investment income = 2,00,000. As per the official key the capital employed works out to ₹5,00,000 → ROCE = 40%.
+3|8|Behavioural segmentation (usage rate, benefits sought, loyalty, occasions) predicts actual choice behaviour best, because it is based on what consumers actually do.
+4|8|Consumer promotions (as per key): refunds/rebates, coupons and event sponsorships. Price-offs are usually also consumer tools; off-invoice allowances are TRADE promotions.
+5|4|Both are true: manufacturers use sale-and-leaseback to unlock cash tied in fixed assets, and in it they sell the asset and lease it back to keep using it. As per the key, R is not taken as the explanation of A.
+6|1|NAFTA (1994) = USA, Canada and Mexico (now USMCA, 2020).
+7|7|RRBs are governed by the Regional Rural Banks Act, 1976 and (for banking operations) the Banking Regulation Act, 1949.
+8|5|Order bias is reduced by careful question sequencing: funnel technique (general → specific), filter questions and pivot (branching) questions.
+9|7|Mutual funds in India are regulated by SEBI under the SEBI (Mutual Funds) Regulations, 1996.
+10|2|Capitals total 90,000 but only 80,000 cash is available after realising assets and paying liabilities → loss on realisation = ₹10,000 (shared equally).
+11|9|Sec 61 "alteration proper": increase capital by new shares, consolidate/sub-divide, convert fully paid shares into stock and vice versa, cancel UNISSUED shares. Reduction of issued capital needs s.66 procedure.
+12|2|Process costing 5-step method: summarise physical units → compute equivalent units → summarise total costs → compute cost per equivalent unit → assign costs to completed units and ending WIP.
+13|9|Sec 230: an agent is personally liable when acting for an undisclosed principal, when trade usage makes him liable, or when contracting for a foreign principal (also when principal cannot be sued).
+14|3|Oligopoly is the most prevalent market form in manufacturing (cars, steel, cement, telecom) because of large scale and entry barriers.
+15|8|Retail assortment: discount store → broad & shallow; speciality store → very narrow & deep; category killer → narrow & very deep; supermarket → broad & deep (as per key).
+16|9|A minor's contract is void, so the minor (B) is not liable on the cheque. But the endorser A is liable to the holder in due course C (s.26, NI Act). So C can enforce only against A.
+17|10|Advance tax sections: s.207 liability → s.208 conditions (tax ≥ ₹10,000) → s.209 computation → s.210 payment on own accord → s.211 instalments & due dates. b, d, e, c, a.
+18|7|ARC working: buys NPAs from banks at a discount → issues security receipts (SRs) to the bank → carries out recovery → charges management fee (~2%) → pays the bank (redeems SRs).
+19|8|Branding enables premium pricing, supports corporate identity programmes and builds customer loyalty (as per key).
+20|3|Empirical studies (e.g., Johnston) show that the long-run average cost curve is L-shaped — costs fall and then remain nearly constant.
+21|8|Straight salary drawbacks: low motivational impact, hard to retain top performers, and reps may push easy-to-sell products. Overstocking and volume over profit are drawbacks of commission plans.
+22|8|Both are false: logistics covers inbound + outbound flows, information and reverse logistics, not just factory-to-customer; and it is a cross-functional responsibility, not only marketing's.
+23|8|For high-involvement, thinking products (cars, appliances) the informative (thinker) strategy of the FCB grid is suitable.
+24|6|Skills & capabilities competencies: analysis, organisation, problem solving. Intellectual curiosity and ownership are attitudes/values.
+25|5|Experimental treatment = the researcher manipulates the independent variable to observe its effect on the dependent variable.
+26|1|Supply-side FDI factors: resource availability and logistics (and production cost). Demand-side factors: customer access, marketing advantage; political factors: trade barrier avoidance, economic priorities.
+27|7|EFT → Shere Committee (1995); NBFCs → Malegam? (as per key: B-III); alternate lending methods → Rashid Jilani (1992); foreign exchange markets → Sodhani (1994).
+28|9|Sec 7(8), RTI Act: when rejecting a request, the PIO must communicate the reasons, the period for appeal and the particulars of the appellate authority.
+29|10|Under the head Salary, previous year 2022-23 runs from the date of joining (1 July 2022) to 31 March 2023 for a newly appointed employee.
+30|5|Outliers distort the mean; the median and the trimmed mean are robust measures of central tendency.
+31|1|Absolute PPP assumes no transport costs, no trade barriers on commodities (free movement), and no cost of converting currencies.
+32|9|On dishonour: notice of dishonour → noting (by notary) → protest → compensation (s.117) → penalties (s.138 for cheques).
+33|3|Income elasticity: inferior (< 0) < necessities (0–1) < normal goods ≈ 1 < services (> 1) < luxuries (highest). d, b, a, e, c.
+34|1|A.T. Kearney/Foreign Policy Globalization Index: economic integration → FDI; personal contact → international travel & tourism; technology → internet users; political engagement → treaties ratified.
+35|2|Going concern → not appropriate for a firm facing bankruptcy (III); consistency → same methods each period (I); cost concept → normal basis to record assets (IV); materiality → relative size/importance (II).
+36|9|Companies Act 2013 schedules: I — forms of MoA/AoA; II — useful lives for depreciation; III — format of balance sheet & P&L; IV — Code for Independent Directors.
+37|9|A minor's agreement is void ab initio, so it cannot be ratified on attaining majority (Mohori Bibee v. Dharmodas Ghose, 1903).
+38|2|Operational types of environmental audit: EMS audit, compliance audit, site/property (due-diligence) audit, waste & energy audits (key: a, c, d).
+39|5|A box plot shows the five-number summary: minimum, Q1, median, Q3, maximum — not mean or mode.
+40|6|Sir William Petty (1691) said labour is the "father of wealth" and should be included in national wealth — origin of Human Resource Accounting ideas.
+41|6|External factors in perceptual selection: intensity, size, contrast, repetition, motion, novelty & familiarity. Experience, motives and learning are INTERNAL factors.
+42|6|Jim Collins' Level 5 hierarchy: Level 1 highly capable individual → 2 contributing team member → 3 competent manager → 4 effective leader → 5 executive. c, e, a, d, b.
+43|X|
+44|1|ASEAN members: Indonesia, Malaysia, Philippines, Singapore, Thailand, Brunei, Vietnam, Laos, Myanmar, Cambodia (+ Timor-Leste, 2025). Taiwan, Hong Kong and Fiji are not members.
+45|6|OCTAPACE (Udai Pareek): Openness, Confrontation, Trust, Authenticity, Proactivity, Autonomy, Collaboration, Experimentation. "Extension" is not part of it.
+46|10|Sec 10(32): the parent gets exemption of ₹1,500 per minor child (or the income clubbed, if less).
+47|8|Customer-related ethical concerns: product safety, fair price, proper disclosure/information. Fair wages concern employees; TQM is a quality approach.
+48|3|Differentiated products that are close substitutes exist under monopolistic competition, and under differentiated oligopoly/duopoly.
+49|6|Udai Pareek's motives: achievement → concern for excellence; control → orderliness; extension → concern for others; dependency → concern for self-development (needs help of others).
+50|5|A consistent estimator converges to the population parameter as sample size increases. Unbiased = expected value equals parameter; efficient = smaller variance; sufficient = uses all information.
+51|5|R² = 1 − SSE/SST = 1 − 1530/15730 ≈ 0.90. About 90% of the variation is explained → a good fit.
+52|9|Sec 16, Sale of Goods Act: caveat emptor applies when the buyer does not make known the purpose and relies on his own skill and judgment. Sales by description/sample carry implied conditions (exceptions).
+53|1|Types of totalitarianism: communist, theocratic, tribal and right-wing. "Conservative" is not a type.
+54|4|Pooling = central holding/managing of affiliates' cash (IV); financial hedge = simultaneous borrowing & lending in two currencies (III); natural hedge = production facilities in several countries (I); netting/leading & lagging = reduce FX exposure (II).
+55|8|Pre-approach = learning as much as possible about a prospect before the sales call (Kotler's selling steps: prospecting → pre-approach → approach → presentation → objections → closing → follow-up).
+56|6|To manage M&A anxiety: speed up integration, provide counselling and stress-management training, and social support (as per key).
+57|6|Utilitarianism (Bentham, Mill) judges actions by consequences — the greatest net benefit for the greatest number.
+58|8|Target costing: set the target price from the market, deduct desired profit to get target cost, then design the product to meet that cost (Japanese practice).
+59|9|The Competition (Amendment) Act 2023 introduced: deal-value threshold of ₹2,000 crore, timeline cut from 210 to 150 days, "exclusive dealing agreement", hub-and-spoke cartels (non-competitors under s.3(3)), and redefined vertical restraints. All five.
+60|1|Intervention currency = a foreign currency (e.g., US$) in terms of which the domestic currency is quoted and which the central bank uses to intervene in the forex market.
+61|9|Sec 7(7), Companies Act: certificate of incorporation is conclusive evidence of compliance. If the company makes a fresh contract (novation) after incorporation, promoters are released from personal liability. Both true.
+62|8|SERVQUAL gaps (Parasuraman et al.): Gap 1 expectation vs management perception → Gap 2 perception vs specifications → Gap 3 specifications vs delivery → Gap 4 delivery vs external communication → Gap 5 perceived vs expected service. b, d, a, e, c.
+63|7|Euro-currency market (as per key): has no geographical limit, no deposit insurance and no CRR/SLR requirements. (It is lightly regulated and has free interest rates as well.)
+64|1|DGFT is an attached office of the Department of Commerce, Ministry of Commerce and Industry.
+65|3|Herfindahl–Hirschman Index: ~0 = extremely competitive; < 1,000 = monopolistic competition; 1,000–1,800 = oligopoly; > 1,800 = highly concentrated oligopoly with cartel risk; 10,000 = monopoly.
+66|3|Demand increases (curve shifts right) with higher income (normal goods), higher price of substitutes and increased taste. Higher price of complements and more substitutes reduce demand.
+67|2|Both true: assets/liabilities are revalued at retirement so that gains/losses up to that date are shared in the old ratio; and the balance sheet should show correct values. Key: R is not the explanation of A.
+68|10|Shut-down/continue decision: losses and unabsorbed depreciation can be carried forward; benefits u/s 33AB/33ABA may be withdrawn on discontinuance; and a person with several businesses may keep the loss-making one to set off losses.
+69|5|Non-parametric ↔ parametric equivalents: Friedman ↔ two-way ANOVA; Mann–Whitney U ↔ independent t-test; Kruskal–Wallis ↔ one-way ANOVA; Wilcoxon signed-rank ↔ paired t-test.
+70|3|Contestable markets theory (Baumol, Panzar, Willig): even a few firms behave competitively if entry is absolutely free and exit is costless ("hit-and-run" entry).
+71|5|SE of mean = σ/√n = 50/√100 = 5. ±5 = ±1 SE → probability ≈ 0.6826.
+72|1|A is correct — trade blocs widen markets and increase competition. R as a negative effect is not generally true in this context (as per key, R is incorrect).
+73|10|Tax evasion → penalty & prosecution (III); tax avoidance → using loopholes (II); tax management → compliance with formalities (I); tax planning → guide in decision making (IV).
+74|7|RBI-accredited domestic credit rating agencies: CRISIL, ICRA, CARE, India Ratings, Acuité and INFOMERICS (Brickwork's registration was cancelled by SEBI in 2022). S&P and Moody's are international.
+75|4|PE and VC both invest in unlisted firms, are pools from institutions/HNIs and are lightly regulated. Using funds for financial/operational restructuring is typical of PE (buyouts), not VC — so it is not a common feature.
+76|7|IFTAS (Indian Financial Technology & Allied Services) is a wholly owned subsidiary of RBI providing IT infrastructure (INFINET, SFMS). NIBM, IIBF and IIBM are separate bodies.
+77|7|Money market milestones: Commercial Paper (1990) → WMA linked to bank rate (1997) → LAF (2000) → Interest Rate Swaps (1999)? As per official key: b, c, d, a, e — RTGS (2004) last.
+78|4|Optimal capital budget is where the Investment Opportunity Schedule (IOS) intersects the Marginal Cost of Capital (MCC) schedule.
+79|4|Fisher equation: real return = (1 + nominal)/(1 + inflation) − 1 = 1.125/1.035 − 1 ≈ 8.70%.
+80|2|ABC limitations: costly to set up and update, not all costs can be traced to activities, and it may not give relevant info for all decisions. "Involving support activities" is a feature, not a limitation.
+81|7|Spread (bank's margin) is a function of net interest income and the asset (earning-asset) ratio — spread = (interest earned − interest paid)/average assets.
+82|7|The Malhotra Committee (R.N. Malhotra, 1993) recommended insurance sector reforms → IRDA Act 1999 and private entry.
+83|10|Tax avoidance = the art of dodging tax without breaking the law (using loopholes).
+84|1|Changes in official holdings of gold, foreign currency and SDRs by the central bank are recorded in the Official Reserves Account of the BoP.
+85|1|Going international (Kotler): decide whether to go abroad → which markets → when to enter → how to enter → choose mode of entry (as per key: c, b, a, e, d).
+86|10|Agricultural income u/s 2(1A): rent/revenue from agricultural land, income from processes that make produce marketable, income from a farmhouse (subject to conditions). Income from self-grown grass/trees is agricultural only with basic operations; income from land used only for storage is not (as per key).
+87|5|Problem definition (Zikmund): identify key problems → write managerial decision statement & objectives → determine unit of analysis → determine relevant variables → write research questions/hypotheses.
+88|6|Turnover costs: separation costs (exit interview), replacement/hiring costs (advertising, interviewing, recruiter fees) and training costs. The key treats training as the hiring-related turnover cost.
+89|1|Transfer prices (prices for intra-company sales between MNC affiliates) can shift profits to low-tax countries and losses to high-tax ones — hence arm's-length pricing rules.
+90|8|Bypass attack (Kotler): avoid direct conflict by moving into new products/technologies that rewrite the rules (e.g., Pepsi into snacks). Flanking attacks weak spots; encirclement attacks on many fronts; guerrilla = small intermittent attacks.
+91|7|Passage-based: growth of payment banks is expected from UPI integration with the digital rupee, UPI cross-border remittances and consumer lending through RuPay credit cards on UPI.
+92|7|Passage-based: contactless payment infrastructure will empower fintechs for innovation in finance.
+93|7|Passage-based: payment banks must carve out a distinct segment because they compete with full-service banks.
+94|7|Passage-based: payment banks cannot lend, so being part of UPI (and earning loading fees, widening wallet adoption) is necessary. R explains A.
+95|7|Passage-based: initial UPI adoption beat expectations because of zero MDR, and future growth will come from becoming a medium of commerce. Both true.
+96|7|Passage-based: trading money can be transferred directly to the clearing corporation through UPI (UPI block mechanism for secondary market).
+97|7|Passage-based: replicating ASBA in the secondary market is complicated by the kinds of transactions and the number of parties involved.
+98|7|Passage-based: both statements are true, but the permission to upstream funds as FD lien/MF units is not the reason for the relief as framed — per key, R does not explain A.
+99|7|Passage-based: SEBI acted to protect investors' cash and securities.
+100|7|Passage-based: here ASBA refers to its extension to the secondary market.

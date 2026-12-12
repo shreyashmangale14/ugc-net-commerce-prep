@@ -1,0 +1,1882 @@
+{
+ "paper": 2,
+ "source": "UGC NET Commerce June 2014 Paper II (Q1–50 → n 1–50) and Paper III (Q1–75 → n 101–175); book.pdf pp. 919–933; printed answer keys",
+ "passages": {},
+ "q": [
+  {
+   "n": 1,
+   "label": "Jun 2014 · Paper II",
+   "q": "There is acute shortage of electricity in some of the states in India. This reflects a problem in which type of business environment?",
+   "o": [
+    "Economic",
+    "Demographic",
+    "Politico-legal",
+    "Socio-cultural"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Power supply is part of infrastructure, which belongs to the economic environment (along with growth, inflation, credit, transport etc.). It is not about population (demographic), laws (politico-legal) or values (socio-cultural).",
+   "pid": null
+  },
+  {
+   "n": 2,
+   "label": "Jun 2014 · Paper II",
+   "q": "Match the items given in List-I and List-II.\nList I: (a) Economic liberalisation | (b) Outsourcing | (c) Corporate frauds | (d) Second generation reforms\nList II: (i) IT-enabled services | (ii) SFIO | (iii) Macro economic stability | (iv) Increased competition",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–i, b–iii, c–ii, d–iv",
+    "a–ii, b–iii, c–iv, d–i",
+    "a–iv, b–i, c–ii, d–iii"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "Liberalisation opened markets, so competition increased (a–iv); outsourcing is the base of IT-enabled services/BPO (b–i); corporate frauds are probed by the Serious Fraud Investigation Office (c–ii); second-generation reforms aimed at lasting macro-economic stability (d–iii).",
+   "pid": null
+  },
+  {
+   "n": 3,
+   "label": "Jun 2014 · Paper II",
+   "q": "Which of the following is true?",
+   "o": [
+    "A consumer court set up under the Consumer Protection Act does not have the power to punish for its contempt.",
+    "Professional services are outside the purview of the CPA.",
+    "A consumer court cannot force a person indulging in misleading advertising to confess his guilt.",
+    "None of the above."
+   ],
+   "a": 0,
+   "u": 9,
+   "e": "Consumer fora are quasi-judicial bodies; they can penalise non-compliance with their orders, but they have no contempt-of-court power like a High Court. Professional services (e.g. doctors) are covered (IMA v. V.P. Shantha), and a forum can order a corrective advertisement, so B and C are false. Now (FY 2025-26): the Consumer Protection Act, 2019 has replaced the 1986 Act; non-compliance is punished under its penalty sections, still not as contempt.",
+   "pid": null
+  },
+  {
+   "n": 4,
+   "label": "Jun 2014 · Paper II",
+   "q": "Match the items/terms given in List-I with those given in List-II.\nList I: (a) BIS | (b) CERC | (c) CACP | (d) PCI\nList II: (i) Print media | (ii) Minimum support price for agricultural products | (iii) Quality of manufactured products | (iv) Comparative product testing",
+   "o": [
+    "a–iv, b–iii, c–ii, d–i",
+    "a–i, b–ii, c–iii, d–iv",
+    "a–iii, b–iv, c–ii, d–i",
+    "a–ii, b–iii, c–iv, d–i"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "BIS (Bureau of Indian Standards) certifies quality of manufactured goods (a–iii); CERC here is the Consumer Education and Research Centre, Ahmedabad, known for comparative product testing (b–iv); the Commission for Agricultural Costs and Prices recommends MSP (c–ii); the Press Council of India oversees print media (d–i). Trap: CERC is not the electricity regulator here.",
+   "pid": null
+  },
+  {
+   "n": 5,
+   "label": "Jun 2014 · Paper II",
+   "q": "Which one among the following is not the salient feature of industrial policy since 1991?",
+   "o": [
+    "Enormous expansion of the private sector.",
+    "Redefining the role of public sector.",
+    "Limited exposure of Indian industry to foreign competition.",
+    "Pruning of the list of items reserved for SSI units."
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "The 1991 New Industrial Policy did the opposite of C: it opened Indian industry to foreign competition through freer FDI, imports and lower tariffs. Expanding the private sector, redefining the PSU role and de-reserving SSI items were all part of it.",
+   "pid": null
+  },
+  {
+   "n": 6,
+   "label": "Jun 2014 · Paper II",
+   "q": "A, a partner in a firm, is drawing Rs. 500 regularly on the 16th of every month. He will have to pay interest at the given rate in a year on Rs. 6,000 for the total period of",
+   "o": [
+    "5 months",
+    "6 months",
+    "7 months",
+    "12 months"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "Twelve drawings of Rs. 500 = Rs. 6,000, each made in the middle of a month. The first stays outstanding 11.5 months and the last 0.5 month, so the average period = (11.5 + 0.5) / 2 = 6 months. Interest is charged on Rs. 6,000 for 6 months.",
+   "pid": null
+  },
+  {
+   "n": 7,
+   "label": "Jun 2014 · Paper II",
+   "q": "Subsequent expenditures that extend the useful life, improve the quality of output, or reduce operating costs of an existing asset beyond their originally estimated levels are",
+   "o": [
+    "Capital expenditures",
+    "Revenue expenditures",
+    "Deferred revenue expenditures",
+    "None of the above"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "Spending that increases the future economic benefit of an asset beyond its original standard (longer life, better output, lower running cost) is capitalised. Ordinary repairs that only maintain the asset are revenue expenditure.",
+   "pid": null
+  },
+  {
+   "n": 8,
+   "label": "Jun 2014 · Paper II",
+   "q": "Marginal-costing technique is useful for",
+   "o": [
+    "Make or buy decisions",
+    "Profit planning",
+    "Shut-down decisions",
+    "All of the above"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "Marginal costing separates fixed and variable costs and focuses on contribution, which is the basis for make-or-buy, shut-down and profit-planning (CVP) decisions. So all three are correct.",
+   "pid": null
+  },
+  {
+   "n": 9,
+   "label": "Jun 2014 · Paper II",
+   "q": "Which one is not a feature of budgetary control?",
+   "o": [
+    "A tool for management control.",
+    "An instrument of delegation and authority.",
+    "An instrument for evaluating the overall performance.",
+    "A statement of budget and forecasts."
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "Budgetary control is a system: set budgets, compare actuals, find variances and act. A mere statement of budgets and forecasts is just a budget, not control. A, B and C describe what the control system does.",
+   "pid": null
+  },
+  {
+   "n": 10,
+   "label": "Jun 2014 · Paper II",
+   "q": "The Debt-Equity Ratio of a company is 2 : 1. In this relation, match the following:\nList I: (a) Issue of equity shares | (b) Cash received from debtors | (c) Redemption of debentures | (d) Purchased goods on credit\nList II: 1. No change in the ratio | 2. Reduce the ratio | 3. No change in the ratio | 4. Reduce the ratio",
+   "o": [
+    "a–1, b–2, c–3, d–4",
+    "a–2, b–3, c–4, d–1",
+    "a–1, b–3, c–4, d–2",
+    "a–2, b–4, c–1, d–3"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "Issuing equity raises equity, so the ratio falls (a–2). Collecting debtors only swaps one current asset for another (b–3, no change). Redeeming debentures cuts long-term debt, so the ratio falls (c–4). Credit purchases raise creditors (current liabilities), which are not part of long-term debt (d–1, no change).",
+   "pid": null
+  },
+  {
+   "n": 11,
+   "label": "Jun 2014 · Paper II",
+   "q": "Which one of the following does not explain the basic nature of Business Economics?",
+   "o": [
+    "Behaviour of firms in theory and practice.",
+    "Distribution theories like rent, wages and interest along with the theory of profit.",
+    "Use of the tools of economic analysis in clarifying problems in organising and evaluating information and in comparing alternative courses of action.",
+    "Integration of economic theory with business practices for the purpose of facilitating decision-making."
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "Business (managerial) economics is applied, decision-oriented micro-economics: firm behaviour, demand, cost, pricing and investment choices. Macro distribution theories (rent, wages, interest) belong to general economic theory, not to its basic nature.",
+   "pid": null
+  },
+  {
+   "n": 12,
+   "label": "Jun 2014 · Paper II",
+   "q": "At a point of satiety for a commodity the marginal utility is",
+   "o": [
+    "Negative",
+    "Positive",
+    "Zero",
+    "Highly positive"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "Satiety is the point where total utility is at its maximum; one more unit adds nothing, so marginal utility = 0. Beyond it MU becomes negative.",
+   "pid": null
+  },
+  {
+   "n": 13,
+   "label": "Jun 2014 · Paper II",
+   "q": "A rectangular hyperbola shaped demand curve on all its points has",
+   "o": [
+    "Equal slopes and equal point elasticities.",
+    "Unequal slopes and unequal point elasticities.",
+    "Unequal slopes and equal point elasticities.",
+    "Equal slopes and unequal point elasticities."
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "On a rectangular hyperbola P × Q is constant, so total spending never changes and elasticity is 1 at every point. But it is a curve, so its slope changes from point to point. Trap: equal slope means a straight line, where elasticity varies.",
+   "pid": null
+  },
+  {
+   "n": 14,
+   "label": "Jun 2014 · Paper II",
+   "q": "Assertion (A): A perfectly competitive firm is not a price-maker but is a price-taker.\nReason (R): The firm is interested in deciding the level of output only.",
+   "o": [
+    "Both (A) and (R) are true.",
+    "Both (A) and (R) are false.",
+    "(A) is false, while (R) is true.",
+    "(A) is true, but (R) is not a correct explanation of (A)."
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "The firm is a price-taker because it is tiny relative to the market and sells a homogeneous product, so price is set by industry demand and supply. Deciding only output is a result of being a price-taker, not the reason for it.",
+   "pid": null
+  },
+  {
+   "n": 15,
+   "label": "Jun 2014 · Paper II",
+   "q": "Match the items of List-I with the items of List-II.\nList I: (a) A market having high price elasticity | (b) A market having high price inelasticity | (c) A market having several segments differing prominently with regard to price elasticities of their demand\nList II: I. Skimming pricing | II. Differential pricing | III. Penetrating pricing",
+   "o": [
+    "I–b, II–c, III–a",
+    "I–a, II–b, III–c",
+    "I–b, II–a, III–c",
+    "I–a, II–c, III–b"
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "Skimming (high price) works where demand is inelastic (I–b); different prices for segments with different elasticities is differential pricing (II–c); a low penetration price works where demand is highly elastic (III–a).",
+   "pid": null
+  },
+  {
+   "n": 16,
+   "label": "Jun 2014 · Paper II",
+   "q": "Which one of the following options deals with the process of making estimates, predictions and decisions?",
+   "o": [
+    "Descriptive statistics",
+    "Inferential statistics",
+    "Probability theory",
+    "None of the above"
+   ],
+   "a": 1,
+   "u": 5,
+   "e": "Inferential statistics uses sample data to estimate population values, test hypotheses and make predictions/decisions. Descriptive statistics only summarises the data in hand.",
+   "pid": null
+  },
+  {
+   "n": 17,
+   "label": "Jun 2014 · Paper II",
+   "q": "A hypothesis test is being performed for a process in which a Type-I error will be very costly, but a Type-II error will be relatively inexpensive and unimportant. Which of the following would be the best choice for alpha (α) in this test?",
+   "o": [
+    "0.10",
+    "0.05",
+    "0.01",
+    "0.50"
+   ],
+   "a": 2,
+   "u": 5,
+   "e": "Alpha is the probability of a Type-I error. If that error is very costly, keep alpha as small as possible — 0.01 among the choices. The price is a higher Type-II risk, which here does not matter much.",
+   "pid": null
+  },
+  {
+   "n": 18,
+   "label": "Jun 2014 · Paper II",
+   "q": "If the dependent variable increases as the independent variable increases in an estimating equation, the coefficient of correlation will be in the range",
+   "o": [
+    "0 to (–)1",
+    "0 to (–)0",
+    "0 to (–)0.05",
+    "0 to 1"
+   ],
+   "a": 3,
+   "u": 5,
+   "e": "Both variables moving in the same direction means positive correlation, so r lies between 0 and +1. Negative values (0 to –1) mean they move in opposite directions.",
+   "pid": null
+  },
+  {
+   "n": 19,
+   "label": "Jun 2014 · Paper II",
+   "q": "Assertion (A): When there is an evidence of a linear relationship between two variables, it may not always mean an independent-dependent relationship between the two variables.\nReason (R): The causal relationship between the two variables may not imply a reasonable theoretical relationship between the two.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation.",
+    "Both (A) and (R) are true, but (R) is not the correct explanation.",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is true."
+   ],
+   "a": 0,
+   "u": 5,
+   "e": "Correlation is not causation: two variables can move together by chance or because of a third factor. A cause-effect (dependent-independent) reading needs a sound theoretical basis, which is what R points to, so the key treats R as explaining A.",
+   "pid": null
+  },
+  {
+   "n": 20,
+   "label": "Jun 2014 · Paper II",
+   "q": "Assertion (A): User interface is the most critical task in DSS design.\nReason (R): DSS is used by outside customers frequently.",
+   "o": [
+    "(A) is correct, but (R) is wrong.",
+    "Both (A) and (R) are wrong.",
+    "(A) is wrong, but (R) is correct.",
+    "Both (A) and (R) are correct."
+   ],
+   "a": 0,
+   "u": 5,
+   "e": "A Decision Support System is used directly by managers who are not IT experts, so an easy, interactive user interface is critical. But DSS users are internal decision-makers, not outside customers, so R is wrong.",
+   "pid": null
+  },
+  {
+   "n": 21,
+   "label": "Jun 2014 · Paper II",
+   "q": "Which of the following is not true about Matrix Organisation?",
+   "o": [
+    "It is relatively permanent.",
+    "Its project managers' authority is distributed reasonably.",
+    "There is slow information processing.",
+    "Its project heads have to share resources with functional heads."
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "A matrix structure links project and functional lines, so information flows across many channels and is processed quickly — \"slow information processing\" is wrong. Unlike a pure project team, a matrix is relatively permanent, and project heads share resources and authority with functional heads.",
+   "pid": null
+  },
+  {
+   "n": 22,
+   "label": "Jun 2014 · Paper II",
+   "q": "Consider the following leadership styles:\n1. Telling\n2. Autocratic\n3. Selling\n4. Motivating\n5. Participating\n6. Delegating\n7. Charismatic\nSelect the four styles of leadership explained by Hersey and Blanchard.",
+   "o": [
+    "1, 2, 6 and 7",
+    "2, 3, 4 and 5",
+    "1, 3, 5 and 6",
+    "4, 5, 6 and 7"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "The Hersey–Blanchard situational model has four styles matched to follower readiness: Telling (S1), Selling (S2), Participating (S3) and Delegating (S4).",
+   "pid": null
+  },
+  {
+   "n": 23,
+   "label": "Jun 2014 · Paper II",
+   "q": "Assertion (A): Classical organisations believed in the use of authority to achieve co-ordination.\nReason (R): Classical thinkers consider organisation as an open system.",
+   "o": [
+    "(A) is correct, but (R) is incorrect.",
+    "Both (A) and (R) are correct.",
+    "(A) is incorrect, but (R) is correct.",
+    "Both (A) and (R) are incorrect."
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Classical theory relied on hierarchy, authority and unity of command to co-ordinate work, so A is right. It viewed the organisation as a closed system; the open-system view came later with systems theory, so R is wrong.",
+   "pid": null
+  },
+  {
+   "n": 24,
+   "label": "Jun 2014 · Paper II",
+   "q": "Who has modified Maslow's hierarchical levels of needs and developed the ERG model?",
+   "o": [
+    "Frederick Herzberg",
+    "David C. McClelland",
+    "Douglas McGregor",
+    "Clayton Alderfer"
+   ],
+   "a": 3,
+   "u": 6,
+   "e": "Clayton Alderfer compressed Maslow's five levels into three — Existence, Relatedness and Growth (ERG) — and added frustration-regression.",
+   "pid": null
+  },
+  {
+   "n": 25,
+   "label": "Jun 2014 · Paper II",
+   "q": "Taylor's differential piece work plan provides that",
+   "o": [
+    "All labourers should be assigned different amount of work.",
+    "All labourers should be put in different time-period.",
+    "Those who produce above standard should receive higher wages than those producing below standard.",
+    "Payment should be the same on a fixed standard."
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Taylor's differential piece-rate pays two rates: a higher piece rate to workers who reach the standard output and a lower rate to those who fall below it. This is exactly option C. Note: the correct answer is (C); the printed key says (A).",
+   "pid": null
+  },
+  {
+   "n": 26,
+   "label": "Jun 2014 · Paper II",
+   "q": "Which one of the following stages of the marketing research process is most expensive?",
+   "o": [
+    "Data analysis",
+    "Data collection",
+    "Developing the research plan",
+    "Report writing"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "Collecting data (field work, surveys, interviewers, travel) costs the most and is also the most error-prone stage of marketing research (Kotler).",
+   "pid": null
+  },
+  {
+   "n": 27,
+   "label": "Jun 2014 · Paper II",
+   "q": "The people to adopt a new product first are called",
+   "o": [
+    "Early adopters",
+    "First users",
+    "Initial adopters",
+    "Innovators"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "In Rogers' diffusion of innovation, the first 2.5% to adopt are Innovators, followed by early adopters (13.5%), early majority, late majority and laggards.",
+   "pid": null
+  },
+  {
+   "n": 28,
+   "label": "Jun 2014 · Paper II",
+   "q": "A concept in retailing that helps explain the emergence of new retailers is called the ______ hypothesis.",
+   "o": [
+    "Product life cycle",
+    "Service assortment",
+    "Retail life cycle",
+    "'Wheel-of-retailing'"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "The wheel-of-retailing hypothesis says new retailers enter as low-cost, low-price, low-margin stores, then trade up, which leaves room for the next low-cost entrant.",
+   "pid": null
+  },
+  {
+   "n": 29,
+   "label": "Jun 2014 · Paper II",
+   "q": "Manufacturers of cars and motor cycles typically seek _______ distribution.",
+   "o": [
+    "selective",
+    "intensive",
+    "exclusive",
+    "restrictive"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "Vehicle makers give rights to only a few authorised dealers per area who also provide service and spares — i.e. they restrict the number of outlets. Note: textbooks (Kotler) call this exclusive distribution (C); the printed key says (D) restrictive, which describes the same idea of limiting dealers.",
+   "pid": null
+  },
+  {
+   "n": 30,
+   "label": "Jun 2014 · Paper II",
+   "q": "Which method of setting advertising budget is most scientific and logical?",
+   "o": [
+    "All-you-can-afford method",
+    "Competitive parity method",
+    "Objective-and-task method",
+    "Percentage-of-sales method"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "The objective-and-task method first sets specific objectives, then decides the tasks needed and costs them, so the budget follows from goals. The other methods are rules of thumb that ignore what advertising must achieve.",
+   "pid": null
+  },
+  {
+   "n": 31,
+   "label": "Jun 2014 · Paper II",
+   "q": "Assertion (A): Weighted average cost of capital should be used as a hurdle rate for accepting or rejecting a capital budgeting proposal.\nReason (R): It is because by financing in the proportions specified and accepting the project, yielding more than the weighted average required return, the firm is able to increase the market price of its stock.",
+   "o": [
+    "Both (A) and (R) are false.",
+    "Both (A) and (R) are true.",
+    "(A) is true, while (R) is false.",
+    "(A) is false, while (R) is true."
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "WACC is the minimum return the firm must earn to satisfy all its investors. A project earning more than WACC (financed in the target mix) creates value and raises the share price, which is why WACC is used as the cut-off rate.",
+   "pid": null
+  },
+  {
+   "n": 32,
+   "label": "Jun 2014 · Paper II",
+   "q": "A firm wants to know the Degree of Operating Leverage (DOL) with the following information:\nCurrent level of sales: 6,000 units\nBreak-even point sales: 4,000 units\nWhat would be the DOL?",
+   "o": [
+    "1.50",
+    "0.67",
+    "3.00",
+    "None of the above"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "DOL = Q / (Q – BEP) = 6,000 / (6,000 – 4,000) = 6,000 / 2,000 = 3. (Same as contribution ÷ EBIT, because EBIT is the contribution on units above break-even.)",
+   "pid": null
+  },
+  {
+   "n": 33,
+   "label": "Jun 2014 · Paper II",
+   "q": "Assertion (A): When two or more investment proposals are mutually exclusive, ranking the proposals on the basis of IRR, NPV and PI methods may give contradictory results.\nReason (R): The contradictory results in the ranking are due to differing dimensions relating to the scale of investments, cash flow patterns and project lives.",
+   "o": [
+    "Both (A) and (R) are true.",
+    "(A) is true, but (R) is a necessary condition, but not a sufficient condition.",
+    "Both (A) and (R) are false.",
+    "Both (A) and (R) are true and (R) explains the reason sufficiently."
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "NPV, IRR and PI can rank mutually exclusive projects differently, and size, timing and life differences are what trigger the conflict. But the root cause is the different reinvestment-rate assumptions (NPV at cost of capital, IRR at IRR), so R is necessary but not by itself sufficient.",
+   "pid": null
+  },
+  {
+   "n": 34,
+   "label": "Jun 2014 · Paper II",
+   "q": "Which one of the following assumptions is not covered in Walter's Model of dividend policy?",
+   "o": [
+    "All financing is done through retained earnings.",
+    "Firm's business risk does not change due to additional investments.",
+    "The firm has an infinite life.",
+    "The key variables like EPS and DPS keep on changing."
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "Walter assumes only retained earnings finance investment, constant r and k (same business risk), infinite life and constant EPS and DPS. Saying EPS and DPS keep changing contradicts the model.",
+   "pid": null
+  },
+  {
+   "n": 35,
+   "label": "Jun 2014 · Paper II",
+   "q": "Which one of the following emphasizes the qualitative aspects of working capital management?",
+   "o": [
+    "Gross working capital",
+    "Quick working capital",
+    "Net working capital",
+    "None of the above"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Gross working capital (total current assets) is the quantitative concept. Net working capital (current assets – current liabilities) shows liquidity and the margin of safety for creditors, i.e. the qualitative aspect.",
+   "pid": null
+  },
+  {
+   "n": 36,
+   "label": "Jun 2014 · Paper II",
+   "q": "Which of the following training methods exposes the newly recruited employee to the various business functions, divisions and departments?",
+   "o": [
+    "Orientation",
+    "Vestibule training",
+    "Transition analysis",
+    "Role playing"
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Orientation (induction) introduces a new recruit to the organisation — its departments, functions, people, rules and culture. Vestibule training teaches job skills on dummy equipment; role playing builds interpersonal skills.",
+   "pid": null
+  },
+  {
+   "n": 37,
+   "label": "Jun 2014 · Paper II",
+   "q": "Match the names of the authors given below with the motivational theories they are associated with.\nList I: 1. Herzberg | 2. McGregor | 3. Alderfer | 4. David McClelland\nList II: a. ERG theory | b. Three-need theory | c. Theory X and Theory Y | d. Two-factor theory",
+   "o": [
+    "1–a, 2–b, 3–c, 4–d",
+    "1–d, 2–c, 3–b, 4–a",
+    "1–b, 2–a, 3–d, 4–c",
+    "1–d, 2–c, 3–a, 4–b"
+   ],
+   "a": 3,
+   "u": 6,
+   "e": "Herzberg – two-factor (hygiene–motivator) theory; McGregor – Theory X and Y; Alderfer – ERG; McClelland – three needs (achievement, affiliation, power).",
+   "pid": null
+  },
+  {
+   "n": 38,
+   "label": "Jun 2014 · Paper II",
+   "q": "Who was closely associated with industrial relations in India?",
+   "o": [
+    "B. Kurien",
+    "Gadgil",
+    "V.V. Giri",
+    "Vinoba Bhave"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "V.V. Giri, a trade-union leader and Labour Minister (later President), championed voluntary collective bargaining and bipartite settlement — the \"Giri approach\" to industrial relations.",
+   "pid": null
+  },
+  {
+   "n": 39,
+   "label": "Jun 2014 · Paper II",
+   "q": "Under the Trade Unions Act, 1926, how many minimum number of members are required for a trade union to be registered?",
+   "o": [
+    "5",
+    "7",
+    "9",
+    "11"
+   ],
+   "a": 1,
+   "u": 6,
+   "e": "Any seven or more members can apply for registration under Section 4. (Since 2001 they must also be at least 10% or 100 of the workers, whichever is less.) The Industrial Relations Code, 2020, which subsumes this Act, keeps the seven-member minimum.",
+   "pid": null
+  },
+  {
+   "n": 40,
+   "label": "Jun 2014 · Paper II",
+   "q": "The idea that a manager tends to be promoted to a level of his incompetence is referred to as",
+   "o": [
+    "the advancement principle",
+    "the Paul principle",
+    "the Peter principle",
+    "the job design principle"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "Laurence J. Peter's Peter Principle: in a hierarchy, people keep getting promoted for doing well until they reach a job they cannot do well, where they stay.",
+   "pid": null
+  },
+  {
+   "n": 41,
+   "label": "Jun 2014 · Paper II",
+   "q": "Which of the following committees is intended to review the working of the monetary system in India?",
+   "o": [
+    "Narasimham Committee",
+    "Tandon Committee",
+    "Sukhamoy Chakravarty Committee",
+    "Dehejia Committee"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "The Sukhamoy Chakravarty Committee (report 1985) reviewed the working of the monetary system. Narasimham dealt with the financial/banking system, Tandon with working-capital bank credit, and Dehejia with credit needs of industry and trade.",
+   "pid": null
+  },
+  {
+   "n": 42,
+   "label": "Jun 2014 · Paper II",
+   "q": "Match the items of List-I with those in List-II and select the correct answer.\nList I: (a) Bank Rate Policy | (b) Credit Rationing | (c) Variable Reserve System | (d) Open Market Operations\nList II: 1. Involving the shortening of the currency of bills eligible for rediscount | 2. Involving the purchase and sale of securities in the open market | 3. Involving the alteration of discount rate | 4. Involving the variation of the minimum reserves",
+   "o": [
+    "a–1, b–4, c–2, d–3",
+    "a–2, b–1, c–3, d–4",
+    "a–4, b–2, c–1, d–3",
+    "a–3, b–1, c–4, d–2"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "Bank rate policy changes the rediscount rate (a–3); credit rationing restricts rediscount, e.g. by shortening the maturity of eligible bills (b–1); the variable reserve system varies minimum reserve ratios like CRR (c–4); open market operations buy and sell securities (d–2).",
+   "pid": null
+  },
+  {
+   "n": 43,
+   "label": "Jun 2014 · Paper II",
+   "q": "Match the items of List-I with the items of List-II and select the correct answer using the codes given below the lists.\nList I: (a) Rural Industries Programme | (b) Mahila Vikas Nidhi Scheme | (c) Entrepreneurship Development Programme | (d) Micro Credit Scheme\nList II: (i) Meant for various target groups like rural youth, ex-servicemen, women and SC/ST | (ii) Aims at ensuring flow of credit to the disadvantaged sections of the society | (iii) Commercial exploitation of local resources | (iv) Provides assistance to voluntary organisations for the benefit of women",
+   "o": [
+    "a–i, b–iii, c–ii, d–iv",
+    "a–ii, b–iv, c–i, d–iii",
+    "a–iv, b–ii, c–iii, d–i",
+    "a–iii, b–iv, c–i, d–ii"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "These are SIDBI promotional schemes: the Rural Industries Programme uses local resources commercially (a–iii); Mahila Vikas Nidhi helps voluntary agencies working for women (b–iv); EDPs target groups such as rural youth, ex-servicemen, women and SC/ST (c–i); micro credit takes credit to disadvantaged people (d–ii).",
+   "pid": null
+  },
+  {
+   "n": 44,
+   "label": "Jun 2014 · Paper II",
+   "q": "According to the FDI Policy of the Government of India (2012), FDI in banks is limited to",
+   "o": [
+    "20% in Nationalised Banks and 74% in Private Sector Banks.",
+    "20% in Nationalised Banks and 49% in Private Sector Banks.",
+    "16% in Nationalised Banks and 74% in Private Sector Banks.",
+    "49% in Nationalised Banks and 51% in Private Sector Banks."
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "The policy capped foreign investment at 20% in public sector (nationalised) banks and 74% in private sector banks. Now (FY 2025-26): the same caps apply — 20% in public sector banks (government route) and 74% in private banks (49% automatic, beyond that with government approval).",
+   "pid": null
+  },
+  {
+   "n": 45,
+   "label": "Jun 2014 · Paper II",
+   "q": "According to the recent guidelines (2013) of the Reserve Bank of India, new Private Sector Banks are required to have a minimum paid-up equity capital of",
+   "o": [
+    "Rs. 300 crores",
+    "Rs. 200 crores",
+    "Rs. 400 crores",
+    "Rs. 500 crores"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "RBI's February 2013 guidelines for licensing new private sector banks required a minimum initial paid-up voting equity capital of Rs. 500 crore (earlier, 1993 and 2001 rules required Rs. 100 crore and Rs. 200–300 crore).",
+   "pid": null
+  },
+  {
+   "n": 46,
+   "label": "Jun 2014 · Paper II",
+   "q": "International trade theory which provides that a capital-intensive country should export labour-intensive goods and import capital goods is referred to as",
+   "o": [
+    "Leontief Paradox",
+    "Heckscher-Ohlin Theory",
+    "Mercantilism Theory",
+    "Theory of Comparative Advantage"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Heckscher-Ohlin predicts that a capital-rich country exports capital-intensive goods. Leontief found the opposite for the capital-rich USA (its exports were labour-intensive) — the Leontief Paradox.",
+   "pid": null
+  },
+  {
+   "n": 47,
+   "label": "Jun 2014 · Paper II",
+   "q": "Which of the following is not a form of economic integration in the context of intra-regional trade?",
+   "o": [
+    "Customs Union",
+    "European Union",
+    "Economic Union",
+    "African Union"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "Forms of economic integration are FTA, customs union, common market and economic union; the EU is the leading example of an economic union. The African Union is mainly a political/continental body, not a trade-integration arrangement.",
+   "pid": null
+  },
+  {
+   "n": 48,
+   "label": "Jun 2014 · Paper II",
+   "q": "'Crawling Peg System' means",
+   "o": [
+    "Fixed Exchange Rate System.",
+    "Floating Exchange Rate System.",
+    "Hybrid of Fixed and Floating Exchange System.",
+    "None of the above."
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Under a crawling peg the currency is pegged (fixed) but the peg is adjusted in small, frequent steps, often by a preset rule — a hybrid of fixed and flexible rates.",
+   "pid": null
+  },
+  {
+   "n": 49,
+   "label": "Jun 2014 · Paper II",
+   "q": "From the following modes of international business, identify the mode which involves strategic alliance.",
+   "o": [
+    "Franchising",
+    "Leasing",
+    "Turnkey project",
+    "Joint venture"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "A joint venture is an equity-based strategic alliance in which partners share ownership, control, risk and profit. Franchising, leasing and turnkey projects are contractual entry modes without shared ownership.",
+   "pid": null
+  },
+  {
+   "n": 50,
+   "label": "Jun 2014 · Paper II",
+   "q": "Which of the following expressions amount to import restriction measures?\n(i) Currency control\n(ii) Establishment of EPZs\n(iii) Tariff cuts\n(iv) Imposition of tariffs\n(v) Imposition of non-tariff barriers",
+   "o": [
+    "(i), (ii) and (iii)",
+    "(i), (iv) and (v)",
+    "(iii), (iv) and (v)",
+    "(ii), (iii) and (v)"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "Exchange (currency) control, tariffs and non-tariff barriers all restrict imports. EPZs promote exports and tariff cuts liberalise imports, so (ii) and (iii) do not fit.",
+   "pid": null
+  },
+  {
+   "n": 101,
+   "label": "Jun 2014 · Paper III",
+   "q": "The Competition Act, 2002, seeks to regulate",
+   "o": [
+    "Anti-competitive agreements",
+    "Mergers and amalgamation",
+    "Unfair trade practices",
+    "(A) and (B) above"
+   ],
+   "a": 3,
+   "u": 9,
+   "e": "The Competition Act covers three things: anti-competitive agreements, abuse of dominant position and combinations (mergers, amalgamations, acquisitions). Unfair trade practices went to consumer law when the MRTP Act was repealed.",
+   "pid": null
+  },
+  {
+   "n": 102,
+   "label": "Jun 2014 · Paper III",
+   "q": "Indicate the true statement:",
+   "o": [
+    "Large industrial houses are outside the purview of the Competition Act, 2002.",
+    "There is no provision for curbing frivolous complaints under the CPA.",
+    "The Trade Marks Act, 1999 does not apply to services.",
+    "All of the above are true."
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "None of these is actually true. The Competition Act applies to every enterprise, big or small; the CPA, 1986 let fora impose costs on frivolous complaints (Sec 26); and the Trade Marks Act, 1999 extended protection to service marks. Note: on the law, (C) is false too; the printed key says (C).",
+   "pid": null
+  },
+  {
+   "n": 103,
+   "label": "Jun 2014 · Paper III",
+   "q": "The time limit for filing a complaint before the District Forum under the Consumer Protection Act, 1986 is",
+   "o": [
+    "one year",
+    "two years",
+    "three years",
+    "There is no such time limit."
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "A complaint must be filed within two years from the date the cause of action arises (Sec 24A), though delay can be condoned for sufficient cause. Now (FY 2025-26): the Consumer Protection Act, 2019 (Sec 69) keeps the same two-year limit; the forum is now called the District Commission.",
+   "pid": null
+  },
+  {
+   "n": 104,
+   "label": "Jun 2014 · Paper III",
+   "q": "The Foreign Investment Promotion Board (FIPB) revamps the rules and regulations pertaining to",
+   "o": [
+    "Accounting of foreign investment",
+    "Investment by NRIs",
+    "Foreign investments",
+    "All of the above"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "FIPB was the inter-ministerial body that considered and cleared FDI proposals needing government approval. Now (FY 2025-26): FIPB was abolished in 2017; approval-route FDI proposals are handled by the administrative ministries through the Foreign Investment Facilitation Portal.",
+   "pid": null
+  },
+  {
+   "n": 105,
+   "label": "Jun 2014 · Paper III",
+   "q": "Which of the legislation(s) do (does) not form part of the legal environment of business in India?",
+   "o": [
+    "The Drugs and Cosmetics Act, 1940",
+    "The Prevention of Food Adulteration Act, 1954",
+    "The Monopolies and Restrictive Trade Practices Act, 1969",
+    "Both (B) and (C) above"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "The MRTP Act was repealed and replaced by the Competition Act, 2002, and the Prevention of Food Adulteration Act was replaced by the Food Safety and Standards Act, 2006. The Drugs and Cosmetics Act, 1940 is still in force.",
+   "pid": null
+  },
+  {
+   "n": 106,
+   "label": "Jun 2014 · Paper III",
+   "q": "What is the underlying concept that supports the immediate recognition of an estimated loss?",
+   "o": [
+    "Substance over form",
+    "Consistency",
+    "Matching",
+    "Prudence"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "Prudence (conservatism): anticipate no profit but provide for all known or probable losses. So an expected loss is recognised immediately, while an expected gain waits until it is realised.",
+   "pid": null
+  },
+  {
+   "n": 107,
+   "label": "Jun 2014 · Paper III",
+   "q": "Which is not a limitation of budgetary control?",
+   "o": [
+    "Budgets are based on forecasts which may not be true.",
+    "Installation and operation of a system of budgetary control is costly.",
+    "Budget is a tool of management and not a substitute for management.",
+    "Budgets do not pinpoint the lack of efficiency or the presence of it."
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "Comparing actuals with budget reveals variances, so budgets DO pinpoint efficiency or inefficiency — that is a merit, so D is not a limitation. Uncertain forecasts, cost of the system and the fact that a budget cannot replace management are real limitations.",
+   "pid": null
+  },
+  {
+   "n": 108,
+   "label": "Jun 2014 · Paper III",
+   "q": "Profit volume ratio of an enterprise is 40%. To offset a 10% decrease in selling price, how much must sales be increased?",
+   "o": [
+    "10%",
+    "20%",
+    "25%",
+    "40%"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "Take price Rs. 100: variable cost 60, contribution 40 (P/V 40%). New price 90, contribution 30, new P/V = 30/90 = 1/3. Sales needed to keep contribution 40 = 40 ÷ 1/3 = Rs. 120, i.e. sales value must rise by 20% (units must rise by 33⅓%).",
+   "pid": null
+  },
+  {
+   "n": 109,
+   "label": "Jun 2014 · Paper III",
+   "q": "If debt is Rs. 220, cash balance is Rs. 20 and equity is Rs. 300, then the gearing ratio is",
+   "o": [
+    "20%",
+    "40%",
+    "50%",
+    "30%"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Using net debt: net debt = 220 – 20 = 200. Gearing = net debt ÷ (net debt + equity) = 200 ÷ (200 + 300) = 40%.",
+   "pid": null
+  },
+  {
+   "n": 110,
+   "label": "Jun 2014 · Paper III",
+   "q": "Responsibility accounting aims to",
+   "o": [
+    "ensure that a manager is punished if things go wrong.",
+    "ensure that costs become the responsibility of a specific manager.",
+    "allocate costs to all areas of a business.",
+    "reduce the costs that a department incurs."
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "Responsibility accounting assigns each controllable cost (or revenue/investment) to the manager of a responsibility centre, so performance can be measured against what that person controls. Its aim is accountability, not punishment.",
+   "pid": null
+  },
+  {
+   "n": 111,
+   "label": "Jun 2014 · Paper III",
+   "q": "Find the correct matching of the items of List-I with the items of List-II.\nList I: (a) Normal profit | (b) Economic profit | (c) Accounting profit\nList II: (I) Excess of total revenue over total explicit cost | (II) Total revenue equals total economic cost | (III) Excess of total revenue over total of explicit and implicit costs and a normal rate of return",
+   "o": [
+    "I–c, II–a, III–b",
+    "I–b, II–a, III–c",
+    "I–a, II–b, III–c",
+    "I–a, II–c, III–b"
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "Accounting profit = TR – explicit costs (I–c). Normal profit is earned when TR just covers all economic costs including implicit costs (II–a). Economic (supernormal) profit is TR above explicit + implicit costs and normal return (III–b).",
+   "pid": null
+  },
+  {
+   "n": 112,
+   "label": "Jun 2014 · Paper III",
+   "q": "Assertion (A): A monopoly firm's revenue curve is downward sloping from left to right.\nReason (R): The monopoly firm does not simultaneously enjoy the freedom to determine both price and quantity to be sold according to its whims and fancy.",
+   "o": [
+    "Both (A) and (R) are true.",
+    "Both (A) and (R) are false.",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is true."
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "The monopolist faces the downward-sloping market demand curve, so its AR curve slopes down. Because of that curve it can fix either price or quantity, not both — demand decides the other. Both statements are true.",
+   "pid": null
+  },
+  {
+   "n": 113,
+   "label": "Jun 2014 · Paper III",
+   "q": "The equilibrium level of output for a perfectly competitive firm is given by the point where",
+   "o": [
+    "MR = MC",
+    "MR < MC",
+    "MR > MC",
+    "MR = MC, and MC starts rising"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "Profit is maximised where MR = MC (first-order condition) and MC cuts MR from below, i.e. MC is rising (second-order condition). MR = MC alone could be a point of maximum loss.",
+   "pid": null
+  },
+  {
+   "n": 114,
+   "label": "Jun 2014 · Paper III",
+   "q": "Match the following:\nList I: (i) Dumping | (ii) Kinked revenue curve | (iii) Horizontal straight-line revenue curve | (iv) Large number of buyers and sellers with differentiated products\nList II: (a) Monopolistic competitive firm | (b) Oligopoly firm | (c) Perfectly competitive firm | (d) Discriminatory monopoly",
+   "o": [
+    "i–a, ii–d, iii–c, iv–b",
+    "i–b, ii–d, iii–a, iv–c",
+    "i–d, ii–b, iii–c, iv–a",
+    "i–a, ii–b, iii–c, iv–d"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "Dumping (lower price abroad than at home) is international price discrimination (i–d); the kinked demand curve is Sweezy's oligopoly model (ii–b); a horizontal AR = MR line belongs to perfect competition (iii–c); many sellers with differentiated products is monopolistic competition (iv–a).",
+   "pid": null
+  },
+  {
+   "n": 115,
+   "label": "Jun 2014 · Paper III",
+   "q": "Penetration pricing strategy is appropriate when",
+   "o": [
+    "price elasticity of demand in the market is highly inelastic.",
+    "price elasticity of demand in the market is uncertain.",
+    "price elasticity of demand in the market is highly elastic.",
+    "income elasticity of demand in the market is negatively elastic."
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "A low entry price gains a large market share only when buyers are very price-sensitive, i.e. demand is highly elastic. With inelastic demand, skimming is preferred.",
+   "pid": null
+  },
+  {
+   "n": 116,
+   "label": "Jun 2014 · Paper III",
+   "q": "Assertion (A): The expected values should be at least 5 to apply the chi-square test.\nReason (R): The chi-square distribution provides an adequate approximation of the sampling distribution.",
+   "o": [
+    "Both (A) and (R) are true, and (R) is the right explanation.",
+    "Both (A) and (R) are true, but (R) is not the correct explanation.",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is true."
+   ],
+   "a": 0,
+   "u": 5,
+   "e": "The chi-square statistic only approximately follows the chi-square distribution; the approximation is adequate when each expected frequency is at least 5. That is why the rule of 5 exists, so R explains A.",
+   "pid": null
+  },
+  {
+   "n": 117,
+   "label": "Jun 2014 · Paper III",
+   "q": "In a decision problem having four possible alternative decisions and six possible states of nature, the pay-off table will include",
+   "o": [
+    "Four payoffs",
+    "Six payoffs",
+    "Twenty four payoffs",
+    "Ten payoffs"
+   ],
+   "a": 2,
+   "u": 5,
+   "e": "A payoff table has one payoff for every combination of decision and state of nature: 4 × 6 = 24 payoffs.",
+   "pid": null
+  },
+  {
+   "n": 118,
+   "label": "Jun 2014 · Paper III",
+   "q": "The mathematical formula for joint probabilities P(AB) = P(A/B) × P(B) holds when",
+   "o": [
+    "The events are statistically independent.",
+    "The events are statistically dependent.",
+    "The event is either independent or dependent.",
+    "None of the above"
+   ],
+   "a": 1,
+   "u": 5,
+   "e": "P(AB) = P(A|B) × P(B) is the multiplication rule for dependent events, using conditional probability. For independent events P(A|B) = P(A), so it reduces to P(A) × P(B).",
+   "pid": null
+  },
+  {
+   "n": 119,
+   "label": "Jun 2014 · Paper III",
+   "q": "Which one of the following statements is the correct interpretation of a P-value of less than 0.01 in hypothesis testing?",
+   "o": [
+    "There is overwhelming evidence to infer that the alternative hypothesis is true.",
+    "There is strong evidence to infer that the alternative hypothesis is true.",
+    "There is weak evidence to indicate that the alternative hypothesis is true.",
+    "There is no evidence to infer that the alternative hypothesis is true."
+   ],
+   "a": 0,
+   "u": 5,
+   "e": "Common scale (Keller): p < 0.01 overwhelming evidence; 0.01–0.05 strong; 0.05–0.10 weak; p > 0.10 no evidence for the alternative hypothesis.",
+   "pid": null
+  },
+  {
+   "n": 120,
+   "label": "Jun 2014 · Paper III",
+   "q": "Two lists of items are given below:\nList I: (i) Charles Babbage | (ii) Herbert A. Simon | (iii) Tim Berners-Lee | (iv) Marc Andreessen\nList II: (a) Mosaic | (b) HTML | (c) Computer design | (d) Decision model\nWhich one of the following is the correct match?",
+   "o": [
+    "i–c, ii–b, iii–a, iv–d",
+    "i–a, ii–c, iii–d, iv–b",
+    "i–b, ii–a, iii–c, iv–d",
+    "i–c, ii–d, iii–b, iv–a"
+   ],
+   "a": 3,
+   "u": 5,
+   "e": "Babbage designed the Analytical Engine (computer design); Herbert Simon gave the intelligence–design–choice decision model; Tim Berners-Lee created HTML and the Web; Marc Andreessen co-wrote the Mosaic browser.",
+   "pid": null
+  },
+  {
+   "n": 121,
+   "label": "Jun 2014 · Paper III",
+   "q": "Which of the following statements are true about informal organisation?\n1. It arises spontaneously.\n2. It reflects individual and group goals.\n3. It tends to be permanent and stable.\n4. It tends to be small and manageable.\n5. Its basic purpose is to improve human relations.\n6. Its basic purpose is to achieve organisation's goals.",
+   "o": [
+    "1, 2, 3 and 5",
+    "1, 2, 4 and 6",
+    "1, 2, 4 and 5",
+    "2, 3, 5 and 6"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "Informal groups form spontaneously from social ties, serve members' own goals, stay small and mainly satisfy social/human-relations needs. They are unstable (3 false) and achieving organisational goals is the purpose of the formal structure (6 false).",
+   "pid": null
+  },
+  {
+   "n": 122,
+   "label": "Jun 2014 · Paper III",
+   "q": "Which of the following is not true about an employee-centred leader as identified by Michigan researchers?",
+   "o": [
+    "Treats subordinates as human beings.",
+    "Shows concern for their well-being.",
+    "Focuses on work standards and close supervision.",
+    "Encourages and involves them in goal setting."
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "The Michigan studies contrasted employee-centred leaders (people-focused, supportive, participative) with production-centred leaders. Close supervision and stress on work standards describe the production-centred style.",
+   "pid": null
+  },
+  {
+   "n": 123,
+   "label": "Jun 2014 · Paper III",
+   "q": "According to Talcott Parsons, organisations can be classified primarily into four categories, based on functions. Which of the following is not an organisation in Parsons' scheme?",
+   "o": [
+    "Political organisations",
+    "Integrative organisations",
+    "Pattern maintenance organisations",
+    "Commercial organisations"
+   ],
+   "a": 3,
+   "u": 6,
+   "e": "Parsons' four types are: economic-production, political (goal-attainment), integrative and pattern-maintenance organisations. \"Commercial organisations\" is not a category in his scheme.",
+   "pid": null
+  },
+  {
+   "n": 124,
+   "label": "Jun 2014 · Paper III",
+   "q": "An MBO programme usually involves the following steps:\n1. Establishing unit's objectives\n2. Establishing organisational goals\n3. Negotiating or agreeing\n4. Reviewing the performance\n5. Creating action plans\nIndicate the correct sequence of the above steps.",
+   "o": [
+    "1, 2, 3, 4, 5",
+    "2, 1, 3, 5, 4",
+    "2, 3, 1, 4, 5",
+    "5, 4, 3, 2, 1"
+   ],
+   "a": 1,
+   "u": 6,
+   "e": "MBO flows top-down then back up: set organisational goals (2), derive unit objectives (1), agree individual targets with subordinates (3), make action plans (5), and finally review performance (4).",
+   "pid": null
+  },
+  {
+   "n": 125,
+   "label": "Jun 2014 · Paper III",
+   "q": "Match the following:\nList I: (a) Fayol | (b) Taylor | (c) Weber | (d) Mooney and Reiley\nList II: (1) Economy and Society | (2) General and Industrial Administration | (3) Principles of Organization | (4) Shop Management",
+   "o": [
+    "a–3, b–4, c–1, d–2",
+    "a–2, b–4, c–1, d–3",
+    "a–1, b–3, c–2, d–4",
+    "a–4, b–3, c–2, d–1"
+   ],
+   "a": 1,
+   "u": 6,
+   "e": "Fayol – General and Industrial Administration; Taylor – Shop Management; Weber – Economy and Society; Mooney and Reiley – (Onward Industry / The) Principles of Organization.",
+   "pid": null
+  },
+  {
+   "n": 126,
+   "label": "Jun 2014 · Paper III",
+   "q": "A primary group influencing buyer behaviour is a",
+   "o": [
+    "Family",
+    "Professional association",
+    "Religious group",
+    "Trade union"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "Primary groups have frequent, informal, face-to-face contact — family, friends, neighbours, co-workers. Professional, religious and union groups are secondary (more formal, less frequent) groups.",
+   "pid": null
+  },
+  {
+   "n": 127,
+   "label": "Jun 2014 · Paper III",
+   "q": "After conducting the business analysis for developing a new product, a company must do",
+   "o": [
+    "Idea generation",
+    "Product positioning",
+    "Product development and testing",
+    "Test marketing"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "New-product stages: idea generation → screening → concept development and testing → marketing strategy → business analysis → product development → test marketing → commercialisation. So product development comes right after business analysis.",
+   "pid": null
+  },
+  {
+   "n": 128,
+   "label": "Jun 2014 · Paper III",
+   "q": "Match the items in List-I with those in List-II:\nList I: (a) Post-purchase behaviour | (b) Personal selling | (c) Everett M. Rogers | (d) Salesperson training\nList II: (i) AIDA | (ii) ACMEE | (iii) Diffusion of innovation | (iv) Cognitive dissonance",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–iv, b–ii, c–iii, d–i",
+    "a–iii, b–ii, c–i, d–iv",
+    "a–iv, b–i, c–iii, d–ii"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "Post-purchase doubt is cognitive dissonance (a–iv); the AIDA steps guide personal selling (b–i); Rogers gave diffusion of innovation (c–iii); ACMEE (Aims, Content, Methods, Execution, Evaluation) is a framework for sales training (d–ii).",
+   "pid": null
+  },
+  {
+   "n": 129,
+   "label": "Jun 2014 · Paper III",
+   "q": "Which type of retail stores generally has the highest operating costs?",
+   "o": [
+    "Department store",
+    "Supermarket",
+    "Chain store",
+    "Co-operative store"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "Department stores offer wide assortments, central locations, many sales staff, credit, delivery and other services, so their operating costs are the highest. Supermarkets and chains cut costs through self-service and bulk buying.",
+   "pid": null
+  },
+  {
+   "n": 130,
+   "label": "Jun 2014 · Paper III",
+   "q": "Indicate the correct statement:",
+   "o": [
+    "India has been a pioneer in social marketing.",
+    "Advertising Standards Council of India is a statutory body set up by the Government of India.",
+    "Both (A) and (B) are incorrect.",
+    "Both (A) and (B) are correct."
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "India was a pioneer: the 1960s 'Nirodh' condom programme for family planning is a classic early social-marketing case. ASCI is a voluntary self-regulatory body formed by the advertising industry (1985), not a statutory body, so B is false.",
+   "pid": null
+  },
+  {
+   "n": 131,
+   "label": "Jun 2014 · Paper III",
+   "q": "Match the items of List-I with the items of List-II:\nList I: (a) Trade credit and other payables that arise in the firm's day-to-day operations | (b) Financing asset needs over time | (c) A tool for accelerating the collection from customers | (d) Seeking financial service to finance on its debtors' balances\nList II: (i) Maturity financing | (ii) Factoring | (iii) Spontaneous financing | (iv) Lockbox system",
+   "o": [
+    "iv, iii, ii, i",
+    "iii, ii, iv, i",
+    "ii, iv, i, iii",
+    "i, ii, iii, iv"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Correct pairs: trade credit = spontaneous financing (a–iii); financing needs over time = maturity financing/matching (b–i); speeding collections = lockbox (c–iv); financing on debtors = factoring (d–ii). The printed codes run the other way (List II i, ii, iii, iv against List I positions): i–b(2), ii–d(4), iii–a(1), iv–c(3), which is option C.",
+   "pid": null
+  },
+  {
+   "n": 132,
+   "label": "Jun 2014 · Paper III",
+   "q": "Indicate the cost of equity capital, based on the capital asset pricing model, with the following information:\nBeta coefficient – 1.40\nRisk-free rate of interest – 9%\nExpected rate of return on equity in the market – 16%",
+   "o": [
+    "9.8%",
+    "18%",
+    "18.8%",
+    "16%"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Ke = Rf + β(Rm – Rf) = 9% + 1.40 × (16% – 9%) = 9% + 9.8% = 18.8%. Trap: 9.8% is only the risk premium.",
+   "pid": null
+  },
+  {
+   "n": 133,
+   "label": "Jun 2014 · Paper III",
+   "q": "The degree of super-leverage would be calculated by",
+   "o": [
+    "Adding DOL and DFL",
+    "Dividing DOL by DFL",
+    "Multiplying DOL and DFL",
+    "Subtracting DOL from DFL"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Super (combined/total) leverage = DOL × DFL = contribution ÷ EBT. It shows the % change in EPS for a 1% change in sales.",
+   "pid": null
+  },
+  {
+   "n": 134,
+   "label": "Jun 2014 · Paper III",
+   "q": "Interim cash inflows are reinvested at a rate of return equal to the internal rate of return — this is the built-in mechanism (assumption) for",
+   "o": [
+    "Net Present Value method",
+    "Internal Rate of Return method",
+    "Profitability Index method",
+    "None of the above"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "The IRR method implicitly assumes intermediate cash flows are reinvested at the IRR itself. NPV and PI assume reinvestment at the cost of capital, which is more realistic.",
+   "pid": null
+  },
+  {
+   "n": 135,
+   "label": "Jun 2014 · Paper III",
+   "q": "Who formulated the following model for estimating the market price of an equity share?\nP = [D + (Ra/Rc)(E – D)] / Rc\nwhere P = market price of equity share, D = DPS, E = EPS, E – D = retained earning per share, Ra = internal rate of return on investment, Rc = cost of capital",
+   "o": [
+    "Modigliani-Miller",
+    "Myron Gordon",
+    "James E. Walter",
+    "Clarkson and Elliot"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "This is Walter's model: price = PV of dividends plus PV of the returns earned on retained earnings, using r (Ra) and k (Rc). Gordon's model is P = E(1 – b) / (k – br).",
+   "pid": null
+  },
+  {
+   "n": 136,
+   "label": "Jun 2014 · Paper III",
+   "q": "Indicate the quantitative methods of job evaluation.",
+   "o": [
+    "Ranking method and job comparison method",
+    "Point rating method and factor comparison method",
+    "Grading method and job classification method",
+    "Factor comparison method and ranking method"
+   ],
+   "a": 1,
+   "u": 6,
+   "e": "Point rating and factor comparison break jobs into factors and assign points or money values, so they are quantitative. Ranking and grading/classification judge the whole job and are non-quantitative.",
+   "pid": null
+  },
+  {
+   "n": 137,
+   "label": "Jun 2014 · Paper III",
+   "q": "Match the items of List-I with those of List-II:\nList I: (1) Career goals | (2) Career path | (3) Career counselling | (4) Mentoring\nList II: (a) The process wherein an executive serves as a guide | (b) The future positions one strives to reach as part of a career | (c) The sequential pattern of jobs that form a career | (d) Guiding people on their possible career path",
+   "o": [
+    "1–b, 2–c, 3–d, 4–a",
+    "1–a, 2–b, 3–c, 4–d",
+    "1–d, 2–c, 3–b, 4–a",
+    "1–c, 2–b, 3–a, 4–d"
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Career goals = future positions one aims for (b); career path = sequence of jobs (c); career counselling = guiding people on possible paths (d); mentoring = a senior executive acting as guide (a).",
+   "pid": null
+  },
+  {
+   "n": 138,
+   "label": "Jun 2014 · Paper III",
+   "q": "The process of receiving and welcoming an employee when he first joins a company and giving him the basic information he needs to settle down quickly and happily and start working is referred to as",
+   "o": [
+    "Placement",
+    "Orientation",
+    "Job rotation",
+    "Counselling"
+   ],
+   "a": 1,
+   "u": 6,
+   "e": "Orientation (induction) welcomes the newcomer and gives basic information about the firm, people and rules. Placement is assigning the selected person to a specific job.",
+   "pid": null
+  },
+  {
+   "n": 139,
+   "label": "Jun 2014 · Paper III",
+   "q": "Which is not relevant to succession planning?",
+   "o": [
+    "Analysis of the demand for managers",
+    "Review of existing executives",
+    "Planning individuals' career paths",
+    "Recruitment to meet immediate needs"
+   ],
+   "a": 3,
+   "u": 6,
+   "e": "Succession planning is long-term: forecast managerial needs, assess current executives and develop people along career paths to fill future key posts. Hiring for an immediate vacancy is routine recruitment, not succession planning.",
+   "pid": null
+  },
+  {
+   "n": 140,
+   "label": "Jun 2014 · Paper III",
+   "q": "Where does recognition of an employee fall in Maslow's hierarchy of needs theory?",
+   "o": [
+    "Self-actualisation",
+    "Security needs",
+    "Social needs",
+    "Esteem needs"
+   ],
+   "a": 3,
+   "u": 6,
+   "e": "Esteem needs cover self-respect and respect from others — recognition, status, appreciation. Social needs are about belonging and friendship.",
+   "pid": null
+  },
+  {
+   "n": 141,
+   "label": "Jun 2014 · Paper III",
+   "q": "The profitability of public-sector banks is low due to\n(i) Over-cautious approach to lending\n(ii) Reserve Bank policies\n(iii) High overhead costs\n(iv) Social-sector lending",
+   "o": [
+    "(i) and (ii)",
+    "(i) and (iv)",
+    "(i), (iii) and (iv)",
+    "(ii) and (iii)"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "PSB profits were hit by conservative lending (idle funds), high staff and establishment costs, and large low-yield/priority and social-sector lending. RBI policy applies to all banks alike, so it is not a PSB-specific cause.",
+   "pid": null
+  },
+  {
+   "n": 142,
+   "label": "Jun 2014 · Paper III",
+   "q": "Match the items of List-I with those of List-II and select the correct answer.\nList I: (1) Narasimham Committee | (2) Shetty Committee | (3) Ghosh Committee | (4) Janakiraman Committee\nList II: (a) Lending under consortium arrangement | (b) Frauds and malpractices in banks | (c) Securities operations of banks and financial institutions | (d) Financial system in India",
+   "o": [
+    "a–3, b–4, c–2, d–1",
+    "a–2, b–3, c–4, d–1",
+    "a–4, b–2, c–3, d–1",
+    "a–3, b–4, c–1, d–2"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "Shetty Committee – consortium lending (a–2); A. Ghosh Committee – frauds and malpractices (b–3); Janakiraman Committee – the 1992 securities scam/securities operations (c–4); Narasimham Committee – financial system (d–1).",
+   "pid": null
+  },
+  {
+   "n": 143,
+   "label": "Jun 2014 · Paper III",
+   "q": "Which of the following financial institutions is not within the supervisory purview of the Reserve Bank of India?",
+   "o": [
+    "Foreign commercial banks operating in India",
+    "Regional Rural Banks",
+    "Mutual Funds",
+    "State Co-operative Banks"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "Mutual funds are regulated by SEBI. Foreign banks, RRBs (with NABARD) and state co-operative banks fall under RBI supervision for their banking business.",
+   "pid": null
+  },
+  {
+   "n": 144,
+   "label": "Jun 2014 · Paper III",
+   "q": "The Repo and Reverse Repo rates are resorted to by the RBI as a tool of",
+   "o": [
+    "Credit control",
+    "Settlement systems",
+    "Currency management",
+    "Liquidity control"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "Repo and reverse repo operate through the Liquidity Adjustment Facility (LAF): RBI injects liquidity via repo and absorbs it via reverse repo. Now (FY 2025-26): the Standing Deposit Facility (since April 2022) has replaced the fixed-rate reverse repo as the floor of the LAF corridor; the repo rate is still the policy rate.",
+   "pid": null
+  },
+  {
+   "n": 145,
+   "label": "Jun 2014 · Paper III",
+   "q": "Which one of the following institutions is promoted by the IFCI?",
+   "o": [
+    "Credit Analysis and Research Ltd (CARE)",
+    "Rashtriya Gramin Vikas Nidhi (RGVN)",
+    "Clearing Corporation of India Ltd (CCIL)",
+    "Small Industries Development Bank of India (SIDBI)"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "IFCI promoted the Rashtriya Gramin Vikas Nidhi (1990), an NGO for rural development and micro-finance. CARE was promoted mainly by IDBI, CCIL by SBI and other banks, and SIDBI was set up as a subsidiary of IDBI.",
+   "pid": null
+  },
+  {
+   "n": 146,
+   "label": "Jun 2014 · Paper III",
+   "q": "Indicate the right sequence of the stages of internationalisation:\n(i) Multinational company\n(ii) Global company\n(iii) Transnational company\n(iv) International company",
+   "o": [
+    "(i), (iv), (ii), (iii)",
+    "(iv), (i), (iii), (ii)",
+    "(i), (iv), (iii), (ii)",
+    "(iv), (i), (ii), (iii)"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "A firm usually moves from International (exports from home base) → Multinational (country-by-country adaptation) → Global (one standard world strategy) → Transnational (global efficiency plus local responsiveness).",
+   "pid": null
+  },
+  {
+   "n": 147,
+   "label": "Jun 2014 · Paper III",
+   "q": "Which of the following is not one of the components of 'International Reserves'?",
+   "o": [
+    "Special Drawing Rights",
+    "Reserve position in IMF",
+    "Monetary gold",
+    "Money market instruments"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "Official reserves consist of foreign currency assets, monetary gold, SDRs and the reserve tranche position in the IMF. Money market instruments as such are not a separate reserve component.",
+   "pid": null
+  },
+  {
+   "n": 148,
+   "label": "Jun 2014 · Paper III",
+   "q": "Match the items given in List-I with the most appropriate items in List-II:\nList I: (a) UNCTAD | (b) WTO | (c) TRIMs | (d) ITC\nList II: (i) Foreign investment | (ii) Developing countries | (iii) UNDP | (iv) General Council",
+   "o": [
+    "a–ii, b–iv, c–i, d–iii",
+    "a–iii, b–iv, c–i, d–ii",
+    "a–iv, b–ii, c–i, d–iii",
+    "a–iii, b–ii, c–i, d–iv"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "UNCTAD works for trade and development of developing countries (a–ii); the WTO is run day to day by its General Council (b–iv); TRIMs covers trade-related investment measures, i.e. foreign investment (c–i); the International Trade Centre runs technical-assistance projects largely funded through UNDP (d–iii).",
+   "pid": null
+  },
+  {
+   "n": 149,
+   "label": "Jun 2014 · Paper III",
+   "q": "Duty levied on the value of goods imported is referred to as",
+   "o": [
+    "Ad valorem duty",
+    "Compound duty",
+    "Specific duty",
+    "Import duty"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Ad valorem means \"according to value\": a percentage of the value of goods. Specific duty is per unit of quantity; compound duty combines both.",
+   "pid": null
+  },
+  {
+   "n": 150,
+   "label": "Jun 2014 · Paper III",
+   "q": "Which of the following can be included in the current account of the balance of payments?\n(i) Purchase of goods from abroad\n(ii) Sale of services abroad\n(iii) Workers' remittances from abroad\n(iv) Sale of copyright to foreigners\n(v) Direct investment in equity capital",
+   "o": [
+    "(i), (ii) and (iii)",
+    "(i), (ii) and (iv)",
+    "(i), (ii), (iii) and (v)",
+    "(i), (ii), (iii) and (iv)"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Current account = goods, services, income and current transfers such as remittances. Outright sale of a copyright (a non-produced asset) goes to the capital account, and FDI in equity is in the financial/capital account.",
+   "pid": null
+  },
+  {
+   "n": 151,
+   "label": "Jun 2014 · Paper III",
+   "q": "Which of the following items would be specifically included in the statement of cash flows constructed in compliance with AS-3?",
+   "o": [
+    "Conversion of debt to equity",
+    "Acquiring an asset through lease",
+    "Operating and non-operating cash flow information",
+    "Purchasing a building by giving a mortgage to the seller"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "AS-3 reports only actual cash flows, classified into operating, investing and financing activities. Debt-to-equity conversion, assets acquired on lease and assets bought against a mortgage are non-cash transactions and are excluded (disclosed separately).",
+   "pid": null
+  },
+  {
+   "n": 152,
+   "label": "Jun 2014 · Paper III",
+   "q": "Fixing the value of an employee depending upon his productivity, promotability, transferability and retainability is the core of the",
+   "o": [
+    "Certainty equivalent model",
+    "Stochastic Reward Valuation model",
+    "Human asset multiplier model",
+    "Present value of future earnings model"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "Flamholtz's Stochastic Rewards Valuation model values an employee by the services he will render in the different roles (service states) he may occupy, using probabilities of promotion, transfer and exit.",
+   "pid": null
+  },
+  {
+   "n": 153,
+   "label": "Jun 2014 · Paper III",
+   "q": "Which of the following refers to a situation in which the merger of companies results in over 25% of the market in the hands of the merged companies?",
+   "o": [
+    "'Gateway' condition",
+    "Restrictive practice",
+    "'Share of supply' test",
+    "'Asset' test"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "Under UK merger control, a merger qualifies for review under the 'share of supply' test if the merged firms together supply 25% or more of goods/services in the market. The other jurisdictional test is based on turnover (earlier, assets).",
+   "pid": null
+  },
+  {
+   "n": 154,
+   "label": "Jun 2014 · Paper III",
+   "q": "Which of the following is true?",
+   "o": [
+    "Systematic risk is diversifiable but unsystematic risk is non-diversifiable.",
+    "Systematic risk is non-diversifiable but unsystematic risk is diversifiable.",
+    "Both systematic and unsystematic risks are diversifiable.",
+    "Both systematic and unsystematic risks are non-diversifiable."
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Systematic (market) risk comes from economy-wide factors and cannot be diversified away; it is measured by beta. Unsystematic (firm-specific) risk can be removed by holding a diversified portfolio.",
+   "pid": null
+  },
+  {
+   "n": 155,
+   "label": "Jun 2014 · Paper III",
+   "q": "Match the following:\nList I (Explanation): (a) Using the earlier version of the master file and the update transactions to recreate the current master file if it becomes damaged | (b) Copying the whole or a portion of the database to some backup medium, typically magnetic tape | (c) Storing current and historical data extracted from various operational systems and consolidated for management reporting and analysis | (d) Maintaining the chronology of events that occur either to the database definition or the database itself\nList II (Term): (1) Audit trail controls | (2) Dumping | (3) Grandfather, Father, Son | (4) Data warehouse for accounting",
+   "o": [
+    "a–3, b–2, c–4, d–1",
+    "a–3, b–1, c–2, d–4",
+    "a–1, b–3, c–2, d–4",
+    "a–4, b–3, c–2, d–1"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "Recreating a file from previous generations plus transactions is the grandfather-father-son backup (a–3); copying the database to tape is dumping (b–2); consolidated historical data for analysis is a data warehouse (c–4); a chronological record of events is an audit trail (d–1).",
+   "pid": null
+  },
+  {
+   "n": 156,
+   "label": "Jun 2014 · Paper III",
+   "q": "Which one is not a major component of holistic marketing?",
+   "o": [
+    "Relationship marketing",
+    "Integrated marketing",
+    "Internal marketing",
+    "Socially responsible marketing"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "Kotler's holistic marketing has four components: relationship marketing, integrated marketing, internal marketing and socially responsible (later 'performance') marketing — so every option is in fact a component. Note: the question is flawed; the printed key says (C).",
+   "pid": null
+  },
+  {
+   "n": 157,
+   "label": "Jun 2014 · Paper III",
+   "q": "The final step in target marketing is",
+   "o": [
+    "Market analysis",
+    "Market positioning",
+    "Market segmentation",
+    "Market targeting"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "Target marketing follows STP: Segmentation → Targeting → Positioning. Positioning (creating a distinct place in the target customer's mind) is the last step.",
+   "pid": null
+  },
+  {
+   "n": 158,
+   "label": "Jun 2014 · Paper III",
+   "q": "The most recent consideration in product packaging is",
+   "o": [
+    "Cost effectiveness",
+    "Product protection",
+    "Product promotion",
+    "Economy"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "Packaging began as protection and economy, but with self-service retail it has become a promotional tool — the \"silent salesman\" that attracts attention and communicates brand value at the shelf.",
+   "pid": null
+  },
+  {
+   "n": 159,
+   "label": "Jun 2014 · Paper III",
+   "q": "Distribution logistics (also termed 'market logistics') does not include",
+   "o": [
+    "Distribution channel",
+    "Inventory",
+    "Transportation",
+    "Warehouses"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "Market logistics covers the physical flow of goods: order processing, warehousing, inventory and transportation. Choosing and managing the distribution channel (intermediaries) is a separate channel decision.",
+   "pid": null
+  },
+  {
+   "n": 160,
+   "label": "Jun 2014 · Paper III",
+   "q": "Most of the money spent in measuring the effectiveness of advertising is spent on",
+   "o": [
+    "Communication-response research",
+    "Pre-testing the advertisements",
+    "Post-testing the advertisements",
+    "Sales-response research"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "According to Kotler, most advertisers spend the bulk of their research budget pre-testing ads (copy testing) before release, rather than post-testing or measuring sales effects.",
+   "pid": null
+  },
+  {
+   "n": 161,
+   "label": "Jun 2014 · Paper III",
+   "q": "Which of the following is not included in the model of the systems approach to human resource management?",
+   "o": [
+    "Departmentation",
+    "Recruitment",
+    "Performance appraisal",
+    "Promotion"
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "The HRM systems model links HR subsystems such as recruitment, selection, training, appraisal, compensation and promotion. Departmentation (grouping activities into departments) is an organising function, not an HR subsystem.",
+   "pid": null
+  },
+  {
+   "n": 162,
+   "label": "Jun 2014 · Paper III",
+   "q": "Which one of the following is not an example of Herzberg's hygiene factors?",
+   "o": [
+    "Advancement",
+    "Interpersonal relations",
+    "Job security",
+    "Work conditions"
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Advancement is a motivator (with achievement, recognition, responsibility, the work itself, growth). Interpersonal relations, job security and working conditions are hygiene (maintenance) factors.",
+   "pid": null
+  },
+  {
+   "n": 163,
+   "label": "Jun 2014 · Paper III",
+   "q": "Which of the following two forms of collective bargaining were identified by Chamberlain and Kuhn?",
+   "o": [
+    "Integrative bargaining and distributive bargaining",
+    "Conjunctive bargaining and cooperative bargaining",
+    "Integrative bargaining and cooperative bargaining",
+    "Distributive bargaining and conjunctive bargaining"
+   ],
+   "a": 1,
+   "u": 6,
+   "e": "Chamberlain and Kuhn described conjunctive bargaining (dividing a fixed pie to reach a working agreement) and cooperative bargaining (both sides working together for mutual gain). Distributive/integrative is the Walton and McKersie classification.",
+   "pid": null
+  },
+  {
+   "n": 164,
+   "label": "Jun 2014 · Paper III",
+   "q": "Who observed that a worker's behaviour and sentiments are closely related?",
+   "o": [
+    "Peter Drucker",
+    "Elton Mayo",
+    "F.W. Taylor",
+    "Dale Yoder"
+   ],
+   "a": 1,
+   "u": 6,
+   "e": "Elton Mayo's Hawthorne studies showed that workers' feelings, attitudes and group norms strongly shape their behaviour and output — the basis of the human relations movement.",
+   "pid": null
+  },
+  {
+   "n": 165,
+   "label": "Jun 2014 · Paper III",
+   "q": "What is not an operative function of HRM?",
+   "o": [
+    "Procurement",
+    "Development",
+    "Organising",
+    "Integration"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "Operative HRM functions are procurement, development, compensation, integration and maintenance. Planning, organising, directing and controlling are managerial functions.",
+   "pid": null
+  },
+  {
+   "n": 166,
+   "label": "Jun 2014 · Paper III",
+   "q": "The total number of Special Economic Zones notified by the Government of India till March 2011 under the SEZ Act, 2005 is",
+   "o": [
+    "154",
+    "184",
+    "286",
+    "386"
+   ],
+   "a": 3,
+   "u": "X",
+   "e": "The printed key gives 386 notified SEZs as of March 2011. This is a dated statistic that keeps changing and is not useful to learn now.",
+   "pid": null
+  },
+  {
+   "n": 167,
+   "label": "Jun 2014 · Paper III",
+   "q": "The different forms of IMF assistance are given below. Identify the one which is mainly meant for Less Developed Countries (LDCs).",
+   "o": [
+    "Credit tranche drawing",
+    "Extended Fund Facility",
+    "Compensatory Financing Facility",
+    "Structural Adjustment Facility"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "The Compensatory Financing Facility (1963) helped mainly primary-exporting developing countries hit by temporary falls in export earnings. Note: the Structural Adjustment Facility (1986) gave concessional loans only to low-income countries, so (D) is arguably better; the printed key says (C). Now (FY 2025-26): the CFF was abolished in 2009, and concessional lending to low-income countries is through the Poverty Reduction and Growth Trust (e.g. Extended Credit Facility).",
+   "pid": null
+  },
+  {
+   "n": 168,
+   "label": "Jun 2014 · Paper III",
+   "q": "In the context of globalisation, 'Levitt Thesis' means",
+   "o": [
+    "Standardisation strategy to respond to the worldwide homogenised market and expand the market through aggressive low pricing",
+    "Customise products to regional markets",
+    "Customise products to meet the national market",
+    "None of the above"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Theodore Levitt ('The Globalization of Markets', 1983) argued that technology has homogenised world tastes, so firms should sell standardised products worldwide at low prices using scale economies, rather than customise.",
+   "pid": null
+  },
+  {
+   "n": 169,
+   "label": "Jun 2014 · Paper III",
+   "q": "Which one of the following is an internal hedging technique?",
+   "o": [
+    "Leading",
+    "Netting",
+    "Both (A) and (B) above",
+    "Swap"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Internal techniques use the firm's own arrangements: leading and lagging, netting, matching, invoicing currency choice. Swaps, forwards, futures and options are external hedging using outside contracts.",
+   "pid": null
+  },
+  {
+   "n": 170,
+   "label": "Jun 2014 · Paper III",
+   "q": "Business conglomerates have different names in different countries. Which country's conglomerates are called 'Chaebols'?",
+   "o": [
+    "Japan",
+    "South Korea",
+    "Germany",
+    "China"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "Chaebols are South Korea's family-controlled business groups (e.g. Samsung, Hyundai, LG). Japan's equivalents are keiretsu (earlier zaibatsu).",
+   "pid": null
+  },
+  {
+   "n": 171,
+   "label": "Jun 2014 · Paper III",
+   "q": "Mr. X, a non-resident, earned Rs. 36,000 as interest on German Development Bonds. Of this, he received one-sixth in India. The amount to be included as interest for the computation of his Gross Total Income is",
+   "o": [
+    "Rs. 36,000",
+    "Rs. 30,000",
+    "Rs. 6,000",
+    "Nil"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "A non-resident is taxed only on income received in India or accruing/arising in India. The interest accrues outside India, so only the part received in India is taxable: 36,000 × 1/6 = Rs. 6,000. Now (FY 2025-26): the same rule applies under Sec 5(2).",
+   "pid": null
+  },
+  {
+   "n": 172,
+   "label": "Jun 2014 · Paper III",
+   "q": "Consider the following problem relating to a let-out house property:\nMunicipal value – Rs. 60,000\nFair rent – Rs. 68,000\nStandard rent under the Rent Control Act – Rs. 62,000\nAnnual rent received – Rs. 65,000\nThe Gross Annual Value of the property will be",
+   "o": [
+    "Rs. 68,000",
+    "Rs. 62,000",
+    "Rs. 65,000",
+    "Rs. 60,000"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "Expected rent = higher of MV (60,000) and FR (68,000) = 68,000, but limited to standard rent 62,000 → ER = 62,000. GAV = higher of ER (62,000) and actual rent (65,000) = Rs. 65,000.",
+   "pid": null
+  },
+  {
+   "n": 173,
+   "label": "Jun 2014 · Paper III",
+   "q": "From the following, identify the web-based financial software:",
+   "o": [
+    "Private Equity Software",
+    "Share Accounting Software",
+    "Wealth Management Software",
+    "WINGS 2013"
+   ],
+   "a": 3,
+   "u": "X",
+   "e": "The printed key is WINGS 2013, a brand of accounting software. This is product trivia from 2013 and teaches nothing useful now.",
+   "pid": null
+  },
+  {
+   "n": 174,
+   "label": "Jun 2014 · Paper III",
+   "q": "Which of the following are true in tax planning?\n(i) It is futuristic in its approach.\n(ii) It has limited scope compared to tax management.\n(iii) The benefits arising from it are limited, particularly in the short run.\n(iv) Its main objective is to reduce the tax liability.",
+   "o": [
+    "(i), (ii) and (iii)",
+    "(i) and (ii)",
+    "(i) and (iv)",
+    "(ii), (iii) and (iv)"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "Tax planning looks ahead (futuristic) and aims to minimise tax liability legally. It has wider scope than tax management (which deals with compliance) and its benefits are substantial, so (ii) and (iii) are false.",
+   "pid": null
+  },
+  {
+   "n": 175,
+   "label": "Jun 2014 · Paper III",
+   "q": "The benefits of debt financing over equity financing are likely to be highest in which of the following situations?",
+   "o": [
+    "High marginal tax rates and low non-interest tax benefits",
+    "Low marginal tax rates and low non-interest tax benefits",
+    "High marginal tax rates and high non-interest tax benefits",
+    "Low marginal tax rates and high non-interest tax benefits"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "Interest is tax-deductible, so the debt tax shield is worth most when the tax rate is high and the firm has few other tax shields (like depreciation) that already cut its taxable income.",
+   "pid": null
+  }
+ ]
+}

@@ -1,0 +1,586 @@
+UNIT p1u9 — 117 PYQs. Formats: {"DIRECT":56,"MULTI-STATEMENT":4,"NUMERIC":12,"ORDER":17,"A-R":7,"TWO-STATEMENT":8,"MATCH":13}
+
+[ORDER] (Dec 2023) What is the correct sequence of steps followed from initial to last during water treatment process? / A. Coagulation / B. Filtration / C. Screening / D. Sedimentation / Choose the correct answer from the options given below:
+   OPTIONS: 1) D, C, B, A  2) D, C, A, B  3) C, D, A, B  4) C, A, D, B
+   ANSWER: (4) C, A, D, B
+   WHY: Water treatment sequence: Screening (removes floating solids) → Coagulation (alum added) → Sedimentation (flocs settle) → Filtration → Disinfection. Hence C, A, D, B.
+
+[ORDER] (Jun 2025) What is the correct sequence, from initial to final, of blue baby disease, methemoglobinemia, in human infants? / A. Conversion of nitrate ions to nitrite ions by microorganisms in human body. / B. Oxidation of ions from Fe(II) to Fe(III) in hemoglobin by nitrite ions. / C. Consumption of nitrate-polluted water. / D. Formation of abnormal hemoglobin called methemoglobin. / Choose the correct sequence from the options given below:
+   OPTIONS: 1) C, B, A, D  2) C, A, B, D  3) A, D, B, C  4) A, C, B, D
+   ANSWER: (2) C, A, B, D
+   WHY: Blue baby syndrome: drinking nitrate-polluted water (C) → microbes convert nitrate to nitrite (A) → nitrite oxidises Fe²⁺ to Fe³⁺ in haemoglobin (B) → methaemoglobin forms, which cannot carry oxygen (D).
+
+[ORDER] (Jun 2025) What is the correct increasing order of U-235 (fissile uranium) ratio in the following? / A. Natural Uranium / B. Uranium Ore / C. Weapon-grade Uranium / D. Reactor-grade Uranium / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, A, C, D  2) B, A, D, C  3) D, C, A, B  4) D, C, B, A
+   ANSWER: (2) B, A, D, C
+   WHY: U-235 content: uranium ore (very low) < natural uranium (~0.7%) < reactor-grade (3–5%) < weapon-grade (≥ 90%). Order B, A, D, C.
+
+[ORDER] (Dec 2025) Arrange the following in descending order of installed capacity of total solar power as of August, 2025: / A. Gujarat / B. Rajasthan / C. Maharashtra / D. Tamil Nadu / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D  2) A, B, D, C  3) B, A, D, C  4) B, A, C, D
+   ANSWER: (4) B, A, C, D
+   WHY: As of Aug 2025, Rajasthan leads India in installed solar capacity, followed by Gujarat, Maharashtra and Tamil Nadu (B, A, C, D).
+
+[ORDER] (Jun 2026) Arrange the following Greenhouse gases in the decreasing order of their global warming potential (GWP), as 100 year horizon. / A. CFC-12 / B. Nitrous oxide / C. Sulphur hexafluoride / D. Carbon dioxide / E. Methane / Choose the correct answer from the options given below:
+   OPTIONS: 1) C, B, A, D, E  2) C, A, B, E, D  3) D, E, B, C, A  4) B, C, A, E, D
+   ANSWER: (2) C, A, B, E, D
+   WHY: GWP over 100 years (IPCC values, approx.): SF₆ ≈ 23,500; CFC-12 ≈ 10,000+; N₂O ≈ 265-298; CH₄ ≈ 28-30; CO₂ = 1 (the reference gas). Decreasing order: C, A, B, E, D.
+
+[ORDER] (Sep 2026) Arrange the following Green House Gases according to their relative contributions to atmospheric temperature rise (total global warming) in ascending order : / A. Carbon dioxide / B. Chlorofluorocarbons / C. Methane / D. Nitrous Oxide / Choose the correct answer from the options given below :
+   OPTIONS: 1) B, D, C, A  2) D, B, C, A  3) D, C, B, A  4) C, D, B, A
+   ANSWER: (2) D, B, C, A
+   WHY: Approximate shares of global warming: CO2 about 60%, methane about 20%, CFCs about 14%, nitrous oxide about 6%. Ascending: N2O (D), CFCs (B), methane (C), CO2 (A).
+
+[ORDER] (Sep 2026) Arrange the following substances in increasing order of their pH (lower to higher pH) values : / A. Seawater / B. Human Blood / C. Lemon Juice / D. Milk / Choose the correct answer from the options given below :
+   OPTIONS: 1) D, C, A, B  2) C, D, B, A  3) A, D, B, C  4) A, B, D, C
+   ANSWER: (2) C, D, B, A
+   WHY: Approximate pH: lemon juice about 2 (acidic), milk about 6.5, human blood about 7.4, seawater about 8.1 (slightly alkaline). Increasing order: C, D, B, A.
+
+[ORDER] (2026) Arrange the following institutions/rules in a chronological order of their establishment/enactment: / A. Zoological Survey of India / B. Plastic Waste Management Rules / C. Botanical Survey of India / D. Battery Waste Management Rules / E. Forest Survey of India / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, C, E, D, B  2) C, A, E, B, D  3) D, B, A, C, E  4) B, A, C, E, D
+   ANSWER: (2) C, A, E, B, D
+   WHY: Order by year: Botanical Survey of India (1890), Zoological Survey of India (1916), Forest Survey of India (1981), Plastic Waste Management Rules (2016) and Battery Waste Management Rules (2022). So C, A, E, B, D.
+
+[ORDER] (2026) As we move across the Himalayan landscape, the physical and biological structure of the community changes. Arrange the following tree types found across the Altitude gradient of Himalayas from Foothill regions towards higher regions: / A. Chir pine / B. Silver fir / C. Blue pine / D. Deciduous forests / E. Wet temperate forests / Choose the correct answer from the options given below:
+   OPTIONS: 1) E, A, D, B, C  2) B, D, E, A, C  3) E, D, C, A, B  4) D, E, A, C, B
+   ANSWER: (4) D, E, A, C, B
+   WHY: Going up from the foothills you meet deciduous (sal) forests first, then wet temperate broad-leaved forests, then chir pine, then blue pine, and silver fir highest near the treeline. So D, E, A, C, B.
+
+[ORDER] (2026) Arrange the following International agreements/efforts pertaining to environmental protection in chronological order of their inception: / A. Stockholm Conference (UNCHE) / B. Paris Agreement / C. Montreal Protocol / D. Kyoto Protocol / E. Earth Summit (UNCED) / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, E, C, D, B  2) A, C, E, D, B  3) C, E, A, B, D  4) E, A, C, B, D
+   ANSWER: (2) A, C, E, D, B
+   WHY: Stockholm Conference 1972, Montreal Protocol 1987, Earth Summit (Rio) 1992, Kyoto Protocol 1997, Paris Agreement 2015. So A, C, E, D, B.
+
+[ORDER] (2026) Arrange the following states of India in the increasing order of their total installed capacity of grid-interactive renewable power as of August, 2025: / A. Uttar Pradesh / B. Gujarat / C. Tamil Nadu / D. Karnataka / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D  2) D, C, B, A  3) A, D, C, B  4) C, A, D, B
+   ANSWER: (3) A, D, C, B
+   WHY: Among these four states, Uttar Pradesh has the least installed renewable capacity, then Karnataka, then Tamil Nadu, and Gujarat has the most. So A, D, C, B in increasing order.
+
+[ORDER] (Dec 2024) What is the correct sequence of stages in a nuclear power plant from beginning to end? / A. Controlled chain reaction / B. Slowing down of neutrons (Moderation) / C. Fission by neutrons / D. Heat emission / E. Absorption of neutrons by radioactive nucleus / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) C, E, B, A, D  2) A, B, C, D, E  3) B, C, D, A, E  4) D, E, C, B, A
+   ANSWER: (1) C, E, B, A, D
+   WHY: The official key gives C, E, B, A, D: fission releases neutrons, neutrons are absorbed by fissile nuclei, a moderator slows them so the chain continues, the chain reaction is kept under control, and the energy comes out as heat that drives the turbines.
+
+[ORDER] (Dec 2024) What is the correct sequence of risk assessment from the initial to the final stage? / A. Exposure assessment / B. Risk management / C. Hazard identification / D. Risk characterization / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) B, D, C, A  2) B, D, A, C  3) C, A, D, B  4) C, A, B, D
+   ANSWER: (3) C, A, D, B
+   WHY: Standard risk assessment runs: hazard identification, then exposure assessment, then risk characterization (estimating the probability and size of harm). Risk management, i.e. deciding what to do about the risk, comes last. So C, A, D, B.
+
+[ORDER] (Dec 2024) What is the correct chronological order, from earliest to latest, of the enactment of the following Acts? / A. Environment (Protection) Act / B. Wildlife (Protection) Act / C. Air (Prevention and Control of Pollution) Act / D. Water (Prevention and Control of Pollution) Act / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) B, D, C, A  2) B, D, A, C  3) A, B, C, D  4) A, B, D, C
+   ANSWER: (1) B, D, C, A
+   WHY: Wildlife (Protection) Act 1972, Water Act 1974, Air Act 1981, Environment (Protection) Act 1986. So B, D, C, A.
+
+[ORDER] (2022 · Shift 2) What is the correct order of risk assessment due to exposure of some chemicals to the humans / A. Dose response assessment / B. Exposure assessment / C. Risk characterization / D. Hazard identification / Choose the Correct Answer from the options given below
+   OPTIONS: 1) A, B, C, D  2) D, B, C, A  3) C, D, A, B  4) D, A , B, C
+   ANSWER: (4) D, A , B, C
+   WHY: Risk assessment order: hazard identification, then dose-response assessment, then exposure assessment, then risk characterization. So D, A, B, C.
+
+[ORDER] (2021 · Shift 1) Arrange the following fuels in decreasing order in terms of the amount of carbon dioxide emitted per unit of energy output from there combustion: A Natural gas (B Coal (lignite) / (C) Gasoline (without ethanol) (D Propane / Choose the Correct Answer from the options given below :
+   OPTIONS: 1) (A) > (B > (D) > (C)  2) (B) > A) > C) > (D  3) (B) > (C > (D) > (A)  4) (D) > (B) > (C) > (A)
+   ANSWER: (3) (B) > (C > (D) > (A)
+   WHY: More carbon per unit of energy means more CO2. Coal (lignite) is highest, then gasoline, then propane, and natural gas (methane, the most hydrogen-rich) is lowest. So B > C > D > A.
+
+[ORDER] (Dec 2021) Which of the two following is the correct sequence of greenhouse gases according to their relative global warming potential in increasing order?
+   OPTIONS: 1) Nitrous oxide, Methane, Carbon dioxide, Chlorofluorocarbons  2) Carbon dioxide, Methane, Nitrous oxide, Chlorofluorocarbons  3) Methane, Nitrous oxide, Carbon dioxide, Chlorofluorocarbons  4) Carbon dioxide, Nitrous oxide, Methane, Chlorofluorocarbons
+   ANSWER: (2) Carbon dioxide, Methane, Nitrous oxide, Chlorofluorocarbons
+   WHY: Approximate 100-year GWPs: CO2 = 1, methane about 28, nitrous oxide about 265, CFCs thousands. Increasing order: CO2, CH4, N2O, CFCs.
+
+[MATCH] (Jun 2025) Match the List-I with / List-II / List-I (Types of Pollutant) / A. Disease-Causing Agent / B. Oxygen-Consuming Waste / C. Plant Nutrients / D. Suspended Solids / List-II (Example) / I. Fine particles of clay / II. Coliform Bacteria / III. Animals and Plants in aquatic habitat / IV. Phosphorous / Choose the correct answer from the options given below:
+   OPTIONS: 1) A–II, B–III, C–I, D–IV  2) A–II, B–III, C–IV, D–I  3) A–I, B–II, C–III, D–IV  4) A–I, B–II, C–IV, D–III
+   ANSWER: (2) A–II, B–III, C–IV, D–I
+   WHY: Disease-causing agents → coliform bacteria (II); Oxygen-consuming wastes → organic matter of plants/animals (III); Plant nutrients → phosphorus (IV); Suspended solids → fine clay particles (I).
+
+[MATCH] (Jun 2025) Match the List-I with / List-II / List-I (Waste-Water Treatment Process) / A. Ozonation / B. Aeration / C. Flocculation / D. Screening / List-II (Explanation) / I. Removal of excess iron and manganese. / II. Removal of large solids. / III. Disinfection. / IV. Very small particles are clustered together. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A–III, B–I, C–IV, D–II  2) A–III, B–I, C–II, D–IV  3) A–I, B–III, C–II, D–IV  4) A–IV, B–II, C–III, D–I
+   ANSWER: (1) A–III, B–I, C–IV, D–II
+   WHY: Ozonation = disinfection (III); Aeration = removes excess iron & manganese and gases (I); Flocculation = small particles clustered together (IV); Screening = removal of large solids (II).
+
+[MATCH] (Dec 2025) Match the LIST-I with / LIST-II: / LIST-I (Mission LiFE objectives) / A. Energy saved / B. E-waste reduced / C. Healthy lifestyles adopted / D. Single use plastic reduced / LIST-II (Action) / I. Use menstrual cups instead of sanitary napkins / II. Start biodiversity conservation at community level / III. Use carpooling with friends and colleagues / IV. Prefer cloud storage over a pen drive/hard drive / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-III, B-IV, C-I, D-II  2) A-IV, B-III, C-II, D-I  3) A-III, B-IV, C-II, D-I  4) A-I, B-III, C-IV, D-II
+   ANSWER: (1) A-III, B-IV, C-I, D-II
+   WHY: Mission LiFE: Energy saved → carpooling (III); E-waste reduced → cloud storage instead of pen drives (IV); Healthy lifestyle → menstrual cups (I); Single-use plastic reduced → community biodiversity action (II), as per the key.
+
+[MATCH] (Jun 2026) Match the LIST-I with / LIST-II / LIST-I – (National Park) / A. Jim Corbett National Park / B. Ranthambore National Park / C. Hemis National Park. / D. Kaziranga National Park / LIST-II – (State/UT) / I. Assam / II. Uttarakhand / III. Ladakh / IV. Rajasthan / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-II, B-IV, C-III, D-I  2) A-III, B-I, C-IV, D-II  3) A-II, B-IV, C-I, D-III  4) A-III, B-IV, C-I, D-II
+   ANSWER: (1) A-II, B-IV, C-III, D-I
+   WHY: Jim Corbett — Uttarakhand (II); Ranthambore — Rajasthan (IV); Hemis — Ladakh (III); Kaziranga — Assam (I).
+
+[MATCH] (Sep 2026) Match the LIST-I with / LIST-II / LIST-I – (Diseases) / A. Malaria / B. Dengue / C. Encephalitis / D. Kala–azar / LIST-II – (Vector) / I. Phlebotomus argentipes / II. Anopheles mosquito (female) / III. Aedes aegypti / IV. Culex / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-II, B-IV, C-I, D-III  2) A-II, B-III, C-IV, D-I  3) A-III, B-II, C-IV, D-I  4) A-III, B-I, C-IV, D-II
+   ANSWER: (2) A-II, B-III, C-IV, D-I
+   WHY: Malaria – female Anopheles mosquito (II); Dengue – Aedes aegypti (III); Japanese encephalitis – Culex mosquito (IV); Kala-azar – sandfly Phlebotomus argentipes (I).
+
+[MATCH] (2026) Match List I with / List II: | / List - I (Biotic Interactions) | / List - II (Effect on Species) | / A. Amensalism | / I. One species is benefited, other is unaffected | / B. Mutualism | / II. One species is benefited, other is harmed | / C. Commensalism | / III. One species is harmed, other is unaffected | / D. Parasitism | / IV. Both are benefited / Choose the correct answer from the options given below:
+   OPTIONS: 1) a–i, b–i, c–ii, d–iv  2) a–i, b–iv, c–iii, d–ii  3) a–iii, b–iv, c–i, d–ii  4) a–i, b–ii, c–iii, d–iv
+   ANSWER: (3) a–iii, b–iv, c–i, d–ii
+   WHY: Amensalism: one is harmed and the other is unaffected (A-III). Mutualism: both benefit (B-IV). Commensalism: one benefits and the other is unaffected (C-I). Parasitism: one benefits at the other's cost (D-II).
+
+[MATCH] (2026) Match the / LIST-I (Environment related Acts in India) with / LIST-II (Enactment Year): | / LIST-I (Environmental Act) | / LIST-II (Year of Enactment) | / A. Forest Conservation Act | / I. 1974 | / B. Wildlife (Protection) Act | / II. 1980 | / C. Environment (Protection) Act | / III. 1972 | / D. Water (Prevention and Control of Pollution) Act | / IV. 1986 / Choose the correct match from the options below:
+   OPTIONS: 1) a–ii, b–iii, c–iv, d–i  2) a–iv, b–iii, c–i, d–ii  3) a–ii, b–iv, c–i, d–iii  4) a–iii, b–ii, c–iv, d–i
+   ANSWER: (1) a–ii, b–iii, c–iv, d–i
+   WHY: Forest Conservation Act 1980 (A-II), Wildlife (Protection) Act 1972 (B-III), Environment (Protection) Act 1986 (C-IV), Water Act 1974 (D-I).
+
+[MATCH] (2026) Match the / LIST-I (Zone) with / LIST-II (Daytime sound limits in dB) according to the Noise Pollution (Regulation and Control) Rules, 2000: | / LIST-I (Zone) | / LIST-II (Daytime Sound Limit in dB) | / A. Industrial | / I. 50 dB | / B. Commercial | / II. 65 dB | / C. Residential | / III. 75 dB | / D. Silence | / IV. 55 dB / Choose the correct match from the options below:
+   OPTIONS: 1) a–iii, b–ii, c–iv, d–i  2) a–iii, b–iv, c–ii, d–i  3) a–i, b–iv, c–ii, d–iii  4) a–ii, b–ii, c–iv, d–iii
+   ANSWER: (1) a–iii, b–ii, c–iv, d–i
+   WHY: Noise Rules 2000 daytime limits: Industrial 75 dB (A-III), Commercial 65 dB (B-II), Residential 55 dB (C-IV), Silence zone 50 dB (D-I).
+
+[MATCH] (Mar 2023 · Shift 1) Match List I with / List II / LIST I Risk assessment step / LIST II Method A Hazard Identification I Determining the size and nature of the population that has been exposed to toxicants. B Dose response assessment II Estimation of the magnitude of the public health problems. C Exposure assessment III Characterization the relationship between the dose received and the adverse health effect. D Risk Characterization IV Process of determining whether or not a particular chemical is linked to a particular health effect. / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) a–iv, b–iii, c–ii, d–i  2) a–iv, b–iii, c–i, d–ii  3) a–i, b–ii, c–iii, d–iv  4) a–i, b–ii, c–iv, d–iii
+   ANSWER: (2) a–iv, b–iii, c–i, d–ii
+   WHY: Hazard identification asks whether the chemical is linked to the effect (A-IV). Dose-response relates dose to effect (B-III). Exposure assessment sizes the exposed population (C-I). Risk characterization estimates the public-health problem (D-II).
+
+[MATCH] (2022 · Shift 1) Match List I with List II. / List I / List II A Toxic Pollutant I Chlorine B Nontoxic pollutant II Protozoa C Macroscopic pollutant III Benzene D Pathogenic pollutant IV Food Cans / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) a–iii, b–i, c–ii, d–iv  2) a–iii, b–i, c–iv, d–ii  3) a–ii, b–i, c–iv, d–iii  4) a–i, b–ii, c–iii, d–iv
+   ANSWER: (2) a–iii, b–i, c–iv, d–ii
+   WHY: Benzene is toxic (A-III). Chlorine at normal use levels is treated as non-toxic (B-I). Food cans are macroscopic (visible) litter (C-IV). Protozoa are pathogens (D-II).
+
+[MATCH] (2022 · Shift 1) Match List I with List II. / List I / List II A Wind energy I Emissions of green house gases B Thermal energy II Loss of riparian vegetation C Hydroelectric energy III Hazardous for birds and bats D Photovoltaic energy IV Production of toxic wastes / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) a–iii, b–ii, c–i, d–iv  2) a–iii, b–i, c–iv, d–ii  3) a–ii, b–i, c–iv, d–iii  4) a–iii, b–i, c–ii, d–iv
+   ANSWER: (4) a–iii, b–i, c–ii, d–iv
+   WHY: Wind turbines endanger birds and bats (A-III). Thermal power emits greenhouse gases (B-I). Dams flood and destroy riparian vegetation (C-II). Making and disposing of PV panels produces toxic wastes (D-IV).
+
+[MATCH] (2021 · Shift 2) Match List I with / List II (AQI Colour Code) / LIST I (AQI Value) / LIST II (Colour Code) A 0-50 I Yellow B 101-200 II Red C 201-300 III Green D 301-400 IV Orange / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) a–iii, b–i, c–ii, d–iv  2) a–iii, b–i, c–iv, d–ii  3) a–ii, b–i, c–iii, d–iv  4) a–ii, b–i, c–iv, d–iii
+   ANSWER: (2) a–iii, b–i, c–iv, d–ii
+   WHY: India's AQI colours: 0–50 Good (green), 51–100 Satisfactory (light green), 101–200 Moderate (yellow), 201–300 Poor (orange), 301–400 Very Poor (red), 401–500 Severe (maroon). So A-III, B-I, C-IV, D-II.
+
+[MATCH] (Dec 2021) Match the following environmental disasters with the words or phrases associated With them. LIST 1 LIST 2 A Bhopal gas tragedy I Dumping of hazardous substances B Chernobyl disaster II Peroxyacetyl nitrates C Love canal tragedy III Nuclear accident D Los Angeles smog IV Methyl isocyanide / Choose the correct option
+   OPTIONS: 1) a–ii, b–iii, c–iv, d–i  2) a–iv, b–iii, c–i, d–ii  3) a–ii, b–i, c–iv, d–iii  4) a–iv, b–i, c–iii, d–ii
+   ANSWER: (2) a–iv, b–iii, c–i, d–ii
+   WHY: Bhopal (1984) leaked methyl isocyanate (A-IV). Chernobyl (1986) was a nuclear accident (B-III). Love Canal was a toxic waste dump (C-I). Los Angeles photochemical smog contains peroxyacetyl nitrates (D-II).
+
+[NUMERIC] (Dec 2023) The biological diversity is dedicated to promote sustainable development conceived as a practical tool for translating the principles of:
+   OPTIONS: 1) Agenda 20  2) Agenda 21  3) Agenda 22  4) Agenda 23
+   ANSWER: (2) Agenda 21
+   WHY: The Convention on Biological Diversity (Rio Earth Summit, 1992) was conceived as a practical tool for translating the principles of Agenda 21 into reality.
+
+[NUMERIC] (Jun 2026) As per Central Pollution Control Board, day time noise levels (Leq) not exceeding 50 dBA are permissible around sensitive areas (hospitals, courts, educational institutions etc) up to a distance of _____.
+   OPTIONS: 1) 200 m  2) 500 m  3) 250 m  4) 100 m
+   ANSWER: (4) 100 m
+   WHY: Under the Noise Pollution (Regulation and Control) Rules, a silence zone is an area of not less than 100 metres around hospitals, educational institutions and courts. Its day-time limit is 50 dB(A) Leq (night 40 dB(A)).
+
+[NUMERIC] (Jun 2026) Millennium Development Goal-1 was aimed at reducing by 50% the number of poor people earning less than US$_____ per day.
+   OPTIONS: 1) 1.25  2) 2.50  3) 1.50  4) 2.00
+   ANSWER: (1) 1.25
+   WHY: MDG-1 (Eradicate extreme poverty and hunger) aimed to halve, between 1990 and 2015, the proportion of people living on less than $1 a day; after the World Bank's 2008 revision this line was measured as US$1.25 per day, which is the option given.
+
+[NUMERIC] (Sep 2026) Millennium Development Goal–4 was aimed at reducing the mortality rate among children under 5 years of age by :
+   OPTIONS: 1) 75%  2) 50%  3) 1 3 rd  4) 2 3 rd
+   ANSWER: (4) 2 3 rd
+   WHY: MDG 4 targeted reducing the under-five child mortality rate by two-thirds between 1990 and 2015.
+
+[NUMERIC] (2026) Which of the following Sustainable Development Goals (SDG) is concerned with protection, restoration and promotion of sustainable use of terrestrial ecosystems?
+   OPTIONS: 1) SDG-1  2) SDG-5  3) SDG-10  4) SDG-15
+   ANSWER: (4) SDG-15
+   WHY: SDG 15 'Life on Land' covers terrestrial ecosystems, forests, desertification, land degradation and biodiversity. SDG 1 is no poverty, SDG 5 gender equality and SDG 10 reduced inequalities.
+
+[NUMERIC] (2026) Which of the following gaseous emissions are commonly responsible for the formation of acid rain?
+   OPTIONS: 1) N2O and CO2  2) NO2 and SO2  3) O3 and CO  4) CH4 and CO2
+   ANSWER: (2) NO2 and SO2
+   WHY: Acid rain comes from SO2 and NOx (mainly NO2). In the air they turn into sulphuric acid and nitric acid, which fall with rain. CO2, CH4, N2O, CO and O3 are not the main acid-forming gases.
+
+[NUMERIC] (2024 · Shift 2) In Kyoto protocol, how much target was fixed for the reduction of concentration of Green House Gases (GHGs) below 1990 level, during first commitment period 2008-12 by state parties?
+   OPTIONS: 1) 1.0%  2) 5.2%  3) 10.4%  4) 20.0%
+   ANSWER: (2) 5.2%
+   WHY: Under the Kyoto Protocol, Annex I countries agreed to cut their GHG emissions by an average of 5.2% below 1990 levels during 2008–12.
+
+[NUMERIC] (2021 · Shift 2) The Virus responsible for disease COVID-19 is
+   OPTIONS: 1) SARS - Cov-2  2) TB - Cov-2  3) SARS - Cov-1  4) H2N2
+   ANSWER: (1) SARS - Cov-2
+   WHY: COVID-19 is caused by SARS-CoV-2 (severe acute respiratory syndrome coronavirus 2). SARS-CoV-1 caused the 2003 SARS outbreak, and H2N2 is an influenza virus.
+
+[NUMERIC] (2021 · Shift 1) Under Sustainable Development Goal 12- Sustainable Consumption and Production, one of the targets is to reduce per capita food waste at the retail and consumer levels by :
+   OPTIONS: 1) 3/4  2) 1/2  3) 1/3  4) 1/4
+   ANSWER: (2) 1/2
+   WHY: SDG target 12.3: by 2030, halve per-capita global food waste at the retail and consumer levels and reduce food losses along production and supply chains.
+
+[NUMERIC] (2021 · Shift 1) Small hydro power potential in India is estimated approximately as
+   OPTIONS: 1) 60 MW  2) 100 MW  3) 10 GW  4) 20 GW
+   ANSWER: (4) 20 GW
+   WHY: MNRE estimates India's small hydro (up to 25 MW) potential at about 20–21 GW, so 20 GW is the right order of magnitude.
+
+[NUMERIC] (Dec 2021) Indian government’s target for share of renewable energy in the total installed capacity of electric power in India by the year 2030 is :
+   OPTIONS: 1) 20%  2) 30%  3) 40%  4) 50%
+   ANSWER: (3) 40%
+   WHY: At the time of this question, India's target (INDC, 2015) was a 40% share of non-fossil sources in installed power capacity by 2030. India met it in 2021. Now: the updated NDC (2022) raises the target to 50% non-fossil capacity by 2030, alongside a goal of 500
+
+[NUMERIC] (2021) International Drinking Water Supply and Sanitation Decade (IDWSSD) was observed between:
+   OPTIONS: 1) 1991-2000  2) 1981-1990  3) 1971-1980  4) 1965-1975
+   ANSWER: (2) 1981-1990
+   WHY: The UN declared 1981–1990 the International Drinking Water Supply and Sanitation Decade to expand safe water and sanitation.
+
+[A-R] (Dec 2023) Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). / Assertion (A): DDT bioaccumulates in tissues of many species, including humans. / Reason (R): DDT is relatively insoluble in water but readily soluble in fats and oils. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of A.  2) Both (A) and (R) are correct, but (R) is not the correct explanation of (A).  3) (A) is correct, but (R) is not correct.  4) (A) is not correct, but (R) is correct.
+   ANSWER: (1) Both (A) and (R) are correct and (R) is the correct explanation of A.
+   WHY: DDT is fat-soluble and water-insoluble, so it stays in fatty tissues and accumulates — biomagnifies up the food chain. R correctly explains A.
+
+[A-R] (2026) Given below are two statements: / Assertion A: Earth's atmosphere keeps the planet warm mainly by reflecting the incoming solar radiation. / Reason R: Greenhouse gases absorb longwave radiation emitted from the earth's surface. / Choose the correct answer from the options given below:
+   OPTIONS: 1) Both A and R are correct and R is the correct explanation of A  2) Both A and R are correct but R is NOT the correct explanation of A  3) A is correct but R is not correct  4) A is not correct but R is correct
+   ANSWER: (4) A is not correct but R is correct
+   WHY: The atmosphere keeps Earth warm by trapping outgoing heat, not by reflecting sunlight. Reflection actually cools the planet. So A is false. R is true: greenhouse gases absorb the longwave infrared radiation given off by the surface.
+
+[A-R] (Jun 2023 · Shift 1) Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason (R). / Assertion (A): Carbon monoxide (CO) has direct greenhouse effect. / Reason (R): Carbon monoxide in atmosphere can form carbon dioxide (CO2) and can also affect the concentration of methane (CH4). / In the light of the above statements, choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both (A) and R) are correct and (R) is the correct Explanation of (A).  2) Both (A) and R) are correct and (R) is NOT the correct Explanation of (A).  3) (A) is correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (4) (A) is not correct but (R) is correct
+   WHY: CO absorbs very little infrared, so it has no significant direct greenhouse effect and A is false. R is true: CO oxidises to CO2 and uses up OH radicals, which lets methane last longer. That makes CO an indirect greenhouse gas.
+
+[A-R] (2022 · Shift 1) Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason (R). / Assertion (A): Geothermal fluids are rich in salts and other contaminants such as hydrogen sulphide and oxides of nitrogen. / Reason (R): They are re-injected into ground rather than being dumped to river or ponds. / In the light of the above statements, choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both (A) and R) are correct and (R) is the correct Explanation of (A).  2) Both (A) and R) are correct and (R) is NOT the correct Explanation of (A).  3) (A) is correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (2) Both (A) and R) are correct and (R) is NOT the correct Explanation of (A).
+   WHY: Both are true. Geothermal fluids do carry salts, H2S and other contaminants, and they are re-injected underground. However, R describes how the fluids are disposed of; it does not explain why they are contaminated.
+
+[A-R] (2021 · Shift 1) Given below are two statements : One is labelled as Assertion (A) and the other is labelled as / Reason (R): / Assertion (A) : The problem of organic pollution in rivers is usually worse in hot summer months. / Reason (R) : Higher water temperatures exacerbate oxygen depletion / In the light of the above statements, choose the most approp1·iate Answer from the options given below:
+   OPTIONS: 1) Both A) and (R) are correct and (R is the correct Explanation of (A)  2) Both A) and (R.) a1·e correct but (R) is NOT the correct Explanation of (A)  3) (A) is correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (1) Both A) and (R) are correct and (R is the correct Explanation of (A)
+   WHY: Both are true and R explains A. Warm water holds less dissolved oxygen, and microbes break down organic matter faster in heat, so oxygen runs out sooner and organic pollution is worse in summer.
+
+[A-R] (Dec 2021) Given below are two statements - one is labelled as Assertion (A) and the other is labelled as / Reason (R): / Assertion (A): Forests help in improving the air quality of a place. / Reasons (R): Some tree species emit volatile organic compounds (VOCs) such as isoprene which may contribute to formation of tropospheric ozone. / In the light of the above statements choose the correct option:
+   OPTIONS: 1) Both (A) and (R) are true and (R) is the correct Explanation of (A)  2) Both (A) and (R) are true but (R) is not the correct Explanation of (A)  3) (A) is true, but (R) is false  4) (A) is false, but (R) is true
+   ANSWER: (2) Both (A) and (R) are true but (R) is not the correct Explanation of (A)
+   WHY: Both are true. Forests do improve air quality by trapping dust and taking up pollutants. R is a separate fact: isoprene from some trees can help form ozone. R even works against A, so it does not explain it.
+
+[A-R] (2021) Assertion (A): Environmental and social impact assessments never overlap with each other. / Reason (R): Environmental and social impact assessments are effectively opposite ends of the same spectrum. Code:
+   OPTIONS: 1) Both (A) and (R) are true and (R) is the correct Explanation of (A).  2) Both (A) and (R) are true and (R) is not the correct Explanation of (A).  3) (A) is true, but (R) is false.  4) (A) is false, but (R) is true.
+   ANSWER: (4) (A) is false, but (R) is true.
+   WHY: A is false: environmental and social impact assessments overlap heavily (land, health, livelihoods) and are often combined as ESIA. The official key marks R as true, reading the two as parts of one continuum of impacts.
+
+[TWO-STATEMENT] (Dec 2023) Given below are two statements: / Statement I: Millennium Development Goals (MDGs) were mainly targeted at developing or poor countries. / Statement II: Sustainable Development Goals (SDGs) are targeted at all countries, whether developed, developing, or poor. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both statement I and II are correct.  2) Both statement I and statement II are incorrect.  3) Statement I is correct, but statement II is incorrect.  4) Statement I is incorrect, but statement II is correct.
+   ANSWER: (1) Both statement I and II are correct.
+   WHY: MDGs (2000–2015, 8 goals) focused mainly on developing/poor countries. SDGs (2015–2030, 17 goals, 169 targets) are universal — for all countries. Both statements are correct.
+
+[TWO-STATEMENT] (Jun 2023 · Shift 2) Given below are two statements. / Statement I: Acute health effects are caused due to prolonged exposure to a chemical. / Statement II: chronic health effects occur when an individual is exposed for a very short period. / In the light of the above statements, choose the Correct Answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both statement I and statement II are false  3) Statement I is true but statement II is false  4) Statement I is false but statement II is true
+   ANSWER: (2) Both statement I and statement II are false
+   WHY: Both statements have the terms the wrong way round. Acute effects follow a short, intense exposure. Chronic effects follow prolonged, repeated exposure. So both are false.
+
+[TWO-STATEMENT] (Jun 2023 · Shift 2) Given below are two statements. / Statement I: integrated solid waste management is an approach, intended help/guide/ decisions about the generation of wastes, recycling of materials and ultimate disposal of waste residues. / Statement II: sources reduction is not the part of integrated solid waste management. / In the light of the above statements, choose the Correct Answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both statement I and statement II are false  3) Statement I is true but statement II is false  4) Statement I is false but statement II is true
+   ANSWER: (3) Statement I is true but statement II is false
+   WHY: Statement I correctly describes integrated solid waste management. Statement II is false: source reduction is the top priority in the ISWM hierarchy, ahead of reuse, recycling, recovery and disposal.
+
+[TWO-STATEMENT] (Jun 2023 · Shift 1) Given below are two statements: / Statement I: Chlorine is one of the most commonly used and inexpensive chemical disinfectants for water. / Statement II: Optimum Fluoride levels in drinking water help prevent cavities in children. / In the light of the above statements, choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement 1 is correct but Statement II is incorrect  4) Statement I is incorrect but Statement II is correct
+   ANSWER: (1) Both Statement I and Statement II are correct
+   WHY: Both are correct. Chlorination is the cheapest and most widely used way to disinfect water. Fluoride at optimum levels (around 1 mg/L) prevents dental caries, while excess causes fluorosis.
+
+[TWO-STATEMENT] (Jun 2023 · Shift 1) Given below are two statements: / Statement I: Millennium Development Goals were established during millennium summit of the United Nations in the year 2000. / Statement II: sustainable development goals were adopted in the year 2015. In light of the above statements, choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both statement I and statement II are correct.  2) Both statement I and statement II are incorrect.  3) Statement I is correct but statement II is incorrect.  4) Statement I is incorrect but statement II is correct.
+   ANSWER: (1) Both statement I and statement II are correct.
+   WHY: Both are correct. The MDGs came out of the UN Millennium Summit in 2000 (target year 2015). The 17 SDGs were adopted in September 2015 for 2016–2030.
+
+[TWO-STATEMENT] (Mar 2023 · Shift 1) Given below are two statements: / Statement I: International Solar Alliance was launched on the side lines of COP 24. / Statement II: ISA was launched by PM Modi and France President, Emanuel Macron. / In the light of the above statements, choose the correct answer from the options given below:
+   OPTIONS: 1) Both statement I and Statement II are correct  2) Both statement I and Statement II are incorrect  3) Statement I is correct but statement II is incorrect  4) Statement I is incorrect but statement II is correct
+   ANSWER: (2) Both statement I and Statement II are incorrect
+   WHY: Both are wrong. The International Solar Alliance was launched at COP 21 in Paris (2015), not COP 24. It was launched by PM Narendra Modi and French President François Hollande, not Emmanuel Macron.
+
+[TWO-STATEMENT] (Mar 2023 · Shift 1) Give below are two statements: / Statement I: Turbulent and rapidly flowing waters are generally depleted in oxygen. / Statement II: Adding organic materials, such as sewage or paper pulp, to water stimulates activity and oxygen consumption by decomposers. / In the light of the above statements, choose the Correct Answer from the options given below:
+   OPTIONS: 1) Both statement I and Statement II are correct  2) Both statement I and Statement II are incorrect  3) Statement I is correct but statement II is incorrect  4) Statement I is incorrect but statement II is correct
+   ANSWER: (4) Statement I is incorrect but statement II is correct
+   WHY: Statement I is false: turbulent, fast-flowing water mixes in air and is usually rich in oxygen. Statement II is true: organic wastes feed decomposers, and their respiration uses up dissolved oxygen.
+
+[TWO-STATEMENT] (2021 · Shift 1) Given below are two statements : / Statement I: Diesel Vehicles emit excessive amounts of oxides of nitrogen and fine particulate matter. / Statement II : The diesel engines run with rich mixtures having high air to fuel ratio. / In the light of the above statements, choose the most appropriate Answer from the options given below :
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct but Statement II is incorrect  4) Statement I is incorrect but Statement II is correct
+   ANSWER: (3) Statement I is correct but Statement II is incorrect
+   WHY: Statement I is true: diesel engines emit a lot of NOx and fine particles. Statement II is false: a high air-to-fuel ratio means a lean mixture, not a rich one. Diesels do run lean, so the statement contradicts itself.
+
+[MULTI-STATEMENT] (Dec 2023) Which of the following are true about producer gas? / A. It is the result of conversion of solid biomass into gaseous fuels. / B. It is done at lower temperature. / C. It can be used as fuel in internal combustion engines. / D. It is produced in the complete absence of oxygen. / E. Hydrogen and methane present in producer gas determine its heating value. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C only  2) B and D only  3) C, D and E only  4) A, C and E only
+   ANSWER: (4) A, C and E only
+   WHY: Producer gas is made by gasification of solid biomass/coal with limited (not zero) air at HIGH temperature. It can run IC engines, and its heating value depends on H₂, CO and CH₄. So A, C and E are true; B and D are false.
+
+[MULTI-STATEMENT] (Sep 2026) Which of the following are not the methods for “in–situ” conservation of Biodiversity ? / A. Zoo / B. National Park / C. Botanical Garden / D. Seed Bank / E. Wildlife Sanctuary / Choose the correct answer from the options given below :
+   OPTIONS: 1) A, C and E Only  2) B, C and E Only  3) B and D Only  4) A, C and D Only
+   ANSWER: (4) A, C and D Only
+   WHY: In-situ means protecting species in their natural home: national parks and wildlife sanctuaries. Zoos, botanical gardens and seed banks keep species outside their habitat, so they are ex-situ. So A, C and D.
+
+[MULTI-STATEMENT] (Dec 2024) Which of the following are correct regarding Polycyclic Aromatic Hydrocarbons (PAHs)? / A. They are potent carcinogenic air pollutants. / B. They are formed when a minimum of 10 benzene rings combine together. / C. Formaldehyde is an example of PAH. / D. They are formed from the combustion of fossil fuels. / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) A and B Only  2) B and C Only  3) C and D Only  4) A and D Only
+   ANSWER: (4) A and D Only
+   WHY: PAHs are carcinogenic pollutants formed by incomplete burning of fossil fuels, wood and similar fuels (A and D). They have two or more fused benzene rings, not a minimum of 10. Formaldehyde is a simple aldehyde, not a PAH.
+
+[MULTI-STATEMENT] (2024 · Shift 2) Which of the following are true about Pyrolysis? / (A) It produces less air pollution than complete incineration. / (B) It is done in the presence of oxygen. / (C) Instead of oxidation a complex series of decomposition and other chemical reactions take place. / (D) Pyrolysis many times generates useful materials. / (E) Pyrolysis is a high temperature thermal process, an alternative to incineration. / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) (A), (B), (C) and (D) Only  2) (A), (C), (D) and (E) Only  3) (B), (C), (D) and (E) Only  4) (A), (B) and (E) Only
+   ANSWER: (2) (A), (C), (D) and (E) Only
+   WHY: Pyrolysis is high-temperature heating with little or no oxygen, so B is false. Without oxygen, materials decompose instead of oxidising (C). It pollutes less than incineration (A), often gives useful products like char, oil and syngas (D), and is an alternativ
+
+[DIRECT] (Jun 2024) The Convention of Biological Diversity (CBD) was first opened for signature during
+   OPTIONS: 1) Conference on human environment  2) Earth Summit  3) Montreal Protocol  4) COP1
+   ANSWER: (2) Earth Summit
+   WHY: The CBD was opened for signature at the Earth Summit (UN Conference on Environment and Development), Rio de Janeiro, June 1992; it came into force on 29 Dec 1993.
+
+[DIRECT] (Jun 2024) To understand the Global Climate Change, GCM model are widely used. GCM stands for / a. Global Circulation Model / b. General Circulation Model / c. Global Climate Model / d. General Climate Model / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Only a and b  2) Only b and c  3) Only c and d  4) Only a and d
+   ANSWER: (2) Only b and c
+   WHY: GCM is expanded both as General Circulation Model and Global Climate Model — numerical models of atmosphere/ocean used in IPCC climate projections.
+
+[DIRECT] (Jun 2024) Dissolved Oxygen (DO), a water quality parameter, is essential in which of the following water bodies/sources? a River Water / b. Lake Water / c. Tap Water / d. Underground Water / e. Pond Water / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) a, b and e Only  2) c and d Only  3) b, d and e Only  4) a, c, d and e Only
+   ANSWER: (1) a, b and e Only
+   WHY: Dissolved Oxygen is vital for aquatic life in surface water bodies — rivers, lakes and ponds. It is not an essential parameter for tap or underground water.
+
+[DIRECT] (Jun 2024) In a breeder reactor:
+   OPTIONS: 1) More fissile materials are produced than it is consumed  2) Less fissile materials are produced than it is consumed  3) Neutrons are slowed down by moderator  4) U-238 a fissile material is produced from Pu-239 a fertile material.
+   ANSWER: (1) More fissile materials are produced than it is consumed
+   WHY: A breeder reactor produces MORE fissile material than it consumes, by converting fertile U-238 into fissile Pu-239 (or Th-232 → U-233). Option 4 reverses fertile/fissile.
+
+[DIRECT] (Jun 2024) When a water body becomes extremely low in nutrient content, then it is called as:
+   OPTIONS: 1) Dystrophic  2) Oligotrophic  3) Mesotrophic  4) Eutrophic
+   ANSWER: (2) Oligotrophic
+   WHY: Oligotrophic = very low nutrients, clear water, high DO. Mesotrophic = moderate; Eutrophic = nutrient-rich (algal blooms); Dystrophic = humic/acidic, brown water.
+
+[DIRECT] (Jun 2025) Electrostatic Precipitator is used in Thermal Power Plants to remove which of the following air pollutants?
+   OPTIONS: 1) Polycyclic Aromatic Hydrocarbons  2) Gaseous Pollutants  3) Fly ash  4) Volatile Organic Compounds
+   ANSWER: (3) Fly ash
+   WHY: Electrostatic precipitators remove fine particulate matter — mainly fly ash — from flue gases of coal-based thermal power plants (efficiency > 99%).
+
+[DIRECT] (Dec 2025) Which of the following are characteristics of sustainable development? / A. Intergenerational equity regarding natural resources. / B. Equitable distribution of natural resources in the society. / C. Economic development at the expense of environment. / D. Reduction in society's use of non-renewable resources. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A and D only  2) A and B only  3) A, B and C only  4) A, B and D only
+   ANSWER: (4) A, B and D only
+   WHY: Sustainable development (Brundtland, 1987) = intergenerational equity, intra-generational (equitable) distribution of resources and reducing use of non-renewables. Development at the cost of environment is the opposite.
+
+[DIRECT] (Dec 2025) Which of the following is a criteria air pollutant as well as a greenhouse gas?
+   OPTIONS: 1) N₂O  2) CO₂  3) O₃  4) NO₂
+   ANSWER: (3) O₃
+   WHY: Ground-level ozone (O₃) is both a criteria air pollutant (NAAQS) and a greenhouse gas. CO₂ and N₂O are GHGs but not criteria pollutants; NO₂ is a criteria pollutant.
+
+[DIRECT] (Dec 2025) Liquid that passes through the landfill, and that has extracted dissolved and suspended matter from it is called________.
+   OPTIONS: 1) activated sludge  2) leachate  3) ultrafiltration  4) refuse
+   ANSWER: (2) leachate
+   WHY: Leachate = liquid that percolates through a landfill and picks up dissolved and suspended contaminants; it can pollute groundwater.
+
+[DIRECT] (Jun 2026) Which of the following are recognized as Biodiversity Hotspots in India? / A. Indo-Burma region / B. Western Ghats / C. Himalayas / D. Thar desert / E. Vindhya range / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C only  2) B, C and D only  3) C, D and E only  4) A, D and E only
+   ANSWER: (1) A, B and C only
+   WHY: India has parts of four global biodiversity hotspots: Himalaya, Indo-Burma, Western Ghats-Sri Lanka and Sundaland (Nicobar Islands). Thar desert and the Vindhya range are not hotspots. So A, B and C.
+
+[DIRECT] (2026) Which of the following is a secondary pollutant in the troposphere?
+   OPTIONS: 1) Carbon monoxide  2) Sulphur dioxide  3) Ozone  4) Nitrogen dioxide
+   ANSWER: (3) Ozone
+   WHY: A secondary pollutant is not emitted directly but forms in the air. Ground-level ozone forms when NOx and VOCs react in sunlight (photochemical smog). CO, SO2 and NO2 come straight out of combustion, so they are primary pollutants.
+
+[DIRECT] (2026) Biological Oxygen Demand (BOD) is a parameter to monitor the quality of water. It measures:
+   OPTIONS: 1) Organic contamination of water  2) Inorganic contamination of water  3) pH of water  4) Salinity of water
+   ANSWER: (1) Organic contamination of water
+   WHY: BOD is the oxygen that microbes use to break down the biodegradable organic matter in water. A high BOD therefore signals heavy organic pollution such as sewage. pH, salinity and inorganic contaminants are measured by other tests.
+
+[DIRECT] (2026) India's ethanol blending programme aims to achieve which of the following key objectives? / A. To promote India's energy security by reducing petroleum imports. / B. To achieve a net reduction in greenhouse gas emissions from road transport. / C. To promote ethanol imports on a large-scale from overseas markets. / D. To strengthen the domestic rural agricultural economy. / E. To facilitate waste-to-wealth conversion through bio-fuels. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C Only  2) B, C and D Only  3) C, D and E Only  4) A, B, D and E Only
+   ANSWER: (4) A, B, D and E Only
+   WHY: Ethanol blending aims to cut crude oil imports (energy security), lower vehicle emissions, raise farmers' incomes and turn surplus or waste biomass into fuel. It promotes domestic ethanol, not imports, so C is wrong.
+
+[DIRECT] (2026) Which of the following is NOT a gaseous pollutant in the atmosphere?
+   OPTIONS: 1) Tropospheric ozone  2) Sulphur dioxide  3) Atmospheric aerosols  4) Nitrogen dioxide
+   ANSWER: (3) Atmospheric aerosols
+   WHY: Atmospheric aerosols are tiny solid or liquid particles suspended in air, i.e. particulate matter, not gases. Ozone, SO2 and NO2 are all gaseous pollutants.
+
+[DIRECT] (2026) In Earth's geological history, which of the following periods is characterized by large-scale swampy forests that produced major coal deposits?
+   OPTIONS: 1) Cambrian period  2) Ordovician period  3) Silurian period  4) Carboniferous period
+   ANSWER: (4) Carboniferous period
+   WHY: The Carboniferous period ('coal-bearing', about 359 to 299 million years ago) had vast swampy forests. Their buried plant matter became most of the world's coal. The Cambrian, Ordovician and Silurian came before large land forests existed.
+
+[DIRECT] (2026) Which of the following is NOT a requirement for a proper sanitary landfill site?
+   OPTIONS: 1) The area should not be located in a geologically active or seismically unstable zone.  2) It should be located below the local water table to prevent runoff.  3) It should not be located close to dense residential communities.  4) It must be accessible to transport roads so that garbage can be delivered easily.
+   ANSWER: (2) It should be located below the local water table to prevent runoff.
+   WHY: A sanitary landfill must be well above the water table so that leachate does not pollute groundwater. Placing it below the water table is wrong. The other three conditions (stable ground, away from homes, road access) are genuine requirements.
+
+[DIRECT] (Dec 2024) For the determination of which water quality parameter is the Jar Test performed?
+   OPTIONS: 1) pH  2) BOD  3) COD  4) Turbidity
+   ANSWER: (4) Turbidity
+   WHY: In the jar test, different doses of coagulant (such as alum) are tried on water samples to find the dose that best removes turbidity. It is a coagulation test, not a way to measure pH, BOD or COD.
+
+[DIRECT] (2024 · Shift 2) Which of the following are biogas? / (A) Marsh Gas / (B) Swamp Gas / (C) Producer Gas / (D) Compost Gas / (E) Flue Gas / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) (A), (B) and (D) Only  2) (B), (C) and (E) Only  3) (A), (C) and (E) Only  4) (C), (D) and (E) Only
+   ANSWER: (1) (A), (B) and (D) Only
+   WHY: Biogas is mostly methane made by anaerobic breakdown of organic matter. Marsh gas, swamp gas and compost gas are all biogas. Producer gas is made by partly burning coal or biomass with air, and flue gas is combustion exhaust, so neither is biogas.
+
+[DIRECT] (2024 · Shift 2) Which one of the following is an example of natural climate forcing?
+   OPTIONS: 1) Green House Gases  2) Volcanic erruptions  3) Land use changes  4) Tropospheric aerosols
+   ANSWER: (2) Volcanic erruptions
+   WHY: Natural forcings are climate drivers that do not come from human activity, such as volcanic eruptions and changes in solar output. Greenhouse gas build-up, land-use change and pollution aerosols are human (anthropogenic) forcings.
+
+[DIRECT] (2024 · Shift 2) Which one of the following is considered to be the finest particulate matter?
+   OPTIONS: 1) Fine mode particles  2) Neucleation mode particles  3) Aitken mode particles  4) Accumulation mode particles
+   ANSWER: (2) Neucleation mode particles
+   WHY: Nucleation-mode particles are the smallest (a few nanometres). They are newly formed from gases and are smaller than Aitken-mode and accumulation-mode particles. 'Fine mode' is a broad class that covers these sizes.
+
+[DIRECT] (Jun 2023 · Shift 2) A decreasing dissolved oxygen (DO) level in a water body: / A. Severely threatens the aquatic life / B. Is mainly caused by the oxygen demanding wastes / C. Indicates the presence of biodegradable organic substances / D. Causes undesired taste and colour / E. Makes it non-drinkable to human beings / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D Only  2) B, C, D, E only  3) A, C, D, E only  4) A, B, D, E only
+   ANSWER: (1) A, B, C, D Only
+   WHY: Falling DO harms aquatic life (A). It is mainly caused by oxygen-demanding wastes (B) and so indicates biodegradable organic matter (C). Polluted, low-DO water also develops unpleasant taste, colour and odour (D). The official key is A, B, C, D.
+
+[DIRECT] (Jun 2023 · Shift 2) Which of the following air pollutant cause acid rain? / A. Nitric oxide / B. Nitrogen dioxide / C. Carbon monoxide / D. Sulphur dioxide / E. Methane / Choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) A, B, C  2) A, B, D  3) B, C, D  4) C, D, E
+   ANSWER: (2) A, B, D
+   WHY: Acid rain comes from oxides of sulphur and nitrogen: nitric oxide, nitrogen dioxide and sulphur dioxide (A, B, D). CO and methane do not form strong acids in rain.
+
+[DIRECT] (Jun 2023 · Shift 2) green house gases absorb radiation energy mostly in which of the following region of solar spectrum?
+   OPTIONS: 1) X- Ray  2) Ultraviolet  3) Infra-red  4) Visible
+   ANSWER: (3) Infra-red
+   WHY: Greenhouse gases such as CO2, H2O and CH4 absorb mainly in the infrared region, the heat that Earth radiates. That is why they trap heat.
+
+[DIRECT] (Jun 2023 · Shift 1) What is the full form of NBOD?
+   OPTIONS: 1) Neutral Biochemical Oxygen Demand  2) Natural Biochemical Oxygen Demand  3) Normalised Biochemical Oxygen Demand  4) Nitrogenous Biochemical Oxygen Demand
+   ANSWER: (4) Nitrogenous Biochemical Oxygen Demand
+   WHY: NBOD is Nitrogenous BOD: the oxygen used by nitrifying bacteria to oxidise ammonia to nitrite and nitrate. Carbonaceous BOD (CBOD) is the part used to oxidise organic carbon.
+
+[DIRECT] (Jun 2023 · Shift 1) Ozone layer which protects us from harmful ultraviolet radiations is situated in
+   OPTIONS: 1) Troposphere  2) Stratosphere  3) Mesosphere  4) Ionosphere
+   ANSWER: (2) Stratosphere
+   WHY: About 90% of atmospheric ozone sits in the stratosphere (roughly 15–35 km up). This layer absorbs harmful UV-B radiation.
+
+[DIRECT] (Jun 2023 · Shift 1) The latest amendment to Montreal protocol is?
+   OPTIONS: 1) Kigali Amendment  2) Nairobi Amendment  3) Copenhagen Amendment  4) Bangkok Amendment
+   ANSWER: (1) Kigali Amendment
+   WHY: The Kigali Amendment (2016) is the latest amendment to the Montreal Protocol. It phases down HFCs, which are strong greenhouse gases. Earlier amendments were London (1990), Copenhagen (1992), Montreal (1997) and Beijing (1999).
+
+[DIRECT] (Jun 2023 · Shift 1) Soot Particles are / A. are also called black carbon / B. are mostly of coarse size range / C. are toxic / D. contribute in global warming / E. can penetrate in to deeper parts of lungs / Choose the Correct Answer from the options given below.
+   OPTIONS: 1) A, B, C, D only  2) A, B, C. E only  3) A, C, D, E only  4) B, C, D, E only
+   ANSWER: (3) A, C, D, E only
+   WHY: Soot is black carbon (A). It is toxic (C), warms the climate by absorbing sunlight (D), and is fine enough (PM2.5 or smaller) to reach deep into the lungs (E). It is not mostly coarse, so B is wrong.
+
+[DIRECT] (Jun 2023 · Shift 1) Photo- electro- chemical decomposition of water is done to?
+   OPTIONS: 1) To produce hydrogen  2) To remove pathogens from water  3) To remove metals from water  4) To remove oil and grease from water
+   ANSWER: (1) To produce hydrogen
+   WHY: Photo-electro-chemical (PEC) water splitting uses sunlight on a semiconductor electrode to split water into hydrogen and oxygen. It is a way to make clean hydrogen fuel.
+
+[DIRECT] (Jun 2023 · Shift 1) Which of the following chemicals replaced chlorofluorocarbons (CFCs) after their phase out due to Montreal Protocol?
+   OPTIONS: 1) Perfluorocarbons (PFCs)  2) Hydrochlorofluorocarbons (HCFCs)  3) Sulphur hexafluoride (SF6)  4) Halons
+   ANSWER: (2) Hydrochlorofluorocarbons (HCFCs)
+   WHY: After CFCs were phased out, HCFCs were the main interim replacement because they deplete less ozone. They are now being phased out in turn, and HFCs are being phased down under the Kigali Amendment.
+
+[DIRECT] (Jun 2023 · Shift 1) Which sector contributes maximum to the India’s total electricity production.
+   OPTIONS: 1) Nuclear  2) Thermal  3) Renewable  4) Hydro
+   ANSWER: (2) Thermal
+   WHY: Thermal (mainly coal) power generates the largest share of India's electricity, roughly three-quarters of generation. Renewables and hydro are growing but still smaller.
+
+[DIRECT] (Mar 2023 · Shift 1) Which of the following Volatile Organic Compounds are emitted from anthropogenic sources only? / A. Isoprene / B. Benzene / C. Terpene / D. Methane / E. Toluene / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) A, B and C  2) B and E  3) A and C  4) C, D and E
+   ANSWER: (2) B and E
+   WHY: Benzene and toluene come from fuels, vehicles and industry, i.e. human sources only. Isoprene and terpenes are given off by plants, and methane has large natural sources (wetlands, termites) as well as human ones.
+
+[DIRECT] (Mar 2023 · Shift 1) Meaning of Tsunami is?
+   OPTIONS: 1) Oceanic Wave  2) Harbour wave  3) Coastal wave  4) Oceanic earthquake
+   ANSWER: (2) Harbour wave
+   WHY: 'Tsunami' is Japanese: tsu means harbour and nami means wave, so it literally means 'harbour wave'.
+
+[DIRECT] (2022 · Shift 2) Over the past 100 years, the estimated rise of global sea level is by 10-25 cm or more. Which of the following has maximum contribution in it?
+   OPTIONS: 1) Thermal expansion of ocean waters  2) Glacier and ice-cap melting  3) Greenland icesheet thinning  4) Terrestrial water storage changes due to human activities
+   ANSWER: (1) Thermal expansion of ocean waters
+   WHY: The official key gives thermal expansion of warming ocean water as the largest contributor to the 20th-century sea-level rise. Melting glaciers and ice caps came next, and the ice sheets contributed less.
+
+[DIRECT] (2022 · Shift 2) Aeration process is efficiently used to remove
+   OPTIONS: 1) Persistant organic pollutants  2) Volatile organic compounds  3) Metals  4) Inorganic ions
+   ANSWER: (2) Volatile organic compounds
+   WHY: Aeration (air stripping) brings water into contact with air. Volatile organic compounds and dissolved gases such as H2S and CO2 escape into the air. Metals, inorganic ions and persistent organics are not volatile enough to be removed this way.
+
+[DIRECT] (2022 · Shift 2) National disaster management authority works under the aegis of?
+   OPTIONS: 1) Ministry of Earth Sciences (MoES)  2) Ministry of Home Affairs (MHA)  3) Ministry of Environmental Forest and climate change (MoEFCC)  4) Department of Space-Indian Space Research Organisation (ISRO)
+   ANSWER: (2) Ministry of Home Affairs (MHA)
+   WHY: The NDMA was set up under the Disaster Management Act, 2005. It works under the Ministry of Home Affairs and is chaired by the Prime Minister.
+
+[DIRECT] (2022 · Shift 1) Which among the following is not a unit of measurement of surface ozone?
+   OPTIONS: 1) Microgram per meter cube  2) Nanogram per meter cube  3) Dobson unit  4) Parts per million
+   ANSWER: (3) Dobson unit
+   WHY: Surface ozone is a concentration in air, measured in µg/m3, ng/m3 or ppm/ppb. The Dobson unit measures total column ozone (the whole overhead ozone layer), not surface ozone.
+
+[DIRECT] (2021 · Shift 2) Ozone layer to become ozone hole, the concentration of ozone should be
+   OPTIONS: 1) < 220 Dobson unit  2) < 300 Dobson Unit  3) < 320 Dobson Unit  4) < 400 Dobson Unit
+   ANSWER: (1) < 220 Dobson unit
+   WHY: An area is called an 'ozone hole' when total column ozone falls below 220 Dobson units. The global normal is about 300 DU.
+
+[DIRECT] (2021 · Shift 2) The saltiness of the ocean water can be attributed to the minerals and salts deposited by the various rivers that flow into it. However, rivers are not saline because:
+   OPTIONS: 1) Salts get precipitated at the bottom  2) Salts are absorbed by the plants into it  3) River water in replenished by the rain  4) Muds of the river neutralizes the salt
+   ANSWER: (3) River water in replenished by the rain
+   WHY: Rivers are constantly flushed by fresh rainwater and keep flowing to the sea, so dissolved salts never build up in them. In the ocean, evaporation removes water but leaves the salts behind.
+
+[DIRECT] (2021 · Shift 2) India’s maximum energy comes from:
+   OPTIONS: 1) Hydroelectric Power Plant  2) Nuclear Power Plant  3) Thermal Power Plant  4) Solar Power Plant
+   ANSWER: (3) Thermal Power Plant
+   WHY: Most of India's power comes from thermal (coal, gas, oil) plants. Hydro, nuclear and solar each have a much smaller share.
+
+[DIRECT] (2021 · Shift 2) Which of the following features are indicative of the negative social rather than physical aspects of environment? / (A) Habitats in slums / (B) Conflict and clashes in clashes in groups / (C) Frustration and anxiety manifest in groups / (D) Aggression and threats manifest in collective behaviour. / Choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) (A) and (B) only  2) (B). and (C) only  3) (B) and (D only  4) (C) and (D) only
+   ANSWER: (3) (B) and (D only
+   WHY: The question asks about social features of the environment. Conflicts between groups (B) and aggression and threats in collective behaviour (D) are social, group-level symptoms. Slums are a physical feature, and frustration and anxiety are mainly individual ps
+
+[DIRECT] (2021 · Shift 1) The waste component of waste categorized as ‘Trash’ consists of / (A) Paper, Cardboard cartons / (B) Animal wastes / (C) Industrial process wastes / (D) Vegetable wastes / (E) Wood / Choose the Correct Answer from the options given below:
+   OPTIONS: 1) (A) and (E) only  2) (A), (C) and (E) only  3) (A), (C), (D) and (E) only  4) (A), (B), (D) and (E) only
+   ANSWER: (1) (A) and (E) only
+   WHY: 'Trash' is the dry, combustible but slow-to-decay part of waste, such as paper, cardboard and wood. Food and animal waste is 'garbage', and industrial process waste is a separate category.
+
+[DIRECT] (2021 · Shift 1) The global environmental issue of Ozone depletion is due to emission of: / (A) Sulphur dioxide / (B) Chlorinated hydrocarbons / (C) Methane / (D) Carbon dioxide / Choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) (A) and (B) only  2) (B) only  3) (B) and (D) only  4) (A), (B) and (C) only
+   ANSWER: (2) (B) only
+   WHY: Stratospheric ozone is destroyed by chlorine and bromine compounds such as CFCs, HCFCs and halons, i.e. chlorinated (halogenated) hydrocarbons. SO2, methane and CO2 are not the cause of ozone depletion.
+
+[DIRECT] (2021 · Shift 1) The aims and objectives of which of the following have co-benefits with Sustainable Development Goals? / (A) International Solar Alliance (B Montreal Protocol (C Paris Agreement / (D) Convention on Biodiversity / (E) National Action Plan on Climate Change / Choose the most approp11.ate Answer from the options given below :
+   OPTIONS: 1) (A), (B), (C). (E) only  2) (A) (C), (D) E) only  3) (A), (C). (E) only  4) (B), (C), (D) (E) only
+   ANSWER: (2) (A) (C), (D) E) only
+   WHY: The ISA (solar energy), Paris Agreement (climate), Convention on Biological Diversity and NAPCC all directly support SDGs on energy, climate and life on land or water. The official key leaves out the Montreal Protocol, an ozone treaty.
+
+[DIRECT] (2021 · Shift 1) In a city the noise levels represented by equivalent sound pressure level over 8 hours period were reported as 80 dB (A). What does ‘A" refer to
+   OPTIONS: 1) a type of amplifier used in the measurement  2) a type of microphone used in the measurement  3) the measurements of day time  4) a type of weighting used in the measurement
+   ANSWER: (4) a type of weighting used in the measurement
+   WHY: dB(A) means the sound level is A-weighted. A filter adjusts the measurement to match how the human ear responds to different frequencies.
+
+[DIRECT] (Dec 2021) Montreal protocol was signed in order to address which of the following environmental issues?
+   OPTIONS: 1) Tropospheric ozone pollution  2) Depletion of ozone in the stratosphere  3) Global warming  4) Acid rain
+   ANSWER: (2) Depletion of ozone in the stratosphere
+   WHY: The Montreal Protocol (1987) controls substances that deplete the stratospheric ozone layer, such as CFCs and halons. Climate change is handled under the UNFCCC/Kyoto/Paris.
+
+[DIRECT] (Dec 2021) Schistosomiasis, a common water contact disease, is spread by which of the following?
+   OPTIONS: 1) Giardia  2) E.Coli  3) Cercaria  4) Amoeba
+   ANSWER: (3) Cercaria
+   WHY: Schistosomiasis is caused by blood flukes. Their free-swimming larvae, cercariae, released from freshwater snails, get into the body through the skin of people in contact with infested water.
+
+[DIRECT] (Dec 2021) Consider the following statements: / (a) The Millennium Development Goals were to be achieved by 2015 / (b) The Sustainable Development Goals will guide United Nations Development Programme Policy until 2035 / (c) The Sustainable Development Goals came into effect in January 2016 Which of the above statements are correct?
+   OPTIONS: 1) (a) and (b) only  2) (b) and (c) only  3) (a) and (c) only  4) (a), (b) and (c))
+   ANSWER: (3) (a) and (c) only
+   WHY: (a) is true: the MDGs ran to 2015. (c) is true: the SDGs took effect on 1 January 2016. (b) is false: the SDG agenda runs to 2030, not 2035.
+
+[DIRECT] (Dec 2021) Consider the following statements regarding noise pollution: / (a) Noise levels decrease as we move away from the source of noise / (b) Materials with high surface/mass density act as good noise barriers / (c) Sound pressure of 2µ Pa corresponds to a noise of zero decibel / Choose the correct option fro1n those given below:
+   OPTIONS: 1) (a) and (b) only  2) (b) and (c) only  3) (a) and (c) only  4) (a). (b) and (c)
+   ANSWER: (1) (a) and (b) only
+   WHY: (a) is true: noise falls with distance from the source. (b) is true: dense, heavy materials block sound well. (c) is false: 0 dB corresponds to 20 µPa, not 2 µPa.
+
+[DIRECT] (Dec 2021) Consider the following statements: / (a) Earth would be safer without greenhouse effect / (b) Major contribution to the greenhouse effect comes from carbon dioxide / (c) Earth’s climate was changing even before man appeared on earth Which of the above statements are correct?
+   OPTIONS: 1) (a) and (b) only  2) (b) and (c) only  3) (a) and (c) only  4) (a), (b) and (c))
+   ANSWER: (2) (b) and (c) only
+   WHY: (a) is false: without the natural greenhouse effect Earth would average about −18 °C. (b) is true: CO2 is the largest human contributor (water vapour is the largest natural one). (c) is true: climate changed naturally long before humans.
+
+[DIRECT] (Dec 2021) Which of the following are features of Paris Agreement? / (a) The agreement focuses on mitigation measures for environmental pollution / (b) The agreement recognizes the principles of equity and common but differentiated responsibilities / (c) Paris agreement pertains to 2020 climate actions Select the Correct Answer:
+   OPTIONS: 1) (a) and (b) only  2) (a), (b) and (c)  3) (b) and (c) only  4) (a) and (c) only
+   ANSWER: (3) (b) and (c) only
+   WHY: The Paris Agreement recognises equity and common but differentiated responsibilities (b) and covers climate action from 2020 onwards (c). It is about climate change, i.e. greenhouse gases, not general environmental pollution, so (a) is wrong.
+
+[DIRECT] (Dec 2021) Which of the following is considered as a secondary air pollutant?
+   OPTIONS: 1) Nitric oxide  2) Ozone  3) Sulphur dioxide  4) Carbon monoxide
+   ANSWER: (2) Ozone
+   WHY: Ozone in the lower atmosphere is a secondary pollutant made by sunlight-driven reactions of NOx and VOCs. NO, SO2 and CO are emitted directly.
+
+[DIRECT] (Dec 2021) Amongst the following which is better suited for dumping of nuclear waste?
+   OPTIONS: 1) Salt mines  2) Deserts  3) Forests  4) Oceans
+   ANSWER: (1) Salt mines
+   WHY: Deep geological salt formations are dry, stable and self-sealing, and they conduct heat well. That makes them good for isolating nuclear waste. Oceans, forests and deserts cannot contain it safely.
+
+[DIRECT] (Dec 2021) The long-term effect of cutting down of trees in large areas of rain forests is
+   OPTIONS: 1) Increased rain fall in those areas  2) Decreased rain fall in those areas  3) Increase in wind speeds in those areas  4) Increased rate of soil erosion in those areas
+   ANSWER: (4) Increased rate of soil erosion in those areas
+   WHY: Without the trees and their roots, rain and wind strip away the topsoil, so soil erosion increases sharply. (Rainfall usually decreases too, but the official key picks erosion as the long-term effect.)
+
+[DIRECT] (2021) Recent study showed that, River Ganga will not flow cleaner in the near future. Which of the following reasons is false?
+   OPTIONS: 1) Thinning of flow, rate of the river  2) Failure of treatment plants  3) Climatic change  4) Increased sewage
+   ANSWER: (3) Climatic change
+   WHY: Low flow (less dilution), failing sewage treatment plants and rising sewage are the direct reasons the Ganga stays polluted. The official key treats climate change as the 'false' reason because it is not cited as a direct cause.
+
+[DIRECT] (2021) What is the long-term effect of cutting down larger areas of rain forests?
+   OPTIONS: 1) Decreased carbon dioxide content in the air  2) Decreased flooding of low-lying land  3) Increased rainfall in these areas  4) Increased rate of soil erosion
+   ANSWER: (4) Increased rate of soil erosion
+   WHY: Deforestation increases CO2, increases flooding and reduces rainfall, so options 1–3 are the reverse of what happens. Loss of tree cover exposes the soil, so erosion increases.
+
+[DIRECT] (2021) Consider the following statements: / (a) The radiation reflected back to the atmosphere is called albedo. / (b) The atmosphere is essential in maintaining the heat balance of the body. / (c) The heat and sunlight both pass through the atmosphere. Which of the statement(s) given above is/are correct?
+   OPTIONS: 1) only (a)  2) (b) and (c)  3) (a) and (b)  4) (a) (b) and (c)
+   ANSWER: (4) (a) (b) and (c)
+   WHY: The official key accepts all three. Reflected solar radiation is described as albedo. The atmosphere maintains Earth's heat balance (here 'body' means the planet). Both sunlight and heat pass through the atmosphere.

@@ -1,0 +1,69 @@
+{
+ "unit": "p2u2",
+ "video": "f_o3cEBZ3Uc",
+ "title": "UGC NET Commerce Unit 2 Marathon | Commerce Accounting & Auditing | UGC NET Commerce Marathon Class",
+ "teacher": "Dr. Deepesh Sir · PW",
+ "duration": 21815,
+ "map": {
+  "p2u2:0": {
+   "t": 251,
+   "note": "starts: basics of accounting principles"
+  },
+  "p2u2:1": {
+   "t": 838,
+   "note": "starts: partnership, deed and Act rules"
+  },
+  "p2u2:2": {
+   "t": 19929,
+   "note": "starts: amalgamation types and purchase consideration"
+  },
+  "p2u2:3": {
+   "t": 20165,
+   "note": "starts: kaizen, target and life-cycle costing"
+  },
+  "p2u2:4": {
+   "t": 9530,
+   "note": "PYQ: cash from operating activities explained"
+  },
+  "p2u2:5": null,
+  "p2u2:6": {
+   "t": 12900,
+   "note": "starts: auditing section after break"
+  },
+  "p2u2:7": {
+   "t": 3514,
+   "note": "starts: admission terms, premium for goodwill"
+  },
+  "p2u2:8": {
+   "t": 6955,
+   "note": "starts: dissolution, Section 48, realisation account"
+  },
+  "p2u2:9": {
+   "t": 19120,
+   "note": "starts: types of share capital, forfeiture"
+  },
+  "p2u2:10": null,
+  "p2u2:11": null,
+  "p2u2:12": {
+   "t": 20636,
+   "note": "starts: marginal costing table, BEP, MOS"
+  },
+  "p2u2:13": null,
+  "p2u2:14": {
+   "t": 7735,
+   "note": "starts: human resource accounting meaning"
+  },
+  "p2u2:15": {
+   "t": 13860,
+   "note": "starts: audit process, appointment, planning"
+  },
+  "p2u2:16": {
+   "t": 12986,
+   "note": "starts: audit report meaning and types"
+  },
+  "p2u2:17": {
+   "t": 14590,
+   "note": "starts: management, energy, environment, safety audits"
+  }
+ }
+}

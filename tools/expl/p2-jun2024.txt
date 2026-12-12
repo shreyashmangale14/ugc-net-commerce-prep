@@ -1,0 +1,100 @@
+1|10|Capital gains computation: is it a capital asset? → is there a "transfer"? → full value of consideration → less indexed cost of acquisition/improvement & expenses → less exemptions (54, 54EC etc.). C, D, B, A, E.
+2|X|
+3|3|% change in income = (22,000 − 20,000)/20,000 = 10%. % change in petrol consumption = 15/150 = 10%. Income elasticity = 10%/10% = 1 (unitary).
+4|9|Sec 20, Sale of Goods Act: for an unconditional contract for specific goods in a deliverable state, property passes when the contract is made — irrespective of payment or delivery time.
+5|3|Law of diminishing returns assumes: only one input varies (others fixed), units of the variable input are homogeneous, technology is given and input prices are given.
+6|X|
+7|1|Economic environment includes the financial system, economic policies (fiscal, monetary, trade) and economic structure/conditions. Socio-cultural and educational factors are non-economic environment.
+8|4|Gordon's model assumes: all-equity firm, no external financing, constant return r and cost of capital k (k > g), constant retention ratio, no taxes, perpetual life. "Cost of capital less than growth rate" is the opposite (must be k > br).
+9|3|Walker — rent of ability (1887) → J.B. Clark — dynamic theory (1900) → Hawley — risk theory (1907) → Schumpeter — innovation theory (1911/1934) → Knight — uncertainty-bearing (1921). B, C, A, D, E.
+10|X|
+11|10|Sec 92C / Rule 10B methods: Comparable Uncontrolled Price (CUP), Resale Price Method, Cost PLUS Method, Profit Split Method, TNMM and any other method. "Uncomparable controlled price" and "cost minus" are invented.
+12|1|WTO Agreement on Agriculture boxes: Amber box = trade-distorting domestic support (subject to reduction, Art. 6); Blue box = with production-limiting conditions; Green box = minimally distorting, exempt.
+13|5|Regression lines intersect at (X̄, Ȳ). Solve 8x − 10y = −66 and 40x − 18y = 214: multiplying the first by 5 and subtracting gives 32y = 544 → y = 17; then 8x = 170 − 66 = 104 → x = 13.
+14|8|Rogers' factors affecting rate of adoption: relative advantage, compatibility, complexity (simplicity), divisibility (trialability) and communicability (observability). All five.
+15|10|Import of services (IGST Act s.2(11)): supplier located outside India, recipient located in India, and place of supply in India.
+16|6|Chronology: Scientific management (Taylor, 1911) → Human relations (Hawthorne, 1924–32) → Maslow (1943) → Herzberg (1959) → Alderfer ERG (1969). D, E, C, A, B.
+17|10|Sec 91 conditions: resident in India, income accrued outside India, tax paid in the foreign country with no DTAA. There is no income-threshold condition like ₹10 lakh.
+18|4|Modigliani–Miller (1958) use the arbitrage process: two identical firms differing only in leverage cannot have different values, because investors would switch (home-made leverage) until values equalise.
+19|6|Big Five (OCEAN): Conscientiousness → dependable; Agreeableness → caring; Extraversion → outgoing; Openness → creative/curious.
+20|2|Ind AS 12 = Income Taxes; Ind AS 17 = Leases (now replaced by Ind AS 116 from April 2019); Ind AS 19 = Employee Benefits; Ind AS 23 = Borrowing Costs.
+21|6|Macro-level organisational stressors (Luthans): administrative policies (e.g., merit pay plans) → II; structure (no opportunity for advancement) → III; processes (lack of participation) → IV; working conditions (crowded work area) → I.
+22|8|Conceptual issues of CRM: putting customers first, setting clear objectives and choosing technology. Processing customer requests through multiple channels is an operational issue.
+23|1|Export factoring: sales contract (C) → goods shipped, invoice to export factor (E) → export factor advances cash (B) → invoice transferred to import factor who assumes credit risk (A) → import factor collects and pays export factor (D).
+24|4|For a perpetual bond issued and redeemed at par: Kd (after tax) = coupon × (1 − t) = 7% × (1 − 0.30) = 4.9%.
+25|5|Sampling design questions (Cooper & Schindler): target population → parameters of interest → sampling frame → appropriate sampling method → sample size needed. D, B, E, A, C.
+26|7|Narasimham Committee I (1991) reforms are called first-generation banking reforms; Narasimham II (1998) = second-generation reforms.
+27|8|Marketing principles: focus on the customer, customers buy benefits (not products), marketing is too important to leave to the marketing department. Markets are HETEROGENEOUS (hence segmentation).
+28|8|Skimming → no close substitutes (II); penetration → substitutes available (IV); peak-load pricing → non-storable products like electricity/airlines (I); dumping → export price lower than domestic price (III).
+29|4|Terminal-year cash flows include: release of net working capital, salvage value, and the tax effect on its sale — tax LOSS (outflow) on short-term capital gain and tax SAVING on short-term capital loss. A, C, D.
+30|5|H₁: μ₁ > μ₂ is a right-tailed test. At α = 0.10 the one-tailed critical Z = 1.28 → reject H₀ if Z > 1.28. (α = 0.05 one-tailed = 1.645; two-tailed = 1.96.)
+31|4|Operating cycle: raw material conversion → WIP conversion → finished goods conversion → receivables conversion − payables deferral. C, E, B, D, A.
+32|7|Commercial paper was introduced in India in 1990 on the recommendation of the Vaghul Committee (1987) on the money market.
+33|4|Share price = EPS/k + PVGO → 80 = EPS/0.15 + 20 → EPS/0.15 = 60 → EPS = ₹9.
+34|10|Official key sequence: tax on employment (s.16 – salary) → interest on house-property loan (s.24) → exemption for investment in house (s.54 – capital gains) → PPF (80C) → medical insurance (80D) — following the order of heads and then Chapter VI-A deductions.
+35|1|At the 8th Ministerial Conference (Geneva, 2011) WTO adopted the "LDC services waiver", allowing preferential treatment to services and service suppliers of Least-Developed Countries.
+36|2|Steps of ABC implementation (as per key): process specification → identify main activities → identify non-value-adding activities & cost pools → select cost drivers and trace costs → staff training & review.
+37|6|Bennis' leader vs manager: a leader originates, has an eye on the horizon, asks what and why, does the right things. Managers focus on systems/structure, ask how and when, do things right.
+38|7|EXIM Bank's value-added services include export marketing services (helping identify buyers/markets). Lines of credit, buyer's credit and pre-shipment credit are its funded programmes.
+39|6|Job-design-based non-financial rewards: flexible hours, flexible breaks, participation in decisions, job enrichment. A compliment on work progress is an interpersonal/recognition reward.
+40|2|Contribution per unit = 56 − 32 = 24. Units = (Fixed cost + Profit)/Contribution = (60,000 + 84,000)/24 = 6,000 units.
+41|7|NHB 9 July 1988; IDBI 1 July 1964; SIDBI 2 April 1990; IFCI 1 July 1948.
+42|2|Internal reconstruction: company is NOT liquidated, no new company formed, capital (and sometimes liabilities) reduced under s.66 of the Companies Act 2013. A and D describe external reconstruction.
+43|10|Sec 36(1)(ix): capital expenditure by a company on promoting family planning among employees is deductible in 5 equal instalments → 5,00,000/5 = ₹1,00,000 this year.
+44|6|Good bargaining practice: don't hurry, keep flexibility, respect face-saving, and build a reputation for being fair AND firm. "Fair but not firm" is poor advice.
+45|10|Sec 57(iv): a deduction of 50% of interest on compensation/enhanced compensation is allowed under Income from Other Sources (no other deduction).
+46|7|RRB share capital (RRB Act 1976): Central Government 50%, State Government 15%, Sponsor bank 35%.
+47|4|PI = PV of inflows ÷ initial outlay (IV); ARR = average PAT ÷ average investment (III); IRR = rate equating outlay with PV of inflows (I); MIRR = rate assuming reinvestment at a rate different from IRR (II).
+48|8|Service benefit = the customer need that is satisfied by the service (the core benefit). Service offer = what is provided; service level = quality standard.
+49|9|Specific goods = identified at the time of contract (IV); ascertained = identified after contract (III); unascertained = not identified at contract (II); future goods = to be produced/acquired after contract (I).
+50|9|A digital signature is a type of electronic signature (A), globally accepted standard (B), and "electronic signature" is the broader term (D, introduced by 2008 amendment). Standards are prescribed by law (CCA), and digital signature is more secure.
+51|9|LLP incorporation (as per key): decide partners/designated partners → obtain DPIN & DSC → check name availability → draft LLP agreement → e-file with ROC and get Certificate of Incorporation. B, E, D, A, C.
+52|8|Kotler: social factors = reference groups, family, roles and status. Culture, sub-culture and social class are CULTURAL factors.
+53|2|Vouching (checking transactions with documentary evidence) is called the backbone/essence of auditing.
+54|4|Baumol's model (EOQ applied to cash) assumes cash needs are known WITH CERTAINTY, uniform payments, known opportunity cost and a fixed cost per conversion. Uncertain cash flows are handled by the Miller–Orr model.
+55|8|Positioning tasks (Indian text, Ramaswamy & Namakumari): decide the locus in consumers' mind → analyse competitors' positioning for a gap → ensure infrastructure/competitive advantage → develop the value proposition → communicate it. D, B, E, A, C.
+56|7|Fully owned subsidiaries of RBI: DICGC (1978) and Bharatiya Reserve Bank Note Mudran Pvt Ltd (BRBNMPL, 1995) (also ReBIT, RBIH). RBI divested its stakes in NHB (to Govt, 2019) and NABARD.
+57|X|
+58|2|A funds flow (change in working capital) occurs only when a transaction involves one current and one non-current item: A (land ↔ creditors), C (furniture ↔ bills payable), D (long-term loan ↔ cash). B and E involve two current items — no flow.
+59|1|The International Investment Position (IIP) is a stock statement at a point of time showing a country's external financial assets (claims on non-residents + reserve assets) and liabilities. BoP records flows over a period.
+60|9|Inchoate = incomplete instrument signed and delivered (IV, s.20); ambiguous = can be read as note or bill (III, s.17); escrow = delivered conditionally/for a specific purpose (I); fictitious bill = drawer/payee names fake (II, s.42).
+61|8|Official key: Price = Value > Costs — the manufacturer wants to capture the full perceived value as price while keeping costs below it (profit). Note: many texts say customers should get Value > Price > Cost for customer delight.
+62|10|80CCH = Agnipath (Agniveer Corpus Fund); 80JJA = business of collecting/processing bio-degradable waste; 80TTB = interest on deposits of senior citizens (up to ₹50,000); 80GGB = contributions by companies to political parties.
+63|8|Product metaphors: Dinosaur = missed their niche (IV); Flamingo = beautiful but unsaleable (I); Ostrich = blind to the future (II); Pearl = source of profitable future (III).
+64|5|Data preparation includes editing, coding and data entry (with cleaning/tabulation). "Stemming" and "aliasing" are not steps of data preparation.
+65|4|Systematic (market) risk — e.g., increase in corporate tax rate (II); Beta = sensitivity coefficient (III); risk-free rate = compensation for time (I); unsystematic (firm-specific) risk — e.g., a competitor enters (IV).
+66|2|When CR > 1, paying off a current liability with cash reduces both CA and CL by the same amount and increases the ratio (e.g., 200/100 → 150/50 = 3). Options 1 and 2 leave CA unchanged; option 4 lowers CR.
+67|7|Imperial Bank of India 1921 → RBI 1935 → SBI 1955 → RRBs 1975 → Small Finance Banks 2015–16. B, C, A, D, E.
+68|3|Managerial-economics decision process: define objective → identify the business problem → collect & analyse data → develop alternative courses of action → select & implement. E, D, C, B, A.
+69|1|IDA's Crisis Response Window (CRW, 2011) gives additional resources to IDA countries hit by severe natural disasters, public-health emergencies or economic crises.
+70|8|Designing a channel system (as per key): match channel design to customer needs → evaluate distribution environment → evaluate competitors' channel designs → evaluate short-listed alternatives & select → decide channel intensity and tiers. C, A, E, B, D.
+71|7|Primary functions of commercial banks: accepting deposits and granting loans/advances (including discounting bills and financing trade). Agency services and general utility services are secondary functions.
+72|5|Cooper & Schindler: an exploratory study ends when the researcher has established major dimensions, defined investigative questions, developed hypotheses and learnt which hypotheses can be ignored — or concluded that further research is not needed.
+73|6|Supervisor's power sources for compliance include reward, coercive and legitimate (position) power and means-end control; expert power is a personal source (as per key).
+74|5|Binomial mean = np = 2920 × 0.85 = 2482 loans per year on average.
+75|3|Long-run industry equilibrium under perfect competition: industry demand = supply (A), every firm has P = LMC (B), and P = minimum LAC with zero economic profit, so there is NO tendency to enter or exit (D). C and E are wrong.
+76|10|TCS u/s 206C applies to sale of alcoholic liquor, timber obtained under forest lease, minerals (coal, lignite, iron ore), tendu leaves, scrap and motor vehicles above ₹10 lakh. A and C are not covered at those values.
+77|3|When AC is constant, MC = AC (not AC < MC). MC falls faster than AC, rises before AC starts rising, and cuts AC at its minimum.
+78|1|Early Harvest Scheme = precursor to a CECA/FTA, confidence building (III); CEPA = covers regulatory aspects (customs, competition, IPR) besides trade (IV); PTA = reduce duties on an agreed list of tariff lines (I); FTA = tariff concessions on most trade among partners (II).
+79|3|Chamberlin: equilibrium under monopolistic competition has three dimensions — price, nature of product (product variation) and selling (advertising) costs.
+80|7|Qualitative (selective) credit control: consumer credit regulation, margin requirements, differential interest rates, moral suasion, direct action, rationing. CRR and SLR are quantitative tools.
+81|1|Eclectic (Dunning's OLI) = ownership, location, internalisation (IV); appropriability (Magee) = firm keeps innovation benefits (III); market imperfection (Hymer, Kindleberger) = FDI in oligopolistic industries (I); capital movements theory = capital moves to where it is scarce/returns are higher (II).
+82|10|Rule 3(7)(vii): use of other movable assets owned by the employer — perquisite value = 10% per annum of actual cost (hire charges if hired).
+83|2|Amount forfeited per share = ₹3. On 60 reissued shares: forfeiture = 180; discount on reissue = 60 × (10 − 9) = 60. Capital reserve = 180 − 60 = ₹120.
+84|2|HRA approaches: historical cost → Brummet, Flamholtz & Pyle; replacement cost → Likert & Flamholtz; opportunity cost → Hekimian & Jones; standard cost → David Watson.
+85|3|Indifference curves can NEVER intersect or be tangent to each other (it would mean the same combination gives two satisfaction levels). The other three are basic properties.
+86|7|ECGC 1957 → UTI 1964 → EXIM Bank 1982 (Jan) → NABARD 1982 (July) → SIDBI 1990. E, C, B, A, D.
+87|5|Prefatory part of a long report (as per key): letter of transmittal → title page → authorisation statement → executive summary → table of contents. D, A, E, B, C.
+88|9|There is no maximum limit on the number of partners in an LLP (minimum 2, with at least 2 designated partners).
+89|6|Antecedents of intergroup conflict: competition for resources, task interdependence, jurisdictional ambiguity, status struggles. (Note: the official key reads "task independence" as interdependence.)
+90|9|Sec 16(3): undue influence is presumed where one party stands in a fiduciary/active-confidence relationship — parent & child, guardian & ward, doctor & patient, spiritual adviser & devotee, trustee & beneficiary. Not between husband and wife, landlord & tenant or creditor & debtor.
+91|1|Passage-based: a separate e-commerce export policy is needed because cross-border e-commerce has grown fast (B) and needs special facilities like warehousing, returns processing and repacking (E).
+92|1|Passage-based: e-commerce export hubs offer repacking & labelling, lower upfront export costs, and interconnected logistics with customs.
+93|1|Passage-based: India's exports through online platforms were about 3% of China's in 2022-23.
+94|1|Passage-based: Amazon has been identified to mentor MSMEs for boosting e-commerce exports.
+95|1|Passage-based: B, C and D match the passage — India's online exports are far below China's, Amazon targets to double its exports, and a significant share of e-commerce goods is reimported.
+96|7|Passage-based: plants held 16 days of coal stock in 2024 vs 9.4 days in 2022 → (16 − 9.4)/9.4 ≈ 70% more.
+97|7|Passage-based: the passage states Coal Reforms 3.0 aims to bring coal imports down to zero in the coming two years.
+98|7|Passage-based: non-fossil capacity is 45.3% of the total, so fossil capacity = 100 − 45.3 = 54.7%.
+99|1|Wind, solar and hydro (seasonal) are intermittent — they need storage to supply power steadily. Thermal and nuclear give continuous base-load power.
+100|7|Passage-based: current demand is 250 GW, which is 71% more than in 2022. So 2022 demand = 250/1.71 ≈ 146 GW.

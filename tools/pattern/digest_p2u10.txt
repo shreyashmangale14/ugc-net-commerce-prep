@@ -1,0 +1,746 @@
+UNIT p2u10 — 149 PYQs. Formats: {"NUMERIC":40,"MATCH":19,"DIRECT":69,"A-R":4,"ORDER":10,"MULTI-STATEMENT":6,"TWO-STATEMENT":1}
+
+[ORDER] (Dec 2025) Arrange the following in ascending order of sections of Income Tax Act related to permissible deduction from Gross Total Income : / A. Deduction in respect of Medical Insurance Premia / B. Deduction in respect of Royalty Income of Author / C. Deduction in respect of Payment of Interest on Loan taken for Higher Education / D. Deduction in respect of Interest on Deposits in Saving Accounts / E. Deduction in respect of Donations to Certain Funds, charitable Institutions, etc. / Choose the correct answer from the options given below :
+   OPTIONS: 1) A, B, C, D, E  2) E, D, C, B, A  3) A, C, E, D, B  4) A, C, E, B, D
+   ANSWER: (4) A, C, E, B, D
+   WHY: Sections: 80D (medical insurance) → 80E (interest on education loan) → 80G (donations) → 80QQB (royalty of authors) → 80TTA (interest on savings account). A, C, E, B, D.
+
+[ORDER] (Jun 2025) Which of the following statements are correct with regard to tax avoidance? / A. Tax avoidance is legitimate arrangement of affairs in such a way so as to minimize tax liability. / B. There is an element of malafide motive involved in tax avoidance. / C. Tax avoidance takes into account the loop-holes of law. / D. Tax avoidance is intentional attempt to avoid payment of tax after the liability to tax has arisen. / E. Tax avoidance is same as tax omission. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A and C Only  2) A, B and C Only  3) B, D and E Only  4) A, C and E Only
+   ANSWER: (1) A and C Only
+   WHY: Tax avoidance is a legal arrangement using loopholes to reduce tax (A, C). Mala fide intent and evasion after liability arises describe tax EVASION.
+
+[ORDER] (Jun 2024) What is the correct sequence to be followed for the following while computing income under the head Capital Gains? / A. Deduction of indexed cost of acquisition / B. Determination of full value of consideration / C. Determination whether the asset is a capital asset or not / D. Determination whether the transaction is regarded as transfer or not / E. Exemption under section 54EC in respect of investment in the long-term specified asset. / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, A, C, E, D  2) E, A, D, C, B  3) D, B, C, A, E  4) C, D, B, A, E
+   ANSWER: (4) C, D, B, A, E
+   WHY: Capital gains computation: is it a capital asset? → is there a "transfer"? → full value of consideration → less indexed cost of acquisition/improvement & expenses → less exemptions (54, 54EC etc.). C, D, B, A, E.
+
+[ORDER] (Jun 2024) What is the correct sequence to be followed for the following transactions undertaken by an individual while computing his gross total income as per the Income-tax Act, 1961? / A. Investment in own public provident fund / B. Investment in one residential house in India for exemption from capital gains / C. Interest on capital borrowed for purchasing a self-occupied house property / D. Tax on employment / E. Payment of Medical insurance premium on his own life / Choose the correct answer from the options given below:
+   OPTIONS: 1) C, B, D, E, A  2) D, C, B, A, E  3) E, A, D, B, C  4) B, C, E, A, D
+   ANSWER: (2) D, C, B, A, E
+   WHY: Official key sequence: tax on employment (s.16 – salary) → interest on house-property loan (s.24) → exemption for investment in house (s.54 – capital gains) → PPF (80C) → medical insurance (80D) — following the order of heads and then Chapter VI-A deductions.
+
+[ORDER] (Dec 2023) Arrange the following in the ascending order of applicable TDS (Tax deducted at source) rates for the Financial Year, 2023-24. / a. Payment of Rs. 6,55,000 rent by an individual in a year / b. Payment of Rs 20,000 on winnings from horse races / c. Payment of Rs 8,000 as dividend by cheque / d. Payment of Rs. 35,000 to an individual contractor for repair by a university / e. Payment of Rs 38,000 as fees for professional and technical services by a call center / Choose the correct answer from the option given below:
+   OPTIONS: 1) a, b, c, d, e  2) d, e, a, c, b  3) e, d, c, b, a  4) a, e, c, d, b
+   ANSWER: (2) d, e, a, c, b
+   WHY: TDS rates FY 2023-24: contractor (individual) 194C = 1%; call-centre professional/technical fees 194J = 2%; rent by individual u/s 194-IB = 5%; dividend 194 = 10%; horse-race winnings 194BB = 30%. Ascending: d, e, a, c, b.
+
+[ORDER] (Jun 2023) Arrange the following advance payment of tax in ascending order (Section 207 to section 211) of the Income Tax Act, 1961. / (a) Instalment of advance tax and due date / (b) Liability for payment of Advance Tax / (c) Payment of advance tax by the assesse on own record / (d) Condition of liability to pay advance tax / (e) Computation of advance tax / Choose the correct answer from the options given below:
+   OPTIONS: 1) a, b, c, d, e  2) b, d, e, c, a  3) b, d, e, a, c  4) c, d, e, a, b
+   ANSWER: (2) b, d, e, c, a
+   WHY: Advance tax sections: s.207 liability → s.208 conditions (tax ≥ ₹10,000) → s.209 computation → s.210 payment on own accord → s.211 instalments & due dates. b, d, e, c, a.
+
+[ORDER] (Dec 2019) Arrange the steps to e-filling of Income Tax Return in correct sequence: / (a) Register yourself / (b) Verify ITR V / (c) Select the requisite form / (d) Fill form and upload / Choose the correct option from those below:
+   OPTIONS: 1) a – c – d – b  2) a – b – c– d  3) a – b – d– c  4) c – a – d– b
+   ANSWER: (1) a – c – d – b
+   WHY: E-filing steps: register on the portal → select the correct ITR form → fill and upload → verify (ITR-V/e-verification).
+
+[ORDER] (Dec 2024) Arrange the following points in their section-wise order (Section 23 to 27) as per the Income Tax Act, 1961 / A. Deemed ownership / B. Provision for arrears of rent and unrealized rent received subsequently / C. Determination of annual value / D. Treatment of income from co-owned property / E. Deduction from (Annual Value) Income from house property / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, C, B, D, E  2) C, E, B, D, A  3) A, B, C, D, E  4) B, C, D, E, A
+   ANSWER: (2) C, E, B, D, A
+   WHY: House property: s.23 annual value → s.24 deductions → s.25A arrears/unrealised rent → s.26 co-owned property → s.27 deemed ownership. C, E, B, D, A.
+
+[ORDER] (Dec 2024) Arrange the following points step by step regarding the computation of Gross Total Income. / (A) Computation of Gross Total Income / (B) Set off and carry forward of Losses / (C) Clubbing of Income of spouse, minor child, etc. / (D) Computation of Income under each head of Income / (E) Determination of Residential Status / Choose the correct answer from the options given below:
+   OPTIONS: 1) E, D, C, B, A  2) A, B, C, D, E  3) C, D, E, A, B  4) B, C, D, E, A
+   ANSWER: (1) E, D, C, B, A
+   WHY: Steps: determine residential status → compute income under each head → club incomes of spouse/minor → set off & carry forward losses → arrive at Gross Total Income (then deductions → Total Income). E, D, C, B, A.
+
+[ORDER] (Jun 2026) Write the correct order of set off and carry forward for various items as given below: / A. Unabsorbed depreciation / B. Current year capital expenditure on scientific research (to the extent allowed) / C. Current year depreciation / D. Brought forward business loss / E. Unabsorbed capital expenditure on family planning F. Unabsorbed capital expenditure on scientific research / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, C, A, D, E, F  2) B, C, D, A, F, E  3) C, B, D, A, F, E  4) C, B, A, D, E, F
+   ANSWER: (3) C, B, D, A, F, E
+   WHY: Order of set-off: current year depreciation (C), current year capital expenditure on scientific research (B), brought forward business loss (D), unabsorbed depreciation (A), unabsorbed capital expenditure on scientific research (F), unabsorbed family planning 
+
+[MATCH] (Dec 2025) Match List - I with List - II. / List - I (Tax Deducted at Source) / A. Deduction of Tax at Source on Fees for Professional or Technical Services / B. Deduction of Tax at Source from Payment of life Insurance Policy / C. Deduction of Tax at Source from Winnings from Lotteries or Crossword Puzzles / D. Deduction of Tax at Source from Interest other than Interest on Securities / List - II (Sections of Income Tax Act) / I. Section 194A / II. Section 194B / III. Section 194DA / IV. Section 194J / Choose the correct answer from the options given below :
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-IV, B-III, C-II, D-I  3) A-I, B-II, C-IV, D-III  4) A-II, B-I, C-III, D-IV
+   ANSWER: (2) A-IV, B-III, C-II, D-I
+   WHY: 194J = fees for professional/technical services; 194DA = payment under life insurance policy; 194B = winnings from lottery/crossword; 194A = interest other than interest on securities.
+
+[MATCH] (Dec 2025) Match List - I with List - II. / List - I / A. Standard Deduction under Section 16(ia) / B. Standard Deduction under Section 24 / C. Depreciation Allowance under Section 32 / D. Exemption Under Section 54 for Profit on transfer of house property used for residence / List - II / I. Income under the head Capital Gains / II. Income under the head Profits and Gains of Business or Profession / III. Income Under the Head Income from House Property / IV. Income Under the Head Salaries / Choose the correct answer from the options given below :
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-IV, B-III, C-II, D-I  3) A-III, B-IV, C-II, D-I  4) A-III, B-IV, C-I, D-II
+   ANSWER: (2) A-IV, B-III, C-II, D-I
+   WHY: Standard deduction u/s 16(ia) → Salaries; 30% standard deduction u/s 24(a) → House Property; depreciation u/s 32 → PGBP; exemption u/s 54 → Capital Gains.
+
+[MATCH] (Jun 2025) Match the LIST–I with / LIST–II: / LIST–I (Item) / A. Deduction in respect of medical insurance premium / B. Deduction in case of a person with disability / C. Deduction in respect of interest on loan taken for higher education / D. Deduction in respect of contribution to Agnipath Scheme / LIST–II (Section) / I. Section 80CCH / II. Section 80D / III. Section 80U / IV. Section 80E / Choose the correct answer from the options given below:
+   OPTIONS: 1) A–IV, B–I, C–II, D–III  2) A–III, B–IV, C–I, D–II  3) A–II, B–III, C–IV, D–I  4) A–I, B–II, C–III, D–IV
+   ANSWER: (3) A–II, B–III, C–IV, D–I
+   WHY: 80D = medical insurance premium; 80U = individual with disability; 80E = interest on education loan; 80CCH = contribution to Agniveer Corpus Fund (Agnipath).
+
+[MATCH] (Jun 2025) Match the LIST–I with / LIST–II: / LIST–I / A. Deduction of Tax at source on fees for professional and technical services / B. Deduction of Tax at source from income by way of rent / C. Deduction of Tax at source from winnings from lotteries or crossword puzzles, etc. / D. Deduction of Tax at source from interest on securities / LIST–II / I. Section 194 B / II. Section 193 / III. Section 194-I / IV. Section 194 J / Choose the correct answer from the options given below:
+   OPTIONS: 1) A–I, B–II, C–III, D–IV  2) A–IV, B–III, C–II, D–I  3) A–IV, B–III, C–I, D–II  4) A–II, B–I, C–IV, D–III
+   ANSWER: (3) A–IV, B–III, C–I, D–II
+   WHY: 194J = professional/technical fees; 194-I = rent; 194B = lottery/crossword winnings; 193 = interest on securities.
+
+[MATCH] (Jun 2024) Match the List-I with / List-II / LIST I (Purpose for which deduction is given under the Income-tax Act, 1961) / A. Contribution to Agnipath Scheme / B. Profits and gains from business of collecting and processing of bio- degradable waste / C. Interest on deposits in case of senior citizens / D. Contributions given by companies to political parties / LIST II (Relevant Section) / I. Section 8OTTB / II. Section 80GGB / III. Section 80CCH / IV. Section 80JJA / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-III, B-IV, C-I, D-II  2) A-II, B-IV, C-III, D-I  3) A-IV, B-III, C-I, D-II  4) A-I, B-II, C-IV, D-III
+   ANSWER: (1) A-III, B-IV, C-I, D-II
+   WHY: 80CCH = Agnipath (Agniveer Corpus Fund); 80JJA = business of collecting/processing bio-degradable waste; 80TTB = interest on deposits of senior citizens (up to ₹50,000); 80GGB = contributions by companies to political parties.
+
+[MATCH] (Dec 2023) Math List I with the / List II: / List I (Assets Transferred) / a. Agricultural Land / b. Residential House / c. Land or Building or Both / d. Land and Building forming part of an industrial undertaking / List II (Exemptions of capital gains Sections 54-54 EC Income Tax Act) / i. Section 54 B / ii. Section 54 EC / iii. Section 54 D / iv. Section 54 / Choose the correct answer from the option given below:
+   OPTIONS: 1) a-iii, b-ii, c-i, d-iv  2) a-i, b-iv, c-ii, d-iii  3) a-iv, b-iii, c-i, d-ii  4) a-iii, b-i c-iv, d-ii
+   ANSWER: (2) a-i, b-iv, c-ii, d-iii
+   WHY: Exemptions: s.54B — agricultural land; s.54 — residential house; s.54EC — land/building (invest in specified bonds); s.54D — compulsory acquisition of land & building of an industrial undertaking.
+
+[MATCH] (Jun 2023) Match List I with / List II / List I (Consequent outcome) / A. The person is liable to penalty and prosecution / B. Tax is reduced by taking advantage of loopholes of the law / C. Main aim is compliance with legal formalities / D. It is a guide in decision making / List II (Taxation Perspective) / I. Tax Management / II. Tax Avoidance / III. Tax Evasion / IV. Tax planning / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-II, B-III, C-IV, D-I  2) A-II. B-IV, C-III, D-I  3) A-III, B-II, C-I, D-IV  4) A-III. B-I, C-IV, D-II
+   ANSWER: (3) A-III, B-II, C-I, D-IV
+   WHY: Tax evasion → penalty & prosecution (III); tax avoidance → using loopholes (II); tax management → compliance with formalities (I); tax planning → guide in decision making (IV).
+
+[MATCH] (Dec 2019) Match the following countries with the types of Double Taxation Avoidance Agreement signed by India with them: Country / (a) Austria / (b) Bahamas / (c) Lebanon / (d) Sri Lanka Type of Agreement / (i) Limited Agreement / (ii) Comprehensive Agreements / (iii) Comprehensive Agreements/ Limited Multilateral Agreement / (iv) Tax Information Exchange Agreement Choose your answer from the following options: Codes
+   OPTIONS: 1) (a)-(iv), (b)-(ii), (c)-(i), (d)-(iii)  2) (a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)  3) (a)-(ii), (b)-(iv), (c)-(iii), (d)-(i)  4) (a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)
+   ANSWER: (2) (a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)
+   WHY: India's DTAAs: Austria — comprehensive; Bahamas — Tax Information Exchange Agreement; Lebanon — limited agreement (shipping/air); Sri Lanka — comprehensive/limited multilateral (SAARC).
+
+[MATCH] (Dec 2024) Match the LIST-I with / LIST-II / LIST-I (Sections) / A. Section 194 of the Income Tax Act,1961 / B. Section 194C of the Income Tax Act,1961 / C. Section 194E of the Income Tax Act,1961 / D. Section 194F of the Income Tax Act,1961 / LIST-II (TDS) / I. Payment on account of repurchase of units by mutual fund / II. Payment to the non resident sportsman / III. Payment to contractor and sub-contractor / IV. Dividend / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-IV, B-III, C-II, D-I  2) A-I, B-II, C-III, D-IV  3) A-I, B-III, C-II, D-IV  4) A-III, B-IV, C-I, D-II
+   ANSWER: (1) A-IV, B-III, C-II, D-I
+   WHY: Sec 194 = dividend; 194C = contractors/sub-contractors; 194E = payments to non-resident sportsmen/sports associations; 194F = repurchase of units by mutual fund/UTI.
+
+[MATCH] (Jun 2026) Match the / LIST-I (Rate of TDS) with / LIST-II (Nature of income received by Mr. S, a resident in India) / LIST-I / A. 30% / B. 10% / C. 20% / D. 2% / LIST-II / I. Rs. 20,000 received as dividend from X Ltd. / II. Rs. 15,000 winnings from horse races / III. Rs. 50,000 received as insurance commission / IV. Rs. 30,000 received as interest on securities and PAN not provided / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-II, B-I, C-IV, D-III  2) A-I, B-II, C-III, D-IV  3) A-IV, B-III, C-II, D-I  4) A-III, B-IV, C-I, D-II
+   ANSWER: (1) A-II, B-I, C-IV, D-III
+   WHY: Horse race winnings (above Rs.10,000) = TDS 30% (A-II). Dividend above the threshold = 10% (B-I). Interest on securities without PAN = higher rate under sec 206AA, i.e. 20% (C-IV). Insurance commission to an individual = 2% (rate cut from 5% w.e.f. 1 April 202
+
+[MATCH] (Jun 2026) Match the / LIST-I (Maximum time period for carry forward of losses) with / LIST-II (Type of Losses) / LIST-I / A. Brought forward loss of a firm succeeded by another firm / B. Long-term Capital Loss / C. Speculation Loss / D. Loss from specified business / LIST-II / I. unlimited / II. 4 years / III. None / IV. 8 years / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-III, C-IV, D-II  2) A-IV, B-I, C-II, D-III  3) A-I, B-IV, C-III, D-II  4) A-III, B-IV, C-II, D-I
+   ANSWER: (4) A-III, B-IV, C-II, D-I
+   WHY: Loss of a firm succeeded by another firm cannot be carried forward by the successor (none, III); long-term capital loss = 8 years (IV); speculation loss = 4 years (II); loss of specified business under sec 35AD = indefinitely (I).
+
+[MATCH] (Dec 2014 · Paper III) Match / List-I (Section) with / List-II (Maximum deduction, as in 2014): / List I: / (a) Section 80C | / (b) Section 80D | / (c) Section 80DDB | / (d) Section 80TTA / List II: / (i) Rs. 10,000 | / (ii) Rs. 40,000 | / (iii) Rs. 1,00,000 | / (iv) Rs. 15,000
+   OPTIONS: 1) a–iii, b–i, c–iv, d–ii  2) a–iii, b–iv, c–ii, d–i  3) a–iv, b–iii, c–ii, d–i  4) a–ii, b–iii, c–i, d–iv
+   ANSWER: (2) a–iii, b–iv, c–ii, d–i
+   WHY: The limits as of 2014 were 80C ₹1,00,000 (a–iii), 80D ₹15,000 (b–iv), 80DDB ₹40,000 (c–ii) and 80TTA ₹10,000 (d–i). Now (FY 2025-26): 80C is ₹1,50,000; 80D is ₹25,000 (₹50,000 for senior citizens); 80DDB is ₹40,000 (₹1,00,000 for senior citizens); 80TTA is ₹10
+
+[MATCH] (Dec 2015 · Paper III) Match the items of List-I with / List-II: / List-I: / (a) When the assessee is in default or is deemed to be in default in making payment of tax, including the tax deducted at source | / (b) Failure to pay the advance tax as directed by the Assessing Officer | / (c) Concealment of particulars of income or furnishing of inaccurate particulars of income / List-II: / (i) Section 271(1)(c) | / (ii) Section 273(1) | / (iii) Section 201(1)
+   OPTIONS: 1) a–i, b–ii, c–iii  2) a–iii, b–ii, c–i  3) a–iii, b–i, c–ii  4) a–ii, b–i, c–iii
+   ANSWER: (2) a–iii, b–ii, c–i
+   WHY: Under the 1961 Act, s.201(1) treats a person who fails to deduct or pay TDS as an assessee in default (a). S.273(1) gave the penalty for advance-tax defaults (b). S.271(1)(c) gave the penalty for concealing income (c). Now (FY 2025-26): from AY 2017-18, s.271(
+
+[MATCH] (Dec 2018) Match List I with List II. / List I: / (a) Compensation received by an employee from his employer on termination of job | / (b) Pension received by the widow of an employee | / (c) Foreign allowance for rendering services abroad | / (d) Children hostel allowance / List II: / (i) Exemption up to specified limit | / (ii) Profits in lieu of salary | / (iii) Income from other sources | / (iv) Fully exempt from tax
+   OPTIONS: 1) a–ii, b–iv, c–iii, d–i  2) a–ii, b–iii, c–iv, d–i  3) a–iv, b–iii, c–i, d–ii  4) a–iii, b–iv, c–ii, d–i
+   ANSWER: (2) a–ii, b–iii, c–iv, d–i
+   WHY: Termination compensation is profits in lieu of salary under s.17(3). A widow's family pension is taxed as income from other sources. A foreign allowance paid by the Government to an Indian citizen for service abroad is fully exempt under s.10(7). Children's ho
+
+[MATCH] (Jul 2016 · Paper III) Match the items of List I with / List II and indicate the correct code: / List I: / (a) Residential status of an individual | / (b) Agricultural income | / (c) House rent allowance | / (d) Gratuity / List II: / (i) Section 10(13A) | / (ii) Section 10(10) | / (iii) Section 6 | / (iv) Section 10(1)
+   OPTIONS: 1) a–i, b–iii, c–ii, d–iv  2) a–iii, b–iv, c–i, d–ii  3) a–ii, b–i, c–iii, d–iv  4) a–iv, b–ii, c–i, d–iii
+   ANSWER: (2) a–iii, b–iv, c–i, d–ii
+   WHY: Residential status is in s.6; agricultural income exemption is s.10(1); HRA exemption is s.10(13A); gratuity exemption is s.10(10).
+
+[MATCH] (Jul 2016 · Paper III) Match the items of List I with / List II and indicate the correct code: / List I: / (a) House rent allowance | / (b) Casual income | / (c) Collection charges of interest on securities | / (d) Best judgement assessment / List II: / (i) A deduction from income | / (ii) A step taken by tax authorities | / (iii) Taxable income | / (iv) Partly taxable allowance
+   OPTIONS: 1) a–iv, b–iii, c–ii, d–i  2) a–iv, b–iii, c–i, d–ii  3) a–iii, b–iv, c–i, d–ii  4) a–ii, b–iv, c–i, d–iii
+   ANSWER: (2) a–iv, b–iii, c–i, d–ii
+   WHY: HRA is partly exempt, so partly taxable (iv); casual income like lottery winnings is taxable (iii); commission/collection charges for realising interest are deductible under s.57 (i); best judgement assessment (s.144) is done by the Assessing Officer (ii).
+
+[MATCH] (Jun 2019) Match List-I with / List-II (Income Tax deductions): / List I: / (a) 80TTA | / (b) 80CCD | / (c) 80E | / (d) 80EE / List II: / (i) Interest on loan taken for higher education | / (ii) Interest on loan taken for residential house property | / (iii) Interest on deposits in savings account | / (iv) Contribution to National Pension System
+   OPTIONS: 1) a–iii, b–iv, c–i, d–ii  2) a–iii, b–iv, c–ii, d–i  3) a–iii, b–i, c–ii, d–iv  4) a–i, b–ii, c–iii, d–iv
+   ANSWER: (1) a–iii, b–iv, c–i, d–ii
+   WHY: 80TTA – savings account interest (up to Rs. 10,000); 80CCD – NPS contribution; 80E – interest on education loan; 80EE – interest on home loan for first-time buyers. Now (FY 2025-26): these are available only under the old regime (except employer NPS contributi
+
+[MATCH] (Jun 2019) Match List-I with / List-II (Income-tax Act): / List I: / (a) Sec 6(1) | / (b) Sec 10(10AA) | / (c) Sec 10(1) | / (d) Sec 10(5) / List II: / (i) Agricultural income | / (ii) Leave travel concession | / (iii) Resident | / (iv) Leave salary
+   OPTIONS: 1) a–i, b–iv, c–iii, d–ii  2) a–iii, b–iv, c–ii, d–i  3) a–iii, b–ii, c–iv, d–i  4) a–iii, b–iv, c–i, d–ii
+   ANSWER: (4) a–iii, b–iv, c–i, d–ii
+   WHY: Sec 6(1) – residential status of an individual; 10(10AA) – leave encashment (leave salary); 10(1) – agricultural income exempt; 10(5) – leave travel concession. (The book prints 'Sec 10AA'; the leave-salary exemption is 10(10AA).)
+
+[MATCH] (Nov 2017 · Paper III) Match types of income (List-I) with heads of income (List-II): / List I: / (a) Salary, bonus, commission, etc. received by a working partner from the firm | / (b) Pension received by the widow of a government employee | / (c) Profits on the sale of machinery used in business | / (d) Compensation received from the government on compulsory acquisition of land and profit earned / List II: / (i) Income from Other Sources | / (ii) Income from (short term) Capital Gains | / (iii) Income from Capital Gains | / (iv) Income from Business and Profession | / (v) Income from Salaries
+   OPTIONS: 1) a–v, b–ii, c–i, d–iii  2) a–iv, b–ii, c–iii, d–v  3) a–v, b–iv, c–iii, d–ii  4) a–iv, b–i, c–ii, d–iii
+   ANSWER: (4) a–iv, b–i, c–ii, d–iii
+   WHY: Partner's remuneration is business income (section 28(v)), not salary; family pension to a widow is income from other sources; profit on sale of depreciable machinery is short-term capital gain (section 50); compensation on compulsory acquisition is capital ga
+
+[NUMERIC] (Dec 2025) For assessment year 2025-26, ‘Health and Education Cess’ shall be levied at the rate of :
+   OPTIONS: 1) 1% on Income Tax  2) 2% on Income Tax  3) 3% on Income Tax  4) 4% on Income Tax
+   ANSWER: (4) 4% on Income Tax
+   WHY: Health and Education Cess = 4% on income-tax (plus surcharge, if any). It replaced the 3% Education + SHEC cess from AY 2019-20.
+
+[NUMERIC] (Dec 2025) An assessee who declares his business/professional income in accordance with the provisions of Section 44 AD(1) or Section 44 AD(1), must pay up to 100 percent of advance tax payable on or before :
+   OPTIONS: 1) December 15 of the previous year  2) January 15 of the previous year  3) February 15 of the previous year  4) March 15 of the previous year
+   ANSWER: (4) March 15 of the previous year
+   WHY: Presumptive taxpayers under Sec 44AD/44ADA pay 100% of advance tax in one instalment on or before 15 March of the previous year.
+
+[NUMERIC] (Dec 2025) Where a company incurs any expenditure (not being expenditure in the nature of cost of any land or building) on any notified skill development project, then such company can claim as deduction under section 35CCD :
+   OPTIONS: 1) Only 25% of such expenditure  2) Only 50% of such expenditure  3) Only 75% of such expenditure  4) 100% of such expenditure
+   ANSWER: (4) 100% of such expenditure
+   WHY: Sec 35CCD allows a deduction of expenditure on notified skill-development projects (other than cost of land/building) to companies. The key marks 100%. (The original weighted deduction of 150% was reduced to 100% from AY 2021-22.)
+
+[NUMERIC] (Jun 2025) The scheme of partial integration of tax of non-agricultural income with income derived from agricultural is applicable if an individual has:
+   OPTIONS: 1) Non-Agricultural income of more than the exemption limit or agricultural income exceeding ₹5000  2) Non-Agricultural income of more than the exemption limit or agricultural income exceeding ₹2500  3) Non-Agricultural income of more than the exemption limit and agricultural income exceeding ₹2500  4) Non-Agricultural income of more than the exemption limit and agricultural income exceeding ₹5000
+   ANSWER: (4) Non-Agricultural income of more than the exemption limit and agricultural income exceeding ₹5000
+   WHY: Partial integration applies when (a) non-agricultural income exceeds the basic exemption limit AND (b) net agricultural income exceeds ₹5,000 — both conditions.
+
+[NUMERIC] (Jun 2025) In case the income of an individual includes the income of ₹25,000 of his minor child in terms of section 64(1A), such individual shall be entitled to an exemption under section 10(32) of:
+   OPTIONS: 1) ₹25,000  2) ₹1,500  3) ₹2,500  4) ₹15,000
+   ANSWER: (2) ₹1,500
+   WHY: Sec 10(32): exemption of up to ₹1,500 per minor child whose income is clubbed with the parent's under Sec 64(1A).
+
+[NUMERIC] (Jun 2025) Any assessee (except an eligible assessee in respect of an eligible business referred to in section 44AD or 44ADA) must pay upto 75 percent of advance tax payable:
+   OPTIONS: 1) On or before June 15 of the previous year  2) On or before September 15 of the previous year  3) On or before December 15 of the previous year  4) On or before March 15 of the previous year
+   ANSWER: (3) On or before December 15 of the previous year
+   WHY: Advance tax instalments (non-44AD): 15% by 15 June, 45% by 15 Sept, 75% by 15 Dec, 100% by 15 March.
+
+[NUMERIC] (Jun 2024) X Ltd. incurred a capital expenditure of Rs. 5,00,000 for the purpose of promoting family planning amongst its employees during the assessment year 2024-25. How much deduction in respect of such expenditure can be claimed by X Ltd. during the assessment year 2024-25, while computing income under the head Profits and Gains of Business or Profession?
+   OPTIONS: 1) Rs. 5,00,000  2) Rs. 2,50,000  3) Rs. 1,00,000  4) Rs. 50,000
+   ANSWER: (3) Rs. 1,00,000
+   WHY: Sec 36(1)(ix): capital expenditure by a company on promoting family planning among employees is deductible in 5 equal instalments → 5,00,000/5 = ₹1,00,000 this year.
+
+[NUMERIC] (Jun 2024) How much per cent of income by way of interest received on compensation or on enhanced compensation is allowed as deduction while computing income under the head Income from Other Sources under the Income-tax Act, 1961?
+   OPTIONS: 1) 25%  2) 50%  3) 75%  4) 100%
+   ANSWER: (2) 50%
+   WHY: Sec 57(iv): a deduction of 50% of interest on compensation/enhanced compensation is allowed under Income from Other Sources (no other deduction).
+
+[NUMERIC] (Jun 2024) Under the Income-Tax-Act, 1961, the value of perquisite in respect of movable assets (other than the assets already specified in Rule 3 of the Income tax Rules, 1962) owned by the employer is calculated at the rate of :
+   OPTIONS: 1) 10% per annum of the actual cost  2) 20% per annum of the actual cost  3) 10% per month of the actual cost  4) 20% per month of the actual cost
+   ANSWER: (1) 10% per annum of the actual cost
+   WHY: Rule 3(7)(vii): use of other movable assets owned by the employer — perquisite value = 10% per annum of actual cost (hire charges if hired).
+
+[NUMERIC] (Dec 2023) As per the sub-section (8A) of Section 139 of the Income Tax Act, a person may furnish an updated return of his income for the previous year relevant to such assessment year, within _______ from the end of assessment year?
+   OPTIONS: 1) 6 months  2) 12 months  3) 24 months  4) 36 months
+   ANSWER: (3) 24 months
+   WHY: Updated return u/s 139(8A) (Finance Act 2022) could be filed within 24 months from the end of the relevant AY (extended to 48 months by Finance Act 2025).
+
+[NUMERIC] (Dec 2023) Mr. X is holding equity shares of ABC Ltd with voting power of 26 per cent. Mrs. X is working in ABC Ltd at a salary of Rs. 20,000 p.m. The other income of Mr. X and Mrs. X are Rs. 6,00,000 and Rs. 3,00,000, respectively. The gross total income of Mr. X and Mrs. X are _______ respectively for the Assessment Year 2023-24.
+   OPTIONS: 1) Rs. 6,00,000 and Rs. 5,40,000  2) Rs. 7,90,000 and Rs. 3,00,000  3) Rs. 6,00,000 and Rs. 4,90,000  4) Rs. 8,40,000 and Rs. 3,00,000
+   ANSWER: (2) Rs. 7,90,000 and Rs. 3,00,000
+   WHY: Mr X has substantial interest (≥ 20% voting power), so Mrs X's salary from ABC Ltd is clubbed in his income (s.64(1)(ii)). Salary 2,40,000 − standard deduction 50,000 = 1,90,000. Mr X = 6,00,000 + 1,90,000 = 7,90,000; Mrs X = 3,00,000.
+
+[NUMERIC] (Dec 2023) Every seller who receives an amount exceeding _______ as consideration for sale of a motor vehicle, shall collect tax @ 1% of the sale consideration from the buyer at the time of receipt of such an amount.
+   OPTIONS: 1) Rs. 25 lakhs  2) Rs. 15 lakhs  3) Rs. 10 lakhs  4) Rs. 50 lakhs
+   ANSWER: (3) Rs. 10 lakhs
+   WHY: Sec 206C(1F): TCS @ 1% on sale of a motor vehicle of value exceeding ₹10 lakh.
+
+[NUMERIC] (Dec 2023) Which one of the following is the allowable deduction as per the Income Tax Act, 1961 in respect of entertainment allowance paid to a government employee?
+   OPTIONS: 1) Lower of one-fourth of basic salary or Rs. 5000 or entertainment allowance received.  2) Lower of one-fifth of basic salary or Rs. 5000 or entertainment allowance received.  3) Lower of one-fifth of salary or Rs. 5000 or entertainment allowance received.  4) Lower of one-fourth of salary or Rs. 5000 or entertainment allowance received.
+   ANSWER: (2) Lower of one-fifth of basic salary or Rs. 5000 or entertainment allowance received.
+   WHY: Sec 16(ii) (only for Government employees): deduction = least of (a) 1/5 of basic salary, (b) ₹5,000, (c) entertainment allowance received.
+
+[NUMERIC] (Jun 2023) X was appointed on 1 July 2022 as a lecturer in a University. He was continued on 30 April 2023. What would be the duration of the previous year for the assessment year 2023-24 for computation of income under the head Salary?
+   OPTIONS: 1) 1 July 2022 to 30 April 2023  2) 1 April 2022 to 31 March 2023  3) 1 April 2022 to 30 April 2023  4) 1 July 2022 to 31 March 2023
+   ANSWER: (4) 1 July 2022 to 31 March 2023
+   WHY: Under the head Salary, previous year 2022-23 runs from the date of joining (1 July 2022) to 31 March 2023 for a newly appointed employee.
+
+[NUMERIC] (Dec 2019) What percentage of income from compensation on disaster is exempted from tax liability?
+   OPTIONS: 1) 100%  2) 75%  3) 50%  4) 25%
+   ANSWER: (1) 100%
+   WHY: Sec 10(10BB)/10(10BC): compensation received on account of a disaster from Government/local authority is 100% exempt.
+
+[NUMERIC] (Dec 2024) Which one of the following sections of the Income Tax Act, 1961 defines method for computing Arm’s Length Price?
+   OPTIONS: 1) 90C  2) 91C  3) 92C  4) 93C
+   ANSWER: (3) 92C
+   WHY: Section 92C prescribes the methods for computing Arm's Length Price (CUP, Resale Price, Cost Plus, Profit Split, TNMM and other methods).
+
+[NUMERIC] (Dec 2024) Which section of the Income Tax Act 1961 mentions unilateral relief?
+   OPTIONS: 1) 90  2) 89  3) 91  4) 92
+   ANSWER: (3) 91
+   WHY: Sec 90 = bilateral relief (DTAA); Sec 90A = agreements between specified associations; Sec 91 = unilateral relief; Sec 89 = relief for salary arrears.
+
+[NUMERIC] (Jun 2026) For claiming income tax exemption by a political party as per Income Tax Act 2025, what is the maximum amount of donation that may be received in cash?
+   OPTIONS: 1) Rs. 1,500  2) Rs. 2000  3) Rs. 5,000  4) Rs. 10,000
+   ANSWER: (2) Rs. 2000
+   WHY: A political party gets exemption under sec 13A only if it takes no single donation above Rs.2,000 in cash; anything more must be by cheque, bank transfer or electoral bond-type banking channels.
+
+[NUMERIC] (Jun 2026) X owned a residential house which was purchased by him in 1.11.2023 for Rs. 1.8 crore. The market value of the house as on 1.4.2001 was Rs. 30 lakhs. This house was sold by him on 16.7.2025 for Rs. 14 crore. He paid 2% of sale price as commission on transfer and invested Rs. 12 crore on 21.10.2025 for the purchase of the new house. Compute the taxable gains for Tax Year 2025-26.
+   OPTIONS: 1) Rs. 11.92 crore  2) Rs. 12 crore  3) Rs. 10.72 crore  4) Rs. 1.72 crore
+   ANSWER: (1) Rs. 11.92 crore
+   WHY: Bought 1.11.2023 and sold 16.7.2025 = held under 24 months, so it is a short-term capital asset (the 1.4.2001 FMV is irrelevant). STCG = 14 cr - 0.28 cr commission (2%) - 1.8 cr cost = Rs.11.92 crore. Sec 54 exemption applies only to long-term gains, so buying
+
+[NUMERIC] (Jun 2026) Mrs. A started the business in 2023. Her capital in the business as on 01.04.2024 stood at Rs. 3,00,000. Mr. A (her husband) gifted her a sum of Rs. 2,00,000 on 10.12.2024 which was also invested in the same business on the same date. She earned a profit of Rs. 1,50,000 and Rs. 3,90,000 during the previous years 2024-25 and 2025-26 respectively. Assume that the entire Rs. 1,50,000 profit of 2024-25 was retained and reinvested in the business and there were no other capital changes. What is the amount of income to be clubbed in the hands of Mr. A in the assessment year 2026-27?
+   OPTIONS: 1) Rs. 4,50,000  2) Rs. 3,90,000  3) Rs. 1,20,000  4) Rs. 2,70,000
+   ANSWER: (3) Rs. 1,20,000
+   WHY: Sec 64(1)(iv): income from assets gifted to spouse is clubbed. For PY 2025-26 take capital on 1.4.2025: 3,00,000 own + 2,00,000 gift + 1,50,000 retained profit = 6,50,000 (retained profit belongs to Mrs. A; income on clubbed income is not clubbed again). Clubb
+
+[NUMERIC] (Sep 2026 RE) Under which section of the Income Tax Act, 1961, is agricultural income exempt from tax?
+   OPTIONS: 1) Section 10(1)  2) Section 80C  3) Section 24  4) Section 56
+   ANSWER: (1) Section 10(1)
+   WHY: Agricultural income (defined in Sec 2(1A)) is exempt under Section 10(1). Sec 80C is a deduction for investments, Sec 24 gives house-property deductions, Sec 56 covers income from other sources.
+
+[NUMERIC] (Dec 2014 · Paper III) Under Section 271C of the Income Tax Act, 1961 the amount of penalty for failure to deduct tax at source is
+   OPTIONS: 1) 10% of tax which is otherwise deductible under Section 194C.  2) 100% of tax which is otherwise deductible under Section 194C.  3) 200% of tax which is otherwise deductible under Section 194C.  4) 300% of tax which is otherwise deductible under Section 194C.
+   ANSWER: (2) 100% of tax which is otherwise deductible under Section 194C.
+   WHY: Under Sec 271C, the penalty for failing to deduct (or pay) TDS equals the amount of tax that should have been deducted, i.e. 100%. Sec 194C is the TDS provision for contractor payments.
+
+[NUMERIC] (Dec 2014 · Paper III) Calculate the Gross Annual Value from the following details: Municipal Value – Rs. 45,000 Fair Rental Value – Rs. 50,000 Standard Rent – Rs. 48,000 Actual Rent – Rs. 42,000
+   OPTIONS: 1) Rs. 50,000  2) Rs. 48,000  3) Rs. 45,000  4) Rs. 42,000
+   ANSWER: (2) Rs. 48,000
+   WHY: Expected rent = higher of MV (45,000) and FRV (50,000) = 50,000, but capped at standard rent, so it is 48,000. Actual rent (42,000) is lower than expected rent. So GAV = Rs. 48,000.
+
+[NUMERIC] (Dec 2015 · Paper III) Agriculture income is exempted from income tax under the following section of Income Tax Act, 1961:
+   OPTIONS: 1) 2 (1A)  2) 10 (1)  3) 10 (2)  4) 10 (4)
+   ANSWER: (2) 10 (1)
+   WHY: Section 2(1A) defines agricultural income, and section 10(1) exempts it. Section 10(2) covers a member's share from an HUF. Agricultural income is still counted for rate purposes (partial integration).
+
+[NUMERIC] (Dec 2018) Under Sec. 194-IB of the Income Tax Act, 1961, an individual or HUF (not required to get accounts audited u/s 44AB) responsible for paying rent to a resident for the use of any land or building or both shall deduct income tax if the rent exceeds
+   OPTIONS: 1) ₹50,000 per month  2) ₹15,000 per month  3) ₹25,000 per month  4) ₹40,000 per month
+   ANSWER: (1) ₹50,000 per month
+   WHY: Section 194-IB, inserted from 1 June 2017, requires individuals and HUFs not covered by tax audit to deduct TDS when rent is more than ₹50,000 for a month or part of a month. Now (FY 2025-26): the threshold is still ₹50,000 per month, but the rate was cut from
+
+[NUMERIC] (Dec 2018) Given is the information related to a house: Municipal Value ₹1,50,000 Fair Rent ₹1,80,000 Standard Rent ₹1,60,000 Actual Rent ₹20,000 p.m. Municipal tax paid by owner is 20% of M.V. Unrealised rent ₹40,000 (conditions of Rule 4 satisfied). What is the annual value of the house?
+   OPTIONS: 1) ₹1,60,000  2) ₹1,50,000  3) ₹2,10,000  4) ₹1,70,000
+   ANSWER: (4) ₹1,70,000
+   WHY: Expected rent = higher of MV (1,50,000) and FR (1,80,000), capped at SR, so 1,60,000. Actual rent receivable less unrealised rent = 2,40,000 − 40,000 = 2,00,000. GAV = higher of the two = 2,00,000. Annual value = 2,00,000 − municipal tax 30,000 (20% of 1,50,00
+
+[NUMERIC] (Jan 2017 · Paper III) If an assessee is engaged in the business of growing and manufacturing tea in India, the agricultural income portion shall be:
+   OPTIONS: 1) 100%  2) 60%  3) 50%  4) 40%
+   ANSWER: (2) 60%
+   WHY: Under Rule 8, 60% of income from growing and manufacturing tea is agricultural income (exempt) and 40% is business income. (Rubber is 65:35 and coffee 75:25 when grown, cured, roasted and ground.)
+
+[NUMERIC] (Jan 2017 · Paper III) X donated ₹20,000 to a charitable institution eligible for deduction u/s 80G (50%, subject to qualifying limit) during FY 2015-16. His total income was ₹1,50,000. How much deduction can he claim u/s 80G?
+   OPTIONS: 1) ₹7,500  2) ₹10,000  3) ₹15,000  4) ₹20,000
+   ANSWER: (1) ₹7,500
+   WHY: Qualifying limit = 10% of adjusted gross total income = 10% × 1,50,000 = 15,000. Qualifying amount = lower of 20,000 and 15,000 = 15,000. Deduction = 50% × 15,000 = ₹7,500. Now (FY 2025-26): 80G is available only under the old regime, not the default new regim
+
+[NUMERIC] (Jan 2017 · Paper III) Surcharge is payable by an individual where the total income exceeds:
+   OPTIONS: 1) ₹10 lakh  2) ₹25 lakh  3) ₹50 lakh  4) ₹1 crore
+   ANSWER: (4) ₹1 crore
+   WHY: For AY 2016-17/2017-18 an individual paid surcharge only above ₹1 crore. Now (FY 2025-26): surcharge starts above ₹50 lakh (10%), then 15% above ₹1 crore, 25% above ₹2 crore and 37% above ₹5 crore (old regime); the new regime caps it at 25%.
+
+[NUMERIC] (Jul 2016 · Paper III) As per the Income Tax Act, 1961, for the assessment year 2015-16, a deduction u/s 80QQB for authors of books of literary, artistic or scientific nature is allowed up to:
+   OPTIONS: 1) ₹1,00,000  2) ₹2,00,000  3) ₹2,40,000  4) ₹3,00,000
+   ANSWER: (4) ₹3,00,000
+   WHY: Section 80QQB allows resident authors a deduction of royalty income up to ₹3,00,000. Now (FY 2025-26): the limit is still ₹3,00,000, but the deduction is available only under the old tax regime, not the default new regime (s.115BAC).
+
+[NUMERIC] (Jul 2016 · Paper III) The statutory limit for deduction u/s 80GG of the Income Tax Act, 1961, for the assessment year 2015-16 is:
+   OPTIONS: 1) ₹2,000 per month  2) ₹3,000 per month  3) ₹2,500 per month  4) ₹5,000 per month
+   ANSWER: (1) ₹2,000 per month
+   WHY: For AY 2015-16, s.80GG (rent paid by those not getting HRA) was capped at ₹2,000 per month. Now (FY 2025-26): the cap is ₹5,000 per month (raised from AY 2017-18), and the deduction is available only under the old tax regime.
+
+[NUMERIC] (Jul 2018) The maximum amount of exemption of compensation received at the time of voluntary retirement U/S 10(10C) of the Income Tax Act, 1961, is:
+   OPTIONS: 1) Rs. 1,00,000  2) Rs. 2,50,000  3) Rs. 5,00,000  4) Rs. 10,00,000
+   ANSWER: (3) Rs. 5,00,000
+   WHY: Section 10(10C) exempts VRS compensation up to Rs 5,00,000, and the exemption can be claimed only once in a lifetime. Now (FY 2025-26): the limit is still Rs 5 lakh.
+
+[NUMERIC] (Jul 2018) The due date of first instalment of advance tax by assessees other than companies is:
+   OPTIONS: 1) 15th April  2) 15th June  3) 15th September  4) 15th December
+   ANSWER: (2) 15th June
+   WHY: Advance tax instalments fall on 15 June (15%), 15 September (45%), 15 December (75%) and 15 March (100%). Since 2016-17 the same schedule applies to companies and non-companies alike, so the first instalment is on 15 June.
+
+[NUMERIC] (Jun 2014 · Paper III) Consider the following problem relating to a let-out house property: Municipal value – Rs. 60,000 Fair rent – Rs. 68,000 Standard rent under the Rent Control Act – Rs. 62,000 Annual rent received – Rs. 65,000 The Gross Annual Value of the property will be
+   OPTIONS: 1) Rs. 68,000  2) Rs. 62,000  3) Rs. 65,000  4) Rs. 60,000
+   ANSWER: (3) Rs. 65,000
+   WHY: Expected rent = higher of MV (60,000) and FR (68,000) = 68,000, but limited to standard rent 62,000 → ER = 62,000. GAV = higher of ER (62,000) and actual rent (65,000) = Rs. 65,000.
+
+[NUMERIC] (Jun 2019) SUGAM is also known as:
+   OPTIONS: 1) ITR-1  2) ITR-2  3) ITR-3  4) ITR-4
+   ANSWER: (4) ITR-4
+   WHY: ITR-4 'Sugam' is for presumptive income under ss.44AD/44ADA/44AE; ITR-1 is 'Sahaj'. This is still the position for FY 2025-26.
+
+[NUMERIC] (Jun 2019) In tax laws, donation to an approved and notified association for scientific research is allowed as:
+   OPTIONS: 1) 125% of the donation  2) 100% of the donation  3) 175% of the donation  4) 150% of the donation
+   ANSWER: (2) 100% of the donation
+   WHY: As per the key, the deduction is 100% of the sum paid (e.g. u/s 80GGA for a non-business assessee). Note: for business assessees s.35(1)(ii) gave a weighted 150% for FY 2017-18 to 2019-20, which some books give. Now (FY 2025-26): the s.35(1)(ii) deduction is 1
+
+[NUMERIC] (Jun 2019) X is an individual of 55 years of age having gross total income of Rs. 3,50,000. What is the tax liability for assessment year 2018-19?
+   OPTIONS: 1) Rs. 5,000  2) Rs. 2,500  3) Rs. 2,580  4) Rs. 3,000
+   ANSWER: (3) Rs. 2,580
+   WHY: AY 2018-19: tax on (3,50,000 − 2,50,000) at 5% = 5,000; less rebate u/s 87A (income up to 3.5 lakh) 2,500 = 2,500; add education cess 3% = 75; total 2,575, rounded off u/s 288B to Rs. 2,580. Now (FY 2025-26): under the default new regime the 87A rebate makes i
+
+[NUMERIC] (Jun 2019) Amount unutilised in the Capital Gains Account Scheme for which exemption was claimed u/s 54 shall be treated as long-term capital gain if:
+   OPTIONS: 1) 2 years have expired from the date of transfer  2) 2 years have expired from the date of deposit  3) 3 years have expired from the date of transfer  4) 3 years have expired from the date of deposit
+   ANSWER: (3) 3 years have expired from the date of transfer
+   WHY: Section 54 gives 2 years to buy or 3 years to construct a new house, counted from the date of transfer. Any amount left unused in the CGAS is taxed as LTCG of the year in which 3 years from the date of transfer expire.
+
+[NUMERIC] (Jun 2019) Return of income is submitted under which section of the Income-tax Act?
+   OPTIONS: 1) Section 138(1)  2) Section 142(1)  3) Section 139(1)  4) Section 129(1)
+   ANSWER: (3) Section 139(1)
+   WHY: Section 139(1) requires filing of the return of income by the due date. Section 142(1) is the AO's notice of inquiry before assessment.
+
+[NUMERIC] (Jun 2019) Following is the information for a house property: Municipal value Rs. 4,50,000 Fair rental value Rs. 5,00,000 Standard rent Rs. 4,80,000 Actual rent Rs. 4,20,000 What is the gross annual value of the house property?
+   OPTIONS: 1) Rs. 4,80,000  2) Rs. 5,00,000  3) Rs. 4,20,000  4) Rs. 4,50,000
+   ANSWER: (1) Rs. 4,80,000
+   WHY: Expected rent = higher of MV and FRV (5,00,000), capped at standard rent = 4,80,000. GAV = higher of expected rent (4,80,000) and actual rent (4,20,000) = Rs. 4,80,000.
+
+[A-R] (Dec 2025) Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R). / Assertion (A) : Section 91 provides for grant of unilateral relief in the case of resident taxpayers on income which has been taxed in India as well as in the country with which there is no Double Tax Avoidance Agreement. / Reason (R) : The relief under section 91 is granted by allowing to the tax payer a deduction from tax liability of an amount equal to the tax calculated at the average Indian rate of tax or the amount of tax calculated at the rate of tax of that other country on the doubly taxed income, whichever is higher. / In the light of the above statements, choose the most ap
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A)  2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)  3) (A) is correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (3) (A) is correct but (R) is not correct
+   WHY: A is correct: Sec 91 gives unilateral relief where no DTAA exists. R is wrong: relief is the tax at the Indian rate or the foreign rate, WHICHEVER IS LOWER.
+
+[A-R] (Dec 2019) Given below are two statements – one is labelled as Assertion A and the other is labelled as Reason R. / Assertion ‘A’: Tax should not be charged on dividend income from the shareholders. / Reasons ‘R’: Some economists are of the opinion that when tax has already been paid on the profit of the company and balance is distributed as dividend to the owners, tax need not be levied on them. / In the light of the above two statements, choose the correct answer from the options given below:
+   OPTIONS: 1) Both A and R are true and R is the correct explanation of A  2) Both A and R are true but R is not the correct explanation of A  3) A is true, but R is false  4) A is false, but R is true
+   ANSWER: (1) Both A and R are true and R is the correct explanation of A
+   WHY: The argument against taxing dividends is double taxation — profit is taxed in the company's hands, so taxing the dividend again taxes the same income twice. R explains A.
+
+[A-R] (Dec 2015 · Paper III) Assertion (A): Tax evasion is undertaken by employing unfair means. Reasoning (R): Payment of tax is avoided through illegal means or fraud for tax evasion.
+   OPTIONS: 1) Assertion (A) is correct and Reasoning (R) is the right explanation of (A).  2) Assertion (A) is correct but Reasoning (R) is not the right explanation of (A).  3) Both Assertion (A) and Reasoning (R) are correct independently and (R) may be considered as an explanation of (A).  4) Both Assertion (A) and Reasoning (R) are incorrect.
+   ANSWER: (1) Assertion (A) is correct and Reasoning (R) is the right explanation of (A).
+   WHY: Tax evasion is the illegal escape from tax through fraud, concealment or false records, i.e. unfair means. (R) states exactly this, so it explains (A). Tax avoidance, by contrast, uses legal loopholes, and tax planning uses provisions as the law intends.
+
+[A-R] (Nov 2017 · Paper III) Assertion (A): If the interest is payable outside India, tax must be deducted at source. / Reason (R): If tax has not been deducted at source, the amount paid as interest will not be allowed as a deduction in computing business income.
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A).  2) (A) and (R) both are correct but (R) is not the correct explanation of (A).  3) (A) is correct but (R) is wrong.  4) (A) is wrong but (R) is correct.
+   ANSWER: (1) Both (A) and (R) are correct and (R) is the correct explanation of (A).
+   WHY: Interest paid to a non-resident attracts TDS (section 195), and if TDS is not deducted and paid, section 40(a)(i) disallows the whole amount. The key treats this disallowance as the reason TDS must be deducted.
+
+[TWO-STATEMENT] (Sep 2026 RE) Given below are two statements: / Statement I: Under the clubbing provisions of the Income Tax Act, 1961, the income of a minor child is always clubbed with the income of that parent whose total income (before clubbing) is higher. / Statement II: If an individual transfers an asset to his or her spouse otherwise than for adequate consideration, any income arising from such asset is clubbed with the income of the transferor. / In the light of the above statements, choose the most appropriate answer from the options given below: Codes:
+   OPTIONS: 1) Both Statement I and Statement II are true.  2) Both Statement I and Statement II are false.  3) Statement I is true but Statement II is false.  4) Statement I is false but Statement II is true.
+   ANSWER: (4) Statement I is false but Statement II is true.
+   WHY: Statement I is false: under Sec 64(1A) the minor's income is clubbed with the parent having higher income only when the marriage subsists; if the parents are separated it goes to the parent who maintains the child, and some income (e.g. from the minor's own ma
+
+[MULTI-STATEMENT] (Dec 2025) Which of the following statements are correct for tax Evasion ? / A. All methods by which tax liability is illegally avoided is termed as tax evasion / B. Tax evasion takes into account loopholes of Law / C. Tax evasion is tax dodging within framework of Law / D. Tax evasion has legal sanction / E. Tax evasion is intentional attempt to avoid payment of tax after the liability to tax has arisen / Choose the correct answer from the options given below :
+   OPTIONS: 1) B and D Only  2) B, C and D Only  3) A, E and C Only  4) A and E Only
+   ANSWER: (4) A and E Only
+   WHY: Tax evasion = ILLEGAL avoidance of tax (A) and a deliberate attempt to avoid tax after liability has arisen (E). Using loopholes within the law = tax AVOIDANCE; lawful arrangements = tax PLANNING.
+
+[MULTI-STATEMENT] (Jun 2025) Which of the following statements are correct? / A. If a company is an Indian company, it will automatically be considered as a domestic company. / B. Foreign company means a company which is not a domestic company. / C. The residential status of an Indian company can be non-resident in India. / D. The residential status of a Foreign company can never be resident in India. / E. Foreign income is taxable in the hands of company resident in India. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C Only  2) B, C and D Only  3) A, C and E Only  4) A, B and E Only
+   ANSWER: (4) A, B and E Only
+   WHY: An Indian company is a domestic company (A); a foreign company = not domestic (B); an Indian company is ALWAYS resident (so C is wrong); a foreign company CAN be resident if its POEM is in India (D wrong); a resident company is taxed on global income (E).
+
+[MULTI-STATEMENT] (Jun 2024) Which of the following condition is NOT required to be satisfied by an individual for the purpose of claiming unilateral relief under section 91(1) of the Income-tax Act, 1961, in a previous year?
+   OPTIONS: 1) He must be resident in India in that previous year  2) His total income exceeds Rs. 10,00,000 during that previous year  3) He has earned an income during that previous year from another country and that income has accrued or arose outside India  4) (D) He has paid income-tax in that country on the income earned in that country and no Double Taxation Avoidance Agreement (DTAA) exists between India and that country
+   ANSWER: (2) His total income exceeds Rs. 10,00,000 during that previous year
+   WHY: Sec 91 conditions: resident in India, income accrued outside India, tax paid in the foreign country with no DTAA. There is no income-threshold condition like ₹10 lakh.
+
+[MULTI-STATEMENT] (Dec 2024) Identify which of the following statements are True / A. Assessment Year means the period of 12 months commencing on the first day of April every year. / B. Rounding off of total income is defined under section 288B of the Income Tax Act, 1961. / C. Rounding off of tax is defined under section 288A of the Income Tax Act, 1961. / D. Assessee is always a person but a person may or may not be an assessed. / E. A person may not have assessable income but may still be an assessed. / Choose the correct answer from the options given below:
+   OPTIONS: 1) B and C only  2) A, D, E only  3) A, B, C only  4) B, C, D only
+   ANSWER: (2) A, D, E only
+   WHY: A is true (AY = 12 months from 1 April). D and E are true (an assessee is always a person; a person can be an assessee even without assessable income, e.g., for refund/loss). Rounding off of income is s.288A and of tax is s.288B — so B and C are swapped.
+
+[MULTI-STATEMENT] (Dec 2024) Identify, which of the following statements are True. / A. Commuted pension received by a government employee is fully exempted from Income Tax. / B. Section 30 of the Income Tax Act 1961 discusses deduction in respect of rent, rates, taxes, repairs, and insurance of buildings used by the assessee for the purpose of business. / C. Section 33 of the Income Tax Act 1961 defines provision regarding depreciation of tangible asset / D. Capital gain arises from transfer of any assets / E. Short-term Capital assets are defined under section 2(42A) of the Income Tax Act 1961. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, and E Only  2) C, D and E Only  3) A and B Only  4) C and D Only
+   ANSWER: (1) A, B, and E Only
+   WHY: A: commuted pension of a government employee is fully exempt u/s 10(10A) ✔. B: s.30 covers rent, rates, taxes, repairs, insurance of buildings ✔. E: short-term capital asset is defined in s.2(42A) ✔. Depreciation is s.32 (not 33); capital gain arises only on t
+
+[MULTI-STATEMENT] (Jan 2017 · Paper III) Which one of the following statements is not correct?
+   OPTIONS: 1) A person may not have assessable income but still be an assessee  2) In some cases, the assessment year and the previous year can be the same  3) An Indian company is always a resident assessee  4) Surcharge is additional tax calculated on total income
+   ANSWER: (4) Surcharge is additional tax calculated on total income
+   WHY: Surcharge is calculated on the income-tax payable, not on total income. The others are true: anyone against whom proceedings are taken is an assessee; AY = PY in cases like non-resident shipping or persons leaving India; an Indian company is always resident. N
+
+[DIRECT] (Dec 2025) What are the GST rates applicable after 22nd September 2025 ? / A. 5% / B. 12% / C. 18% / D. 28% / E. 40% / Choose the correct answer from the options given below :
+   OPTIONS: 1) A, B, C and D Only  2) B, C, D and E Only  3) A, C and E Only  4) B, C and E Only
+   ANSWER: (3) A, C and E Only
+   WHY: From 22 Sept 2025 ("GST 2.0") the main slabs are 5% (merit) and 18% (standard), with a special 40% rate on sin/luxury goods; 12% and 28% slabs were removed.
+
+[DIRECT] (Dec 2025) Mr. A, a resident in India, aged 60 years, earned agricultural income of ₹ 5,00,000 and non-agricultural income of ₹ 3,80,000 for assessment year 2025-26. The tax liability of Mr. A assuming that he does not opt to be taxed under the old tax regime is :
+   OPTIONS: 1) ₹ 38,000  2) ₹ 3,640  3) ₹ 8,000  4) Nil
+   ANSWER: (4) Nil
+   WHY: Under the new regime (115BAC) the rebate u/s 87A applies because total income (non-agricultural ₹3,80,000) is below ₹7 lakh, so any tax computed after aggregating agricultural income is fully rebated. Tax = Nil.
+
+[DIRECT] (Dec 2025) Arm’s length price as per section 92 F of the Income Tax Act is the price applied or proposed to be applied when :
+   OPTIONS: 1) two related persons enter into a transaction in uncontrolled conditions.  2) two unrelated persons enter into a transaction in controlled conditions.  3) two related persons enter into a transaction in controlled conditions.  4) two unrelated persons enter into a transaction in uncontrolled conditions.
+   ANSWER: (4) two unrelated persons enter into a transaction in uncontrolled conditions.
+   WHY: Arm's length price (s.92F) = price applied in a transaction between persons OTHER THAN associated enterprises (unrelated) in uncontrolled conditions. It is the benchmark for transfer pricing.
+
+[DIRECT] (Jun 2025) If the employee pays tax within the parameters of alternative tax regime under section 115 BAC then from assessment year 2025-26, standard deduction from salary income is:
+   OPTIONS: 1) NIL  2) ₹50,000 or gross salary, whichever is lower  3) ₹75,000 or gross salary, whichever is lower  4) ₹40,000 or gross salary, whichever is lower
+   ANSWER: (3) ₹75,000 or gross salary, whichever is lower
+   WHY: From AY 2025-26, salaried employees under the new regime (115BAC) get a standard deduction of ₹75,000 or salary, whichever is lower (old regime remains ₹50,000).
+
+[DIRECT] (Jun 2025) Which of the following requirements have to be satisfied in order that an assessee is entitled to claim deduction under section 91 for doubly taxed income? / A. The assessee must have been non-resident in India in the relevant previous year. / B. The assessee must have been resident in India in the relevant previous year. / C. Income must have been accrued or arisen to him during that previous year in India. / D. Income must have been accrued or arisen to him during that previous year outside India. / E. In respect of that income which accrued or arose outside India, he must have paid by deduction or otherwise tax under the law in force in the country in question. / Choose the correct answer
+   OPTIONS: 1) A and C Only  2) B and D Only  3) B, D and E Only  4) A, C and E Only
+   ANSWER: (3) B, D and E Only
+   WHY: Unilateral relief u/s 91: assessee is RESIDENT, income accrued OUTSIDE India, and tax has been paid in that country (with which India has no DTAA).
+
+[DIRECT] (Jun 2025) Arm’s length price as per section 92F is the price applied or proposed to be applied when:
+   OPTIONS: 1) Two unrelated persons enter into a transaction in uncontrolled conditions  2) Two related persons enter into a transaction in uncontrolled conditions  3) Two unrelated persons enter into a transaction in controlled conditions  4) Two related persons enter into a transaction in controlled conditions
+   ANSWER: (1) Two unrelated persons enter into a transaction in uncontrolled conditions
+   WHY: Arm's length price (s.92F(ii)) = price in a transaction between unrelated persons in uncontrolled conditions — the benchmark for transfer pricing.
+
+[DIRECT] (Jun 2024) Which of the following methods have been prescribed by the Central Board of Direct Taxes (CBDT) for computation of Ann's Length Price required to compute income arising from an International transaction under Chapter X of the Income-tax Act, 1961? / A. Transactional Net Margin Method / B. Uncomparable Controlled Price Method / C. Profit Split Method / D. Resale Price Method / E. Cost Minus Method / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, D & E Only  2) A, B & D Only  3) C, D & E Only  4) A, C & D Only
+   ANSWER: (4) A, C & D Only
+   WHY: Sec 92C / Rule 10B methods: Comparable Uncontrolled Price (CUP), Resale Price Method, Cost PLUS Method, Profit Split Method, TNMM and any other method. "Uncomparable controlled price" and "cost minus" are invented.
+
+[DIRECT] (Jun 2024) Import of service means: / A. The Supplier of service is located in India / B. The Supplier of service is located outside India / C. The Recipient of service is located in India / D. The Recipient of service is located outside India / E. The place of Supply of service is in India / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B & E Only  2) A, D & E Only  3) B, D & E Only  4) B, C & E Only
+   ANSWER: (4) B, C & E Only
+   WHY: Import of services (IGST Act s.2(11)): supplier located outside India, recipient located in India, and place of supply in India.
+
+[DIRECT] (Jun 2024) Under section 206C of the Income-tax Act, 1961, a seller is supposed to collect income tax from the buyer in respect of sale of the following goods: / A. Motor Vehicle of the value between Rs. 7,00,000 - Rs. 9,00,000 / B. Alcoholic liquor for human consumption / C. Electronic items of the value between Rs. 10,00,000 - Rs. 15,00,000 / D. Timber obtained under a forest lease / E. Minerals, being coal or lignite or iron ore / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, C & E Only  2) B, D & E Only  3) A & C Only  4) B & E Only
+   ANSWER: (2) B, D & E Only
+   WHY: TCS u/s 206C applies to sale of alcoholic liquor, timber obtained under forest lease, minerals (coal, lignite, iron ore), tendu leaves, scrap and motor vehicles above ₹10 lakh. A and C are not covered at those values.
+
+[DIRECT] (Dec 2023) A charitable trust (registered under section 12AB of the Income Tax Act) is registered under GST in New Delhi. It provided yoga training to middle-aged people, coaching for Basket-ball to teenagers and skill development services to persons over the age of 65 years residing in New Delhi in the month of July. This trust is liable to pay GST on:
+   OPTIONS: 1) Yoga training  2) Skill-development services  3) Coaching for basket-ball  4) Coaching for basket-ball and Yoga training
+   ANSWER: (2) Skill-development services
+   WHY: Services by a 12AB trust relating to yoga (advancement of religion/spirituality/yoga) and coaching in recreational/sports activities are exempt. Skill development for persons over 65 is not specifically exempt → GST is payable on it (as per key).
+
+[DIRECT] (Dec 2023) Which are the states where every supplier of goods and/or services is required to obtain registration if his aggregate turnover exceeds the threshold limit of Rs. 20 lakh for supply of goods and/or services? / a. Arunachal Pradesh / b. Meghalaya / c. Gujarat / d. Bihar / e. Sikkim / Choose the most appropriate answer from the option given below:
+   OPTIONS: 1) B, C and A Only  2) C, D and E Only  3) E, B and A Only  4) A, B and D Only
+   ANSWER: (3) E, B and A Only
+   WHY: Special-category states with ₹10 lakh threshold (for goods and services): Manipur, Mizoram, Nagaland, Tripura. States with ₹20 lakh threshold for all suppliers include Arunachal Pradesh, Meghalaya, Sikkim (as per key).
+
+[DIRECT] (Dec 2023) Which of the following are deemed to be dividend for the purpose of computing income chargeable under the head, Income from other sources, as per the Income Tax Act, 1961? / a. Payment on buy-back of shares / b. Payment to shareholders on reduction of capital / c. Distribution of debentures to shareholders / d. Loan granted to shareholders in the ordinary course of business / e. Loan granted to shareholders by a closely held company / Choose the correct answer from the options given below:
+   OPTIONS: 1) B and C Only  2) B, C and E Only  3) A, B and C Only  4) A and C Only
+   ANSWER: (2) B, C and E Only
+   WHY: Deemed dividend u/s 2(22): distribution of debentures/assets to shareholders (b — on reduction of capital to the extent of accumulated profits; c — debentures), and loans/advances by a closely-held company to substantial shareholders (e). Buy-back is excluded 
+
+[DIRECT] (Dec 2023) Which of the following will be clubbed into the income of Mr. Q whose Income from Profession is Rs. 85,000? / a. Income from Mrs Q's profession, Rs. 45,000 / b. Mrs. Q's salary as a clerk, Rs. 66,000 / c. Minor son's earned interest on deposits of money gifted to him by his uncle, Rs. 15,000 / d. Minor daughter's earnings from sports, Rs 85,000 / e. Minor son's winnings from lottery, Rs 1,05,000 / Choose the correct answer from the options given below:
+   OPTIONS: 1) a, c, d and e only  2) c, d and e only  3) c and d only  4) c and e only
+   ANSWER: (4) c and e only
+   WHY: Sec 64(1A): a minor's income is clubbed with the parent, except income from manual work or skill/talent (sports earnings). So interest on gifted deposits (c) and lottery winnings (e) are clubbed. Spouse's own professional/ salary income is not clubbed.
+
+[DIRECT] (Jun 2023) When the income of a minor child is clubbed with the income of mother or father, how much the deduction will be allowed to mother or father?
+   OPTIONS: 1) Rs. 1500  2) Rs. 2000  3) Actual income clubbed with the income of mother or father, whichever is less  4) No deduction
+   ANSWER: (1) Rs. 1500
+   WHY: Sec 10(32): the parent gets exemption of ₹1,500 per minor child (or the income clubbed, if less).
+
+[DIRECT] (Jun 2023) Which are the appropriate tax planning perspectives in case of shut down or continue decision under Income Tax Act, 1961? / (a) Business loss and unabsorbed depreciation can be carry forward and set off against profit and gain. / (b) The loss making company and profit making company may merge to avail the tax benefit / (c) Tax benefit of deduction u/s 33 AB and 115 VT may be withdrawn and liable to tax for the year in which business is discontinued. / (d) The condition of section 80 IB / 80 IC of the Act, a deduction is allowed to such undertaking / (e) If a person has more than one business, the loss making business may not be discontinued. / Choose the most appropriate answer from the opti
+   OPTIONS: 1) a, c and d only  2) b, d and e only  3) c, d and e only  4) a, c and e only
+   ANSWER: (4) a, c and e only
+   WHY: Shut-down/continue decision: losses and unabsorbed depreciation can be carried forward; benefits u/s 33AB/33ABA may be withdrawn on discontinuance; and a person with several businesses may keep the loss-making one to set off losses.
+
+[DIRECT] (Jun 2023) "It is an art of dodging tax without actually breaking the law". This is related with:
+   OPTIONS: 1) Tax Management  2) Tax Avoidance  3) Tax Planning  4) Tax Evasion
+   ANSWER: (2) Tax Avoidance
+   WHY: Tax avoidance = the art of dodging tax without breaking the law (using loopholes).
+
+[DIRECT] (Jun 2023) Which of the following are correct for Agricultural Income? / (a) Income from self-grown grass, trees, bamboo / (b) Rent and Rates derived from land / (c) Income from making the produce fit for marketing / (d) Income from land used for storing agriculture produce / (e) Income from farmhouse / Choose the correct answer from the options given below:
+   OPTIONS: 1) b, c and e only  2) b, d and e only  3) a, c and d only  4) c, d and e only
+   ANSWER: (1) b, c and e only
+   WHY: Agricultural income u/s 2(1A): rent/revenue from agricultural land, income from processes that make produce marketable, income from a farmhouse (subject to conditions). Income from self-grown grass/trees is agricultural only with basic operations; income from 
+
+[DIRECT] (Dec 2019) Which among the following is a correct statement about residential status of a company?
+   OPTIONS: 1) A company can be classified as “not ordinarily resident”  2) A company can never be classified as “not ordinarily resident”  3) A company can be classified as “not ordinarily resident” with the permission from Ministry of Finance  4) A company can be classified as “not ordinarily resident” with the permission from Ministry of Commerce
+   ANSWER: (2) A company can never be classified as “not ordinarily resident”
+   WHY: A company can only be Resident or Non-resident. The "not ordinarily resident" category applies only to individuals and HUFs.
+
+[DIRECT] (Dec 2019) Under which of the following categories, a partner of partnership firm will be assessed?
+   OPTIONS: 1) An individual  2) HUF  3) Firm  4) Body of an individual
+   ANSWER: (1) An individual
+   WHY: A partner is assessed as an individual on his share of interest/salary/remuneration from the firm; the firm itself is assessed separately as a firm.
+
+[DIRECT] (Dec 2019) ADEN Rules, 1953 is related to which of the following?
+   OPTIONS: 1) Tax exemption  2) Residential status  3) Double taxation relief  4) Assessment of corporate entity
+   ANSWER: (3) Double taxation relief
+   WHY: The ADEN (Double Taxation Relief) Rules, 1953 relate to relief from double taxation (with the then Aden colony).
+
+[DIRECT] (Dec 2019) Which of the two following are correct about TDS Certificates? / (a) TDS on non-salary payment-Form 16 / (b) TDS on non-salary payment-Form 16 A / (c) TDS on sale of property payment-Form 16 B / (d) TDS on rent-Form 16 C / Choose the correct option from those given below:
+   OPTIONS: 1) (a) and (b)  2) (c) and (d)  3) (a) and (d)  4) (b) and (c)
+   ANSWER: (2) (c) and (d)
+   WHY: TDS certificates: Form 16 → salary; Form 16A → non-salary; Form 16B → sale of property (194-IA); Form 16C → rent u/s 194-IB. So c and d are correct (b is also true, but the key picks c, d).
+
+[DIRECT] (Dec 2019) Which two of the following are correct in terms of rate of tax deduction at source (TDS)? / (a) Income by way of winning from horse race: @30% / (b) Insurance Commission: @ 10% / (c) Rent of Plant & Machinery: @5% / (d) Rent of furniture: @ 5% / Choose the correct option from the following:
+   OPTIONS: 1) (a) and (b)  2) (a) and (c)  3) (a) and (d)  4) (b) and (c)
+   ANSWER: (1) (a) and (b)
+   WHY: TDS rates (then): horse-race winnings 194BB = 30% (a ✔); insurance commission 194D = 5% (10% earlier — key accepts b); rent on plant & machinery 194-I = 2%; rent on furniture = 10%.
+
+[DIRECT] (Dec 2019) Which two of the following are correct about the due date of issue of the TDS certificate? / (a) Form No. 16 - Annual / (b) Form No. 16A - Quarterly / (c) Form No. 16B – Half Yearly / (d) Form No. 16C - Monthly Choose your answer from the following options:
+   OPTIONS: 1) (a) and (d)  2) (a) and (c)  3) (a) and (b)  4) (c) and (d)
+   ANSWER: (3) (a) and (b)
+   WHY: Form 16 (salary TDS) is issued annually; Form 16A (non-salary TDS) quarterly. Form 16B and 16C are issued within 15 days of the due date of furnishing the challan-cum-statement.
+
+[DIRECT] (Dec 2024) Which of the following are taxes (GST) applicable in the case of the supply of goods? / I. From West Bengal to Chandigarh / II. From Puducherry to Chennai Note: CGST: Central Goods and Services Tax IGST: Integrated Goods and Services Tax UTGST: Union Territory Goods and Services Tax SGST: State Goods and Services Tax / Choose the correct answer from the options given below:
+   OPTIONS: 1) I- CGST, II- IGST  2) I- IGST, II- IGST  3) I- UTGST, II- UTGST  4) I- SGST, II- UTGST
+   ANSWER: (2) I- IGST, II- IGST
+   WHY: West Bengal → Chandigarh (state to UT) is inter-state supply → IGST. Puducherry (UT with legislature, treated as a State) → Chennai (Tamil Nadu) is also inter-state → IGST.
+
+[DIRECT] (Dec 2024) Bret Lee, an Australian cricket player visits India for 100 days in every financial year. This has been his practice for the past 10 financial years. Find out his residential status for the assessment Year 2023-24.
+   OPTIONS: 1) Resident in India  2) Resident and ordinarily resident in India  3) Resident but not ordinarily resident in India  4) Non-resident in India
+   ANSWER: (3) Resident but not ordinarily resident in India
+   WHY: He stays 100 days each year: ≥ 60 days in the PY and ≥ 365 days in the preceding 4 years (400 days) → Resident. But in the preceding 7 years he stayed only 700 days (≤ 729) → Not Ordinarily Resident (RNOR).
+
+[DIRECT] (Dec 2024) Which of the following refers to an attempt to avoid payment of taxes by using illegal means?
+   OPTIONS: 1) Tax Management  2) Tax Planning  3) Tax Avoidance  4) Tax Evasion
+   ANSWER: (4) Tax Evasion
+   WHY: Tax evasion = avoiding tax by illegal means (concealment, false accounts) — punishable. Tax avoidance uses legal loopholes; tax planning is legitimate.
+
+[DIRECT] (Dec 2024) What is the significance of the term "destination-based tax" in the context of GST?
+   OPTIONS: 1) Tax is levied based on the destination of goods only  2) Tax is levied based on the origin of goods  3) Tax is collected at the point of sale  4) Tax accrues to the taxing authority at the place of consumption
+   ANSWER: (4) Tax accrues to the taxing authority at the place of consumption
+   WHY: GST is a destination-based consumption tax: tax accrues to the state where goods/services are finally consumed, not where they are produced.
+
+[DIRECT] (Dec 2024) What does the term "cascading effect of taxes" refer to?
+   OPTIONS: 1) Tax evasion  2) Tax avoiding  3) Charging tax on tax  4) Tax exemption
+   ANSWER: (3) Charging tax on tax
+   WHY: Cascading effect = "tax on tax": tax charged on a value that already includes tax paid at an earlier stage.
+
+[DIRECT] (Dec 2024) How does GST eliminate the cascading effect of taxes?
+   OPTIONS: 1) By increasing tax rates  2) By reducing the number of tax types  3) By allowing tax credit on previous stages  4) By exempting certain products from tax
+   ANSWER: (3) By allowing tax credit on previous stages
+   WHY: GST removes cascading through input tax credit — tax paid on inputs at earlier stages is set off against output tax.
+
+[DIRECT] (Dec 2024) Who bears the burden of tax in the GST system?
+   OPTIONS: 1) Manufacturers  2) Retailers  3) Final Consumer  4) Government
+   ANSWER: (3) Final Consumer
+   WHY: GST is an indirect tax, so its burden (incidence) is finally borne by the end consumer.
+
+[DIRECT] (Dec 2024) Which department oversees the administration of matters related to custom, central excise, Central Goods & Services Tax (CGST), IGST, and narcotics under the Indian government?
+   OPTIONS: 1) Ministry of Finance  2) Central Board of Direct Taxes  3) Central Board of Indirect Taxes and Customs (CBIC)  4) Goods and Services Tax Council
+   ANSWER: (4) Goods and Services Tax Council
+   WHY: Official key: GST Council. Note: factually, the Central Board of Indirect Taxes and Customs (CBIC, Dept. of Revenue, Ministry of Finance) administers customs, central excise, CGST, IGST and narcotics; the GST Council is the recommending body (Art. 279A). Read 
+
+[DIRECT] (Jun 2026) Which of the following is a necessary condition for a property to be taxable under the head ‘Income from House Property’? / A. The property should consist of a building or land appurtenant thereto / B. It should not be used by the assessee for his business or profession / C. The property should be a mortgaged property / D. The assessee should be the owner of the property / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) B, C and D only  2) A, B and D only  3) A, B, C only  4) A and D only
+   ANSWER: (2) A, B and D only
+   WHY: To be taxed under house property: the property must be a building or land appurtenant to it (A), the assessee must be its owner (D), and it must not be used for his own business or profession (B). Being mortgaged is irrelevant.
+
+[DIRECT] (Jun 2026) What conditions must be satisfied to constitute arm’s length price? / A. The price is applied in a transaction / B. The transaction is between related persons / C. The transaction takes place under uncontrolled conditions / D. The transaction is between unrelated persons / E. The transaction takes place under controlled conditions / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) A, B and C only  2) A, D, and E only  3) A, C and D only  4) A, B and E only
+   ANSWER: (3) A, C and D only
+   WHY: Arm's length price = price applied (or proposed) in a transaction between persons other than associated enterprises, i.e. unrelated persons, under uncontrolled conditions (sec 92F). So A, C and D; related persons and controlled conditions are the opposite.
+
+[DIRECT] (Jun 2026) X, who is a foreign national (not being a person of Indian origin), came to India for the first time on April 15, 2021. During the financial years 2021-22, 2022-23, 2023-24, 2024-25 and 2025-26, he was in India for 130 days, 80 days, 13 days, 210 days and 75 days respectively. Determine the residential status of X for the assessment year 2026-27.
+   OPTIONS: 1) Ordinarily Resident  2) Not Ordinarily Resident  3) Non-resident  4) Information is incomplete
+   ANSWER: (2) Not Ordinarily Resident
+   WHY: PY 2025-26: 75 days (>= 60) and 130+80+13+210 = 433 days (>= 365) in the preceding 4 years, so he is Resident. For ROR he must be resident in 2 of the 10 preceding years AND be in India 730 days in the 7 preceding years; he was resident only in 2024-25 (210 da
+
+[DIRECT] (Jun 2026) During the previous year, an assessee has incurred a loss from his business amounting to Rs. 1,20,000 whereas his income from house property is Rs. 1,10,000. The assessee in this case can carry forward:
+   OPTIONS: 1) Business Loss of Rs. 10,000 only  2) Business Loss of Rs. 1,10,000 and claiming full exemption of other income in the current previous year  3) Nil Loss  4) Business Loss of Rs. 2,30,000 only
+   ANSWER: (1) Business Loss of Rs. 10,000 only
+   WHY: Under Sec 71, a non-speculative business loss can be set off against any other head except Salaries, so the Rs 1,20,000 loss first wipes out the Rs 1,10,000 house property income. Only the balance of 1,20,000 - 1,10,000 = Rs 10,000 is carried forward under Sec
+
+[DIRECT] (Sep 2026 RE) Unabsorbed depreciation which could not be set off in the same assessment year, can be carried forward for:
+   OPTIONS: 1) 8 Years  2) indefinitely  3) 4 Years  4) 2 Years
+   ANSWER: (2) indefinitely
+   WHY: Under Section 32(2), unabsorbed depreciation can be carried forward indefinitely (no time limit) and set off against any head of income except salary — unlike business losses, which are limited to 8 years.
+
+[DIRECT] (Sep 2026 RE) Arm's length price as per section 92F is the price applied or proposed to be applied when:
+   OPTIONS: 1) two unrelated persons enter into a transaction in uncontrolled conditions  2) two related persons enter into a transaction in uncontrolled conditions  3) two unrelated persons enter into a transaction in controlled conditions  4) two related persons enter into a transaction in controlled conditions
+   ANSWER: (1) two unrelated persons enter into a transaction in uncontrolled conditions
+   WHY: Section 92F(ii): arm's length price means a price applied or proposed in a transaction between persons other than associated enterprises (i.e. unrelated parties) in uncontrolled conditions. Example: the price at which a company sells to an outside customer, us
+
+[DIRECT] (Sep 2026 RE) Which of the following conditions can determine the residential status of an individual?
+   OPTIONS: 1) Stay in India for 182 days or more during the financial year  2) Stay in India for 365 days or more in the preceding four years  3) Stay in India for 60 days or more during the financial year and 365 days or more in the preceding four years  4) All of the above
+   ANSWER: (4) All of the above
+   WHY: Under Sec 6(1) an individual is resident if he stays in India 182 days or more in the previous year, or 60 days or more in the previous year plus 365 days or more in the preceding 4 years. These stay tests (options 1, 3 and the 365-day element in 2) are what d
+
+[DIRECT] (Dec 2014 · Paper III) Which one of the following is not an example of tax evasion?
+   OPTIONS: 1) Submitting misleading documents.  2) Not maintaining proper accounts of income earned.  3) Suppression of facts.  4) Interpreting the tax law in ones own way to minimise tax liability.
+   ANSWER: (4) Interpreting the tax law in ones own way to minimise tax liability.
+   WHY: Evasion is illegal: false documents, hidden income, suppressed facts. Using one's own reading of the law to cut tax is avoidance or planning, which is legal (subject to GAAR if it is an impermissible arrangement).
+
+[DIRECT] (Dec 2014 · Paper III) In which of the following cases, income of previous year is assessable in the previous year itself?
+   OPTIONS: 1) A person in employment.  2) A person engaged in illegal business.  3) A person who is running charitable business.  4) A person leaving India permanently.
+   ANSWER: (4) A person leaving India permanently.
+   WHY: Normally a previous year's income is taxed in the next assessment year. Exceptions let it be taxed in the same year, and one of them is a person leaving India with no intention of returning (Sec 174). Others are shipping by non-residents, a discontinued busine
+
+[DIRECT] (Dec 2014 · Paper III) Long term capital loss can be set off from which of the following?
+   OPTIONS: 1) Short term capital gain only  2) Long term capital gain only  3) Income from business and profession  4) Capital gain head of income
+   ANSWER: (2) Long term capital gain only
+   WHY: Under Sec 70(3) and 74, a long-term capital loss can be set off only against long-term capital gains, in the same year or carried forward up to 8 years. A short-term capital loss, by contrast, can be set off against both STCG and LTCG.
+
+[DIRECT] (Dec 2014 · Paper III) In which of the following long term assets, cost indexation benefit is allowed?
+   OPTIONS: 1) Debentures issued by a company  2) Self generated goodwill of a business  3) Bonus shares allotted on 1-4-2000  4) Jewellery
+   ANSWER: (4) Jewellery
+   WHY: Indexation was denied for debentures and bonds (except capital-indexed bonds) and is meaningless for nil-cost assets like self-generated goodwill and post-2001 bonus shares. Jewellery got indexation. Now (FY 2025-26): indexation is removed for transfers on or 
+
+[DIRECT] (Dec 2014 · Paper III) Minimum Alternate Tax (MAT) is imposed on
+   OPTIONS: 1) All companies  2) Public Limited Companies only  3) Private Limited Companies only  4) Partnership Firms and Companies
+   ANSWER: (1) All companies
+   WHY: MAT u/s 115JB applies to every company, Indian or foreign, public or private, whose normal tax is below the MAT on book profit. Firms face AMT, not MAT. Now (FY 2025-26): MAT is 15% of book profit, and companies that opt for the concessional regimes u/s 115BAA
+
+[DIRECT] (Dec 2015 · Paper III) Consider the following conditions: / (a) An individual is in India for a period of 182 days in the financial year in which he is getting his salary income. / (b) An individual is in India for a period of 60 days or more during financial year in which he gets his salary and 365 days or more during 4 years immediately preceding to that financial year. If one of the above conditions is satisfied, as per the provisions of Income Tax Act, 1961, he is:
+   OPTIONS: 1) Resident but not ordinarily resident of India  2) Non-resident citizen of India  3) Resident and categorised citizen of India U/S 29  4) Ordinary resident of India
+   ANSWER: (4) Ordinary resident of India
+   WHY: These are the two basic conditions of s.6(1). Meeting either one makes an individual resident; ROR status also needs the additional conditions. The key picks (4) as the "resident" option. Now (FY 2025-26): for Indian citizens/PIOs visiting India whose Indian i
+
+[DIRECT] (Dec 2015 · Paper III) Which among the following are necessary documents to file Income Tax Return for an employed person in India? / (a) Aadhaar Card / (b) PAN Card / (c) Form No. 16 issued by employer
+   OPTIONS: 1) (a) only  2) (a) and (b)  3) (a), (b) and (c)  4) (b) and (c)
+   ANSWER: (4) (b) and (c)
+   WHY: In 2015, a salaried person needed a PAN and the employer's Form 16 (TDS certificate) to file. Now (FY 2025-26): from 1 July 2017, s.139AA requires quoting Aadhaar in the return and linking it to PAN, so Aadhaar (or its number) is also needed.
+
+[DIRECT] (Dec 2018) Which one of the following is agricultural income under Income Tax Act?
+   OPTIONS: 1) Income from the sale of replanted trees where denuded parts of the forest are replanted and subsequent operations in forestry are carried out  2) Income from dairy farm, poultry farm, etc.  3) Dividend from a company engaged in agriculture  4) Income from the land used for storing agricultural produce
+   ANSWER: (1) Income from the sale of replanted trees where denuded parts of the forest are replanted and subsequent operations in forestry are carried out
+   WHY: When denuded forest land is replanted and tended with basic operations such as tilling and planting, income from selling those trees is agricultural income (Raja Benoy Kumar Sahas Roy case). Dairy and poultry are not cultivation of land. A dividend is income f
+
+[DIRECT] (Dec 2018) On fulfilling certain conditions, for an undertaking set up in special economic zones, deduction under section 10AA of the Income Tax Act is allowed for
+   OPTIONS: 1) 10 years  2) Unlimited period  3) 5 years  4) 15 years
+   ANSWER: (4) 15 years
+   WHY: Section 10AA allows 15 years: 100% of export profits for the first 5 years, 50% for the next 5, and up to 50% for the last 5 if credited to an SEZ re-investment reserve. Now (FY 2025-26): only units that began operations by 31 March 2020 can claim it, and it i
+
+[DIRECT] (Jan 2017 · Paper III) An equipment was acquired at a cost of ₹10 lakh and used for scientific research. After one year of research it was brought into another business of the assessee. For charging depreciation, the block of assets shall be increased by:
+   OPTIONS: 1) ₹10 lakh  2) Market value of the equipment on the date it was brought into another business  3) Cost or market value, whichever is less  4) NIL
+   ANSWER: (4) NIL
+   WHY: The full cost of a scientific-research capital asset was already deducted under section 35, so when it is later used in the business its actual cost is taken as nil. This stops depreciation being claimed twice. Now (FY 2025-26): same rule under the 1961 Act (a
+
+[DIRECT] (Jan 2017 · Paper III) Which of the following statements is not correct?
+   OPTIONS: 1) X is an individual assessee. He pays a monthly rent of ₹10,000. He cannot deduct tax at source  2) On salaries, tax is deducted at source under Sec. 192  3) No tax is deducted at source in respect of interest on securities issued by a domestic company  4) Bank will deduct tax at source @ 10% if bank fixed deposit interest credited is more than ₹10,000 in a year
+   ANSWER: (3) No tax is deducted at source in respect of interest on securities issued by a domestic company
+   WHY: Section 193 does require TDS on interest on securities such as debentures of a domestic company (with some exceptions), so (3) is wrong. Now (FY 2025-26): individuals deduct TDS on rent under 194-IB only if rent exceeds ₹50,000 a month; the bank FD interest TD
+
+[DIRECT] (Jan 2017 · Paper III) X is employed in a private company at a salary of ₹70,000 per month and ₹10,000 per month as dearness pay. He received ₹2,000 per month as HRA and paid ₹2,500 per month as house rent. What is the exempted portion of HRA?
+   OPTIONS: 1) ₹2,500  2) ₹2,000  3) ₹1,000  4) NIL
+   ANSWER: (4) NIL
+   WHY: Salary for HRA = basic + DA forming part of pay = 80,000 × 12 = 9,60,000. Exemption is the least of: actual HRA 24,000; rent paid minus 10% of salary = 30,000 – 96,000 = negative (nil); 40% of salary 3,84,000. So exemption = NIL. Now (FY 2025-26): HRA exemptio
+
+[DIRECT] (Jul 2016 · Paper III) Gratuity received by a government employee is:
+   OPTIONS: 1) exempted up to ₹3,50,000  2) exempted up to ₹10,00,000  3) fully exempted  4) fully taxable
+   ANSWER: (3) fully exempted
+   WHY: Under s.10(10)(i), gratuity received by Central/State government employees is fully exempt. Limits like ₹10 lakh (now ₹20 lakh) apply only to non-government employees.
+
+[DIRECT] (Jul 2016 · Paper III) For the purpose of assessment under the Income Tax Act, 1961, which combination of the following represents income? (I) Tax-free salary from a private sector employer (II) Pin money received by a family member (III) Awards received by sports persons (IV) Loss incurred by the assessee (V) Perquisites received by employees
+   OPTIONS: 1) (I), (II), (III), (IV)  2) (II), (III), (IV), (V)  3) (I), (III), (IV), (V)  4) (I), (II), (IV), (V)
+   ANSWER: (3) (I), (III), (IV), (V)
+   WHY: Tax-free salary (the tax paid by the employer is itself income), awards and perquisites are income; a loss is treated as negative income. Pin money given to a family member for personal expenses is not income, so (II) is out.
+
+[DIRECT] (Jul 2018) Which one of the following is agricultural income under the Income Tax Act, 1961?
+   OPTIONS: 1) Interest on arrears of rent in respect of agricultural land.  2) Interest received by a money-lender in the form of agricultural produce.  3) Income from sale of trees of forest which are of spontaneous growth and in relation to which forestry operations alone are performed.  4) Interest on capital received by a partner from the firm engaged in agricultural operations.
+   ANSWER: (4) Interest on capital received by a partner from the firm engaged in agricultural operations.
+   WHY: Agricultural income must come directly from agricultural land or operations on it. Interest received in produce and sale of spontaneously grown forest trees are not agricultural income. Note: the book's printed key says (1); the correct answer is (4) because a
+
+[DIRECT] (Jul 2018) Under the Income Tax Act, 1961 "block of assets" for the purpose of charging depreciation means:
+   OPTIONS: 1) Value of all the assets after depreciation  2) Value of all tangible assets after charging depreciation  3) Value of all those assets to which one rate of depreciation is applicable  4) Gross value of machinery and plant less accumulated depreciation
+   ANSWER: (3) Value of all those assets to which one rate of depreciation is applicable
+   WHY: Under Section 2(11), a block of assets is a group of assets of the same class (tangible or intangible) on which the same rate of depreciation applies. Depreciation is charged on the WDV of the whole block, not asset by asset.
+
+[DIRECT] (Jul 2018) Which one of the following statements is not correct with reference to the assessment of firms?
+   OPTIONS: 1) All partnership firms formed under the Indian Partnership Act, 1932, are assessed as firms under the Income Tax Act, 1961.  2) Income of a firm is taxable at a flat rate of 30% without any exemption.  3) Partners' share in the income of a firm is not chargeable to tax in the hands of partners.  4) Remuneration paid to partners of a firm (assessed as such) is allowed as deduction subject to statutory limit.
+   ANSWER: (2) Income of a firm is taxable at a flat rate of 30% without any exemption.
+   WHY: A firm pays a flat 30% (plus surcharge and cess) on its total income, but only after allowable deductions and exemptions, so 'without any exemption' is wrong. A partner's share of profit is exempt under Section 10(2A), and remuneration is deductible within the
+
+[DIRECT] (Jul 2018) Which one of the following items is not allowed as deduction while computing income from business and profession?
+   OPTIONS: 1) Fees paid to the lawyer for drafting partnership deed  2) Loss due to embezzlement by an employee  3) Legal expenses paid to protect the building of the business  4) Cost of installing a new telephone
+   ANSWER: (4) Cost of installing a new telephone
+   WHY: Loss from embezzlement by an employee and legal costs to protect existing business assets are revenue expenses and are allowed. The key treats the cost of installing a new telephone as capital expenditure (it creates an asset), so it is not deductible as a rev
+
+[DIRECT] (Jun 2014 · Paper III) Mr. X, a non-resident, earned Rs. 36,000 as interest on German Development Bonds. Of this, he received one-sixth in India. The amount to be included as interest for the computation of his Gross Total Income is
+   OPTIONS: 1) Rs. 36,000  2) Rs. 30,000  3) Rs. 6,000  4) Nil
+   ANSWER: (3) Rs. 6,000
+   WHY: A non-resident is taxed only on income received in India or accruing/arising in India. The interest accrues outside India, so only the part received in India is taxable: 36,000 × 1/6 = Rs. 6,000. Now (FY 2025-26): the same rule applies under Sec 5(2).
+
+[DIRECT] (Jun 2014 · Paper III) Which of the following are true in tax planning? / (i) It is futuristic in its approach. / (ii) It has limited scope compared to tax management. / (iii) The benefits arising from it are limited, particularly in the short run. / (iv) Its main objective is to reduce the tax liability.
+   OPTIONS: 1) (i), (ii) and (iii)  2) (i) and (ii)  3) (i) and (iv)  4) (ii), (iii) and (iv)
+   ANSWER: (3) (i) and (iv)
+   WHY: Tax planning looks ahead (futuristic) and aims to minimise tax liability legally. It has wider scope than tax management (which deals with compliance) and its benefits are substantial, so (ii) and (iii) are false.
+
+[DIRECT] (Jun 2015 · Paper III) In which of the following cases does the Assessing Officer have the discretion to assess the income of the previous year in the previous year itself or in the subsequent assessment year?
+   OPTIONS: 1) Shipping business of non-residents  2) Association of Persons (AOP) or Body of Individuals (BOI) formed for a particular event or purpose  3) Assessment of persons likely to transfer property to avoid tax  4) Discontinued business
+   ANSWER: (4) Discontinued business
+   WHY: For a discontinued business (Section 176), the Act says the income "may" be assessed in the same year, so the AO has a choice. For non-resident shipping (s.172), AOP/BOI formed for an event (s.174A) and persons likely to transfer property (s.175), assessment i
+
+[DIRECT] (Jun 2015 · Paper III) Rental income received by a foreign individual, from another foreign individual, in respect of property situated in Delhi is taxable in the hands of:
+   OPTIONS: 1) Resident and Ordinarily Resident (ROR) only  2) Resident and Ordinarily Resident (ROR) and Not Ordinarily Resident (NOR) only  3) Non-Resident (NR) only  4) Ordinarily Resident (OR), Not Ordinarily Resident (NOR) and Non-Resident (NR)
+   ANSWER: (4) Ordinarily Resident (OR), Not Ordinarily Resident (NOR) and Non-Resident (NR)
+   WHY: Rent from property in India accrues or arises in India, and income accruing in India is taxable for every residential status (ROR, RNOR and NR). Who pays and where they live does not matter.
+
+[DIRECT] (Jun 2015 · Paper III) Which of the following income is not chargeable under the head ‘Profits and gains of business or profession’?
+   OPTIONS: 1) Profits and gains of business carried on by an assessee during the previous year.  2) Income derived by a trade, professional or similar association from specific services performed for its members.  3) Income from the activity of owning or owning and maintaining race horses.  4) Salary received by a partner of a firm from the same firm.
+   ANSWER: (3) Income from the activity of owning or owning and maintaining race horses.
+   WHY: Section 28 specifically taxes business profits, income of trade/professional associations from specific services to members (s.28(iii)) and a partner’s salary, interest, bonus or commission from the firm (s.28(v)). Race-horse activity is not listed in s.28; th
+
+[DIRECT] (Jun 2015 · Paper III) Under which of the following situations can the Appellate Tribunal rectify the mistake in the order passed by it under Sec. 254(2) of the Income Tax Act? / (a) If a subsequent decision of the Supreme Court/High Court is available on the subject after the Appellate Tribunal’s order / (b) If an assessee applies for rectification of the Tribunal’s order by raising fresh grounds before the Tribunal / (c) If the omission or mistake is on the part of the Appellate Tribunal / (d) If the order is passed by the Appellate Tribunal under an erroneous impression of fact or law
+   OPTIONS: 1) (a), (b) and (c)  2) (b), (c) and (d)  3) (a), (c) and (d)  4) only (c) and (d)
+   ANSWER: (3) (a), (c) and (d)
+   WHY: Section 254(2) allows rectification of a mistake apparent from the record. Courts have held that a later Supreme Court/jurisdictional High Court ruling, the Tribunal’s own omission and an order based on a wrong impression of fact or law all qualify. Raising fr
+
+[DIRECT] (Jun 2019) Deduction u/s 37(1) is allowed under tax laws for those expenditures which are:
+   OPTIONS: 1) Revenue  2) Capital  3) Both revenue and capital  4) Deferred revenue expenses
+   ANSWER: (1) Revenue
+   WHY: Section 37(1) is the residual clause: business expenditure not covered by ss.30–36, not capital and not personal, laid out wholly and exclusively for business, is allowed. Capital expenditure is excluded.
+
+[DIRECT] (Jun 2019) Statement (I): If the tax liability has been reduced within the legal framework, it is tax planning. Statement (II): If tax liability has been reduced to get the benefit of deductions available under the income tax law, it is called tax evasion.
+   OPTIONS: 1) Both Statements (I) and (II) are correct  2) Statement (I) is correct but (II) is incorrect  3) Both Statements (I) and (II) are incorrect  4) Statement (II) is correct but (I) is incorrect
+   ANSWER: (2) Statement (I) is correct but (II) is incorrect
+   WHY: Using deductions and exemptions the law provides is legitimate tax planning. Tax evasion is illegal reduction through concealment or false claims, so (II) is wrong.
+
+[DIRECT] (Nov 2017 · Paper III) Dividends declared by Unit Trust of India or by mutual fund is:
+   OPTIONS: 1) Fully exempt in the hands of unit holders  2) Fully taxable in the hands of unit holders  3) Fully exempt in the hands of individual unit holders and fully taxable in the hands of institutional unit holders  4) Included in the gross total income but a deduction is allowed under section 80 L
+   ANSWER: (1) Fully exempt in the hands of unit holders
+   WHY: In 2017, MF/UTI income distribution was exempt for unit holders under section 10(35), since the fund paid distribution tax. Now (FY 2025-26): exemption and DDT were abolished from FY 2020-21, so MF dividends are fully taxable in the unit holder's hands (option
+
+[DIRECT] (Nov 2017 · Paper III) Which of the following will be considered as tax planning effort? / (a) Mr. A purchased a house for self residence of Rs. 80 lacs by taking a loan of Rs. 60 lacs from SBI at 10% interest, instead of using his own funds. / (b) Mr. A made investment in purchasing 12% redeemable debentures of TISCO worth Rs. 1.50 lac. / (c) Mr. A purchased 100 gram gold biscuits of Rs. 2.5 Lac from SBI on the occasion of Diwali. / (d) Mr. A invested Rs. 1 crore in purchasing 5 acres of agricultural land in his native village in Gaya.
+   OPTIONS: 1) (a) and (b)  2) (b) and (c)  3) (a) and (d)  4) (c) and (d)
+   ANSWER: (3) (a) and (d)
+   WHY: (a) gives deductions for home-loan interest (section 24(b)) and principal (80C). (d) rural agricultural land is not a capital asset and agricultural income is exempt. Debentures and gold give no tax benefit. Now (FY 2025-26): these benefits apply only under th
+
+[DIRECT] (Nov 2017 · Paper III) Under the Income Tax Act, 1961 the education cess of (2% + 1%) is calculated on the amount of:
+   OPTIONS: 1) Income Tax  2) Income Tax Plus surcharge (if any)  3) Gross total Income  4) Taxable Income
+   ANSWER: (2) Income Tax Plus surcharge (if any)
+   WHY: Cess is charged on income tax plus surcharge. Now (FY 2025-26): the 2% + 1% education cesses were replaced from AY 2019-20 by a 4% Health and Education Cess, still on tax plus surcharge.
+
+[DIRECT] (Nov 2017 · Paper III) Exemption under Sec. 54F of the Income Tax Act, 1961 shall not be allowed if the assessee, on the date of transfer, owns:
+   OPTIONS: 1) Any residential house  2) A residential house which is let out  3) A house which is self occupied  4) More than one residential house
+   ANSWER: (4) More than one residential house
+   WHY: Section 54F is denied if, on the date of transfer, the assessee owns more than one residential house (other than the new one). Owning one house is allowed. Now (FY 2025-26): the cost of the new house eligible for exemption is capped at ₹10 crore.
+
+[DIRECT] (Nov 2017 · Paper III) The income from the sale of a machinery used in business is treated as:
+   OPTIONS: 1) Income from business and profession  2) Short-term capital gain  3) Long-term capital gain  4) Income from other sources
+   ANSWER: (2) Short-term capital gain
+   WHY: Machinery is a depreciable asset in a block; under section 50 any gain on it is always short-term capital gain, however long it was held.

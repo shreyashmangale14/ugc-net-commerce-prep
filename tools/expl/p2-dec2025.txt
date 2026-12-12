@@ -1,0 +1,100 @@
+1|7|Financial inclusion (Rangarajan Committee, 2008) = ensuring access to appropriate financial products and timely, adequate credit for vulnerable/low-income groups at affordable cost, in a fair and transparent manner. Schemes: PMJDY, PMSBY, APY.
+2|8|Skimming = HIGH initial price when no close substitutes exist (A is correct). R describes PENETRATION pricing (low initial price to capture the market), so R is wrong.
+3|1|A is the correct Heckscher–Ohlin (factor endowment) theory. R reverses it: a labour-abundant country would EXPORT labour-intensive goods and import capital-intensive goods.
+4|10|Health and Education Cess = 4% on income-tax (plus surcharge, if any). It replaced the 3% Education + SHEC cess from AY 2019-20.
+5|1|A major cost of FDI to the host country is repatriation of profits/dividends/royalties, causing capital outflows and BoP pressure. "Always" statements in other options are too absolute.
+6|5|A leap year = 52 weeks + 2 extra days. The 7 possible pairs: (Sun-Mon), (Mon-Tue), (Tue-Wed), (Wed-Thu), (Thu-Fri), (Fri-Sat), (Sat-Sun). Pairs containing Sunday or Monday: Sat-Sun, Sun-Mon, Mon-Tue = 3. P = 3/7.
+7|8|Myths about rural markets: all villages are equally populated (A), illiterate consumers cannot discriminate between brands (C), only low-priced products sell (D). The truth: rural consumers ARE heterogeneous (B is a fact).
+8|3|Cobb–Douglas production function: Q = A·Lᵅ·Kᵝ, where A = technology/efficiency, α and β = output elasticities of labour and capital. If α + β = 1 → constant returns to scale.
+9|1|FDI = long-term investment with lasting interest and management control (≥10% equity as per IMF/OECD). FPI = passive investment in securities without control. Both are recorded in the financial/capital account.
+10|2|Indirect method (AS-3/Ind AS 7): Net profit before tax & extraordinary items (D) → adjust non-cash items → Operating profit before working capital changes (A) → adjust working capital → Cash generated from operations (C) → less tax → Cash flow before extraordinary items (B) → Net cash from operating activities.
+11|4|External techniques use market contracts: forwards, futures, options, swaps, money-market hedges. Netting, matching, leading & lagging, invoicing are INTERNAL techniques.
+12|2|Ind AS 7 = Statement of Cash Flows; Ind AS 24 = Related Party Disclosures; Ind AS 36 = Impairment of Assets; Ind AS 110 = Consolidated Financial Statements.
+13|5|Prefatory part of a research report: title page, letter of transmittal, table of contents and executive summary. Then introduction → body → conclusions → appendices (supplementary).
+14|9|The widow's consent to adopt was obtained by threatening to stop cremation — this is coercion (Sec 15, Indian Contract Act; Ranganayakamma v. Alwar Setti). An agreement caused by coercion is voidable at the option of the coerced party, so the cancellation was upheld.
+15|7|RTGS = real-time, gross (transaction-by-transaction) settlement — A is correct. R is wrong: RTGS has a MINIMUM limit of ₹2 lakh (no maximum). NEFT has no minimum.
+16|1|UNCTAD 1964 → ASEAN 1967 → EU 1993 (Maastricht) → NAFTA 1994. Order D, C, B, A.
+17|3|Indifference curves slope downward (A), are convex to the origin due to diminishing MRS (C), and a higher IC = higher satisfaction (E). They can neither intersect nor be tangent to each other.
+18|2|Provision for doubtful debts → conservatism (IV); expenses matched with revenue → matching (III); assets not shown at realisable value → going concern (II); internally generated goodwill not recorded → cost concept (I).
+19|1|Macro (general) environment: economic, natural, political-legal, socio-cultural, technological, demographic. Customers, competitors and marketing intermediaries are micro (task) environment.
+20|5|Sampling design process (Malhotra): define target population → determine sampling frame → select sampling technique → determine sample size → execute. D, C, B, A.
+21|4|Operating leverage = Contribution/EBIT; Combined leverage = Contribution/EBT; EPS = EAT (for equity)/No. of equity shares; Financial leverage = EBIT/EBT. Trick: DCL = DOL × DFL.
+22|6|Selection process: preliminary interview → selection tests → employment interview → reference & background check → (medical) → job offer. C, A, D, B, E.
+23|9|Caveat emptor ("let the buyer beware") → Sale of Goods Act, s.16 (III); Bailment & pledge → special contracts, Contract Act (I); Holder in due course → Negotiable Instruments Act, s.9 (IV); DPIN (Designated Partner Identification Number) → LLP Act (II).
+24|10|194J = fees for professional/technical services; 194DA = payment under life insurance policy; 194B = winnings from lottery/crossword; 194A = interest other than interest on securities.
+25|2|An unmodified (clean) opinion (SA 700) is issued when financial statements are prepared, in all material respects, as per the applicable framework. Qualified, adverse and disclaimer are modified opinions (SA 705).
+26|1|Wassily Leontief (1953, using 1947 US data) found the US — capital-abundant — exported labour-intensive goods. This is the "Leontief Paradox".
+27|8|Consumer buying process: need recognition → develop decision criteria → search for alternatives → evaluate alternatives → decision (purchase) → post-purchase. C, E, B, A, D.
+28|6|Charles Handy's organisational cultures: Power, Role, Task and Person culture. "Non-entrepreneurial culture" is not a recognised type.
+29|5|Normal curve is asymptotic to the x-axis (A), total area = 1 (C) and unimodal (E). Points of inflection are at μ ± 1σ (not 2σ); μ ± 1σ covers 68.27%, μ ± 2σ covers 95.45%.
+30|5|Karl Pearson's skewness (using median) = 3(Mean − Median)/SD = 3(6.82 − 6.80)/1.4 = 0.06/1.4 ≈ 0.043.
+31|10|Presumptive taxpayers under Sec 44AD/44ADA pay 100% of advance tax in one instalment on or before 15 March of the previous year.
+32|6|Responsibility centres in decentralisation: cost centres, profit centres and investment centres (also revenue centres). "Service centre" is not a standard type.
+33|6|Both statements are true: good appraisal improves performance and gives competitive advantage, and assessing self-managed teams is a real challenge. But R does not explain A.
+34|6|Control process: establish standards → measure actual performance → compare with standards → take corrective action. B, A, D, C.
+35|8|Personal selling process: prospecting & qualifying → pre-approach → approach → presentation & demonstration → handling objections → closing → follow-up. D, A, C, B, E.
+36|7|EXIM Bank (1982) → financing exports/imports; NHB (1988) → promoting housing finance institutions; IDBI (1964) → financing & developing industry; NABARD (1982) → agriculture & rural credit.
+37|4|Contribution per unit = 20 − 14 = 6; P/V ratio = 6/20 = 30%. BEP (₹) = Fixed cost/P/V ratio = 7,92,000/0.30 = ₹26,40,000.
+38|6|Managerial Grid → Blake & Mouton; Hawthorne experiments → Elton Mayo; Trait theory → Charles Bird (1940); ERG → Clayton Alderfer.
+39|8|A is correct: adequate (minimum) service = threshold expectation. R is wrong: the gap between desired and adequate service is the ZONE OF TOLERANCE (Zeithaml, Parasuraman, Berry).
+40|7|RBI's monetary tools: quantitative — CRR, SLR, OMO, repo/reverse repo, bank rate, MSF; qualitative — margin requirements, moral suasion, credit rationing. Direct loans to industries is not a monetary control tool.
+41|5|Marketing research process (Malhotra): define the problem → develop an approach → formulate research design → collect & prepare data → analyse → prepare & present report. B, A, D, C, E.
+42|3|At equilibrium D = S: 10,000 − P = 1000 + 4P → 5P = 9000 → P = 1800.
+43|10|Standard deduction u/s 16(ia) → Salaries; 30% standard deduction u/s 24(a) → House Property; depreciation u/s 32 → PGBP; exemption u/s 54 → Capital Gains.
+44|2|Incorrect statements: B — vouching covers transactions of the P&L account too, not only the balance sheet; D — that is the object of VERIFICATION, not vouching. A, C, E are correct.
+45|6|Objectives of HRM (Werther & Davis): societal, organisational, functional and personal. "Group objectives" is not one of them.
+46|10|From 22 Sept 2025 ("GST 2.0") the main slabs are 5% (merit) and 18% (standard), with a special 40% rate on sin/luxury goods; 12% and 28% slabs were removed.
+47|2|HRA models: Historical cost → Brummet, Flamholtz & Pyle; Opportunity cost → Hekimian & Jones; Standard cost → David Watson; Present value of future earnings → Lev & Schwartz.
+48|1|BoP accounts: current account, capital (financial) account and official reserves account (plus errors & omissions). There is no "drawings account" — that is a term from accounting.
+49|10|A is correct: Sec 91 gives unilateral relief where no DTAA exists. R is wrong: relief is the tax at the Indian rate or the foreign rate, WHICHEVER IS LOWER.
+50|3|Risk theory → F.B. Hawley; Dynamic theory → J.B. Clark; Innovation theory → Joseph Schumpeter; Profit as rent of ability → F.A. Walker.
+51|1|WTO's core functions: administer agreements (GATT, GATS, TRIPS, TRIMS), forum for negotiations, dispute settlement, trade policy review, cooperation with IMF/World Bank. Concessional loans are given by the World Bank/IMF, not the WTO.
+52|10|Sections: 80D (medical insurance) → 80E (interest on education loan) → 80G (donations) → 80QQB (royalty of authors) → 80TTA (interest on savings account). A, C, E, B, D.
+53|10|Under the new regime (115BAC) the rebate u/s 87A applies because total income (non-agricultural ₹3,80,000) is below ₹7 lakh, so any tax computed after aggregating agricultural income is fully rebated. Tax = Nil.
+54|2|After A's death, B : C = 3 : 2. Combined capital = 3,56,000 + 2,44,000 = 6,00,000. B's new capital = 6,00,000 × 3/5 = ₹3,60,000 (B brings ₹4,000 via current account).
+55|1|Greenfield = new facilities from scratch (III); FPI = foreign stocks/bonds (IV); Forward vertical FDI = investing abroad to sell output of domestic production (I); Brownfield = acquiring existing facilities (II).
+56|10|Tax evasion = ILLEGAL avoidance of tax (A) and a deliberate attempt to avoid tax after liability has arisen (E). Using loopholes within the law = tax AVOIDANCE; lawful arrangements = tax PLANNING.
+57|9|Indian Contract Act 1872 → Negotiable Instruments Act 1881 → IT Act 2000 → Competition Act 2002 → RTI Act 2005. E, D, C, B, A.
+58|1|BoP follows double-entry bookkeeping, so it always balances in the accounting sense (debits = credits). It includes goods, services, transfers (remittances) and capital/financial flows.
+59|3|Ordinal utility (Hicks–Allen) ranks preferences; magnitude is not measurable. Measuring magnitude of utility is the CARDINAL (Marshall) approach.
+60|6|Maslow's hierarchy (bottom to top): Physiological → Safety → Social (belonging) → Esteem → Self-actualisation. A, D, B, E, C.
+61|4|Walter's model: if r < Ke (declining firm) the optimal payout is 100%; if r > Ke (growth firm) payout 0%; if r = Ke (normal firm) dividend policy is irrelevant.
+62|3|Number of sellers: perfect competition (very many) > monopolistic competition (many) > oligopoly (few) > duopoly (two) > monopoly (one).
+63|3|AR = MR × e/(e − 1) = 5 × 2/(2 − 1) = 10.
+64|10|Sec 35CCD allows a deduction of expenditure on notified skill-development projects (other than cost of land/building) to companies. The key marks 100%. (The original weighted deduction of 150% was reduced to 100% from AY 2021-22.)
+65|4|Capital budgeting process: project generation → preliminary screening → detailed evaluation → selection & implementation → control (performance review). B, A, C, E, D.
+66|4|New issues cost more than retained earnings because of flotation costs and underpricing (A true). R is also true (opportunity-cost concept of retained earnings) but does not explain why new issues are costlier.
+67|4|Working-capital financing approaches: matching (hedging), conservative and aggressive. The operating cycle is a concept for estimating WC requirement, not a financing approach.
+68|5|A is correct: filter questions screen respondents' familiarity/eligibility. R is wrong: a question asking two things at once is a DOUBLE-BARRELLED question; a leading question suggests the answer.
+69|2|A is correct definition of minority (non-controlling) interest. R is wrong: NCI is shown within equity but SEPARATELY from the equity of the parent's shareholders (Ind AS 110).
+70|9|Contract Act sections: s.23 unlawful object/consideration → s.25 without consideration → s.26 restraint of marriage → s.27 restraint of trade → s.30 wagering. C, B, A, D, E.
+71|8|Highest reach → advertising; most persuasive → personal selling; immediate effect on sales → sales promotion; no cost involved → publicity.
+72|3|Barometric price leadership: a firm (not necessarily the largest) that reads market conditions well announces price changes, and others follow. Dominant-firm and low-cost-firm leadership are the other types.
+73|4|Perpetuity = an infinite series of equal cash flows; PV = CF/r. An annuity is a finite series of equal cash flows.
+74|5|PE of r = 0.6745 × (1 − r²)/√n (IV); SE of r = (1 − r²)/√n (III); coefficient of determination r² = explained/total variation (I); coefficient of alienation (1 − r²) = unexplained/total variation (II).
+75|4|Coefficient of variation = σ/expected value (mean) — a relative measure of risk per unit of return, used to compare projects/securities of different sizes.
+76|2|In amalgamation in the nature of merger (AS-14), holders of at least 90% of the transferor's equity MUST become equity shareholders of the transferee. Option 2 contradicts this.
+77|4|NPV = PV of inflows − PV of outflows (III); IRR = rate equating PV of inflows with PV of outflows (I); ARR = average profit after tax ÷ average investment (II); PI = PV of inflows ÷ PV of outflows (IV).
+78|7|Entry load = charge when an investor buys (fund sells) units; exit load = charge on redemption. SEBI abolished entry loads in August 2009.
+79|4|Methods of new issue: public issue (prospectus), offer for sale, private placement, rights issue, book building. A bonus issue is a capitalisation of reserves — no new money is raised.
+80|1|SAFTA (SAARC) and the ASEAN–India agreement are Free Trade Areas — tariffs removed among members but each keeps its own external tariff. Stages: FTA → Customs Union → Common Market → Economic Union.
+81|6|Organisation charts can be vertical (top-down), horizontal (left-right) and circular (concentric). "Diagonal chart" is not a type.
+82|7|Narasimham I (1991) → Rashid Jilani (1993) → Saraf (1994) → Padmanabhan (1995, bank inspection) → Verma (1999, weak banks). A, E, D, B, C.
+83|3|MP = dQ/dL = −3L² + 10L + 10, which eventually falls as L increases (negative L³ term) — the law of diminishing returns (law of variable proportions).
+84|7|The formal financial system = financial institutions, markets, instruments and services regulated by RBI/SEBI/IRDAI etc. Chit funds/moneylenders form the informal (or semi-organised) sector.
+85|7|SEBI classifies investor complaints into types; non-receipt of dividend is categorised as Type II (as per the official key).
+86|7|Subrogation: after paying the claim, the insurer steps into the shoes of the insured and can recover from the third party responsible. Contribution = sharing loss among insurers; causa proxima = nearest cause.
+87|5|True H₀ rejected = Type I error (α) (II); false H₀ not rejected = Type II error (β) (I); interval/ratio data → parametric tests (IV); nominal/ordinal data → non-parametric tests (III).
+88|5|QD = (Q3 − Q1)/2 → Q3 = 48 + 12 = 60. In a symmetrical distribution Median = (Q1 + Q3)/2 = (48 + 60)/2 = 54.
+89|6|Robbins classifies conflict as task, relationship and process conflict. "Product conflict" is not a type.
+90|10|Arm's length price (s.92F) = price applied in a transaction between persons OTHER THAN associated enterprises (unrelated) in uncontrolled conditions. It is the benchmark for transfer pricing.
+91|9|Case passage: under the Companies Act, the certificate of incorporation is conclusive evidence of incorporation. Even if irregularities exist, it is valid and the company's existence cannot be questioned on that ground.
+92|9|Case passage: shares were allotted after the certificate of incorporation was issued, so the company legally existed and the allotment is valid.
+93|9|Case passage: a contract made after incorporation but before the company is entitled to commence business is a provisional contract — binding only once the company is entitled to commence business.
+94|9|Case passage: a contract made by promoters on behalf of a company before it was incorporated (20 June 2024) is a pre-incorporation contract.
+95|9|A company cannot ratify a pre-incorporation contract (Kelner v. Baxter). So the promoter (Raj) is personally liable to Pooja, unless the company adopts it by novation (s.15(h) Specific Relief Act).
+96|8|Case passage: digital campaigns, social media and discounts are promotion-mix decisions (advertising, digital marketing, sales promotion).
+97|8|Loyalty points are a sales-promotion tool (short-term incentive to encourage repeat purchase).
+98|8|Using online platforms, retail stores and direct agents together = multi-channel distribution.
+99|8|Emphasis on biodegradable, safe products = societal marketing concept (Kotler): satisfy customers while protecting society's long-term well-being.
+100|8|In the introduction stage of the PLC, sales are low and promotion/distribution costs are high, so profits are low or negative.

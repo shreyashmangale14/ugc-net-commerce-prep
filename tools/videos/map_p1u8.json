@@ -1,0 +1,45 @@
+{
+ "unit": "p1u8",
+ "video": "wfwnJG8uZBY",
+ "title": "UGC NET Paper 1 | UGC NET Paper 1 ICT | ICT UGC NET Paper 1 | UGC NET ICT Paper 1 By Gaurav Sir",
+ "teacher": "Gaurav Sir · Adda247",
+ "duration": 26180,
+ "map": {
+  "p1u8:0": {
+   "t": 3480,
+   "note": "starts: memory units bit, byte, GB"
+  },
+  "p1u8:1": {
+   "t": 47,
+   "note": "starts: binary, octal, decimal, hexadecimal bases"
+  },
+  "p1u8:2": {
+   "t": 8895,
+   "note": "starts: network topology star, bus, ring"
+  },
+  "p1u8:3": {
+   "t": 3365,
+   "note": "starts: JPG and file extensions/formats"
+  },
+  "p1u8:4": {
+   "t": 2495,
+   "note": "starts: role of ICT in education"
+  },
+  "p1u8:5": {
+   "t": 7543,
+   "note": "starts: transistor material, computer generations"
+  },
+  "p1u8:6": {
+   "t": 2845,
+   "note": "starts: USB, RFID, CRT devices question"
+  },
+  "p1u8:7": {
+   "t": 17265,
+   "note": "starts: BIOS, firmware, utility software"
+  },
+  "p1u8:8": {
+   "t": 9732,
+   "note": "starts: steps to permanently delete email"
+  }
+ }
+}

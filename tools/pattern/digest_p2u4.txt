@@ -1,0 +1,1031 @@
+UNIT p2u4 — 206 PYQs. Formats: {"DIRECT":123,"MATCH":23,"NUMERIC":30,"ORDER":9,"A-R":13,"MULTI-STATEMENT":3,"TWO-STATEMENT":5}
+
+[ORDER] (Dec 2025) Arrange the following steps of Capital Budgeting Process in correct order : / A. Preliminary Screening Process / B. Project Generation / C. Detailed Project Evaluation / D. Control of Capital Expenditure / E. Project Selection and its implementation / Choose the correct answer from the options given below :
+   OPTIONS: 1) A, B, C, D, E  2) B, A, C, E, D  3) A, B, C, E, D  4) B, A, C, D, E
+   ANSWER: (2) B, A, C, E, D
+   WHY: Capital budgeting process: project generation → preliminary screening → detailed evaluation → selection & implementation → control (performance review). B, A, C, E, D.
+
+[ORDER] (Jun 2025) Arrange the following steps of Multinational Capital Budgeting in correct order. / A. Estimate net cash flow from the project / B. Determine net investment outlay / C. Apply appropriate evaluation technique / D. Identify appropriate discount rate / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D  2) C, A, B, D  3) D, C, B, A  4) B, A, D, C
+   ANSWER: (4) B, A, D, C
+   WHY: Multinational capital budgeting: determine net investment outlay → estimate net cash flows → identify the discount rate → apply the evaluation technique. B, A, D, C.
+
+[ORDER] (Jun 2024) Arrange the following sequentially with respect to operating cycle of a manufacturing firm - / A. Payables Deferral Period / B. Finished Goods Conversion Period / C. Raw Material Conversion Period / D. Receivables Conversion Period / E. Work-in-progress Conversion Period / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, D, C, E, B  2) C, E, B, D, A  3) B, D, A, E, C  4) D, B, E, A, C
+   ANSWER: (2) C, E, B, D, A
+   WHY: Operating cycle: raw material conversion → WIP conversion → finished goods conversion → receivables conversion − payables deferral. C, E, B, D, A.
+
+[ORDER] (Dec 2019) Which of the following is the correct sequence of various stages of operating cycle of a manufacturing company?
+   OPTIONS: 1) Raw material conversion period, work-in-progress conversion period, Finished goods conversion period, Receivables conversion period  2) Raw material conversion period, work-in-progress conversion period, Creditors payment period, Receivables conversion period  3) Creditors payment period, Raw material conversion period, Receivables conversion period, work-in- progress conversion period  4) Raw material conversion period, finished goods conversion period, work-in-progress conversion period, Receivables conversion period
+   ANSWER: (1) Raw material conversion period, work-in-progress conversion period, Finished goods conversion period, Receivables conversion period
+   WHY: Operating cycle of a manufacturer: raw material conversion → WIP conversion → finished goods conversion → receivables conversion (less creditors' deferral for net cycle).
+
+[ORDER] (Dec 2024) Arrange the following steps in logical sequence regarding how to compute Net Present Value (NPV): / A. Calculate Net Present Value (NPV) i.e. Present Value of all cash inflows - present value of all cash outflows / B. Calculate all the cash outflows associated with the project / C. Calculate all the cash inflows associated with the project / D. Calculate the present value of all cash inflows associated with the project / E. Calculate the present value of all cash outflows associated with the project / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, E, D  2) B, C, E, D, A  3) A, C, B, E, D  4) A, C, B, D, E
+   ANSWER: (2) B, C, E, D, A
+   WHY: NPV steps: estimate cash outflows → estimate cash inflows → PV of outflows → PV of inflows → NPV = PV inflows − PV outflows. B, C, E, D, A.
+
+[ORDER] (Jun 2026) Arrange the following financial instruments in increasing order of required rate of return under normal economic conditions. / A. Equity Capital / B. Corporate Bonds / C. Treasury Bills / D. Preference Share Capital / E. Government Bonds
+   OPTIONS: 1) C, E, A, D and B  2) D, C, B, E and A  3) C, E, B, D and A  4) C, A, B, D and E
+   ANSWER: (3) C, E, B, D and A
+   WHY: Required return rises with risk: Treasury bills (shortest, risk-free) < Government bonds < Corporate bonds (default risk) < Preference shares (paid after debt) < Equity (residual claim, highest risk). So C, E, B, D, A.
+
+[ORDER] (Jun 2026) What is the most appropriate order of the operating cycle of a manufacturing company? / A. Conversion of account receivables to cash. / B. Finished goods. / C. Sales on cash and credit. / D. From cash to purchase of raw material. / E. Work-in-progress stage. / Choose the correct answer from the options given below:
+   OPTIONS: 1) D, E, C, A and B  2) B, C, A, D and E  3) A, D, B, C and E  4) D, E, B, C and A
+   ANSWER: (4) D, E, B, C and A
+   WHY: Operating cycle: cash is used to buy raw material (D), which becomes work-in-progress (E), then finished goods (B), which are sold on cash/credit (C), and receivables are finally collected in cash (A). So D, E, B, C, A.
+
+[ORDER] (Jul 2016 · Paper III) Choose the code representing the correct sequence of steps in a merger transaction: (I) Screening and investigation of merger proposal (II) Approval of Central Government (III) Approval of respective High Courts (IV) Negotiation stage (V) Approval of proposal by Board of Directors, shareholders and creditors
+   OPTIONS: 1) (I) → (V) → (IV) → (III) → (II)  2) (I) → (IV) → (V) → (III) → (II)  3) (I) → (IV) → (III) → (V) → (II)  4) (I) → (III) → (V) → (II) → (IV)
+   ANSWER: (2) (I) → (IV) → (V) → (III) → (II)
+   WHY: Logically: screen the target, negotiate terms, get board, shareholder and creditor approval, then court sanction, and finally government approval. Now (FY 2025-26): under the Companies Act, 2013 schemes of merger are sanctioned by the NCLT (since December 2016
+
+[ORDER] (Jun 2019) A 'sale and lease back' arrangement is more suitable for a lessee having:
+   OPTIONS: 1) Liquidity crisis  2) Surplus fund  3) High profit  4) No-profit no-loss
+   ANSWER: (1) Liquidity crisis
+   WHY: In sale and lease back, a firm sells an asset it owns and leases it back, so it gets immediate cash while continuing to use the asset. This suits a firm facing a liquidity crunch.
+
+[MATCH] (Dec 2025) Match List - I with List - II. / List - I / A. Operating Leverage / B. Combined Leverage / C. Earning Per Share / D. Financial Leverage / List - II / I. Contribution/EBT / II. Contribution/EBIT / III. EBIT/EBT / IV. EAT/No. of Equity Shares / Choose the correct answer from the options given below :
+   OPTIONS: 1) A-I, B-II, C-IV, D-III  2) A-II, B-I, C-IV, D-III  3) A-II, B-I, C-III, D-IV  4) A-I, B-II, C-III, D-IV
+   ANSWER: (2) A-II, B-I, C-IV, D-III
+   WHY: Operating leverage = Contribution/EBIT; Combined leverage = Contribution/EBT; EPS = EAT (for equity)/No. of equity shares; Financial leverage = EBIT/EBT. Trick: DCL = DOL × DFL.
+
+[MATCH] (Dec 2025) Which of the followings are the approaches of determining the financing mix for working capital: / A. Matching Approach / B. Conservative Approach / C. Operating Cycle Approach / D. Aggressive Approach / Choose the correct answer from the options given below :
+   OPTIONS: 1) B, C and D Only  2) A, B and D Only  3) A, C and D Only  4) A, B and C Only
+   ANSWER: (2) A, B and D Only
+   WHY: Working-capital financing approaches: matching (hedging), conservative and aggressive. The operating cycle is a concept for estimating WC requirement, not a financing approach.
+
+[MATCH] (Dec 2025) Match List - I with List - II. / List - I / A. NPV / B. IRR / C. ARR / D. PI / List - II / I. Which equates the aggregate present value of the net cash Inflows with the aggregate present value of cash outflows. / II. Dividing the average annual profit after tax by average investment over the life of the project. / III. Summation of the present values of cash proceeds in each year minus the summation of the present values of the net cash outflow in each year. / IV. Dividing the present value of future cash inflow by the present value of cash outflow. / Choose the correct answer from the options given below :
+   OPTIONS: 1) A-I, B-III, C-II, D-IV  2) A-III, B-II, C-IV, D-I  3) A-III, B-I, C-II, D-IV  4) A-I, B-II, C-III, D-IV
+   ANSWER: (3) A-III, B-I, C-II, D-IV
+   WHY: NPV = PV of inflows − PV of outflows (III); IRR = rate equating PV of inflows with PV of outflows (I); ARR = average profit after tax ÷ average investment (II); PI = PV of inflows ÷ PV of outflows (IV).
+
+[MATCH] (Jun 2025) Match the List–I with / List–II: / List–I (Concept) / A. Present Value / B. Future Value / C. Future Value of Annuity / D. Present Value of Annuity / List–II (Formula) / I. 𝐶𝑎𝑠ℎ 𝑓𝑙𝑜𝑤 × (1 + 𝑟)ᵗ / II. 𝐶𝑎𝑠ℎ 𝑓𝑙𝑜𝑤 / (1 + 𝑟)ᵗ / III. 𝑅 (𝑃𝑉𝐼𝐹𝑖, 𝑛) / IV. 𝑅 (𝐹𝑉𝐼𝐹𝐴𝑖, 𝑛) / Choose the correct answer from the options given below:
+   OPTIONS: 1) A–II, B–I, C–IV, D–III  2) A–I, B–II, C–IV, D–III  3) A–III, B–IV, C–I, D–II  4) A–I, B–III, C–II, D–IV
+   ANSWER: (1) A–II, B–I, C–IV, D–III
+   WHY: PV = CF/(1 + r)ᵗ (II); FV = CF × (1 + r)ᵗ (I); FV of annuity = R × FVIFA (IV); PV of annuity = R × PVIFA (III).
+
+[MATCH] (Jun 2024) Match the List-I with / List-II / LIST I (Concept) / A. Profitability Index / B. Accounting Rate of Return (ARR) / C. Internal Rate of Return (IRR) / D. Modified Internal Rate of Return (MIRR) / LIST II (Meaning) / I. Rate that equates the investment outlay with the present value of cash inflow received after one period / II. Compound average annual rate that is calculated with a reinvestment rate different than the project's IRR / III. Rate that is computed by dividing the average profit after tax with the average investment / IV. Ratio of the present value of cash inflows, at the required rate of return, to the initial cash outflow of the investment / Choose the correct answer from the opt
+   OPTIONS: 1) A- IV, B-III, C-I, D-II  2) A-I, B-IV, C-II, D-III  3) A- II, B-I, D-IV  4) A-III, B-II, C-IV, D-I
+   ANSWER: (1) A- IV, B-III, C-I, D-II
+   WHY: PI = PV of inflows ÷ initial outlay (IV); ARR = average PAT ÷ average investment (III); IRR = rate equating outlay with PV of inflows (I); MIRR = rate assuming reinvestment at a rate different from IRR (II).
+
+[MATCH] (Jun 2024) Match the List-I with / List-II / LIST I (Concept) / A. Systematic risk / B. Beta / C. Risk-free rate / D. Unsystematic risk / LIST II (Meaning) / I. Compensation for time / II. Increase in corporate tax rate / III. Sensitivity coefficient / IV. Competitor enters the market / Choose the correct answer from the options given below:
+   OPTIONS: 1) A- I, B-IV, C- III, D-II  2) A- IV, B-I, C-II, D-III  3) A-III, B-II, C-IV, D-I  4) A-II, B-III, C-I, D-IV
+   ANSWER: (4) A-II, B-III, C-I, D-IV
+   WHY: Systematic (market) risk — e.g., increase in corporate tax rate (II); Beta = sensitivity coefficient (III); risk-free rate = compensation for time (I); unsystematic (firm-specific) risk — e.g., a competitor enters (IV).
+
+[MATCH] (Dec 2023) Match List I with / List II: / List I (Bond rates and risk) / a. Coupon rate / b. Yield to maturity / c. Interest rate risk / d. Current (bond) yield / List II (Description) / i. The interest rate required in the market on a bond / ii. It is obtained by dividing annual coupon (stated interest payment) by the bond price / iii. It germinates and originates from fluctuating interest rates / iv. The annual coupon (stated interest payment) divided by the face value of a bond / Choose the correct answer from the option given below:
+   OPTIONS: 1) a-iv, b-i, c-iii, d-ii  2) a-ii, b-iii, c-i, d-iv  3) a-iii, b-ii, c-iv, d-i  4) a-i, b-iii, c-ii, d-iv
+   ANSWER: (1) a-iv, b-i, c-iii, d-ii
+   WHY: Coupon rate = annual coupon/face value (iv); YTM = market required rate on the bond (i); interest-rate risk = from fluctuating interest rates (iii); current yield = annual coupon/current price (ii).
+
+[MATCH] (Jun 2023) Match List I with / List II / List I (Technique) A) Pooling B) Financial hedge C) Natural hedge D) Netting / List II (Feature) I) Setting up production facilities in a number of countries II) Reduction of Foreign exchange risk through leading and lagging III) Simultaneous borrowing and lending in two different currencies IV) Holding and managing of cash by the affiliates / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-IV, C-II, D-III  2) A-IV, B-III, C-I, D-II  3) A-IV, B-II, C-III, D-1  4) A-I, B-II, C-III, D-IV
+   ANSWER: (2) A-IV, B-III, C-I, D-II
+   WHY: Pooling = central holding/managing of affiliates' cash (IV); financial hedge = simultaneous borrowing & lending in two currencies (III); natural hedge = production facilities in several countries (I); netting/leading & lagging = reduce FX exposure (II).
+
+[MATCH] (Dec 2019) Match the following methods of capital budgeting with their respective formula: / List I (Method) / (a) ARR method / (b) Pay back period / (c) NPV Method / (d) Probability Index / List II (Formula) / (i) Present Value of cash Inflows - Present Value of cash Outflows / (ii) Present Value of cash Inflows ÷ Present Value of cash Outflows / (iii) Average Income ÷ Average Investment / (iv) Investment ÷ Annual Cash Inflows Choose your answer from the following options: Codes
+   OPTIONS: 1) (a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)  2) (a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)  3) (a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)  4) (a)-(i), (b)-(iv), (c)-(ii), (d)-(iii)
+   ANSWER: (2) (a)-(iii), (b)-(iv), (c)-(i), (d)-(ii)
+   WHY: ARR = average income ÷ average investment; payback = investment ÷ annual cash inflow; NPV = PV inflows − PV outflows; PI = PV inflows ÷ PV outflows.
+
+[MATCH] (Jun 2026) Match the LIST-I with / LIST-II / LIST-I / A. Default risk / B. Liquidity risk / C. Foreign Exchange risk / D. Sovereign risk / LIST-II / I. Adverse foreign currency exchange rate fluctuations. / II. Borrower may not pay interest and/or principal amount on time. / III. Associated with financial asset purchased in foreign country. / IV. Inability to convert security into cash easily. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-II, B-III, C-IV, D-I  3) A-II, B-IV, C-I, D-III  4) A-IV, B-III, C-I, D-II
+   ANSWER: (3) A-II, B-IV, C-I, D-III
+   WHY: Default risk = borrower may not pay interest/principal on time (II). Liquidity risk = cannot convert the security into cash easily (IV). Foreign exchange risk = adverse currency fluctuations (I). Sovereign/country risk = risk attached to a financial asset boug
+
+[MATCH] (Jun 2026) Match the LIST-I with / LIST-II / LIST-I / A. Walter’s Dividend Model / B. Growth rate under Gordon’s model / C. Dividend signalling hypothesis / D. Information Asymmetry / LIST-II / I. The gap between information that management possesses and shared with shareholders. / II. If a firm has profitable investment opportunities, then its value is maximum when dividend payout ratio is 0%. / III. Product of retention ratio and return on equity. / IV. Dividend payment provides meaningful information. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-II, B-III, C-IV, D-I  3) A-II B-IV, C-I, D-III  4) A-III, B-II, C-IV, D-I
+   ANSWER: (2) A-II, B-III, C-IV, D-I
+   WHY: Walter: if r > k, firm value is maximum at 0% payout (II). Gordon's growth rate g = b x r, retention ratio x return on equity (III). Signalling hypothesis = dividends convey meaningful information (IV). Information asymmetry = gap between what managers know an
+
+[MATCH] (Dec 2014 · Paper II) Match List-I with / List-II: / List I: / (a) Pay-back Rate of Return | / (b) Internal Rate of Return | / (c) Benefit Cost Ratio | / (d) Net Terminal Value Method / List II: / (i) Discounted Cash Flow Technique | / (ii) Compounded values of investments and returns | / (iii) Crude method for project evaluation | / (iv) Varying sized projects evaluation
+   OPTIONS: 1) a–ii, b–iii, c–i, d–iv  2) a–iii, b–i, c–iv, d–ii  3) a–i, b–iv, c–ii, d–iii  4) a–iv, b–ii, c–iii, d–i
+   ANSWER: (2) a–iii, b–i, c–iv, d–ii
+   WHY: Payback is a crude non-discounting method (a–iii). IRR is a DCF technique (b–i). The benefit-cost ratio (profitability index) suits projects of different sizes (c–iv). Net terminal value compounds the flows forward to the terminal date (d–ii).
+
+[MATCH] (Dec 2014 · Paper II) Match List-I with / List-II: / List I: / (a) Realised yield method | / (b) Taxation | / (c) Cost of total capital employed | / (d) Dividend growth is a consideration / List II: / (i) Cost of equity share capital | / (ii) Cost of equity capital | / (iii) Cost of debt capital | / (iv) Weighted cost of capital
+   OPTIONS: 1) a–iv, b–iii, c–ii, d–i  2) a–ii, b–iv, c–i, d–iii  3) a–ii, b–iii, c–iv, d–i  4) a–i, b–ii, c–iii, d–iv
+   ANSWER: (3) a–ii, b–iii, c–iv, d–i
+   WHY: The realised yield approach estimates the cost of equity (a–ii). The tax shield affects only the cost of debt, kd(1−t) (b–iii). The cost of all capital employed is the weighted average cost of capital (c–iv). The dividend growth (Gordon) model gives the cost o
+
+[MATCH] (Dec 2014 · Paper III) Match / List-I (Stock exchange) with / List-II (Year of establishment): / List I: / (a) National Stock Exchange (NSE) | / (b) MCX Stock Exchange (MCX-SX) | / (c) Bombay Stock Exchange (BSE) | / (d) Inter-connected Stock Exchange of India (ISEI) / List II: / (i) 1875 | / (ii) 1992 | / (iii) 2000 | / (iv) 2008
+   OPTIONS: 1) a–ii, b–iv, c–i, d–iii  2) a–ii, b–iii, c–iv, d–i  3) a–i, b–iii, c–ii, d–iv  4) a–iii, b–ii, c–iv, d–i
+   ANSWER: (1) a–ii, b–iv, c–i, d–iii
+   WHY: BSE is Asia's oldest exchange (1875, c–i). NSE was incorporated in 1992 (a–ii) and MCX-SX began in 2008 (b–iv), which leaves ISE at 2000 (d–iii). Now: MCX-SX was later renamed the Metropolitan Stock Exchange of India.
+
+[MATCH] (Jan 2017 · Paper III) Match List-I with List-II. / List I: / (a) ABC Inventory Control System | / (b) Just-in-time (JIT) System | / (c) Outsourcing System | / (d) Computerized Inventory Control System / List II: / (i) Developing ancillary units around manufacturing sites and supplying parts to them | / (ii) Enables a company to easily track large items of inventory | / (iii) Eliminates the necessity of carrying large inventories and saves carrying cost | / (iv) Measures the significance of each item of inventory in terms of its value
+   OPTIONS: 1) a–ii, b–iii, c–i, d–iv  2) a–iv, b–ii, c–iii, d–i  3) a–iv, b–iii, c–i, d–ii  4) a–iii, b–i, c–ii, d–iv
+   ANSWER: (3) a–iv, b–iii, c–i, d–ii
+   WHY: ABC ranks items by value; JIT avoids holding big stocks; outsourcing relies on ancillary suppliers; computerised systems track large numbers of items easily.
+
+[MATCH] (Jul 2016 · Paper III) Match the items of List I with / List II and select the correct code: / List I: / (a) Highly levered fund | / (b) Increase in bank rate | / (c) Inflation | / (d) Political instability / List II: / (i) Market risk | / (ii) Purchasing power risk | / (iii) Financial risk | / (iv) Interest rate risk
+   OPTIONS: 1) a–iii, b–i, c–ii, d–iv  2) a–i, b–iii, c–iv, d–ii  3) a–iii, b–iv, c–ii, d–i  4) a–ii, b–iii, c–i, d–iv
+   ANSWER: (3) a–iii, b–iv, c–ii, d–i
+   WHY: Heavy borrowing creates financial risk (iii); a rise in bank rate creates interest-rate risk (iv); inflation erodes purchasing power (ii); political instability shakes the whole market (i).
+
+[MATCH] (Jul 2018) Match the items of List-II with the items of List-I. / List I: / (a) Liquidity Risk | / (b) Business Risk | / (c) Financial Risk | / (d) Inflation Risk / List II: / (i) Risk related to purchasing power of income | / (ii) Risk related to firm's capital structure | / (iii) Risk related to inability to pay its dues on time | / (iv) Risk related to fluctuation in profits
+   OPTIONS: 1) a–ii, b–iii, c–iv, d–i  2) a–i, b–iv, c–iii, d–ii  3) a–iii, b–ii, c–iv, d–i  4) a–iii, b–iv, c–ii, d–i
+   ANSWER: (4) a–iii, b–iv, c–ii, d–i
+   WHY: Liquidity risk = inability to pay dues on time (iii); business risk = variability of operating profit (iv); financial risk comes from debt in the capital structure (ii); inflation risk = loss of purchasing power (i).
+
+[MATCH] (Jun 2014 · Paper III) Match the items of List-I with the items of / List-II: / List I: / (a) Trade credit and other payables that arise in the firm's day-to-day operations | / (b) Financing asset needs over time | / (c) A tool for accelerating the collection from customers | / (d) Seeking financial service to finance on its debtors' balances / List II: / (i) Maturity financing | / (ii) Factoring | / (iii) Spontaneous financing | / (iv) Lockbox system
+   OPTIONS: 1) iv, iii, ii, i  2) iii, ii, iv, i  3) ii, iv, i, iii  4) i, ii, iii, iv
+   ANSWER: (3) ii, iv, i, iii
+   WHY: Correct pairs: trade credit = spontaneous financing (a–iii); financing needs over time = maturity financing/matching (b–i); speeding collections = lockbox (c–iv); financing on debtors = factoring (d–ii). The printed codes run the other way (List II i, ii, iii,
+
+[MATCH] (Jun 2015 · Paper III) Match the formulae in List-I with the type of leverage in / List-II: / List I: / (a) Contribution / EBIT | / (b) EBIT / Earnings before tax (EBT) | / (c) Contribution / EBT / List II: / (i) Financial leverage | / (ii) Super leverage | / (iii) Operating leverage
+   OPTIONS: 1) a–ii, b–iii, c–i  2) a–i, b–ii, c–iii  3) a–iii, b–ii, c–i  4) a–ii, b–i, c–iii
+   ANSWER: (1) a–ii, b–iii, c–i
+   WHY: Contribution/EBIT is operating leverage (a–iii); EBIT/EBT is financial leverage (b–i); Contribution/EBT is combined or "super" leverage (c–ii). Note: none of the options gives this set; the printed key says (1).
+
+[MATCH] (Jun 2019) Match List-I with / List-II: / List I: / (a) Net income approach | / (b) Gordon model | / (c) Internal rate of return | / (d) Reorder level / List II: / (i) Inventory management | / (ii) Capital budgeting | / (iii) Capital structure theory | / (iv) Dividend theory
+   OPTIONS: 1) a–ii, b–iii, c–iv, d–i  2) a–iii, b–iv, c–ii, d–i  3) a–iii, b–iv, c–i, d–ii  4) a–ii, b–i, c–iv, d–iii
+   ANSWER: (2) a–iii, b–iv, c–ii, d–i
+   WHY: Net income approach (Durand) is a capital structure theory; Gordon's model values shares on dividend policy; IRR is a capital budgeting technique; reorder level is an inventory control level.
+
+[MATCH] (Nov 2017 · Paper II) Match the items of List-I with those of / List-II: / List I: / (a) ABC Analysis | / (b) Walter Model | / (c) Capital Rationing | / (d) Net Operating Income Approach / List II: / (i) Dividend Decision | / (ii) Capital Budgeting Decision | / (iii) Capital Structure Decision | / (iv) Working Capital Management Decision
+   OPTIONS: 1) a–i, b–iii, c–ii, d–iv  2) a–ii, b–i, c–iii, d–iv  3) a–iv, b–i, c–ii, d–iii  4) a–iii, b–i, c–ii, d–iv
+   ANSWER: (3) a–iv, b–i, c–ii, d–iii
+   WHY: ABC analysis is inventory (working capital) control; Walter's model is a dividend theory; capital rationing is part of capital budgeting; the NOI approach is a capital structure theory.
+
+[MATCH] (Nov 2017 · Paper III) Match the items of List-I with those of / List-II: / List I: / (a) Net Income Approach | / (b) Profitability Index | / (c) Concentration Banking | / (d) Lower Rate of Return / List II: / (i) Working Capital Management | / (ii) Over-capitalisation | / (iii) Capital Structure Planning | / (iv) Capital Budgeting Decision
+   OPTIONS: 1) a–iii, b–iv, c–i, d–ii  2) a–iii, b–iv, c–ii, d–i  3) a–iv, b–ii, c–iii, d–i  4) a–ii, b–iii, c–i, d–iv
+   ANSWER: (1) a–iii, b–iv, c–i, d–ii
+   WHY: NI approach is a capital structure theory; profitability index is a capital budgeting tool; concentration banking speeds up cash collection (working capital); a low rate of return on capital is a symptom of over-capitalisation.
+
+[MATCH] (Nov 2017 · Paper III) Match the items of List-I with / List-II: / List I: / (a) Future | / (b) Swap | / (c) Hedging | / (d) Forward / List II: / (i) Purchase or sale of commodities in two different markets with the expectation that a future change in price in one market will be offset by an opposite change in the other market | / (ii) A contract in which a seller agrees to deliver an asset to a buyer at a predetermined price at some future date as privately negotiated | / (iii) A contractual agreement for exchanging a stream of payments with opposite and matching needs, to reap the benefit arising due to market discrepancies | / (iv) A contract covering the purchase and sale of physical commodities or financial i
+   OPTIONS: 1) a–iv, b–iii, c–ii, d–i  2) a–i, b–ii, c–iii, d–iv  3) a–ii, b–i, c–iii, d–iv  4) a–iv, b–iii, c–i, d–ii
+   ANSWER: (4) a–iv, b–iii, c–i, d–ii
+   WHY: Futures trade on an exchange; swaps exchange payment streams; hedging takes offsetting positions so losses in one market are offset in the other; forwards are privately negotiated (OTC) contracts.
+
+[NUMERIC] (Dec 2025) The Break Even point expressed in amount of sales in rupees of X Ltd having selling Price of ₹ 20 per unit, variable cost of ₹ 14 per unit and fixed cost of ₹ 7,92,000 is :
+   OPTIONS: 1) ₹ 11,28,571  2) ₹ 1,32,000  3) ₹ 39,600  4) ₹ 26,40,000
+   ANSWER: (4) ₹ 26,40,000
+   WHY: Contribution per unit = 20 − 14 = 6; P/V ratio = 6/20 = 30%. BEP (₹) = Fixed cost/P/V ratio = 7,92,000/0.30 = ₹26,40,000.
+
+[NUMERIC] (Dec 2025) According to Walter’s Model of Dividend, market value of the share of a declining firm (having r < 𝐾𝑒) will be maximum at :
+   OPTIONS: 1) 0% Dividend Payout  2) 100% Dividend Payout  3) 50% Dividend Payout  4) 75% Dividend Payout
+   ANSWER: (2) 100% Dividend Payout
+   WHY: Walter's model: if r < Ke (declining firm) the optimal payout is 100%; if r > Ke (growth firm) payout 0%; if r = Ke (normal firm) dividend policy is irrelevant.
+
+[NUMERIC] (Jun 2025) A company hold raw material for 60 days. It gets credit from suppliers for 15 days, production process take 15 days, finished goods are held for 30 days and 30 days credit is given to debtors. Calculate the total working capital cycle.
+   OPTIONS: 1) 150 days  2) 120 days  3) 100 days  4) 90 days
+   ANSWER: (2) 120 days
+   WHY: Operating cycle = RM holding 60 − creditors 15 + WIP 15 + FG 30 + debtors 30 = 120 days.
+
+[NUMERIC] (Jun 2025) A company has 10%, 20 lakh debentures. The EBIT of the company is ₹5,00,000 and the equity capitalisation rate is 16%. Calculate overall cost of capital.
+   OPTIONS: 1) 9.5%  2) 10.8%  3) 12.9%  4) 14.5%
+   ANSWER: (3) 12.9%
+   WHY: NI approach: Interest = 10% × 20 lakh = 2,00,000. Earnings for equity = 3,00,000; value of equity = 3,00,000/0.16 = 18,75,000. V = 18,75,000 + 20,00,000 = 38,75,000. Ko = EBIT/V = 5,00,000/38,75,000 ≈ 12.9%.
+
+[NUMERIC] (Jun 2025) ABC Ltd. issued 2,000, 10% preference shares of ₹100 each at ₹95. Calculate the cost of preference shares.
+   OPTIONS: 1) 8.50%  2) 10.53%  3) 12.35%  4) 15.25%
+   ANSWER: (2) 10.53%
+   WHY: Kp (irredeemable) = Dividend/Net proceeds = 10/95 = 10.53%.
+
+[NUMERIC] (Jun 2025) A company produces and sells 10,000 toys. The selling price per toy is ₹500, variable cost is ₹200 per unit and fixed operating cost is ₹25,00,000. Calculate operating leverage.
+   OPTIONS: 1) 4 times  2) 5 times  3) 6 times  4) 8 times
+   ANSWER: (3) 6 times
+   WHY: Contribution = 10,000 × (500 − 200) = 30,00,000. EBIT = 30,00,000 − 25,00,000 = 5,00,000. DOL = 30,00,000/5,00,000 = 6 times.
+
+[NUMERIC] (Jun 2024) Compute the after-tax cost of capital of a company in case a perpetual bond (face value is Z100) is sold as well as redeemed at par having coupon rate of interest being 7% and corporate tax rate is 30%.
+   OPTIONS: 1) 2.1%  2) 4.9%  3) 7%  4) 10%
+   ANSWER: (2) 4.9%
+   WHY: For a perpetual bond issued and redeemed at par: Kd (after tax) = coupon × (1 − t) = 7% × (1 − 0.30) = 4.9%.
+
+[NUMERIC] (Jun 2024) The price of a company's share is Rs 80 and the value of growth opportunities is Rs 20. If the company's capitalisation rate is 15%, how much is the EPS?
+   OPTIONS: 1) Rs. 20  2) Rs. 12  3) Rs. 3  4) Rs. 9
+   ANSWER: (4) Rs. 9
+   WHY: Share price = EPS/k + PVGO → 80 = EPS/0.15 + 20 → EPS/0.15 = 60 → EPS = ₹9.
+
+[NUMERIC] (Dec 2023) The earning per share for Avanti corporation is Rs. 4.0. The rate of return on investments is 16 per cent and the return required by its shareholders is 12 percent. What will be the price per share as per the Walter model, if the payout ratio is 40 per cent?
+   OPTIONS: 1) Rs 24  2) Rs 36  3) Rs 40  4) Rs 72
+   ANSWER: (3) Rs 40
+   WHY: Walter: P = [D + (r/k)(E − D)]/k. D = 40% × 4 = 1.6; E − D = 2.4. P = [1.6 + (0.16/0.12) × 2.4]/0.12 = (1.6 + 3.2)/0.12 = ₹40.
+
+[NUMERIC] (Jun 2023) The total return for an equity stock during a year was 12.5 %. The rate of inflation during that year was 3.5 %. The real (inflation-adjusted) return was:
+   OPTIONS: 1) 9.26 %  2) 16.00 %  3) 7.65 %  4) 8.70 %
+   ANSWER: (4) 8.70 %
+   WHY: Fisher equation: real return = (1 + nominal)/(1 + inflation) − 1 = 1.125/1.035 − 1 ≈ 8.70%.
+
+[NUMERIC] (Dec 2019) A company raises Rs. 1,00,000 by issue of 1000, 10% debentures of Rs. 100 each at a discount of 2% redeemable after 10 years. If the corporate tax rate is 40%, what would be the cost of capital?
+   OPTIONS: 1) 6.82%  2) 5.98%  3) 6.18%  4) 5.5%
+   ANSWER: (3) 6.18%
+   WHY: Net proceeds = 98 per debenture. Kd = [I(1 − t) + (RV − NP)/n × (1 − t)] ÷ [(RV + NP)/2] = [6 + 0.2 × 0.6]/99 = 6.12/99 ≈ 6.18%.
+
+[NUMERIC] (Dec 2019) If the risk-free return (𝑅𝑓) is 6%, Beta value (β) is 1.5 and market rate of return (𝑅𝑚) is 10%, the expected rate of return would be:
+   OPTIONS: 1) 15%  2) 12%  3) 17.5%  4) 16%
+   ANSWER: (2) 12%
+   WHY: CAPM: E(R) = Rf + β(Rm − Rf) = 6 + 1.5 × (10 − 6) = 12%.
+
+[NUMERIC] (Dec 2024) A proposal requires a cash outflow of ₹18,500 and is expected to generate cash inflows of ₹8,000, ₹6,000, ₹4,000, ₹2,000, and ₹2,000 over the next 5 years respectively. The payback period is:
+   OPTIONS: 1) 4 Years  2) 3.25 Years  3) 3.50 Years  4) 4.25 Years
+   ANSWER: (2) 3.25 Years
+   WHY: Cumulative inflows: 8,000 → 14,000 → 18,000 after 3 years. Remaining 500 out of 2,000 in year 4 = 0.25 year. Payback = 3.25 years.
+
+[NUMERIC] (Jun 2026) What is the expected total contribution for Shiva Ltd. based on the above information?
+   OPTIONS: 1) Rs.10,000  2) Rs.40,000  3) Rs.80,000  4) Rs.20,000
+   ANSWER: (3) Rs.80,000
+   WHY: Contribution per unit = SP - VC = 100 - 20 = Rs 80. Total contribution = 80 x 1000 units = Rs 80,000.
+
+[NUMERIC] (Jun 2026) What is the degree of operating leverage for Shiva Ltd.?
+   OPTIONS: 1) 1 time  2) 2 times  3) 3 times  4) 4 times
+   ANSWER: (2) 2 times
+   WHY: EBIT = Contribution - Fixed costs = 80,000 - 40,000 = Rs 40,000. DOL = Contribution / EBIT = 80,000 / 40,000 = 2 times. So a 10% change in sales would change EBIT by 20%.
+
+[NUMERIC] (Jun 2026) What is the approximate degree of financial leverage for Shiva Ltd.?
+   OPTIONS: 1) 2.51 times  2) 1.33 times  3) 3.31 times  4) 2.71 times
+   ANSWER: (2) 1.33 times
+   WHY: Interest = 10% of Rs 1,00,000 debentures = Rs 10,000. EBT = EBIT - Interest = 40,000 - 10,000 = Rs 30,000. DFL = EBIT / EBT = 40,000 / 30,000 = 1.33 times (there are no preference shares). As a check, DCL = 2 x 1.33 = 2.67.
+
+[NUMERIC] (Sep 2026 RE) A firm has an Operating Leverage of 2 and a Financial Leverage of 1.5. Its sales increase by 10%. What will be the percentage change in Earnings Per Share (EPS)?
+   OPTIONS: 1) 15%  2) 20%  3) 30%  4) 10%
+   ANSWER: (3) 30%
+   WHY: Combined leverage = Operating leverage × Financial leverage = 2 × 1.5 = 3. % change in EPS = 3 × % change in sales = 3 × 10% = 30%.
+
+[NUMERIC] (Dec 2015 · Paper II) A company has issued 10 percent perpetual debt of ₹1 lac at 5 percent premium. If tax rate is 30 percent, then the cost of debt will be:
+   OPTIONS: 1) 10 percent  2) 15 percent  3) 6.66 percent  4) 8.21 percent
+   ANSWER: (3) 6.66 percent
+   WHY: Interest = 10,000; net proceeds = 1,05,000. Kd = I(1 − t) / NP = 10,000 × 0.70 / 1,05,000 = 6.67%.
+
+[NUMERIC] (Dec 2015 · Paper III) In case, cost of capital is 10%, EPS Rs. 10, IRR 8% and Retention Ratio is 60%, then the value of equity share as per Gordon's Model will be:
+   OPTIONS: 1) Rs. 100  2) Rs. 87  3) Rs. 90  4) Rs. 77
+   ANSWER: (4) Rs. 77
+   WHY: D = EPS × (1 − b) = 10 × 0.4 = 4. g = br = 0.6 × 0.08 = 0.048. P = D/(k − g) = 4/(0.10 − 0.048) = 4/0.052 ≈ Rs. 76.9, i.e. about Rs. 77. Since r < k, retaining more lowers the share value.
+
+[NUMERIC] (Dec 2018) Sales of a firm are Rs 40 lakh; variable costs Rs 10 lakh; fixed costs Rs 15 lakh; interest Rs 5 lakh. Combined leverage of the firm will be
+   OPTIONS: 1) 2  2) 2.5  3) 3  4) 8
+   ANSWER: (3) 3
+   WHY: Contribution = 40 − 10 = 30. EBIT = 30 − 15 = 15. EBT = 15 − 5 = 10. Combined leverage = Contribution / EBT = 30 / 10 = 3 (OL 2 × FL 1.5).
+
+[NUMERIC] (Dec 2018) A firm has inventory turnover of 3 and cost of goods sold is ₹2,70,000. With better inventory management, the inventory turnover is increased to 5. This would result in
+   OPTIONS: 1) Decrease in inventory by ₹90,000  2) Increase in cost of goods sold by ₹20,000  3) Decrease in inventory by ₹36,000  4) Increase in inventory by ₹54,000
+   ANSWER: (3) Decrease in inventory by ₹36,000
+   WHY: Average inventory = COGS / turnover. Old: 2,70,000 / 3 = 90,000. New: 2,70,000 / 5 = 54,000. Inventory falls by 90,000 − 54,000 = ₹36,000.
+
+[NUMERIC] (Jan 2017 · Paper III) Given: X-Security expected return 15%, standard deviation 6%; Market expected return 12%, standard deviation 4%; correlation between their returns 0.4. What is the beta of security X?
+   OPTIONS: 1) 1  2) 1.5  3) 0.6  4) 0.4
+   ANSWER: (3) 0.6
+   WHY: β = r × σx ÷ σm = 0.4 × 6 ÷ 4 = 0.6. Expected returns are not needed.
+
+[NUMERIC] (Jul 2016 · Paper III) Sales of a firm are ₹74 lakh, variable costs ₹40 lakh and fixed costs ₹8 lakh. Operating leverage of the firm will be:
+   OPTIONS: 1) 1.48  2) 1.78  3) 1.31  4) 2.42
+   ANSWER: (3) 1.31
+   WHY: Contribution = 74 − 40 = 34 lakh; EBIT = 34 − 8 = 26 lakh. Operating leverage = Contribution ÷ EBIT = 34 ÷ 26 ≈ 1.31.
+
+[NUMERIC] (Jun 2014 · Paper III) If debt is Rs. 220, cash balance is Rs. 20 and equity is Rs. 300, then the gearing ratio is
+   OPTIONS: 1) 20%  2) 40%  3) 50%  4) 30%
+   ANSWER: (2) 40%
+   WHY: Using net debt: net debt = 220 – 20 = 200. Gearing = net debt ÷ (net debt + equity) = 200 ÷ (200 + 300) = 40%.
+
+[NUMERIC] (Jun 2014 · Paper III) Indicate the cost of equity capital, based on the capital asset pricing model, with the following information: Beta coefficient – 1.40 Risk-free rate of interest – 9% Expected rate of return on equity in the market – 16%
+   OPTIONS: 1) 9.8%  2) 18%  3) 18.8%  4) 16%
+   ANSWER: (3) 18.8%
+   WHY: Ke = Rf + β(Rm – Rf) = 9% + 1.40 × (16% – 9%) = 9% + 9.8% = 18.8%. Trap: 9.8% is only the risk premium.
+
+[NUMERIC] (Jun 2015 · Paper III) On the basis of the following information, what will be the EBIT corresponding to the financial indifference point? Total capital outlay Rs. 60,00,000 Financing plans: / (a) 100% equity @ Rs. 10 per share; / (b) Debt–equity ratio 2 : 1 Rate of interest 18% p.a., corporate tax rate 40%
+   OPTIONS: 1) Rs. 10,00,000  2) Rs. 12,00,000  3) Rs. 10,80,000  4) Rs. 12,80,000
+   ANSWER: (3) Rs. 10,80,000
+   WHY: Plan (a): 6,00,000 shares. Plan (b): debt 40 lakh (interest 7.2 lakh), equity 20 lakh = 2,00,000 shares. Equate EPS: EBIT(0.6)/6,00,000 = (EBIT − 7,20,000)(0.6)/2,00,000, so EBIT = 3(EBIT − 7,20,000) and EBIT = 10,80,000.
+
+[NUMERIC] (Jun 2019) A company issues 10% irredeemable preference shares. The face value per share is Rs. 100, but the issue price is Rs. 95. What is the cost of preference share?
+   OPTIONS: 1) 10.63%  2) 10.73%  3) 10.83%  4) 10.53%
+   ANSWER: (4) 10.53%
+   WHY: Kp = Annual dividend / Net proceeds = 10 / 95 = 10.53%.
+
+[NUMERIC] (Jun 2019) The current market price of a company's share is Rs. 90 and the expected dividend per share next year is Rs. 4.5. If the dividend is expected to grow at a constant rate of 8%, the shareholders' required rate of return will be:
+   OPTIONS: 1) 8%  2) 5%  3) 20%  4) 13%
+   ANSWER: (4) 13%
+   WHY: Gordon growth model: Ke = D1/P0 + g = 4.5/90 + 0.08 = 0.05 + 0.08 = 13%.
+
+[NUMERIC] (Jun 2019) A firm consumes 90,000 units of a certain item of raw material in its production process annually. It costs Rs. 3 per unit, the cost per purchase order is Rs. 300 and the inventory carrying cost is 20% per year. What is the EOQ?
+   OPTIONS: 1) 9470 units  2) 9487 units  3) 9480 units  4) 9840 units
+   ANSWER: (2) 9487 units
+   WHY: Carrying cost per unit = 20% × 3 = 0.60. EOQ = √(2 × 90,000 × 300 / 0.60) = √9,00,00,000 ≈ 9,487 units.
+
+[NUMERIC] (Nov 2017 · Paper III) Operating Leverage and Financial Leverage of a firm are 3 and 2, respectively. If sales increase by 6%, then earnings before tax will rise by:
+   OPTIONS: 1) 18%  2) 12%  3) 36%  4) 30%
+   ANSWER: (3) 36%
+   WHY: Combined leverage = 3 × 2 = 6. With no change in tax rate, EBT (and EPS) changes by 6 × 6% = 36%. Trap: 18% is the change in EBIT (3 × 6%).
+
+[A-R] (Dec 2025) Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R). / Assertion (A) : New Issue of Capital is costlier than Retained Earnings. / Reason (R) : The cost of Retained Earnings is the return foregone by the shareholders on the dividend income. / In the light of the above statements, choose the most appropriate answer from the options given below :
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A)  2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)  3) (A) is correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+   WHY: New issues cost more than retained earnings because of flotation costs and underpricing (A true). R is also true (opportunity-cost concept of retained earnings) but does not explain why new issues are costlier.
+
+[A-R] (Dec 2023) Given below are two statements: one is labelled as Assertion 'A' and the other is labelled as Reason 'R'. / Assertion 'A': The private equity and venture capital ecosystem has sparked a renaissance, empowering young minds to take a bold leap. / Reason 'R': Today, startups and new business are celebrated and many are given up their established careers to follow their heart, with families standing as stalwart supporters. In The light of the above statements, choose the correct answer from the options given below:
+   OPTIONS: 1) Both 'A' and 'R' are true and 'R' is the correct explanation of 'A'.  2) Both 'A' and 'R' are true but 'R' is NOT the correct explanation at 'A'.  3) 'A' is true but 'R' is false.  4) 'A' is false but 'R' true.
+   ANSWER: (1) Both 'A' and 'R' are true and 'R' is the correct explanation of 'A'.
+   WHY: Passage-based: R (society now celebrates startups and families support career changes) explains A (PE/VC has sparked a renaissance empowering young people).
+
+[A-R] (Jun 2023) Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason R. / Assertion ‘A’: Usually manufacturing companies use sale and lease back arrangement to unlock investment in fixed assets. / Reason ‘R’: In a sale and lease back arrangement, the companies sell the asset to a leasing company, and lease it back to enjoy the uninterrupted use of asset in their business. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both A and R are true and R is the correct explanation of A.  2) Both A and R are true but R is not the correct explanation of A.  3) A is true but R is not false  4) A is false but R is true
+   ANSWER: (2) Both A and R are true but R is not the correct explanation of A.
+   WHY: Both are true: manufacturers use sale-and-leaseback to unlock cash tied in fixed assets, and in it they sell the asset and lease it back to keep using it. As per the key, R is not taken as the explanation of A.
+
+[A-R] (Dec 2019) Given below are two statements – one is labelled as Assertion A and the other is labelled as Reason R. / Assertion A: If the firm is prepared to incur increased cost on transportation, it may be in a position to reduce its inventory cost. / Reasons R: As in such a case, the firm can use the fastest mode of transport and rush the goods/stocks to the desired warehouse, unmindful of the cost of transportation. In the context of the above two statements related to logistics management, which of the following options is correct.
+   OPTIONS: 1) Both A and R are true and R is the correct explanation of A  2) Both A and R are true but R is not the correct explanation of A  3) A is true, but R is false  4) A is false, but R is true
+   ANSWER: (1) Both A and R are true and R is the correct explanation of A
+   WHY: Trade-off in logistics: spending more on faster transport lets the firm hold less inventory. R explains A.
+
+[A-R] (Dec 2014 · Paper III) Assertion (A): Investors in capital market seem to be inclined for fixed income securities. / Reason (R): Debt instruments now have active secondary market.
+   OPTIONS: 1) Assertion (A) and Reason (R) both are correct and (R) is correct explanation of (A).  2) Assertion (A) and Reason (R) both are correct, but (R) is not correct explanation of (A).  3) Assertion (A) is correct, but Reason (R) is incorrect.  4) Assertion (A) is not correct, but Reason (R) is correct.
+   ANSWER: (3) Assertion (A) is correct, but Reason (R) is incorrect.
+   WHY: Risk-averse Indian investors do favour fixed-income instruments. But India's corporate debt market has a thin, inactive secondary market, so R is false.
+
+[A-R] (Dec 2014 · Paper III) Assertion (A): Arbitrage keeps the cost of capital constant despite change in the capital structure. / Reason (R): It ensures compensating inverse change in cost of equity capital with a change in the cost of debt capital.
+   OPTIONS: 1) Assertion (A) and Reason (R) both are correct and (R) is correct explanation of (A).  2) Assertion (A) and Reason (R) are correct, but (R) is not correct explanation of (A).  3) Assertion (A) is correct, but Reason (R) is incorrect.  4) Assertion (A) is not correct, but Reason (R) is correct.
+   ANSWER: (1) Assertion (A) and Reason (R) both are correct and (R) is correct explanation of (A).
+   WHY: In the MM (no-tax) model, investors' arbitrage between levered and unlevered firms keeps the overall cost of capital constant. It does this because the gain from cheaper debt is exactly offset by a rise in the cost of equity. So R explains A.
+
+[A-R] (Dec 2018) Assertion (A): A low debt-equity ratio is generally recommended for a newly started business. / Reason (R): During the initial years of the business, debt servicing will prove to be less burdensome.
+   OPTIONS: 1) (A) is not correct but (R) is correct  2) Both (A) and (R) are correct and (R) is the correct explanation of (A)  3) (A) is correct but (R) is not correct  4) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+   ANSWER: (1) (A) is not correct but (R) is correct
+   WHY: A new business has uncertain, low earnings, so fixed interest is hardest to service in its early years. That is why low debt is advised. Note: on this logic A is correct and R is wrong, i.e. option (3). The printed key says (1).
+
+[A-R] (Jan 2017 · Paper II) Assertion (A): The primary motive of a company in using financial leverage is to magnify shareholders' return under favourable economic conditions. / Reason (R): To magnify shareholders' return, fixed-charge funds can be obtained at a cost higher than the firm's rate of return on net assets.
+   OPTIONS: 1) (A) is correct and (R) is the correct explanation of (A)  2) (A) is correct, but (R) is wrong  3) (R) is correct, but (A) is wrong  4) Both (A) and (R) are wrong
+   ANSWER: (2) (A) is correct, but (R) is wrong
+   WHY: Trading on equity raises EPS only when debt costs less than the return earned on assets. If fixed-charge funds cost more than that return, leverage hurts shareholders, so R is wrong.
+
+[A-R] (Jan 2017 · Paper III) Assertion (A): The important aspect of dividend policy is to determine the amount of earnings to be distributed to shareholders and the amount to be retained in the firm. Reasoning (R): Dividend policy of the firm has its effect on both the long-term financing and the wealth of shareholders.
+   OPTIONS: 1) (A) and (R) both are correct and (R) is the correct explanation of (A)  2) (A) and (R) both are correct, but (R) is not the correct explanation of (A)  3) (A) is correct, but (R) is wrong  4) (R) is correct, but (A) is wrong
+   ANSWER: (1) (A) and (R) both are correct and (R) is the correct explanation of (A)
+   WHY: The payout vs retention split matters because retained earnings are a source of long-term finance and the payout affects share value. So R explains why A is the key issue.
+
+[A-R] (Jun 2014 · Paper II) Assertion (A): Weighted average cost of capital should be used as a hurdle rate for accepting or rejecting a capital budgeting proposal. / Reason (R): It is because by financing in the proportions specified and accepting the project, yielding more than the weighted average required return, the firm is able to increase the market price of its stock.
+   OPTIONS: 1) Both (A) and (R) are false.  2) Both (A) and (R) are true.  3) (A) is true, while (R) is false.  4) (A) is false, while (R) is true.
+   ANSWER: (2) Both (A) and (R) are true.
+   WHY: WACC is the minimum return the firm must earn to satisfy all its investors. A project earning more than WACC (financed in the target mix) creates value and raises the share price, which is why WACC is used as the cut-off rate.
+
+[A-R] (Jun 2014 · Paper II) Assertion (A): When two or more investment proposals are mutually exclusive, ranking the proposals on the basis of IRR, NPV and PI methods may give contradictory results. / Reason (R): The contradictory results in the ranking are due to differing dimensions relating to the scale of investments, cash flow patterns and project lives.
+   OPTIONS: 1) Both (A) and (R) are true.  2) (A) is true, but (R) is a necessary condition, but not a sufficient condition.  3) Both (A) and (R) are false.  4) Both (A) and (R) are true and (R) explains the reason sufficiently.
+   ANSWER: (2) (A) is true, but (R) is a necessary condition, but not a sufficient condition.
+   WHY: NPV, IRR and PI can rank mutually exclusive projects differently, and size, timing and life differences are what trigger the conflict. But the root cause is the different reinvestment-rate assumptions (NPV at cost of capital, IRR at IRR), so R is necessary but
+
+[A-R] (Jun 2015 · Paper II) Examine the following statements and choose the correct code. / Assertion (A): American style option, compared to European style, provides more freedom to option holders in exercising the option. / Reason (R): American style option can be exercised only at a specified date which is generally the expiration date.
+   OPTIONS: 1) Both (A) and (R) are correct.  2) Both (A) and (R) are wrong.  3) (A) is correct, but (R) is wrong.  4) (A) is not correct, but (R) is correct.
+   ANSWER: (3) (A) is correct, but (R) is wrong.
+   WHY: An American option can be exercised on any day up to expiry, so it gives the holder more freedom: (A) is true. (R) describes a European option (exercise only on the expiry date), so (R) is false.
+
+[A-R] (Jun 2019) Assertion (A): According to the Net Income (NI) approach, the capital structure decision is relevant in the valuation of the firm. / Reason (R): A firm can change its total value and its overall cost of capital by changing the degree of leverage in its capital structure.
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the right explanation of (A)  2) Both (A) and (R) are correct but (R) is not the right explanation of (A)  3) Both (A) and (R) are incorrect  4) (A) is correct and (R) is not correct
+   ANSWER: (1) Both (A) and (R) are correct and (R) is the right explanation of (A)
+   WHY: Under the NI approach Kd and Ke stay constant, so using more cheap debt lowers the overall cost of capital and raises firm value. That is exactly why capital structure is relevant, so R explains A.
+
+[TWO-STATEMENT] (Dec 2014 · Paper II) Statement I: Capital structure refers to composition of long-term funds. / Statement II: These include equity share capital, preference share capital, debentures, all debts and all reserves.
+   OPTIONS: 1) Both Statements I and II are correct.  2) Statement I is correct but Statement II is incorrect.  3) Statement I is incorrect but Statement II is correct.  4) Both statements are incorrect.
+   ANSWER: (2) Statement I is correct but Statement II is incorrect.
+   WHY: Capital structure is the mix of long-term sources: equity, preference, reserves and long-term debt. Statement II is wrong because it says 'all debts', and short-term debts and current liabilities are not part of capital structure.
+
+[TWO-STATEMENT] (Dec 2018) Choose the correct code for the statements being correct or incorrect. / Statement I: An option which gives its holder the privilege of selling to the other party a fixed amount of some stock at a stated price on or before a predetermined date is known as a call option. / Statement II: An option in which the holder has the privilege of purchasing from the other party a fixed amount of some stock at a stated price on or before a predetermined date is known as a put option.
+   OPTIONS: 1) Both statements I and II are correct  2) Statement II is correct, but I is incorrect  3) Statement I is correct, but II is incorrect  4) Both statements I and II are incorrect
+   ANSWER: (4) Both statements I and II are incorrect
+   WHY: The definitions are swapped. The right to sell is a put, and the right to buy is a call, so both statements are wrong.
+
+[TWO-STATEMENT] (Dec 2018) Choose the correct code for the statements being correct or incorrect. / Statement I: FX Spot is an agreement between two parties to buy one currency against selling another currency at an agreed price for settlement on the spot date. / Statement II: The date of maturity of a forward contract is more than two business days in future.
+   OPTIONS: 1) Both statements I and II are correct  2) Statement II is correct, but I is incorrect  3) Statement I is correct, but II is incorrect  4) Both statements I and II are incorrect
+   ANSWER: (1) Both statements I and II are correct
+   WHY: A spot FX deal settles on the spot date, normally T+2. Any contract that settles later than that is a forward contract. Both statements are correct.
+
+[TWO-STATEMENT] (Dec 2018) Choose the correct code for the statements being correct or incorrect. / Statement I: When two securities' returns are perfectly positively correlated, the risk of their portfolio is just a weighted average of the individual risks. In such a case, diversification does not provide risk reduction but only risk averaging. / Statement II: Total risk of a portfolio of two risky securities can be completely eliminated when their returns are perfectly negatively correlated and their proportionate holdings are inversely related to their relative individual risks.
+   OPTIONS: 1) Both statements I and II are incorrect  2) Both statements I and II are correct  3) Statement I is correct, but II is incorrect  4) Statement II is correct, but I is incorrect
+   ANSWER: (2) Both statements I and II are correct
+   WHY: With r = +1, σp = w1σ1 + w2σ2, a plain weighted average, so there is no diversification benefit. With r = −1, choosing w1 = σ2/(σ1 + σ2), so weights move inversely to risk, makes σp = 0. Both are correct.
+
+[TWO-STATEMENT] (Jun 2015 · Paper III) Statement I: Working capital leverage measures the responsiveness of Return on Equity for changes in current assets. / Statement II: When the annual demand for an item is 3200 units, unit cost Rs. 6, inventory carrying charges 25% p.a. and cost of one procurement Rs. 150, the economic ordering quantity would be 700 units.
+   OPTIONS: 1) Both statements are correct  2) Both statements are incorrect  3) Statement I is correct and Statement II is incorrect  4) Statement I is incorrect and Statement II is correct
+   ANSWER: (2) Both statements are incorrect
+   WHY: Working capital leverage measures how return on capital employed (ROI), not return on equity, responds to changes in current assets, so I is wrong. EOQ = √(2 × 3200 × 150 / (6 × 0.25)) = √(9,60,000/1.5) = √6,40,000 = 800 units, not 700, so II is wrong.
+
+[MULTI-STATEMENT] (Dec 2024) Identify correct statements from the following regarding the Time Value of Money. / A. The interest which may be earned/saved on the money held at present underlines the concept of time value of money. / B. The money which is receivable at present has less value than the money receivable in the future. / C. The relationship that exists between the value of money receivable at present and the value of money receivable in the future is referred to as the time value of money. / D. Value of money receivable at present = value of money receivable in the future - Time value of money / E. Future value of money is the value of money held presently at some given future time at a given rate of interes
+   OPTIONS: 1) B and D Only  2) A, C, and E Only  3) B, C, and D Only  4) C, D, and E Only
+   ANSWER: (2) A, C, and E Only
+   WHY: A, C and E are correct. B is reversed (money today is worth MORE than money in future). D is not a valid relation (PV = FV/(1 + r)ⁿ).
+
+[MULTI-STATEMENT] (Jun 2026) According to Modigliani and Miller hypothesis without taxes related to capital structure, which of the following statements are correct? / A. The division of capital between debt and equity determines the value of the firm. / B. Value of the firm is determined by its earning capacity. / C. Value of the firm is independent of its capital structure. / D. Cost of equity rises with leverage. / E. Payment of dividend would increase the value of the firm. / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) C, D and E only.  2) A, B and C only.  3) A, C and D only.  4) B, C and D only.
+   ANSWER: (4) B, C and D only.
+   WHY: MM (no taxes): firm value depends on its earning capacity (operating income) and risk class (B), not on the debt-equity mix (C, so A is wrong); as leverage rises, cost of equity rises enough to offset cheaper debt (D). Dividend policy is irrelevant in MM, so E
+
+[MULTI-STATEMENT] (Sep 2026 RE) Which of the following statements are incorrect regarding the Walter Model of dividend policy? / A. The Walter Model shows the relationship between dividend policies and common stock prices. / B. According to the Walter Model, dividend policy is based solely on the firm's earnings per share (EPS). / C. The Walter Model assumes that the internal rate of return (r) and the cost of capital (Ke) are constant. / D. The Walter Model assumes that the firm can use both retained earnings and external finance for new investment opportunities. / E. The Walter Model assumes the firm has perpetual or infinite life. / Choose the correct answer from the options given below:
+   OPTIONS: 1) B and D Only  2) A, B, and C Only  3) A, C, and E Only  4) C, D, and E Only
+   ANSWER: (1) B and D Only
+   WHY: Walter's model links dividend policy to share price (A correct) and assumes constant r and Ke (C correct) and an infinite life (E correct). B is incorrect — the policy depends on the relation between r and Ke, not on EPS alone. D is incorrect — Walter assumes 
+
+[DIRECT] (Dec 2025) Which one of the followings is not an external technique of Foreign Exchange Risk Management?
+   OPTIONS: 1) Forward Contracts  2) Currency Futures  3) Netting  4) Swaps
+   ANSWER: (3) Netting
+   WHY: External techniques use market contracts: forwards, futures, options, swaps, money-market hedges. Netting, matching, leading & lagging, invoicing are INTERNAL techniques.
+
+[DIRECT] (Dec 2025) An infinite series of equal cash flow occurring at regular time interval is known as :
+   OPTIONS: 1) An Annuity  2) An Annuity Due  3) Perpetuity  4) Future Value
+   ANSWER: (3) Perpetuity
+   WHY: Perpetuity = an infinite series of equal cash flows; PV = CF/r. An annuity is a finite series of equal cash flows.
+
+[DIRECT] (Dec 2025) Which of following is a measure of relative risk and is calculated by dividing the standard deviation by its expected value ?
+   OPTIONS: 1) Variance  2) Coefficient of Variance  3) Co-Variance  4) Geometric Mean
+   ANSWER: (2) Coefficient of Variance
+   WHY: Coefficient of variation = σ/expected value (mean) — a relative measure of risk per unit of return, used to compare projects/securities of different sizes.
+
+[DIRECT] (Dec 2025) Which one of the followings is not a method of New Issues ?
+   OPTIONS: 1) Public Issue through Prospectus  2) Right Issue  3) Bonus Issue  4) Book Building
+   ANSWER: (3) Bonus Issue
+   WHY: Methods of new issue: public issue (prospectus), offer for sale, private placement, rights issue, book building. A bonus issue is a capitalisation of reserves — no new money is raised.
+
+[DIRECT] (Jun 2025) Which of the following are the discounted cash flow techniques of capital budgeting? / A. Payback Period / B. Accounting rate of return (ARR) / C. Net Present Value (NPV) / D. Internal Rate of Return (IRR) / E. Profitability Index / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, C, D Only  2) B, C, E Only  3) C and D Only  4) C, D and E Only
+   ANSWER: (4) C, D and E Only
+   WHY: DCF techniques consider time value of money: NPV, IRR, Profitability Index, Discounted Payback. Payback and ARR are non-DCF (traditional).
+
+[DIRECT] (Jun 2025) What is the main advantage of raising capital through venture capital?
+   OPTIONS: 1) To avoid giving up ownership or control  2) To access expertise and guidance from investors  3) To get the fund for a very long term  4) To get a low-cost funding
+   ANSWER: (2) To access expertise and guidance from investors
+   WHY: Case passage: besides funds, venture capitalists bring expertise, mentoring and networks — the main advantage (at the cost of some ownership).
+
+[DIRECT] (Jun 2025) What would be the main concern for the company if it has to issue green bonds for financing?
+   OPTIONS: 1) High interest rate  2) Less repayment period  3) Limited investor demand due to niche market  4) Government restriction
+   ANSWER: (3) Limited investor demand due to niche market
+   WHY: Case passage: green bonds are a niche product, so the main concern is limited investor demand.
+
+[DIRECT] (Jun 2025) Which of the following is a primary function of financial markets in the economy?
+   OPTIONS: 1) Facilitating buying and selling of financial instruments  2) Offering financial advice to individual investors  3) Providing loan without collateral  4) Increasing revenues for the Government
+   ANSWER: (1) Facilitating buying and selling of financial instruments
+   WHY: The primary function of financial markets is to facilitate buying and selling of financial instruments — mobilising savings and price discovery.
+
+[DIRECT] (Jun 2025) In a volatile stock market, how can the company reduce financing risk when raising funds through equity?
+   OPTIONS: 1) Issue share only when market is at peak  2) Raise funds through long term bonds only  3) Reduce dividend payout to increase internal funds  4) Diversify source of funds by combining debt and equity financing
+   ANSWER: (4) Diversify source of funds by combining debt and equity financing
+   WHY: Case passage: in volatile equity markets, diversifying sources (mix of debt and equity) reduces financing risk.
+
+[DIRECT] (Jun 2025) The company is considering corporate bonds as a funding option. Which factor is most likely to affect the interest rate of bond?
+   OPTIONS: 1) The number of projects completed by the company  2) The interest rate on Government securities  3) The credit rating of the bond  4) The level of Foreign Direct Investment
+   ANSWER: (3) The credit rating of the bond
+   WHY: Bond interest (coupon/yield) is mainly determined by the credit rating of the bond — lower rating, higher interest.
+
+[DIRECT] (Jun 2024) Which of the following are the assumptions of Gordon's dividend-capitalization model? / A. No taxes / B. Cost of capital is less than the growth rate / C. No internal financing / D. Constant retention / E. Constant cost of capital / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B & D only  2) B, C & E only  3) A, C & D only  4) A, D & E only
+   ANSWER: (4) A, D & E only
+   WHY: Gordon's model assumes: all-equity firm, no external financing, constant return r and cost of capital k (k > g), constant retention ratio, no taxes, perpetual life. "Cost of capital less than growth rate" is the opposite (must be k > br).
+
+[DIRECT] (Jun 2024) Which one of the following theory of capital structure discusses Arbitrage Process?
+   OPTIONS: 1) Traditional Approach  2) Modigliani and Miller (MM) Approach  3) Net Operating Income (NOI) Approach  4) Net Income (NI) Approach
+   ANSWER: (2) Modigliani and Miller (MM) Approach
+   WHY: Modigliani–Miller (1958) use the arbitrage process: two identical firms differing only in leverage cannot have different values, because investors would switch (home-made leverage) until values equalise.
+
+[DIRECT] (Jun 2024) For the purpose of taking Capital Budgeting Decisions in respect of a company in India, following are taken into consideration in computing cash flows in the terminal year of the project: / A. Tax loss on short-term capital gains / B. Tax loss on short-term capital loss / C. Release of net working capital / D. Tax saving on short-term capital loss / E. Tax saving on short-term capital gains / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, C & D only  2) B, C & E only  3) C & E only  4) B & E only
+   ANSWER: (1) A, C & D only
+   WHY: Terminal-year cash flows include: release of net working capital, salvage value, and the tax effect on its sale — tax LOSS (outflow) on short-term capital gain and tax SAVING on short-term capital loss. A, C, D.
+
+[DIRECT] (Jun 2024) Which of the following is NOT the assumption of Baumol's model of cash management?
+   OPTIONS: 1) The firm is unable to forecast its cash needs with certainty  2) The opportunity cost of holding cash is known  3) The firm will incur the same transaction cost whenever it converts securities to cash  4) The firm's cash payments occur uniformly over a period of time
+   ANSWER: (1) The firm is unable to forecast its cash needs with certainty
+   WHY: Baumol's model (EOQ applied to cash) assumes cash needs are known WITH CERTAINTY, uniform payments, known opportunity cost and a fixed cost per conversion. Uncertain cash flows are handled by the Miller–Orr model.
+
+[DIRECT] (Dec 2023) Which of the following theories of capital structure articulates that a firm borrows up to the point where the tax benefit from extra debt is exactly equal to the cost that comes from the increased probability of financial distress?
+   OPTIONS: 1) The static theory  2) Net income approach  3) Modigliani-Miller theory  4) Net operating income approach
+   ANSWER: (1) The static theory
+   WHY: Static trade-off theory: a firm borrows until the marginal tax benefit of debt equals the marginal expected cost of financial distress/bankruptcy.
+
+[DIRECT] (Dec 2023) When a target company makes a counter bid for the stock of the bidder, the defensive strategy in reference is called?
+   OPTIONS: 1) Greenmail  2) Poison pill  3) Pacman defense  4) Golden parachute
+   ANSWER: (3) Pacman defense
+   WHY: Pac-Man defence: the target company turns around and bids for the shares of the bidder. Greenmail = buying back shares at a premium; poison pill = making the target unattractive; golden parachute = big exit payments to managers.
+
+[DIRECT] (Dec 2023) Which one of the following instruments is often used to protect the value of a foreign currency denominated transaction?
+   OPTIONS: 1) Forward contract  2) Forward swap  3) Forward hedge  4) Forward premium
+   ANSWER: (3) Forward hedge
+   WHY: A forward hedge (locking the rate with a forward contract) protects the home-currency value of a foreign-currency-denominated transaction (as per key).
+
+[DIRECT] (Dec 2023) Which of the following ratios are critically significant for an investor? / a. Debt-Equity ratio / b. Price-Earning ratio / c. Dividend yield / d. Asset turnover ratio / e. Debtor turnover ratio / Choose the correct answer from the options given below:
+   OPTIONS: 1) a, b and c only  2) d and e only  3) b, c and d only  4) a, d and e only
+   ANSWER: (1) a, b and c only
+   WHY: Investors focus on the debt-equity ratio (financial risk), P/E ratio (valuation) and dividend yield (return). Asset and debtor turnover are management efficiency ratios.
+
+[DIRECT] (Dec 2023) In the recent years, the focus of private equity and venture capital in India, has been on
+   OPTIONS: 1) Self-reliance  2) Job creation  3) Inclusive growth  4) Value creation
+   ANSWER: (4) Value creation
+   WHY: Passage-based: the recent focus of PE/VC in India has been on value creation.
+
+[DIRECT] (Dec 2023) The principles of responsible investing to which private equity and venture capital industry is committed have resulted in which of the following outcomes for the Indian economy? / a. Democratic decentralization / b. Balanced regional growth / c. Inclusive and equitable economy / d. Larger export orientation / e. Earned the trust of global investors / Choose the correct answer from the options given below:
+   OPTIONS: 1) b and c only  2) a and d only  3) c and e only  4) b, c and only
+   ANSWER: (3) c and e only
+   WHY: Passage-based: responsible-investing principles have helped build an inclusive, equitable economy and earned the trust of global investors.
+
+[DIRECT] (Dec 2023) Which of following, according to the passage, have made India an attractive destination for investments? / a. Startup India program / b. Make in India program / c. Goods and Services Tax facilitation / d. Alternative Investment funds / e. Standup India program / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) a, b and c only  2) a, c and d only  3) a, d and e only  4) c, d and e only
+   ANSWER: (2) a, c and d only
+   WHY: Passage-based: Startup India, GST facilitation and Alternative Investment Funds made India attractive for investment.
+
+[DIRECT] (Dec 2023) According to the passage, which of the following is now being accepted as a way of life and livelihood?
+   OPTIONS: 1) PE/VC ecosystem  2) Risk and uncertainty  3) Innovation and achievement  4) Entrepreneurship
+   ANSWER: (4) Entrepreneurship
+   WHY: Passage-based: entrepreneurship is now accepted as a way of life and livelihood.
+
+[DIRECT] (Jun 2023) From the followings which is an uncommon feature of Private Equity and Venture Capital?
+   OPTIONS: 1) Both invest in companies that are not able to or ready to gain capital from the public  2) Their investment is used for financial or operating restructuring of the investor companies  3) They are set up an independent pool of capital contributed by institutions or the high-net-worth individuals  4) Their activities are subject to few regulations
+   ANSWER: (2) Their investment is used for financial or operating restructuring of the investor companies
+   WHY: PE and VC both invest in unlisted firms, are pools from institutions/HNIs and are lightly regulated. Using funds for financial/operational restructuring is typical of PE (buyouts), not VC — so it is not a common feature.
+
+[DIRECT] (Jun 2023) The optimal capital budget of a firm is reflected by intersection point of:
+   OPTIONS: 1) Security market line and capital market line  2) Weighted average cost of capital curve and marginal cost of capital curve  3) Investment opportunity curve and marginal cost of capital curve  4) Weighted average cost of capital curve and investment opportunity curve.
+   ANSWER: (3) Investment opportunity curve and marginal cost of capital curve
+   WHY: Optimal capital budget is where the Investment Opportunity Schedule (IOS) intersects the Marginal Cost of Capital (MCC) schedule.
+
+[DIRECT] (Dec 2019) Which two of the following statements are true? / (a) Pay-back period method considers all cash flows of a project / (b) Pay-back period method concerns more with the recovery of cost than profitability / (c) Net Present Value represents net addition to the wealth of shareholders / (d) Accounting Rate of Return method incorporates risk as well as time vale of money / Choose the correct option from those below: Codes
+   OPTIONS: 1) (a) and (b)  2) (a) and (d)  3) (b) and (c)  4) (b) and (d)
+   ANSWER: (3) (b) and (c)
+   WHY: Payback concentrates on cost recovery, not profitability (b), and NPV represents net addition to shareholders' wealth (c). Payback ignores cash flows after the payback period; ARR ignores time value of money.
+
+[DIRECT] (Dec 2019) Which two of the following statements are true? / (a) Transaction exposure is inherent in all foreign currencies denominated contractual transactions / (b) Transaction exposure relates to the change in accounting income and balance sheet statements caused by change in exchange rate / (c) Economic exposure has an impact on the valuation of a firm / (d) Operating exposure does not have any impact on the firm’s future operating revenues or future operating costs Choose your answer from the following options:
+   OPTIONS: 1) (a) and (b) only  2) (b) and (c) only  3) (b) and (d) only  4) (a), (b) and (c) only
+   ANSWER: (4) (a), (b) and (c) only
+   WHY: Transaction exposure arises in all foreign-currency contractual transactions (a); b describes translation (accounting) exposure — the key accepts it; economic exposure affects firm value (c). Operating exposure DOES affect future revenues and costs.
+
+[DIRECT] (Dec 2019) Which of the following statements are correct? / (a) Dividend payout ratio refers to that portion of total earnings which is distributed among equity shareholders of the company / (b) ‘Bird in hand’ argument is given by Gordon’s model / (c) MM Model suggest that dividend payment is very relevant for value of the firm / (d) Walter’s Model suggests that dividend payment does not affect the market price of the share Select the correct answer using the codes given below. Codes
+   OPTIONS: 1) (a) and (b)  2) (a) and (c)  3) (b) and (c)  4) (c) and (d)
+   ANSWER: (1) (a) and (b)
+   WHY: Payout ratio = share of earnings distributed (a ✔); "bird-in-hand" argument is Gordon's (b ✔). MM says dividends are IRRELEVANT; Walter says dividends DO affect price.
+
+[DIRECT] (Dec 2019) Under which of the following approaches, the cost of equity is assumed to increase linearly with leverage, i.e., the average cost of capital remains constant with increased use of leverage?
+   OPTIONS: 1) Net Operating Income Approach  2) Net Income Approach  3) Traditional Approach  4) Walter Approach
+   ANSWER: (1) Net Operating Income Approach
+   WHY: Net Operating Income approach (Durand; base of MM): as leverage rises, cost of equity rises linearly so that WACC and firm value remain constant.
+
+[DIRECT] (Dec 2024) Beta Company Ltd issued 10% perpetual debt of ₹1,00,000. The company’s tax rate is 50%. Determine the cost of capital (before tax as well as after tax) assuming the debt is issued at a 10% premium.
+   OPTIONS: 1) Before tax cost = 9.09% and after tax cost = 4.54%  2) Before tax cost = 4.54% and after tax cost = 9%  3) Before tax cost = 9.90% and after tax cost = 4.45%  4) Before tax cost = 10.09% and after tax cost = 5.54%
+   ANSWER: (1) Before tax cost = 9.09% and after tax cost = 4.54%
+   WHY: Net proceeds = 1,10,000 (10% premium). Interest = 10,000. Kd (before tax) = 10,000/1,10,000 = 9.09%. After tax = 9.09% × (1 − 0.5) = 4.54%.
+
+[DIRECT] (Dec 2024) Which one of the following refers to the firm's investment in current assets?
+   OPTIONS: 1) Gross Working Capital  2) Net Working Capital  3) Gross Current Liabilities  4) Operating Cycle
+   ANSWER: (1) Gross Working Capital
+   WHY: Gross working capital = total investment in current assets. Net working capital = CA − CL.
+
+[DIRECT] (Dec 2024) Which of the following points are considered as factors determining the working capital of a firm? / A. Basic nature of Business / B. Business cycle fluctuations / C. Credit Policy of the firm / D. Long-term source of finance / E. Employee Skills / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, and D Only  2) B, C, and D Only  3) A, B, and C Only  4) D and E Only
+   ANSWER: (3) A, B, and C Only
+   WHY: Factors determining working capital: nature of business, business cycle fluctuations, credit policy, production cycle, seasonality, growth. Long-term finance sources and employee skills are not determinants.
+
+[DIRECT] (Dec 2024) Which one of the following refers to the composition of long-term funds such as debentures, long-term borrowing, preference shares, and equity shares in the capitalization of a company?
+   OPTIONS: 1) Cost of Capital  2) Capital Budgeting  3) Working Capital  4) Capital Structure
+   ANSWER: (4) Capital Structure
+   WHY: Capital structure = the mix of long-term sources: equity, preference capital, debentures and long-term loans. Financial structure includes short-term sources as well.
+
+[DIRECT] (Jun 2026) Consider the following statements about bond portfolio management. / A. An increase in interest rates will result in a decrease in value of bond price. / B. Duration is the weighted average life of a bond. / C. Convexity can be measured with the help of second derivative of price with respect to the yield. / D. An increase in interest rates will result in an increase in value of bond price. / E. Liquidity risk arises due to increase in exchange rates. / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) B, D and E  2) A, C and D  3) C, D and E  4) A, B and C
+   ANSWER: (4) A, B and C
+   WHY: Bond prices move inversely to interest rates (A true, D false). Duration is the weighted average time to receive a bond's cash flows (B). Convexity is measured by the second derivative of price with respect to yield (C). Liquidity risk is about ease of selling
+
+[DIRECT] (Jun 2026) Where are the main competitors of Shiva Ltd. based?
+   OPTIONS: 1) South Korea  2) Japan  3) France  4) Germany
+   ANSWER: (1) South Korea
+   WHY: The passage says Shiva Ltd.'s major competitors are firms in South Korea and Taiwan. Of the options given, only South Korea appears. Japan, France and Germany are not mentioned.
+
+[DIRECT] (Jun 2026) Why Shiva Ltd. would be exposed to foreign exchange rate risk?
+   OPTIONS: 1) This is about to start a new business.  2) It is going to operate in the International market.  3) It is a non-banking financial company.  4) It is operating in the domestic market.
+   ANSWER: (2) It is going to operate in the International market.
+   WHY: Shiva Ltd. must operate in the international market to stay in business. Its export earnings and import payments in foreign currency will change in rupee value as exchange rates move. The passage says this exposure can be hedged with forward and futures contra
+
+[DIRECT] (Dec 2014 · Paper II) Cash Flow Management involves: / I. Lock-box system / II. Marketable securities / III. Playing the float / IV. Concentration Bank Account
+   OPTIONS: 1) I, II and III only  2) II, III and IV only  3) I, III and IV only  4) I, II and IV only
+   ANSWER: (3) I, III and IV only
+   WHY: Lock-box systems and concentration banking speed up collections, and playing the float slows down disbursements. All three manage cash flows. Marketable securities are where surplus cash is invested, which is a separate decision.
+
+[DIRECT] (Dec 2014 · Paper II) Dividend capitalisation model was developed by
+   OPTIONS: 1) Ezra Solomon  2) Myron J. Gordon  3) James E. Walter  4) Merton H. Miller and Franco Modigliani
+   ANSWER: (2) Myron J. Gordon
+   WHY: Gordon's model values a share as the present value of its growing dividend stream, P = D1/(ke − g). That's why it is called the dividend capitalisation model. Walter and MM have their own separate dividend models.
+
+[DIRECT] (Dec 2014 · Paper III) Secondary market intermediaries for corporate securities in India are / I. Investors / II. Jobbers / III. Brokers and sub-brokers / IV. Portfolio consultants
+   OPTIONS: 1) I, II and III only  2) II, III and IV only  3) II and III only  4) III and IV only
+   ANSWER: (2) II, III and IV only
+   WHY: Intermediaries stand between buyers and sellers: jobbers, brokers and sub-brokers, and portfolio consultants or managers. Investors are the principals themselves, not intermediaries.
+
+[DIRECT] (Dec 2014 · Paper III) The type of lease requiring an agreement between the financier and lessor is known as
+   OPTIONS: 1) Financial lease  2) Sale and lease back  3) Leveraged lease  4) Operating lease
+   ANSWER: (3) Leveraged lease
+   WHY: A leveraged lease has three parties. The lessor puts in part of the asset's cost and borrows the rest from a financier (lender), so there is a separate agreement between the lessor and the financier.
+
+[DIRECT] (Dec 2014 · Paper III) Underwriters of the security issues are required to
+   OPTIONS: 1) Purchase the securities underwritten  2) Work as agent of the company for marketing the securities  3) Manage the issues of the securities  4) Take up securities not subscribed by investors
+   ANSWER: (4) Take up securities not subscribed by investors
+   WHY: Underwriting is a guarantee: if the public doesn't fully subscribe the issue, the underwriter must take up the unsubscribed portion. It does not buy the whole issue outright, and managing the issue is the lead manager's job.
+
+[DIRECT] (Dec 2014 · Paper III) The optimum capital structure of a company is planned as per considerations of / I. Profitability / II. Solvency / III. Marketability of shares / IV. Control
+   OPTIONS: 1) I, II and IV only  2) II, III and IV only  3) I and II only  4) III and IV only
+   ANSWER: (2) II, III and IV only
+   WHY: The key treats solvency (risk), marketability of securities and control as the planning considerations. Note: most texts also list profitability (and flexibility) as a core factor in capital structure, so (A) is arguably better; the printed key says (B).
+
+[DIRECT] (Dec 2014 · Paper III) Insufficient working capital in any enterprise may also result into / I. Failure to adapt to changes / II. Overcapitalisation / III. Reduced availability of trade and cash discounts / IV. Reduced volume of production and sales
+   OPTIONS: 1) I, II and III only  2) I, III and IV only  3) II and III only  4) I and IV only
+   ANSWER: (2) I, III and IV only
+   WHY: Too little working capital means the firm can't respond to opportunities, misses cash discounts and cuts production and sales. Overcapitalisation is linked to excess or idle funds, not a shortage.
+
+[DIRECT] (Dec 2015 · Paper II) The term 'capital structure' implies:
+   OPTIONS: 1) Share Capital + Reserves + Long-Term Debts  2) Share Capital + Long and Short-Term Debts  3) Share Capital + Long-Term Debts  4) Equity and Preference Share Capital
+   ANSWER: (1) Share Capital + Reserves + Long-Term Debts
+   WHY: Capital structure is the mix of long-term funds: owners' funds (equity and preference capital plus reserves and surplus) and long-term debt. Short-term liabilities are excluded, and reserves must be included.
+
+[DIRECT] (Dec 2015 · Paper II) "Dividend is not relevant in determining the value of the company". Who among the following held this opinion?
+   OPTIONS: 1) J.E. Walter  2) Ezra Soloman  3) Modigliani-Miller  4) M.J. Gordon
+   ANSWER: (3) Modigliani-Miller
+   WHY: Modigliani and Miller (1961) argued that, in perfect markets, a firm's value depends on its earning power and investment policy, not on how it splits earnings between dividends and retention. Walter and Gordon held that dividends are relevant.
+
+[DIRECT] (Dec 2015 · Paper II) The formula Q/2 (× carrying cost per unit) is used to compute the:
+   OPTIONS: 1) Total ordering cost  2) Total carrying cost  3) Opportunity cost  4) Re-order point
+   ANSWER: (2) Total carrying cost
+   WHY: Q/2 is the average inventory when stock falls steadily from Q to zero. Multiplying it by the carrying cost per unit gives the total carrying cost. Total ordering cost is (A/Q) × O instead.
+
+[DIRECT] (Dec 2015 · Paper II) Financial Leverage is measured by:
+   OPTIONS: 1) EBIT / EAT  2) EAIT / EBT  3) EBIT / EBT  4) C / EBIT
+   ANSWER: (2) EAIT / EBT
+   WHY: Degree of financial leverage = EBIT / EBT (EBIT / (EBIT − interest)), which is the third option. C / EBIT (contribution / EBIT) is operating leverage. Note: the correct measure is EBIT/EBT (option 3); the printed key says (2).
+
+[DIRECT] (Dec 2015 · Paper III) Which of the following characterises the early stage financial crises?
+   OPTIONS: 1) Falling the price of residential properties  2) Excessive euphoria about the future price of certain assets  3) Excessive pessimism about future assets price  4) Stagnating share price
+   ANSWER: (2) Excessive euphoria about the future price of certain assets
+   WHY: Crises usually start with a boom: over-optimism (euphoria) about future asset prices drives speculation and a bubble. Falling prices and pessimism come later, when the bubble bursts.
+
+[DIRECT] (Dec 2015 · Paper III) From investor's point of view, the cost of capital is:
+   OPTIONS: 1) Interest Rate  2) Market Value  3) Yield of Capital Sacrifice  4) Stock Exchange Value
+   ANSWER: (3) Yield of Capital Sacrifice
+   WHY: For an investor, cost of capital is the minimum return they expect for giving up the use of their money, i.e. the yield on the capital they sacrifice (their opportunity cost). For the firm, the same figure is the cost of raising funds.
+
+[DIRECT] (Dec 2015 · Paper III) Formula for net cash inflow of a project is:
+   OPTIONS: 1) Sales – Operating Expenses – Interest – Tax  2) Sales – Operating Expenses  3) Net Profit after tax + Depreciation  4) Gross Profit + Depreciation
+   ANSWER: (3) Net Profit after tax + Depreciation
+   WHY: In capital budgeting, CFAT = profit after tax + depreciation (and other non-cash charges). Depreciation is added back because it is deducted to calculate tax but involves no cash outflow.
+
+[DIRECT] (Dec 2015 · Paper III) Concentration Banking is a method of:
+   OPTIONS: 1) Decentralised collection  2) Centralised collection  3) Direct collection  4) Payment only through cheques
+   ANSWER: (1) Decentralised collection
+   WHY: In concentration banking, customers pay into local collection centres or branches in many places. Surplus funds are then moved to a central concentration bank. Because collection happens at many local points, it is a decentralised collection system that speeds
+
+[DIRECT] (Dec 2015 · Paper III) A firm with high operating leverage has:
+   OPTIONS: 1) Low fixed cost in its production process  2) High variable cost in its production process  3) High fixed cost in its production process  4) Low variable cost in its production process
+   ANSWER: (3) High fixed cost in its production process
+   WHY: Operating leverage comes from fixed operating costs (DOL = contribution / EBIT). The higher the share of fixed costs, the more EBIT swings with sales. Low variable cost often goes with it, but fixed cost is what defines it.
+
+[DIRECT] (Dec 2015 · Paper III) Consider the following characteristics: / (a) High risk high return opportunity / (b) Small and medium size enterprise / (c) Private equity stakes in start-ups / (d) Investment fund The above attributes are found in:
+   OPTIONS: 1) Mutual Funds  2) Venture Capital Funds  3) Qualified Institutional Buyers  4) Domestic Institutional Investors
+   ANSWER: (2) Venture Capital Funds
+   WHY: Venture capital funds pool money and take equity stakes in young, small or medium start-ups that carry high risk but could earn high returns. Now: SEBI regulates them as Category I AIFs under the AIF Regulations, 2012.
+
+[DIRECT] (Dec 2018) Combined leverage can be used to measure the relationship between
+   OPTIONS: 1) Sales and EPS  2) PAT and EPS  3) EBIT and EPS  4) Sales and EBIT
+   ANSWER: (1) Sales and EPS
+   WHY: Combined leverage = operating leverage × financial leverage. It shows how much EPS changes for a given change in sales. Operating leverage links sales to EBIT, and financial leverage links EBIT to EPS.
+
+[DIRECT] (Dec 2018) Which of the following sources of finance has an implicit cost of capital?
+   OPTIONS: 1) Equity share capital  2) Preference share capital  3) Debentures  4) Retained earnings
+   ANSWER: (4) Retained earnings
+   WHY: Retained earnings involve no payment, but they carry an opportunity cost: the return shareholders could have earned had the profits been paid out and invested elsewhere. That opportunity cost is an implicit cost. Debentures and preference shares carry explicit
+
+[DIRECT] (Dec 2018) Merger of two companies under the Board for Industrial and Financial Reconstruction (BIFR) supervision is known as
+   OPTIONS: 1) Offer for sale  2) Negotiated merger  3) Reverse merger  4) Arranged merger
+   ANSWER: (4) Arranged merger
+   WHY: An arranged merger is one put together by BIFR (under SICA, 1985) to revive a sick company by merging it with a healthy one. A negotiated merger is agreed directly between the managements. Now (FY 2025-26): SICA was repealed and BIFR dissolved in 2016; sick co
+
+[DIRECT] (Dec 2018) Which of the following variables is not known in Internal Rate of Return method of capital budgeting?
+   OPTIONS: 1) Life of the project  2) Discount rate  3) Amount of cash outflows  4) Amount of cash inflows
+   ANSWER: (2) Discount rate
+   WHY: IRR is the unknown discount rate that makes the NPV of the known inflows and outflows over the project's life equal to zero. You solve for the rate; it is not given in advance.
+
+[DIRECT] (Dec 2018) Which of the following is not a method of preparation of cash budget?
+   OPTIONS: 1) Adjusted Net Income method  2) Proforma Balance Sheet method  3) Cash Cycle method  4) Receipts and Payments method
+   ANSWER: (2) Proforma Balance Sheet method
+   WHY: The key treats the pro-forma balance sheet as a separate forecasting tool rather than a way to prepare the cash budget. Note: most texts list the receipts and payments method, the adjusted net income (adjusted P&L) method and the balance sheet method, so "Cash
+
+[DIRECT] (Dec 2018) Which of the following statements is/are true? / (i) Tax-shield on depreciation and interest is an important variable both for the lessor and the lessee. / (ii) Lease transactions in India are governed by the Lease Act. / (iii) A lessee should evaluate the lease option against the buying option. / (iv) As per AS-19, a financial lease is shown in the balance sheet of the lessee as an asset.
+   OPTIONS: 1) (i), (iii) and (iv)  2) Only (ii)  3) (ii), (iii) and (iv)  4) (i) and (iv)
+   ANSWER: (1) (i), (iii) and (iv)
+   WHY: India has no separate "Lease Act"; leases fall under general contract law, so (ii) is false. Tax shields affect both parties, lease-or-buy analysis is standard for a lessee, and AS-19 makes the lessee show a finance-lease asset. Now (FY 2025-26): Ind AS 116 co
+
+[DIRECT] (Dec 2018) Which of the following statements are false? / (i) Capital profits can never be distributed as dividends to the shareholders. / (ii) Dividends are paid out of profits and, therefore, do not affect the liquidity position of the firm. / (iii) Every company should follow the policy of low dividend payment. / (iv) Walter's model suggests that dividend payment does not affect the market price of the share.
+   OPTIONS: 1) (iii) and (iv)  2) (ii), (iii) and (iv)  3) (i), (ii), (iii) and (iv)  4) (i), (ii) and (iii)
+   ANSWER: (3) (i), (ii), (iii) and (iv)
+   WHY: All four are false. Realised capital profits can be paid out if the articles allow. Dividends are paid in cash, so they reduce liquidity. No single payout policy suits every firm. Walter's model says dividends do affect share price unless r = k.
+
+[DIRECT] (Jan 2017 · Paper II) Debt financing is a cheaper source of finance because of:
+   OPTIONS: 1) Time value of money  2) Rate of interest  3) Tax deductibility of interest  4) Dividends are not payable to lenders
+   ANSWER: (3) Tax deductibility of interest
+   WHY: Interest is a deductible expense, so after-tax cost of debt = kd × (1 – t), which makes debt cheaper than equity whose dividends are paid out of after-tax profit.
+
+[DIRECT] (Jan 2017 · Paper II) Which of the following is not true with reference to capital budgeting?
+   OPTIONS: 1) Capital budgeting is related to asset replacement decisions  2) Cost of capital is equal to minimum required rate of return  3) Timing of cash flows is relevant  4) Existing investment in a project is not treated as sunk cost
+   ANSWER: (4) Existing investment in a project is not treated as sunk cost
+   WHY: Money already spent cannot be recovered whatever we decide, so it is a sunk cost and is ignored. The other statements are true.
+
+[DIRECT] (Jan 2017 · Paper II) Which of the following statements is not correct?
+   OPTIONS: 1) The cost of capital is the required rate of return to ascertain the value of the firm  2) Different sources of funds have a specific cost of capital related to that source only  3) Cost of capital does not comprise any risk premium  4) Cost of capital is basic data for NPV technique
+   ANSWER: (3) Cost of capital does not comprise any risk premium
+   WHY: Cost of capital = risk-free rate + business risk premium + financial risk premium. Saying it has no risk premium is wrong.
+
+[DIRECT] (Jan 2017 · Paper III) In the certainty-equivalent approach, risk-adjusted cash flows are discounted at:
+   OPTIONS: 1) Accounting Rate of Return  2) Internal Rate of Return  3) Hurdle Rate  4) Risk-free Rate
+   ANSWER: (4) Risk-free Rate
+   WHY: Risk is already removed by turning cash flows into certainty equivalents, so they are discounted at the risk-free rate. Using a risk-adjusted rate would count risk twice.
+
+[DIRECT] (Jan 2017 · Paper III) 'That personal leverage can replace corporate leverage' is assumed by:
+   OPTIONS: 1) Traditional Approach  2) M M Model  3) Net Income Approach  4) Net Operating Income Approach
+   ANSWER: (2) M M Model
+   WHY: Modigliani–Miller assume investors can borrow on the same terms as firms (homemade leverage). This allows arbitrage, which keeps firm value independent of capital structure.
+
+[DIRECT] (Jan 2017 · Paper III) Which of the following correctly depicts the difference between a merger and an acquisition of stock?
+   OPTIONS: 1) An acquisition of stock results in the total absorption of a firm whereas a merger does not  2) In case of a merger, the firm can deal directly with the shareholders of the acquired firm but not in case of acquisition of stock  3) Shareholders of the target firm vote by their response to a tender offer in an acquisition of stock but cast a formal vote in a merger  4) A formal vote by the acquired firm's shareholders is required for an acquisition of stock but not for a merger
+   ANSWER: (3) Shareholders of the target firm vote by their response to a tender offer in an acquisition of stock but cast a formal vote in a merger
+   WHY: In a stock acquisition (tender offer) the bidder deals directly with target shareholders, who 'vote' by selling or not; a merger needs a formal shareholder vote. A merger, not a stock purchase, means total absorption.
+
+[DIRECT] (Jan 2017 · Paper III) A lease which includes a third party (a lender) is known as:
+   OPTIONS: 1) Direct lease  2) Sales and lease-back  3) Leveraged lease  4) Inverse lease
+   ANSWER: (3) Leveraged lease
+   WHY: In a leveraged lease the lessor borrows a large part of the asset cost from a lender, so three parties are involved: lessor, lessee and lender.
+
+[DIRECT] (Jan 2017 · Paper III) Which of the following statements is correct?
+   OPTIONS: 1) The oldest stock exchange of India is OTCEI  2) Sensex is an index number of 30 scrips  3) In the book-building process, the price of the security is announced by the company  4) Futures and options in shares are traded at all stock exchanges of India
+   ANSWER: (2) Sensex is an index number of 30 scrips
+   WHY: Sensex tracks 30 large BSE stocks. BSE (1875) is the oldest exchange, not OTCEI (1992); in book building the price is discovered from bids within a price band; F&O trade only on certain exchanges (mainly NSE and BSE).
+
+[DIRECT] (Jul 2016 · Paper II) Which of the following is not a feature of the payback period method?
+   OPTIONS: 1) It is simply a method of cost recovery and not of profitability.  2) It does not consider the time value of money.  3) It does not consider the risk associated with the projects.  4) It is very difficult to calculate.
+   ANSWER: (4) It is very difficult to calculate.
+   WHY: Payback is the simplest method to calculate: just add yearly cash inflows until the investment is recovered. Its known limitations are the other three options.
+
+[DIRECT] (Jul 2016 · Paper II) Which of the following is not a source of credit information of prospective customers?
+   OPTIONS: 1) Letter of credit  2) Bank Reference  3) Trade Enquiry  4) Credit Bureau
+   ANSWER: (1) Letter of credit
+   WHY: Bank references, trade enquiries and credit bureau reports tell the seller about a customer's creditworthiness. A letter of credit is a payment guarantee by a bank, not a source of credit information.
+
+[DIRECT] (Jul 2016 · Paper II) The portion of earnings which is distributed among shareholders in the form of dividend is called:
+   OPTIONS: 1) Proprietary Ratio  2) Earnings-yield Ratio  3) Payout Ratio  4) Retention Ratio
+   ANSWER: (3) Payout Ratio
+   WHY: Payout ratio = DPS ÷ EPS, the share of earnings paid out. Retention ratio = 1 − payout ratio, the part kept in the business.
+
+[DIRECT] (Jul 2016 · Paper II) Select the correct code regarding motives for holding inventories by firms: / (a) Transaction motive / (b) Environmental motive / (c) Precautionary motive / (d) Speculative motive / (e) Competitive motive
+   OPTIONS: 1) (a), (b), (c), (d)  2) (a), (b), (d), (e)  3) (a), (d), (e)  4) (a), (c), (d)
+   ANSWER: (4) (a), (c), (d)
+   WHY: Like cash, inventories are held for three motives: transaction (smooth production and sales), precaution (against uncertainty) and speculation (to gain from price changes).
+
+[DIRECT] (Jul 2016 · Paper II) Which of the following formulae is related to operating leverage?
+   OPTIONS: 1) Contribution ÷ Operating Profit  2) (Sales − Variable Cost) ÷ Earning before Interest and Tax  3) Percentage change in EBIT ÷ Percentage change in sales  4) All of the above
+   ANSWER: (4) All of the above
+   WHY: Degree of operating leverage = Contribution ÷ EBIT. Contribution is sales minus variable cost and EBIT is operating profit, and the same figure equals %ΔEBIT ÷ %ΔSales. So all three forms are correct.
+
+[DIRECT] (Jul 2016 · Paper III) From the following techniques of capital budgeting decision, indicate the correct combination of discounting techniques: / I. Profitability index / II. Net present value / III. Accounting rate of return / IV. Internal rate of return
+   OPTIONS: 1) I, II, III  2) II, III, IV  3) I, II, IV  4) I, III, IV
+   ANSWER: (3) I, II, IV
+   WHY: PI, NPV and IRR all discount future cash flows (time value of money). ARR uses accounting profits without discounting, so it is excluded.
+
+[DIRECT] (Jul 2016 · Paper III) Insufficient working capital may result in which combination of the following? / I. Failure to adapt to changes. / II. Enhancement in credit-worthiness of the firm. / III. Reduced availability of trade and cash discounts. / IV. Reduced volume of sales.
+   OPTIONS: 1) I, II, III, IV  2) I, III, IV  3) I, II, IV  4) I, II, III
+   ANSWER: (2) I, III, IV
+   WHY: Too little working capital leaves the firm unable to react to changes, makes it miss cash discounts and cuts sales (stock-outs, tight credit). It damages creditworthiness rather than improving it, so II is wrong.
+
+[DIRECT] (Jul 2016 · Paper III) Which combination of the following represents the assumptions of Walter's dividend model? / I. The company has a very long or perpetual life. / II. All earnings are either reinvested internally or distributed as dividend. / III. There is no floatation cost for the company. / IV. Cost of capital of the company is constant.
+   OPTIONS: 1) I, II, III  2) II, III, IV  3) I, II, IV  4) I, III, IV
+   ANSWER: (3) I, II, IV
+   WHY: Walter assumes all-equity internal financing, constant r and k, full retention or full payout of earnings, constant EPS/DPS and an infinite life. Floatation cost is not one of the listed assumptions because the model uses no external financing at all.
+
+[DIRECT] (Jul 2016 · Paper III) Which of the following are the important features of option contracts? (I) Buyers of options have limited liability. (II) Options have a high degree of risk to option-writers. (III) Options are exercisable only by buyers of options. (IV) Buyers of options have all rights which are available to equity shareholders of the concerned companies.
+   OPTIONS: 1) (I), (II), (III)  2) (I), (II), (III), (IV)  3) (I), (II), (IV)  4) (I), (III), (IV)
+   ANSWER: (1) (I), (II), (III)
+   WHY: An option buyer's loss is limited to the premium, while the writer faces large (even unlimited) risk, and only the buyer decides whether to exercise. Option holders are not shareholders, so they get no voting or dividend rights; (IV) is false.
+
+[DIRECT] (Jul 2016 · Paper III) In case a farmer in India buys a wheat option on futures: / (a) The farmer must accept a wheat futures contract and not take physical possession of wheat. / (b) The farmer must accept delivery of the wheat at a higher price. / (c) The farmer has the right to deliver the wheat and will do so only if the price is favourable. / (d) The farmer must deliver the wheat at market price.
+   OPTIONS: 1) (a) and (d)  2) (d) only  3) (c) only  4) (b) and (c)
+   ANSWER: (3) (c) only
+   WHY: An option gives the buyer a right, not an obligation. A farmer holding a put-type option may deliver (sell) wheat at the strike price and will use it only if that price is better than the market. The 'must' statements describe obligations, which an option buye
+
+[DIRECT] (Jul 2018) Which of the following is not an approach to the Capital Structure?
+   OPTIONS: 1) Gross Profit Approach  2) Net Operating Income Approach  3) Net Income Approach  4) Modigliani and Miller Approach
+   ANSWER: (1) Gross Profit Approach
+   WHY: The capital structure theories are Net Income, Net Operating Income, Traditional and Modigliani-Miller. There is no 'Gross Profit Approach'.
+
+[DIRECT] (Jul 2018) Which one of the following methods of Capital Budgeting assumes that cash-inflows are reinvested at the project's rate of return?
+   OPTIONS: 1) Net Present Value  2) Accounting Rate of Return  3) Internal Rate of Return  4) Discounted Pay Back Period
+   ANSWER: (3) Internal Rate of Return
+   WHY: IRR implicitly assumes interim cash flows are reinvested at the IRR itself. NPV assumes reinvestment at the cost of capital, which is why NPV is considered more realistic.
+
+[DIRECT] (Jul 2018) Cost of Equity Share Capital is more than cost of Debt because:
+   OPTIONS: 1) Equity shares are not easily saleable.  2) Equity shares do not provide the fixed dividend rate.  3) Generally the face value of equity shares is less than the face value of debentures.  4) Equity shares have high risk than debts.
+   ANSWER: (4) Equity shares have high risk than debts.
+   WHY: Equity holders are paid last and get no fixed return, so they bear more risk and demand a higher return. Debt is also cheaper because interest is tax-deductible.
+
+[DIRECT] (Jul 2018) Negative Net Working Capital implies that:
+   OPTIONS: 1) Long-term funds have been used for fixed assets.  2) Short-term funds have been used for fixed assets.  3) Long-term funds have been used for current assets.  4) Short-term funds have been used for current assets.
+   ANSWER: (2) Short-term funds have been used for fixed assets.
+   WHY: Negative NWC means current liabilities exceed current assets. So part of the short-term funds has gone into long-term (fixed) assets, which is a risky mismatch.
+
+[DIRECT] (Jul 2018) Which of the following is an implicit cost of increasing proportion of debt of a company?
+   OPTIONS: 1) P.E. Ratio of the company would increase.  2) Rate of return of the company would decrease.  3) Tax-shield would not be available on new debts.  4) Equity shareholders would demand higher return.
+   ANSWER: (4) Equity shareholders would demand higher return.
+   WHY: Explicit cost of debt is its interest. The hidden (implicit) cost is that more debt raises financial risk, so equity holders demand a higher return, pushing up the cost of equity.
+
+[DIRECT] (Jul 2018) Profitability Index of a Project is the ratio of present value of cash inflows to:
+   OPTIONS: 1) Total cash inflows  2) Total cash outflows  3) Present value of cash outflows  4) Initial cost minus Depreciation
+   ANSWER: (3) Present value of cash outflows
+   WHY: PI = PV of cash inflows / PV of cash outflows. Accept the project if PI > 1.
+
+[DIRECT] (Jul 2018) Which one of the following statements is false?
+   OPTIONS: 1) Effective dividend policy is an important tool to achieve the goal of wealth maximisation.  2) According to Walter, the optimal pay-out ratio for a growth firm is 100%.  3) MM model asserts that the value of the firm is not affected whether the firm pays dividend or not.  4) 'Bird-in-the-hand theory' in reference to dividend decision has been developed by Myron Gordon.
+   ANSWER: (2) According to Walter, the optimal pay-out ratio for a growth firm is 100%.
+   WHY: In Walter's model a growth firm (r > k) maximises value by retaining everything, so its optimal payout is 0%, not 100%. 100% payout is optimal for a declining firm (r < k).
+
+[DIRECT] (Jul 2018) Total return on a security is equal to the following:
+   OPTIONS: 1) (Periodic cash receipts + Capital gains) / Purchase price of the security  2) (Periodic cash receipts + Capital gains) / Current market price of the security  3) Periodic cash receipts / Current market price of the security  4) (Periodic cash receipts - Capital gains) / Purchase price of the security
+   ANSWER: (2) (Periodic cash receipts + Capital gains) / Current market price of the security
+   WHY: Total return combines income (dividend/interest) and price change, divided by the investment value. Note: the standard holding-period formula divides by the purchase (beginning) price, i.e. option (1); the printed key says (2).
+
+[DIRECT] (Jul 2018) Risk of a portfolio can be minimised by which one of the following?
+   OPTIONS: 1) Combining two securities having perfect positive correlation in their expected returns.  2) Combining two securities having perfect negative correlation in their expected returns.  3) Combining two securities having partially positive correlation in their expected returns.  4) Combining two securities having partially negative correlation in their expected returns.
+   ANSWER: (2) Combining two securities having perfect negative correlation in their expected returns.
+   WHY: With correlation = -1, gains in one security exactly offset losses in the other, so with the right weights portfolio risk can be brought to zero. Perfect positive correlation gives no diversification benefit.
+
+[DIRECT] (Jul 2018) The certificate which evidences an unsecured corporate debt of short-term maturity, is known as:
+   OPTIONS: 1) Certificate of Deposit  2) Short-term loan certificate  3) Treasury Bill  4) Commercial paper
+   ANSWER: (4) Commercial paper
+   WHY: Commercial paper is an unsecured short-term promissory note issued by companies. A CD is issued by banks and a T-bill by the government.
+
+[DIRECT] (Jul 2018) Which of the following statements are false? Indicate the correct code. / (a) Grey market is a market for dealing in listed securities. / (b) OTCEI is mainly intended for big investors. / (c) Insider Trading is legally permitted in the capital market. / (d) The device adopted to make profit out of the differences in prices of a security in two different markets is called 'arbitrage'.
+   OPTIONS: 1) (a), (b), (c)  2) (a), (b), (d)  3) (a), (b), (c), (d)  4) (b), (c), (d)
+   ANSWER: (1) (a), (b), (c)
+   WHY: (a) is false: the grey market deals in shares before they are listed. (b) is false: OTCEI was meant for small companies and investors. (c) is false: insider trading is banned by SEBI. (d) correctly defines arbitrage.
+
+[DIRECT] (Jul 2018) Which of the following statements are false? Indicate the correct code. / (a) Share capital issued by a company for the first time is known as venture capital. / (b) All Venture Capital Funds in India are promoted by the Government. / (c) In addition to capital, venture capitalists provide managerial and technical support also to the assisted firms. / (d) Benefits from venture capital financing can be realised in long run only.
+   OPTIONS: 1) (a), (b) and (d)  2) (a) and (b)  3) (b), (c) and (d)  4) (c) and (d)
+   ANSWER: (2) (a) and (b)
+   WHY: (a) is false: the first issue of shares is an IPO, not venture capital. (b) is false: many Indian VC funds are private or foreign. (c) and (d) are true because VCs offer hands-on support and their returns come after several years.
+
+[DIRECT] (Jun 2014 · Paper II) A firm wants to know the Degree of Operating Leverage (DOL) with the following information: Current level of sales: 6,000 units Break-even point sales: 4,000 units What would be the DOL?
+   OPTIONS: 1) 1.50  2) 0.67  3) 3.00  4) None of the above
+   ANSWER: (3) 3.00
+   WHY: DOL = Q / (Q – BEP) = 6,000 / (6,000 – 4,000) = 6,000 / 2,000 = 3. (Same as contribution ÷ EBIT, because EBIT is the contribution on units above break-even.)
+
+[DIRECT] (Jun 2014 · Paper II) Which one of the following assumptions is not covered in Walter's Model of dividend policy?
+   OPTIONS: 1) All financing is done through retained earnings.  2) Firm's business risk does not change due to additional investments.  3) The firm has an infinite life.  4) The key variables like EPS and DPS keep on changing.
+   ANSWER: (4) The key variables like EPS and DPS keep on changing.
+   WHY: Walter assumes only retained earnings finance investment, constant r and k (same business risk), infinite life and constant EPS and DPS. Saying EPS and DPS keep changing contradicts the model.
+
+[DIRECT] (Jun 2014 · Paper II) Which one of the following emphasizes the qualitative aspects of working capital management?
+   OPTIONS: 1) Gross working capital  2) Quick working capital  3) Net working capital  4) None of the above
+   ANSWER: (3) Net working capital
+   WHY: Gross working capital (total current assets) is the quantitative concept. Net working capital (current assets – current liabilities) shows liquidity and the margin of safety for creditors, i.e. the qualitative aspect.
+
+[DIRECT] (Jun 2014 · Paper III) The degree of super-leverage would be calculated by
+   OPTIONS: 1) Adding DOL and DFL  2) Dividing DOL by DFL  3) Multiplying DOL and DFL  4) Subtracting DOL from DFL
+   ANSWER: (3) Multiplying DOL and DFL
+   WHY: Super (combined/total) leverage = DOL × DFL = contribution ÷ EBT. It shows the % change in EPS for a 1% change in sales.
+
+[DIRECT] (Jun 2014 · Paper III) Interim cash inflows are reinvested at a rate of return equal to the internal rate of return — this is the built-in mechanism (assumption) for
+   OPTIONS: 1) Net Present Value method  2) Internal Rate of Return method  3) Profitability Index method  4) None of the above
+   ANSWER: (2) Internal Rate of Return method
+   WHY: The IRR method implicitly assumes intermediate cash flows are reinvested at the IRR itself. NPV and PI assume reinvestment at the cost of capital, which is more realistic.
+
+[DIRECT] (Jun 2014 · Paper III) Who formulated the following model for estimating the market price of an equity share? P = [D + (Ra/Rc)(E – D)] / Rc where P = market price of equity share, D = DPS, E = EPS, E – D = retained earning per share, Ra = internal rate of return on investment, Rc = cost of capital
+   OPTIONS: 1) Modigliani-Miller  2) Myron Gordon  3) James E. Walter  4) Clarkson and Elliot
+   ANSWER: (3) James E. Walter
+   WHY: This is Walter's model: price = PV of dividends plus PV of the returns earned on retained earnings, using r (Ra) and k (Rc). Gordon's model is P = E(1 – b) / (k – br).
+
+[DIRECT] (Jun 2014 · Paper III) Which of the following is true?
+   OPTIONS: 1) Systematic risk is diversifiable but unsystematic risk is non-diversifiable.  2) Systematic risk is non-diversifiable but unsystematic risk is diversifiable.  3) Both systematic and unsystematic risks are diversifiable.  4) Both systematic and unsystematic risks are non-diversifiable.
+   ANSWER: (2) Systematic risk is non-diversifiable but unsystematic risk is diversifiable.
+   WHY: Systematic (market) risk comes from economy-wide factors and cannot be diversified away; it is measured by beta. Unsystematic (firm-specific) risk can be removed by holding a diversified portfolio.
+
+[DIRECT] (Jun 2014 · Paper III) Which one of the following is an internal hedging technique?
+   OPTIONS: 1) Leading  2) Netting  3) Both (A) and (B) above  4) Swap
+   ANSWER: (3) Both (A) and (B) above
+   WHY: Internal techniques use the firm's own arrangements: leading and lagging, netting, matching, invoicing currency choice. Swaps, forwards, futures and options are external hedging using outside contracts.
+
+[DIRECT] (Jun 2014 · Paper III) The benefits of debt financing over equity financing are likely to be highest in which of the following situations?
+   OPTIONS: 1) High marginal tax rates and low non-interest tax benefits  2) Low marginal tax rates and low non-interest tax benefits  3) High marginal tax rates and high non-interest tax benefits  4) Low marginal tax rates and high non-interest tax benefits
+   ANSWER: (1) High marginal tax rates and low non-interest tax benefits
+   WHY: Interest is tax-deductible, so the debt tax shield is worth most when the tax rate is high and the firm has few other tax shields (like depreciation) that already cut its taxable income.
+
+[DIRECT] (Jun 2015 · Paper II) The world’s first electronic stock market is
+   OPTIONS: 1) KOSPI  2) Nikkei  3) NASDAQ  4) Dow Jones
+   ANSWER: (3) NASDAQ
+   WHY: NASDAQ, started in the USA in 1971, was the first stock market to trade fully through computers instead of a trading floor. KOSPI and Nikkei are index names (Korea, Japan) and Dow Jones is a US index, not an electronic exchange.
+
+[DIRECT] (Jun 2015 · Paper II) From the statements given below, identify the correct code: Statement (I): The key strategy behind acquiring a company is to create shareholder’s value. Statement (II): Conglomeration is a merger between two companies that have common business areas. Statement (III): MRTP Act got replaced by the Competition Act, 2002 in India.
+   OPTIONS: 1) All the three statements are correct.  2) Statements (I) and (II) only are correct.  3) Statements (I) and (III) only are correct.  4) Statement (II) only is correct.
+   ANSWER: (3) Statements (I) and (III) only are correct.
+   WHY: Acquisitions aim at creating shareholder value (I true) and the Competition Act, 2002 replaced the MRTP Act, 1969 (III true). A conglomerate merger joins firms in UNRELATED businesses; merging firms in the same line is a horizontal merger, so (II) is false.
+
+[DIRECT] (Jun 2015 · Paper II) In capital budgeting, the term capital rationing implies:
+   OPTIONS: 1) that no retained earnings are available.  2) that limited funds are available for investment.  3) that no external funds can be raised.  4) that no fresh investment is required in current year.
+   ANSWER: (2) that limited funds are available for investment.
+   WHY: Capital rationing means the firm has more acceptable (positive NPV) projects than funds, so it must pick the best mix within a limited budget. The limit may be internal or external.
+
+[DIRECT] (Jun 2015 · Paper II) In certainty equivalent approach, adjusted cash flows are discounted at
+   OPTIONS: 1) Accounting Rate of Return  2) Internal Rate of Return  3) Hurdle Rate  4) Risk Free Rate
+   ANSWER: (4) Risk Free Rate
+   WHY: Risky cash flows are first converted into certain amounts using certainty-equivalent coefficients. Since risk is already removed from the cash flows, they are discounted at the risk-free rate; using a risk-adjusted rate would count risk twice.
+
+[DIRECT] (Jun 2015 · Paper II) Combined leverage is calculated as:
+   OPTIONS: 1) Operating Leverage + Financial Leverage  2) Operating Leverage – Financial Leverage  3) Operating Leverage × Financial Leverage  4) Operating Leverage + Financial Leverage
+   ANSWER: (3) Operating Leverage × Financial Leverage
+   WHY: Combined leverage = OL × FL = (Contribution/EBIT) × (EBIT/EBT) = Contribution/EBT. It measures how EPS responds to a change in sales. (Options 1 and 4 are printed identically in the source.)
+
+[DIRECT] (Jun 2015 · Paper II) Which of the following is not true with reference to capital budgeting?
+   OPTIONS: 1) Capital budgeting is related to asset replacement decisions.  2) Cost of capital is equal to minimum required return.  3) Existing investment in a project is not treated as sunk cost.  4) Timing of cash flows is relevant.
+   ANSWER: (3) Existing investment in a project is not treated as sunk cost.
+   WHY: Money already spent on a project cannot be recovered whatever we decide now, so it IS a sunk cost and is ignored in the decision. Only future incremental cash flows count.
+
+[DIRECT] (Jun 2015 · Paper II) What is Economic Order Quantity?
+   OPTIONS: 1) Cost of an order  2) Cost of stock  3) Reorder level  4) Optimum order size
+   ANSWER: (4) Optimum order size
+   WHY: EOQ is the order size that minimises total ordering cost plus carrying cost: EOQ = √(2AO/C). Reorder level tells WHEN to order; EOQ tells HOW MUCH.
+
+[DIRECT] (Jun 2015 · Paper III) Following statements are related to futures contracts. / Choose the statements that are not true: / (a) Purchase of a futures contract is called short position. / (b) Currency futures are traded on an exchange in standardised form and in fixed quantity. / (c) Default risk in futures contract is high compared to forward contract.
+   OPTIONS: 1) only (a) and (b)  2) only (a) and (c)  3) (a), (b) and (c)  4) only (b)
+   ANSWER: (2) only (a) and (c)
+   WHY: Buying a futures contract is a LONG position, so (a) is false. Futures have lower default risk than forwards because the clearing house guarantees trades with margins and daily settlement, so (c) is false. (b) is true.
+
+[DIRECT] (Jun 2015 · Paper III) Which of the following techniques for appraisal of investment proposals are based on time value of money? / (a) Accounting Rate of Return / (b) Internal Rate of Return / (c) Profitability Index Method / (d) Earnings Per Share
+   OPTIONS: 1) (a) and (b)  2) (b) and (c)  3) (a) and (d)  4) (a), (b) and (d)
+   ANSWER: (2) (b) and (c)
+   WHY: IRR and profitability index both discount future cash flows. ARR uses accounting profits without discounting, and EPS is not a project appraisal technique at all.
+
+[DIRECT] (Jun 2015 · Paper III) Which one of the following assumptions is not included in the James / E. Walter valuation model?
+   OPTIONS: 1) All financing by retained earnings only  2) No change in the key variables such as EPS and DPS  3) The firm has finite life  4) All earnings are either distributed as dividends or invested internally immediately
+   ANSWER: (3) The firm has finite life
+   WHY: Walter’s model assumes the firm has an INFINITE (perpetual) life, along with internal financing only, constant r and k, and constant EPS and DPS. A finite life is not one of its assumptions.
+
+[DIRECT] (Jun 2015 · Paper III) In India, NIFTY and SENSEX are calculated on the basis of:
+   OPTIONS: 1) Market capitalisation  2) Paid up capital  3) Free-float market capitalisation  4) Authorized share capital
+   ANSWER: (3) Free-float market capitalisation
+   WHY: Both indices are weighted by free-float market capitalisation, i.e., only shares readily available for trading (excluding promoter and locked-in holdings) are counted.
+
+[DIRECT] (Jun 2015 · Paper III) Financial instruments which are issued with detachable warrants and are redeemable after a certain period are known as:
+   OPTIONS: 1) Deep Discount Bonds  2) Secured Premium Notes  3) Bunny Bonds  4) Junk Bonds
+   ANSWER: (2) Secured Premium Notes
+   WHY: Secured Premium Notes (first issued by TISCO in 1992) carry a detachable warrant that lets the holder get equity shares, and the note is repaid in instalments after a lock-in period. Deep discount bonds are zero-coupon bonds sold at a big discount.
+
+[DIRECT] (Jun 2019) Under which of the following situations does the decision outcome in evaluating investment opportunities vary under NPV and IRR methods? / (a) Time disparity / (b) Cost disparity / (c) Life disparity / (d) Volume disparity / Choose the correct combination:
+   OPTIONS: 1) (a) and (d) only  2) (b) and (d) only  3) (a), (b) and (c) only  4) (b), (c) and (d) only
+   ANSWER: (3) (a), (b) and (c) only
+   WHY: NPV and IRR can rank mutually exclusive projects differently when projects differ in size of outlay (cost disparity), timing of cash flows (time disparity) or length of life (life disparity). The root cause is the different reinvestment-rate assumption.
+
+[DIRECT] (Jun 2019) Capital structure and leverage decisions come within the ambit of:
+   OPTIONS: 1) Investment decisions  2) Distribution decisions  3) Financing decisions  4) Dividend decisions
+   ANSWER: (3) Financing decisions
+   WHY: Deciding the mix of debt and equity (capital structure) and the degree of financial leverage is the financing decision; investment decisions are about which assets to buy.
+
+[DIRECT] (Jun 2019) The Miller-Orr model is used in the management of:
+   OPTIONS: 1) Inventory  2) Leverage  3) Receivables  4) Cash
+   ANSWER: (4) Cash
+   WHY: Miller-Orr is a cash management model for uncertain cash flows: cash moves between upper and lower control limits around a return point.
+
+[DIRECT] (Jun 2019) Which one of the following analyses is suitable for risk-return analysis in financial decisions?
+   OPTIONS: 1) CAPM analysis  2) SWOT analysis  3) Capital gearing  4) EVA analysis
+   ANSWER: (1) CAPM analysis
+   WHY: CAPM links expected return to systematic risk (beta): Ke = Rf + β(Rm − Rf), so it is the risk-return model. SWOT is strategic; gearing and EVA are not risk-return trade-off tools.
+
+[DIRECT] (Nov 2017 · Paper II) Which of the following statements is false?
+   OPTIONS: 1) The opportunity cost of an input is considered in capital budgeting  2) Capital budgeting decisions are reversible in nature  3) Cash flows and accounting profits are different  4) An expansion decision is a capital budgeting decision
+   ANSWER: (2) Capital budgeting decisions are reversible in nature
+   WHY: Capital budgeting decisions involve large, long-term commitments that are usually irreversible or reversible only at a heavy loss. The other statements are true.
+
+[DIRECT] (Nov 2017 · Paper II) Main objective of employing Financial Leverage is to:
+   OPTIONS: 1) Reduce the risk associated with profits  2) Maintain the stability in profits  3) Decrease the cost of debt capital  4) Magnify the return on equity share capital
+   ANSWER: (4) Magnify the return on equity share capital
+   WHY: Using fixed-cost debt (trading on equity) magnifies EPS/return on equity when the return on assets exceeds the cost of debt. It actually increases, not reduces, risk.
+
+[DIRECT] (Nov 2017 · Paper II) Which one of the following is not a method of calculating cost of equity capital?
+   OPTIONS: 1) Dividend yield method  2) Dividend yield plus growth method  3) Yield to maturity method  4) Earnings yield method
+   ANSWER: (3) Yield to maturity method
+   WHY: Yield to maturity is used for the cost of debt (bonds/debentures), which have a maturity. Equity has no maturity; its cost is estimated by dividend yield, dividend growth, earnings yield or CAPM.
+
+[DIRECT] (Nov 2017 · Paper II) Which one of the following equates the present value of cash outflows and the present value of expected cash inflows from a project?
+   OPTIONS: 1) Net Present Value  2) Internal Rate of Return  3) Pay back Period  4) Accounting Rate of Return
+   ANSWER: (2) Internal Rate of Return
+   WHY: IRR is the discount rate at which PV of inflows = PV of outflows, i.e. NPV = 0. NPV is the difference between them at a given rate.
+
+[DIRECT] (Nov 2017 · Paper III) Statement-I: In payback period method, the risk of the project is adjusted by lessening the target payback period. Statement-II: Sensitivity Analysis helps in calculation of net present value of the proposal.
+   OPTIONS: 1) Statement-I is correct, but statement-II is wrong  2) Statement-I is wrong, but statement-II is correct  3) Statement-I and statement-II, both are correct  4) Statement-I and statement-II, both are wrong
+   ANSWER: (1) Statement-I is correct, but statement-II is wrong
+   WHY: Riskier projects are made to pay back faster by setting a shorter cut-off period. Sensitivity analysis does not calculate NPV; it shows how NPV changes when one variable changes.
+
+[DIRECT] (Nov 2017 · Paper III) Dividend irrelevance argument of MM Model is based on:
+   OPTIONS: 1) Hedging  2) Issue of Debentures  3) Liquidity  4) Arbitrage
+   ANSWER: (4) Arbitrage
+   WHY: Modigliani-Miller argue that paying dividends and raising new equity (or home-made dividends by investors) offset each other through arbitrage, so firm value is unaffected by dividend policy.
+
+[DIRECT] (Nov 2017 · Paper III) Which of the following are the examples of systematic risk? / (a) Elimination of Government Subsidy / (b) Increase in Bank Rate / (c) Labour Problem / (d) High Levered Fund
+   OPTIONS: 1) (a), (b) and (c)  2) (a), (b) and (d)  3) (a) and (b)  4) (a) and (d)
+   ANSWER: (3) (a) and (b)
+   WHY: Systematic risk affects the whole market and cannot be diversified away: policy changes like removing subsidies and a higher bank rate. Labour trouble and high leverage are firm-specific (unsystematic).
+
+[DIRECT] (Nov 2017 · Paper III) Which of the following statements are True? / (a) Tax-shield on depreciation and interest is an important variable both for lessor and lessee. / (b) A lessee may evaluate the lease options as against the buying option. / (c) Sale and Lease-back, and leveraged lease are types of financial lease. / (d) Lease financing is a type of capital budgeting decision from the point of view of the lessee.
+   OPTIONS: 1) (a), (b) and (d)  2) (b), (c) and (d)  3) (a), (c) and (d)  4) (a), (b) and (c)
+   ANSWER: (4) (a), (b) and (c)
+   WHY: Tax shields matter to both parties; the lessee compares lease vs borrow-and-buy; sale-and-leaseback and leveraged leases are financial leases. For the lessee, leasing is a financing decision, not a capital budgeting one, so (d) is false.
+
+[DIRECT] (Nov 2017 · Paper III) Which of the following are the motives of mergers? / (a) To gain the economies of scale. / (b) To utilise under-utilised resources. / (c) To break the monopoly. / (d) To reduce the tax liability.
+   OPTIONS: 1) (a), (c) and (d)  2) (a), (b) and (d)  3) (b), (c) and (d)  4) (a), (b) and (c)
+   ANSWER: (2) (a), (b) and (d)
+   WHY: Firms merge for economies of scale, better use of idle resources and tax benefits (e.g. carry-forward of losses). Mergers tend to create market power rather than break a monopoly.

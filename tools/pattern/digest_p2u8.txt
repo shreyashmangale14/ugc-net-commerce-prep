@@ -1,0 +1,1126 @@
+UNIT p2u8 — 225 PYQs. Formats: {"A-R":11,"DIRECT":158,"ORDER":18,"MATCH":30,"TWO-STATEMENT":3,"MULTI-STATEMENT":3,"NUMERIC":2}
+
+[ORDER] (Dec 2025) Arrange the following steps of process of consumer buying in proper sequence : / A. Evaluation of Alternatives / B. Search for Alternatives / C. Need Recognitions / D. Decision / E. Development of Decision Criteria / Choose the correct answer from the options given below :
+   OPTIONS: 1) C, B, A, E, D  2) C, A, B, E, D  3) C, E, B, A, D  4) B, A, C, E, D
+   ANSWER: (3) C, E, B, A, D
+   WHY: Consumer buying process: need recognition → develop decision criteria → search for alternatives → evaluate alternatives → decision (purchase) → post-purchase. C, E, B, A, D.
+
+[ORDER] (Dec 2025) Arrange the following steps of Personal Selling in sequence : / A. Pre approach / B. Presentation and Demonstration / C. Approach / D. Prospecting and Qualifying / E. Handling Objections / Choose the correct answer from the options given below :
+   OPTIONS: 1) A, D, C, E, B  2) A, C, D, E, B  3) C, A, D, B, E  4) D, A, C, B, E
+   ANSWER: (4) D, A, C, B, E
+   WHY: Personal selling process: prospecting & qualifying → pre-approach → approach → presentation & demonstration → handling objections → closing → follow-up. D, A, C, B, E.
+
+[ORDER] (Jun 2025) Arrange the following stages of Adoption process in correct order. / A. Interest / B. Awareness / C. Trial / D. Evaluation / E. Adoption / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, D, C, B, E  2) A, B, C, D, E  3) B, C, A, E, D  4) B, A, D, C, E
+   ANSWER: (4) B, A, D, C, E
+   WHY: Rogers' adoption process: Awareness → Interest → Evaluation → Trial → Adoption. Trick: "AIETA".
+
+[ORDER] (Jun 2025) Arrange the following steps of New Product Development in sequential order: / A. Product Development / B. Feasibility Analysis / C. Concept Development and Testing / D. Identifying Prospective customers / E. Idea Generation / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, E, D  2) D, E, B, C, A  3) E, D, C, B, A  4) E, B, C, A, D
+   ANSWER: (3) E, D, C, B, A
+   WHY: NPD (as per key): idea generation → identifying prospective customers → concept development & testing → feasibility (business) analysis → product development.
+
+[ORDER] (Jun 2024) Arrange the given component tasks to be handled in positioning in the logical sequence - / A. Developing the value proposition / B. Analysing competitors' positioning: Is there a gap somewhere? / C. Communicating the value proposition to target consumers / D. Deciding the locus in consumers' mind: Where to lodge the product/brand? / E. Ensuring the infrastructure/competitive advantage for delivering the premise / Choose the correct answer from the options given below:
+   OPTIONS: 1) D, B, A, E, C  2) D, B, E, A, C  3) B, D, A, E, C  4) B, D, C, A, E
+   ANSWER: (2) D, B, E, A, C
+   WHY: Positioning tasks (Indian text, Ramaswamy & Namakumari): decide the locus in consumers' mind → analyse competitors' positioning for a gap → ensure infrastructure/competitive advantage → develop the value proposition → communicate it. D, B, E, A, C.
+
+[ORDER] (Dec 2023) Place the following service differentiators in a logical sequence: / a. Speed and timing of delivery / b. Maintenance and repair / c. Returns / d. Installation, training and consulting / e. Ease of ordering / Choose the correct answer from the option given below:
+   OPTIONS: 1) E, D, B, C, A  2) E, A, D, B, C  3) E, D, A, C, B  4) E, C, A, B, D
+   ANSWER: (2) E, A, D, B, C
+   WHY: Kotler's service differentiators, in the logical sequence of a purchase: ease of ordering → delivery (speed, timing) → installation → customer training & consulting → maintenance & repair → returns.
+
+[ORDER] (Jun 2023) Arrange the following service gaps as per SERVQUAL approach in the logical sequence. / a) The gap between service quality specifications and service delivery / b) The gap between the customer's expectations and management perception / c) The gap between perceived service and expected service / d) The gap between management perception and service quality specification / e) The gap between service delivery and external communications. / Choose the correct answer from the options given below:
+   OPTIONS: 1) d, a, b, e, c  2) b, d, a, e, c  3) a, c, b, d, e  4) c, a, b, e, d
+   ANSWER: (2) b, d, a, e, c
+   WHY: SERVQUAL gaps (Parasuraman et al.): Gap 1 expectation vs management perception → Gap 2 perception vs specifications → Gap 3 specifications vs delivery → Gap 4 delivery vs external communication → Gap 5 perceived vs expected service. b, d, a, e, c.
+
+[ORDER] (Dec 2019) Market logistic planning has the following four steps. Arrange the steps in correct sequence. / (a) Develop operational excellence in sales forecasting, warehouse management, transportation and material management. / (b) Select the best channel design and network strategy for reaching the customers. / (c) Implement the solution with the best information systems, equipment, policies and procedures. / (d) Decide on company’s value proposition to its customers. Select the correct option form those below:
+   OPTIONS: 1) a – b– c– d  2) d – b– a– c  3) d – b– c– a  4) d – c– b– a
+   ANSWER: (2) d – b– a– c
+   WHY: Kotler's market-logistics planning: decide the value proposition → select channel design & network strategy → develop operational excellence → implement with information systems.
+
+[ORDER] (Dec 2024) Arrange the following channels in the increasing order of value-addition of sales. / A. Retail Store / B. Sales force / C. Internet / D. Value-added partners / E. Distributors / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, E, C, D, B  2) C, A, E, B, D  3) C, A, E, D, B  4) B, C, A, E, D
+   ANSWER: (3) C, A, E, D, B
+   WHY: Kotler: value-added rises as channel cost rises — Internet (lowest) → retail store → distributors → value-added partners → sales force (highest). C, A, E, D, B.
+
+[ORDER] (Dec 2024) Arrange the following steps in the proper sequence to develop effective marketing communication. / A. Design the communication / B. Select the communication channel / C. Identify the target audience / D. / Choose the communication mix / E. / Choose the communication objectives / Choose the correct answer from the options given below:
+   OPTIONS: 1) E, A, C, B, D  2) C, A, B, D, E  3) E, B, C, A, D  4) C, E, A, B, D
+   ANSWER: (4) C, E, A, B, D
+   WHY: Kotler's steps for effective communication: identify target audience → determine objectives → design the message → select channels → decide budget/communication mix. C, E, A, B, D.
+
+[ORDER] (Jun 2026) Arrange the following statements in order / A. The firm identifies one key benefit that provides consumers a compelling reason to choose the firm’s offering / B. The firm develops a statement to articulate its benefits that can lead consumers to choose the offering / C. Consumers compare the offering against a benchmark / competing offering to evaluate the benefits and costs / D. A firm develops a value proposition, which is the benefits and costs associated with its offering / E. The firm communicates internally to the employees and externally to the customers / Choose the correct answer from the options given below:
+   OPTIONS: 1) D, A, C, E, B  2) D, B, A, C, E  3) D, E, C, B, A  4) D, A, B, E, C
+   ANSWER: (4) D, A, B, E, C
+   WHY: Value proposition process: first the firm develops a value proposition, meaning the benefits and costs of its offering (D); then it picks the one key benefit that gives a compelling reason to buy (A); then it writes a statement that articulates that benefit (B
+
+[ORDER] (Jun 2026) Arrange the following in correct order: / A. Develop an effective marketing message / B. Research the effect of the message on the target audience / C. Identify a clear target audience / D. Determine the desired response and set the communication objective accordingly / E. Identify and select the source through which the message will be delivered / Choose the correct answer from the options given below:
+   OPTIONS: 1) C, A, B, E, D  2) C, D, A, E, B  3) E, D, C, A, B  4) D, A, E, B, C
+   ANSWER: (2) C, D, A, E, B
+   WHY: Steps in developing effective communication (Kotler): identify the target audience (C), determine the communication objective/desired response (D), design the message (A), select the channels/source (E), then measure results by researching the message's effect
+
+[ORDER] (Jun 2026) Which of the following statements are correct: / A. Buying a packaged solution to a problem from a single seller, while avoiding all the separate decisions involved in a complex buying situation is known as Systems Selling. / B. Systems Selling is the same as Solutions Selling / C. The buying centre is a formally identified unit within a buying organization / D. Gatekeepers have the final authority to select the supplier and arrange terms of purchase / E. A business buying situation where the buyer wants to change product specifications is known as Modified Rebuy / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) A, C and E only  2) A, B and E only  3) B, C and E only  4) A, D and E only
+   ANSWER: (2) A, B and E only
+   WHY: A is the definition of systems selling and Kotler calls it 'systems selling (or solutions selling)', so B is also true. E is correct: changing specifications, prices or suppliers = modified rebuy. C is false because the buying centre is NOT a fixed or formally
+
+[ORDER] (Sep 2026 RE) Arrange the following steps of the Consumer Buying Decision Process in the correct sequence: / A. Evaluation of Alternatives / B. Post-Purchase Behaviour / C. Information Search / D. Problem Recognition / E. Purchase Decision / Choose the correct answer from the options given below:
+   OPTIONS: 1) D, C, A, E, B  2) C, D, A, E, B  3) D, A, C, E, B  4) A, D, C, B, E
+   ANSWER: (1) D, C, A, E, B
+   WHY: Five-stage buying process (Kotler): Problem recognition (D) → Information search (C) → Evaluation of alternatives (A) → Purchase decision (E) → Post-purchase behaviour (B). Example: phone breaks → read reviews → compare 3 models → buy one → feel satisfied or r
+
+[ORDER] (Dec 2014 · Paper III) The following are the steps in designing the market driven distribution: 1. Know what customers want 2. Determine the costs 3. Review assumptions 4. Decide on the outlet 5. Compare alternatives 6. Implement changes Select the right sequence:
+   OPTIONS: 1) 1, 4, 2, 5, 3, 6  2) 1, 2, 3, 5, 4, 6  3) 1, 3, 4, 5, 2, 6  4) 2, 3, 4, 5, 6, 1
+   ANSWER: (1) 1, 4, 2, 5, 3, 6
+   WHY: A market-driven channel starts from what customers want (1). Then decide the outlets that can serve them (4), cost each option (2), compare the alternatives (5), review your assumptions (3) and finally implement (6).
+
+[ORDER] (Jul 2018) When two separate companies or two divisions within the same company agree to place both of their respective brands on a particular product or enterprise, this arrangement is termed as:
+   OPTIONS: 1) Differential Branding  2) Cobranding  3) Dual Branding  4) Both Cobranding and Dual Branding
+   ANSWER: (4) Both Cobranding and Dual Branding
+   WHY: Putting two brands together on one product is called co-branding, and it is also known as dual branding. Since the question allows both terms, option (4) is the answer.
+
+[ORDER] (Nov 2017 · Paper II) Select the correct sequence for Hierarchy-of-effects model related to marketing communication:
+   OPTIONS: 1) Awareness → Knowledge → Liking → Preference → Conviction → Purchase  2) Knowledge → Awareness → Liking → Conviction → Preference → Purchase  3) Awareness → Liking → Knowledge → Conviction → Preference → Purchase  4) Liking → Awareness → Knowledge → Preference → Conviction → Purchase
+   ANSWER: (1) Awareness → Knowledge → Liking → Preference → Conviction → Purchase
+   WHY: Lavidge and Steiner's model moves from cognitive (awareness, knowledge) to affective (liking, preference, conviction) to behavioural (purchase).
+
+[ORDER] (Nov 2017 · Paper III) Which of the following statements are correct? Statement (I): Virtue ethics is a form of ethical approach associated with Aristotle which stresses the importance of developing virtuous principles, 'right' character and the pursuit of a virtuous life. Statement (II): Utilitarianism is an ethical approach where an action is right if, and only if, it conforms to the principle of utility, whereby utility is minimised and pain and unhappiness minimised more than any alternative. Statement (III): 'Deontological Ethics' is an ethical approach where rightness or wrongness of an action or decision is not judged to be based exclusively on the consequences of that action or decision.
+   OPTIONS: 1) (I), (II) and (III)  2) (I) and (II)  3) (I) and (III)  4) (II) and (III)
+   ANSWER: (3) (I) and (III)
+   WHY: Virtue ethics (Aristotle) and deontology (duty-based, not just consequences) are described correctly. Utilitarianism maximises, not minimises, utility, so (II) is wrong.
+
+[MATCH] (Dec 2025) Match List - I with List - II. / List - I / A. Highest Reach / B. Most Persuasive / C. Immediate Effect on Sales / D. No Cost Involved / List - II / I. Publicity / II. Advertising / III. Personal Selling / IV. Sales Promotion / Choose the correct answer from the options given below :
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-II, B-I, C-III, D-IV  3) A-II, B-III, C-IV, D-I  4) A-IV, B-I, C-II, D-III
+   ANSWER: (3) A-II, B-III, C-IV, D-I
+   WHY: Highest reach → advertising; most persuasive → personal selling; immediate effect on sales → sales promotion; no cost involved → publicity.
+
+[MATCH] (Jun 2025) Match the LIST–I with / LIST–II: / LIST–I / A. Perception / B. Learning / C. Belief / D. Attitude / LIST–II / I. A descriptive thought that a person holds about something. / II. A person’s consistently favourable or unfavourable evaluations, feelings and tendencies toward an object or idea. / III. Changes in an individual’s behaviour arising from experience. / IV. The process by which people select, organise and interpret information to form a meaningful picture of the world. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A–I, B–II, C–III, D–IV  2) A–III, B–IV, C–II, D–I  3) A–IV, B–III, C–I, D–II  4) A–II, B–III, C–I, D–IV
+   ANSWER: (3) A–IV, B–III, C–I, D–II
+   WHY: Perception = selecting, organising, interpreting information (IV); Learning = change in behaviour from experience (III); Belief = descriptive thought (I); Attitude = consistent favourable/unfavourable evaluation (II).
+
+[MATCH] (Jun 2025) Match the LIST–I with / LIST–II: / LIST–I (Stages of Product Life Cycle) / A. Introduction / B. Growth / C. Maturity / D. Decline / LIST–II (Types of Customers) / I. Laggards / II. Early adopters / III. Middle majority / IV. Innovators / Choose the correct answer from the options given below:
+   OPTIONS: 1) A–I, B–II, C–III, D–IV  2) A–II, B–III, C–I, D–IV  3) A–IV, B–II, C–III, D–I  4) A–III, B–II, C–IV, D–I
+   ANSWER: (3) A–IV, B–II, C–III, D–I
+   WHY: Introduction → innovators; Growth → early adopters; Maturity → middle (early & late) majority; Decline → laggards.
+
+[MATCH] (Jun 2024) Match the List-I with / List-II / LIST I (Pricing Strategies) / A. Skimming Price Policy / B. Penetration Price Policy / C. Peak Load Pricing Policy / D. Dumping Pricing Policy / LIST II (Their Explanation) / I. Where the nature of the products are non-storable / II. Where close substitutes of a new product are not available / III. Exporting goods at a price lower than the domestic price / IV. Substitutes of new products are available / Choose the correct answer from the options given below:
+   OPTIONS: 1) A- III, B-II, C- I, D-IV  2) A- IV, B-III, C-II, D-I  3) A- I, B- III, C-II, D-IV  4) A- II, B-IV, C-I, D-III
+   ANSWER: (4) A- II, B-IV, C-I, D-III
+   WHY: Skimming → no close substitutes (II); penetration → substitutes available (IV); peak-load pricing → non-storable products like electricity/airlines (I); dumping → export price lower than domestic price (III).
+
+[MATCH] (Jun 2024) Match the List-I with / List-II / LIST I (Product) / A. Dinosaur / B. Flamingo / C. Ostrich / D. Pearl / LIST II (Description) / I. Products that are beautiful but unsaleable / II. Products that are blind to the future / III. Products that are source of a profitable future / IV. Products that have missed their niche / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-IV, B-II, C-I, D-III  2) A-II, B-I, C-IV, D-III  3) A-I, B-II, C-IV, D-III  4) A-IV, B-I, C-II, D-III
+   ANSWER: (4) A-IV, B-I, C-II, D-III
+   WHY: Product metaphors: Dinosaur = missed their niche (IV); Flamingo = beautiful but unsaleable (I); Ostrich = blind to the future (II); Pearl = source of profitable future (III).
+
+[MATCH] (Jun 2024) Arrange the given steps involved in designing a channel system in the logical order - / A. Evaluating the distribution environment / B. Evaluating the short-listed alternative designs and selecting the one that suits the firm best / C. Matching the channel design to customer needs/characteristics / D. Choosing the channel intensity and number of tiers / E. Evaluating competitors channel design / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, C, E, B, D  2) C, A, E, D, B  3) C, E, D, A, B  4) C, A, E, B, D
+   ANSWER: (4) C, A, E, B, D
+   WHY: Designing a channel system (as per key): match channel design to customer needs → evaluate distribution environment → evaluate competitors' channel designs → evaluate short-listed alternatives & select → decide channel intensity and tiers. C, A, E, B, D.
+
+[MATCH] (Dec 2023) Match List I with the / List II: / List I (Concepts Targeting) / a. Target Compatibility / b. Tactical Targeting / c. Target Attractiveness / d. Strategic Targeting / List II (Definition) / i. Reflects the ability of a market segment to create superior value for the company / ii. A reflection of the company's ability, to create superior customer value / iii. Focuses on customising company's offerings according to the customers' needs / iv. Ways in which the company can reach strategically important customers / Choose the correct answer from the option given below:
+   OPTIONS: 1) a-i, b-ii, c-iii, d-iv  2) a-ii, b-iv, c-i, d-iii  3) a-ii, b-iii, c-i, d-iv  4) a-iv, b-iii, c-ii, d-i
+   ANSWER: (2) a-ii, b-iv, c-i, d-iii
+   WHY: Target compatibility = company's ability to create superior customer value (ii); tactical targeting = ways to reach strategically important customers (iv); target attractiveness = segment's ability to create value for the company (i); strategic targeting = cus
+
+[MATCH] (Jun 2023) Match List I with II / List-I (Retail Store Format) / A. Discount / B. Specialty / C. Category Killer / D. Super marketer / List-II (Product assortment) / I. Very narrow and deep / II. Broad and shallow / III. Broad and deep / IV. Narrow and very deep / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-II, B-I, C-III, D-IV  2) A-I, B-II, C-III, D-IV  3) A-IV, B-II, C-III, D-I  4) A-II, B-I, C-IV, D-III
+   ANSWER: (4) A-II, B-I, C-IV, D-III
+   WHY: Retail assortment: discount store → broad & shallow; speciality store → very narrow & deep; category killer → narrow & very deep; supermarket → broad & deep (as per key).
+
+[MATCH] (Dec 2019) Match the modes of communication in marketing and their communication platforms: / List I (Mode of Communication) / (a) Advertising / (b) Sales Promotion / (c) Word of mouth marketing / (d) Personal selling / List II (Communication Platform) / (i) Blogs / (ii) brochures & Booklets / (iii) Sales meetings / (iv) Contests / Choose the correct option:
+   OPTIONS: 1) (a)-(ii), (b)-(iii), (c)-(iv), (d)-(i)  2) (a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)  3) (a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)  4) (a)-(iv), (b)-(iii), (c)-(i), (d)-(ii)
+   ANSWER: (2) (a)-(ii), (b)-(iv), (c)-(i), (d)-(iii)
+   WHY: Advertising → brochures & booklets; sales promotion → contests; word-of-mouth → blogs; personal selling → sales meetings (Kotler's platforms table).
+
+[MATCH] (Dec 2024) Match the LIST-I with / LIST-II / LIST-I (Product Life Cycle (PLC) Stage) / A. Introduction / B. Growth / C. Maturity / D. Decline / LIST-II (Distribution Strategy) / I. Phase out unprofitable outlets / II. Build Selective distribution / III. Build intensive distribution / IV. Build more intensive distribution / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-III, B-II, C-IV, D-I  2) A-III, B-II, C-I, D-IV  3) A-II, B-III, C-IV, D-I  4) A-IV, B-III, C-I, D-II
+   ANSWER: (3) A-II, B-III, C-IV, D-I
+   WHY: Kotler: Introduction → build selective distribution; Growth → build intensive distribution; Maturity → build more intensive distribution; Decline → phase out unprofitable outlets.
+
+[MATCH] (Jun 2026) Arrange the following marketing tactics in the correct sequence based on their application across stages of the Product Life Cycle, starting from Introduction Stage and ending at Decline Stage. / A. The focus of the firm lies in maximizing market share of the product / B. The firm prices the product to match the competition / C. The firm reduces its expenditure on the product and cuts prices for the product / D. The firms use heavy sales promotions and entice trial to promote product. / E. The firm offers product extensions, service and warranty for the product / Choose the correct answer from the options given below:
+   OPTIONS: 1) D, A, E, B, C  2) D, B, E, A, C  3) D, C, A, B, E  4) A, E, D, B, C
+   ANSWER: (1) D, A, E, B, C
+   WHY: Kotler's PLC strategies: Introduction = heavy sales promotion to entice trial (D); Growth = objective is to maximise market share (A) and offer product extensions, service and warranty (E); Maturity = price to match or beat competitors (B); Decline = cut expen
+
+[MATCH] (Dec 2014 · Paper III) Match / List-I (Company) with / List-II (Brand): / List I: / (a) HUL | / (b) ITC | / (c) Nestle | / (d) Cadbury / List II: / (i) Cerelac | / (ii) Eclairs | / (iii) Vivel | / (iv) Sunsilk
+   OPTIONS: 1) a–iv, b–iii, c–i, d–ii  2) a–i, b–ii, c–iii, d–iv  3) a–iv, b–ii, c–iii, d–i  4) a–iv, b–iii, c–ii, d–i
+   ANSWER: (1) a–iv, b–iii, c–i, d–ii
+   WHY: Sunsilk is HUL's (a–iv), Vivel is ITC's soap brand (b–iii), Cerelac is Nestlé's baby food (c–i) and Eclairs is Cadbury's (d–ii).
+
+[MATCH] (Dec 2015 · Paper II) Match the items of List-I with / List-II where the PLC curve patterns are given for different categories: / List-I: / (a) Product category | / (b) Product forms | / (c) Products | / (d) Branded Products / List-II: / (i) One of several various patterns | / (ii) Longest PLC | / (iii) Standard PLC | / (iv) Short or long PLC
+   OPTIONS: 1) a–iii, b–iv, c–ii, d–i  2) a–i, b–ii, c–iv, d–iii  3) a–iv, b–ii, c–i, d–iii  4) a–ii, b–iii, c–i, d–iv
+   ANSWER: (4) a–ii, b–iii, c–i, d–iv
+   WHY: Following Kotler: product categories (e.g. cars) last longest (ii). Product forms follow the standard S-shaped PLC most closely (iii). Individual products follow one of several patterns (i). Brands can have short or long life cycles (iv).
+
+[MATCH] (Dec 2015 · Paper III) Match the strategies given in List-I with the examples given in / List-II: / List-I (Strategies): / (a) Differential Pricing | / (b) Complimentary Service | / (c) Reservation System | / (d) Non-peak Demand Cultivation / List-II (Examples): / (i) Customer lounges to sit in while waiting for a table at service centres, etc. | / (ii) Breakfast service by McDonald's and mini vacation and weekends by hotels | / (iii) Low prices for early and evening movies, weekend discounts for car parking rentals | / (iv) Airlines, Hotels and Physicians employ extensively
+   OPTIONS: 1) a–i, b–iii, c–ii, d–iv  2) a–iv, b–ii, c–i, d–iii  3) a–ii, b–i, c–iv, d–iii  4) a–iii, b–i, c–iv, d–ii
+   ANSWER: (4) a–iii, b–i, c–iv, d–ii
+   WHY: These are Kotler's ways to match service demand and supply. Cheaper off-peak shows and parking are differential pricing (iii). Waiting lounges are complimentary services (i). Airlines, hotels and doctors use reservation systems (iv). McDonald's breakfast and h
+
+[MATCH] (Dec 2018) Match List I with / List II (evolution of marketing). / List I: / (a) The economy was characterised by small regional suppliers who sold goods on a local basis | / (b) Standardised, branded goods were sold at national level | / (c) Era of market differentiation based on demographic, socio-economic and lifestyle factors | / (d) Technological advancements, especially in digital communication, allow marketers to communicate with individual consumers or very small groups / List II: / (i) Mass marketing | / (ii) Hyper-segmentation | / (iii) Segmentation | / (iv) Fragmentation
+   OPTIONS: 1) a–iv, b–i, c–iii, d–ii  2) a–iv, b–i, c–ii, d–iii  3) a–i, b–ii, c–iii, d–iv  4) a–i, b–iv, c–ii, d–iii
+   ANSWER: (1) a–iv, b–i, c–iii, d–ii
+   WHY: In Tedlow's phases, scattered local suppliers are the fragmentation era. National branded goods are mass marketing. Demographic and lifestyle targeting is segmentation. Digital one-to-one targeting is hyper-segmentation.
+
+[MATCH] (Dec 2018) Match List I with / List II (market-leader defence strategies). / List I: / (a) Mobile defence | / (b) Contraction defence | / (c) Position defence / List II: / (i) Occupying the most desirable position in consumers' minds, making the brand almost impregnable | / (ii) The leader stretches its domain over new territories through market broadening and market diversification | / (iii) Large companies give up weaker markets and reassign resources to stronger ones
+   OPTIONS: 1) a–ii, b–iii, c–i  2) a–i, b–ii, c–iii  3) a–i, b–iii, c–ii  4) a–ii, b–i, c–iii
+   ANSWER: (1) a–ii, b–iii, c–i
+   WHY: In Kotler's defence strategies, mobile defence moves into new territories through broadening and diversification. Contraction (strategic withdrawal) gives up weak markets. Position defence holds the strongest spot in customers' minds.
+
+[MATCH] (Jan 2017 · Paper II) Match / List-I (sources of competition) with / List-II (examples). / List I: / (a) Directly similar products | / (b) Available substitutes | / (c) Unrelated products / List II: / (i) OLA Taxi and Metro Rail | / (ii) Mercedes and BMW | / (iii) PVR and Amusement park
+   OPTIONS: 1) a–iii, b–ii, c–i  2) a–i, b–iii, c–ii  3) a–i, b–ii, c–iii  4) a–ii, b–i, c–iii
+   ANSWER: (4) a–ii, b–i, c–iii
+   WHY: Mercedes vs BMW = same product type; Ola vs Metro = substitutes for the same need (travel); PVR vs amusement park = different products fighting for the same leisure budget.
+
+[MATCH] (Jan 2017 · Paper II) Match List-I with List-II. / List I: / (a) Invest Strategy | / (b) Protect Strategy | / (c) Harvest Strategy | / (d) Divest Strategy / List II: / (i) No receiving of new resources | / (ii) Well financed marketing efforts | / (iii) Selective resource allocation | / (iv) Not warranting substantial new resources
+   OPTIONS: 1) a–ii, b–iii, c–iv, d–i  2) a–i, b–iii, c–ii, d–iv  3) a–ii, b–i, c–iv, d–iii  4) a–iv, b–iii, c–ii, d–i
+   ANSWER: (1) a–ii, b–iii, c–iv, d–i
+   WHY: Invest = put strong funding behind marketing; Protect = allocate selectively to defend position; Harvest = milk the business without much new money; Divest = give it no new resources at all.
+
+[MATCH] (Jan 2017 · Paper III) Match the media factors in List-I with examples in List-II. / List I: / (a) Media class | / (b) Media vehicles | / (c) Media option | / (d) Scheduling & timing / List II: / (i) Prime time at 9:00 PM, full page ad of Honda City | / (ii) Magazine, T.V., Radio | / (iii) Flighting, Pulsing | / (iv) Times of India, T.V. serial Bhabhi Ji Ghar Pe Hain
+   OPTIONS: 1) a–ii, b–iv, c–i, d–iii  2) a–iii, b–i, c–iv, d–ii  3) a–i, b–ii, c–iv, d–iii  4) a–iv, b–ii, c–iii, d–i
+   ANSWER: (1) a–ii, b–iv, c–i, d–iii
+   WHY: Media class = type of medium (TV, magazine); vehicle = specific paper or programme; option = slot/size within it (prime time, full page); scheduling = flighting or pulsing patterns.
+
+[MATCH] (Jan 2017 · Paper III) Match List-I with List-II. / List I: / (a) Real Needs | / (b) Unstated Needs | / (c) Delight Needs | / (d) Secret Needs / List II: / (i) Expecting good service from car dealer | / (ii) Customer expects to be seen by friends as a value-oriented savvy consumer | / (iii) Customer wants car at low operational cost and not initial cost | / (iv) Customer receives free insurance on purchase of car
+   OPTIONS: 1) a–iii, b–i, c–iv, d–ii  2) a–i, b–iii, c–ii, d–iv  3) a–ii, b–iv, c–i, d–iii  4) a–iv, b–ii, c–i, d–iii
+   ANSWER: (1) a–iii, b–i, c–iv, d–ii
+   WHY: Kotler's types of needs: real need = low running cost; unstated = good service expected; delight = unexpected extra like free insurance; secret = wanting to look smart to friends.
+
+[MATCH] (Jul 2016 · Paper III) Match / List I and / List II and indicate the correct code: / List I: / (a) Convenience goods | / (b) Shopping goods | / (c) Speciality goods | / (d) Unsought goods / List II: / (i) Consumer purchases them frequently, immediately and with minimal effort. | / (ii) Consumer compares them on the basis of suitability, quality, price and style. | / (iii) Goods with unique characteristics or brand identification. | / (iv) Consumers are not aware of them and normally do not think of buying them.
+   OPTIONS: 1) a–i, b–iv, c–ii, d–iii  2) a–i, b–ii, c–iii, d–iv  3) a–iv, b–iii, c–ii, d–i  4) a–ii, b–i, c–iii, d–iv
+   ANSWER: (2) a–i, b–ii, c–iii, d–iv
+   WHY: Convenience goods are bought often with little effort; shopping goods are compared on quality, price and style; speciality goods have unique features or strong brands; unsought goods are those consumers don't think of buying (e.g. insurance).
+
+[MATCH] (Jul 2018) Match the items of List-II with / List-I which are related to legal forces affecting international marketers. / List I: / (a) Tariff | / (b) Import Quota | / (c) Local-content Law | / (d) Local-operating Law | / (e) Standards and Certification | (f) Boycott / List II: / (i) A regulation specifying the proportion of a finished product's components and labour that must be provided by importing country | / (ii) Tax imposed on product entering a country and used to protect domestic producers and/or raise revenue | / (iii) A requirement that a product contain or exclude certain ingredients or that it be tested and certified as meeting certain restrictive standards | / (iv) Limiting amount of a pa
+   OPTIONS: 1) a–iii, b–iv, c–ii, d–i, e–vi, f–v  2) a–vi, b–ii, c–i, d–iv, e–iii, f–v  3) a–ii, b–iv, c–i, d–vi, e–iii, f–v  4) a–iv, b–vi, c–i, d–ii, e–iii, f–v
+   ANSWER: (3) a–ii, b–iv, c–i, d–vi, e–iii, f–v
+   WHY: Tariff = tax on imports (ii); import quota = limit on quantity (iv); local-content law = share of local parts and labour (i); local-operating law = limits on how, when or where retailing is done (vi); standards = certification rules (iii); boycott = refusal to
+
+[MATCH] (Jul 2018) Match the items of List-II with / List-I which are related to personal selling process. / List I: / (a) Prospecting | / (b) Preapproach | / (c) Presentation | / (d) Post sales services / List II: / (i) Attention, Interest, Desire, Action | / (ii) Identifying profiles, leads, records and qualifying capability and willingness | / (iii) Reduce dissonance, build goodwill | / (iv) Information, habits, preferences
+   OPTIONS: 1) a–i, b–iii, c–iv, d–ii  2) a–iii, b–iv, c–ii, d–i  3) a–ii, b–iv, c–i, d–iii  4) a–iv, b–iii, c–ii, d–i
+   ANSWER: (3) a–ii, b–iv, c–i, d–iii
+   WHY: Prospecting = finding and qualifying leads (ii); preapproach = learning the prospect's information, habits and preferences (iv); presentation follows the AIDA model (i); post-sale service reduces dissonance and builds goodwill (iii). Note: the book's printed k
+
+[MATCH] (Jun 2014 · Paper III) Match the items in List-I with those in / List-II: / List I: / (a) Post-purchase behaviour | / (b) Personal selling | / (c) Everett M. Rogers | / (d) Salesperson training / List II: / (i) AIDA | / (ii) ACMEE | / (iii) Diffusion of innovation | / (iv) Cognitive dissonance
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iv, b–ii, c–iii, d–i  3) a–iii, b–ii, c–i, d–iv  4) a–iv, b–i, c–iii, d–ii
+   ANSWER: (4) a–iv, b–i, c–iii, d–ii
+   WHY: Post-purchase doubt is cognitive dissonance (a–iv); the AIDA steps guide personal selling (b–i); Rogers gave diffusion of innovation (c–iii); ACMEE (Aims, Content, Methods, Execution, Evaluation) is a framework for sales training (d–ii).
+
+[MATCH] (Jun 2015 · Paper III) Match the items of List-I with the items of / List-II: / List I: / (a) Face-to-face interaction with one or more prospective purchasers | / (b) Any paid form of non-personal promotion | / (c) Short-term incentives to encourage purchase | / (d) Programmes to promote company’s image / List II: / (i) Sales promotion | / (ii) Public relations | / (iii) Personal selling | / (iv) Advertising
+   OPTIONS: 1) a–iii, b–iv, c–ii, d–i  2) a–iii, b–iv, c–i, d–ii  3) a–ii, b–i, c–iii, d–iv  4) a–ii, b–iii, c–i, d–iv
+   ANSWER: (2) a–iii, b–iv, c–i, d–ii
+   WHY: Face-to-face selling is personal selling; paid non-personal promotion is advertising; short-term incentives are sales promotion; image-building programmes are public relations.
+
+[MATCH] (Nov 2017 · Paper II) Match the items of / List-I (product levels) with / List-II: / List I: / (a) Basic Product | / (b) Expected Product | / (c) Augmented Product | / (d) Potential Product / List II: / (i) Set of attributes and conditions buyers normally expect | / (ii) Possible augmentation and transformation the product might undergo in future | / (iii) Exceed customer expectations | / (iv) Converting core benefits into product
+   OPTIONS: 1) a–iii, b–iv, c–i, d–ii  2) a–i, b–iii, c–iv, d–ii  3) a–i, b–iv, c–iii, d–ii  4) a–iv, b–i, c–iii, d–ii
+   ANSWER: (4) a–iv, b–i, c–iii, d–ii
+   WHY: Kotler: the basic product turns the core benefit into an actual product; the expected product is what buyers normally expect; the augmented product exceeds expectations; the potential product covers future augmentations.
+
+[MATCH] (Nov 2017 · Paper III) Match the 4 A's (List-I) with their aspects (List-II): / List I: / (a) Acceptability | / (b) Affordability | / (c) Accessibility | / (d) Awareness / List II: / (i) Convenience aspect | / (ii) Functional and psychological aspects | / (iii) Information and knowledge aspects | / (iv) Economic and psychological aspects
+   OPTIONS: 1) a–i, b–iii, c–ii, d–iv  2) a–iii, b–ii, c–i, d–iv  3) a–ii, b–iv, c–i, d–iii  4) a–iv, b–ii, c–i, d–iii
+   ANSWER: (3) a–ii, b–iv, c–i, d–iii
+   WHY: In Sheth and Sisodia's 4 A's: acceptability = functional and psychological fit; affordability = economic (ability) and psychological (willingness) to pay; accessibility = convenience of getting it; awareness = information and knowledge.
+
+[MATCH] (Nov 2017 · Paper III) Match dimensions of brand personality (List-I) with traits (List-II): / List I: / (a) Sincerity | / (b) Excitement | / (c) Competence | / (d) Sophistication | / (e) Ruggedness / List II: / (i) Upper class, charming | / (ii) Reliable, intelligent, successful | / (iii) Down to earth, cheerful, wholesome | / (iv) Outdoors, tough | / (v) Spirited, imaginative, up-to-date
+   OPTIONS: 1) a–v, b–ii, c–i, d–iii, e–iv  2) a–i, b–iv, c–iii, d–ii, e–v  3) a–iii, b–v, c–ii, d–i, e–iv  4) a–ii, b–i, c–iii, d–v, e–iv
+   ANSWER: (3) a–iii, b–v, c–ii, d–i, e–iv
+   WHY: Jennifer Aaker's five dimensions: sincerity (down-to-earth, wholesome), excitement (spirited, imaginative), competence (reliable, successful), sophistication (upper class, charming), ruggedness (outdoorsy, tough).
+
+[MATCH] (Nov 2017 · Paper III) Match competitive positions (List-I) with strategies (List-II): / List I: / (a) Market Leader | / (b) Market Challenger | / (c) Market Follower | / (d) Market Nicher / List II: / (i) Avoid hostile attacks on rivals | / (ii) Attack the market leader | / (iii) Provide high level of specialisation | / (iv) Attack the market
+   OPTIONS: 1) a–iv, b–ii, c–i, d–iii  2) a–ii, b–iv, c–iii, d–i  3) a–iii, b–i, c–iv, d–ii  4) a–i, b–iii, c–iv, d–ii
+   ANSWER: (1) a–iv, b–ii, c–i, d–iii
+   WHY: The leader takes the offensive to expand the total market; the challenger attacks the leader; the follower copies and avoids provoking rivals; the nicher specialises in a narrow segment.
+
+[MATCH] (Nov 2017 · Paper III) Which of the following statements are incorrect? Statement (I): As consumer's income increases, the percentage of income spent for food items decreases, for rent, fuel and light remains the same, for clothing remains the same and for sundries increases. Statement (II): Societal marketing period was from 1960 onwards. Statement (III): Our debt to social anthropology decreases more and more as we use qualitative market research approaches. Statement (IV): The economic concepts of perfect competition and matching of supply and demand underlie the marketing concept, particularly in relation to the concepts of the price at which goods are sold and quantity distributed.
+   OPTIONS: 1) (I) and (II)  2) (II) and (III)  3) (II) and (IV)  4) (I) and (IV)
+   ANSWER: (2) (II) and (III)
+   WHY: (I) is Engel's law and (IV) is the economic root of the marketing concept, both correct. The societal marketing era is dated from the 1970s, and qualitative research increases, not decreases, our debt to anthropology. So (II) and (III) are incorrect.
+
+[NUMERIC] (Dec 2014 · Paper III) Select the phases of Product Life Cycle: 1. Initiation 2. Decline 3. Boom 4. Introduction 5. Maturity 6. Growth
+   OPTIONS: 1) 1, 3, 5, 6  2) 1, 2, 3, 4  3) 4, 6, 5, 2  4) 2, 3, 5, 6
+   ANSWER: (3) 4, 6, 5, 2
+   WHY: The PLC stages are introduction, growth, maturity and decline (4, 6, 5, 2). 'Initiation' and 'boom' are not PLC stages.
+
+[NUMERIC] (Dec 2014 · Paper III) Which of the following are consumption values that customers look for in any product or service in a society? 1. Functional value 2. Social value 3. Money value 4. Emotional value 5. Maximum value
+   OPTIONS: 1) 1, 2, 3, 5  2) 1, 3, 4, 5  3) 5, 4, 3, 2, 1  4) 1, 2 and 4
+   ANSWER: (4) 1, 2 and 4
+   WHY: Sheth, Newman and Gross list five consumption values: functional, social, emotional, epistemic and conditional. Of the items given, only functional, social and emotional fit. 'Money value' and 'maximum value' are not in the model.
+
+[A-R] (Dec 2025) Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R). / Assertion (A) : The skimming price policy is adopted where close substitute of a new product are not available. / Reason (R) : This policy requires fixing a lower initial price designed to penetrate the market as quickly as possible and is intended to maximize the profit in the long run. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A)  2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)  3) (A) is correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (3) (A) is correct but (R) is not correct
+   WHY: Skimming = HIGH initial price when no close substitutes exist (A is correct). R describes PENETRATION pricing (low initial price to capture the market), so R is wrong.
+
+[A-R] (Dec 2025) Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R).| / Assertion (A) : The minimum level of service the customer expects represents the threshold level of expectations. / Reason (R) : The gap between the desired and adequate service has been called as the zone of intolerance. / In the light of the above statements, choose the most appropriate answer from the options given below :
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A)  2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)  3) (A) is correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (3) (A) is correct but (R) is not correct
+   WHY: A is correct: adequate (minimum) service = threshold expectation. R is wrong: the gap between desired and adequate service is the ZONE OF TOLERANCE (Zeithaml, Parasuraman, Berry).
+
+[A-R] (Dec 2023) Given below are two statements one is labelled as Assertion 'A' and the other is labelled as Reason 'R'. / Assertion 'A': Consumers may prefer to choose the channels based on their own shopping goals as well as price, product assortment and convenience. / Reason 'R': Some consumers are unwilling to ‘trade-up’ to retailers doing higher-end goods, and ‘trade down’ to discount retailers for private-label. / In the light of the above statements, choose the most appropriate answer from the options given below.
+   OPTIONS: 1) Both ‘A’ and ‘R’ are correct and 'R' is the correct explanation of 'A'.  2) Both ‘A’ and ‘R’ are correct but 'R' is NOT the correct explanation of 'A'.  3) ‘A’ is correct but ‘R’ is not correct.  4) ‘A’ is not correct but ‘R’ is correct.
+   ANSWER: (1) Both ‘A’ and ‘R’ are correct and 'R' is the correct explanation of 'A'.
+   WHY: Consumers choose channels by shopping goals, price, assortment and convenience, which is why some won't trade up or trade down between retail formats. R explains A.
+
+[A-R] (Dec 2019) Given below are two statements – one is labelled as Assertion A and the other is labelled as Reason R. / Assertion A: Auto companies and other consumer goods companies offer cash rebates to encourage purchase of the manufacturer’s products within a specified period. / Reasons R: The same product is priced differently at different times. In the context of the two statements above related to pricing strategy, which one of the following options is correct?
+   OPTIONS: 1) Both A and R are correct  2) Both A and R are not correct  3) A is correct, but R is not correct  4) A is not correct, but R is correct
+   ANSWER: (3) A is correct, but R is not correct
+   WHY: Cash rebates encourage purchases within a specific period (promotional pricing) — A is correct. R describes discriminatory (time-based) pricing; per the key, R is not correct in this context.
+
+[A-R] (Dec 2014 · Paper III) Assertion (A): In product concept, focus is on innovating and improving products. / Reason (R): In selling concept, consumers are persuaded to buy products.
+   OPTIONS: 1) Both (A) and (R) are true.  2) (A) is true, but (R) is false.  3) (A) is false, but (R) is true.  4) Both (A) and (R) are false.
+   ANSWER: (1) Both (A) and (R) are true.
+   WHY: The product concept assumes consumers want the best quality and features, so firms focus on improving products. The selling concept assumes consumers must be pushed through aggressive selling. Both statements are true.
+
+[A-R] (Dec 2018) Assertion (A): Databases assist in market segmentation, especially behavioural segmentation such as developing loyalty segments. / Reason (R): Customer Relationship Management (CRM) databases have become an asset for the analysis of customer behaviour.
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the right explanation of (A)  2) (A) is correct but (R) is incorrect  3) Both (A) and (R) are correct but (R) is not the right explanation of (A)  4) Both (A) and (R) are incorrect
+   ANSWER: (1) Both (A) and (R) are correct and (R) is the right explanation of (A)
+   WHY: CRM databases record purchase history and responses. That is what allows behavioural segments such as heavy, loyal or lapsed users to be formed, so R explains A.
+
+[A-R] (Dec 2018) Assertion (A): Purchase decisions are not based on how customers perceive prices but on the marketer's stated price. / Reason (R): Customers may have a lower price threshold, below which prices signal inferior or unacceptable quality, and an upper price threshold where the product appears not worth the money.
+   OPTIONS: 1) Both (A) and (R) are correct but (R) is not the right explanation of (A)  2) Both (A) and (R) are incorrect  3) Both (A) and (R) are correct and (R) is the right explanation of (A)  4) (A) is incorrect but (R) is correct
+   ANSWER: (4) (A) is incorrect but (R) is correct
+   WHY: Kotler stresses the opposite of A: purchases depend on how customers perceive the price, not on the stated price alone. R is correct and shows that perception, through lower and upper price thresholds, is what matters.
+
+[A-R] (Jan 2017 · Paper III) Assertion (A): The self image could be an individual's own perceived image and actual image based on how others perceive the individual. / Reason (R): A large number of products like credit cards, automobiles, readymade garments, designer wear, cosmetics and perfumes are bought due to self image, and demographic variables like income may not be important in purchase decisions for these products.
+   OPTIONS: 1) (A) and (R) both are not correct  2) (A) is correct, but (R) is not correct  3) (A) is correct and (R) is correct explanation for (A)  4) (A) is not correct, but (R) is correct
+   ANSWER: (3) (A) is correct and (R) is correct explanation for (A)
+   WHY: Self-concept has several forms (actual self, ideal self, self as seen by others), and people buy image-linked products to fit that self-image. The key treats R as explaining A.
+
+[A-R] (Jul 2016 · Paper II) Assertion (A): Too many stimuli make a person accommodated to those sensations. Sensory adaptation is a problem that concerns many advertisers, which is why they try to change their advertising campaigns regularly. / Reason (R): To cut through advertising clutter and to ensure that consumers perceive advertisements, marketers try to increase sensory input.
+   OPTIONS: 1) (A) is right and (R) is wrong.  2) (A) is wrong and (R) is right.  3) Both (A) and (R) are right but (R) does not explain (A).  4) Both (A) and (R) are right and (R) explains (A).
+   ANSWER: (4) Both (A) and (R) are right and (R) explains (A).
+   WHY: Consumers get used to repeated stimuli (sensory adaptation) and stop noticing ads. To beat this, marketers change campaigns and increase sensory input (new, louder, bigger stimuli), so (R) explains (A).
+
+[A-R] (Jul 2016 · Paper III) Assertion (A): Odd pricing aims at maximising profit by making micro-adjustments in the pricing structure. Reasoning (R): Odd pricing refers to a price ending in 1, 3, 5, 7 or 9. When examining a price, the first digits carry more weight than the last ones.
+   OPTIONS: 1) (A) is right and (R) is wrong.  2) (A) is wrong and (R) is right.  3) Both (A) and (R) are right.  4) Both (A) and (R) are wrong.
+   ANSWER: (3) Both (A) and (R) are right.
+   WHY: Odd (psychological) pricing, such as ₹499 instead of ₹500, makes small adjustments to raise sales and profit. It works because buyers focus on the leading digits, so both statements are right.
+
+[A-R] (Nov 2017 · Paper II) Assertion (A): A transformational appeal of communication elaborates on a non-product related benefit or image. Reasoning (R): Transformational appeals often do not attempt to stir up emotions that will motivate purchase.
+   OPTIONS: 1) (A) and (R) both are correct.  2) (A) is correct (R) is not correct.  3) (A) is not correct (R) is correct.  4) (A) and (R) both are incorrect.
+   ANSWER: (2) (A) is correct (R) is not correct.
+   WHY: A transformational appeal sells an image or feeling not tied to the product's features, so (A) is right. Such appeals usually do try to stir emotions to drive purchase, so (R) is wrong.
+
+[TWO-STATEMENT] (Jun 2023) Given below are two statements: / Statement I: The only purpose of logistics management is to coordinate activities of moving products from the factory to customers. / Statement II: Logistics management is only the responsibility of marketing function. / In the light of the above statements choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both Statement I and II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct but Statement II is incorrect  4) Statement I is incorrect but Statement II is correct.
+   ANSWER: (2) Both Statement I and Statement II are incorrect
+   WHY: Both are false: logistics covers inbound + outbound flows, information and reverse logistics, not just factory-to-customer; and it is a cross-functional responsibility, not only marketing's.
+
+[TWO-STATEMENT] (Dec 2018) Choose the correct code for the statements being correct or incorrect. / Statement I: A well-chosen marketing channel must be aligned to company's marketing strategy with respect to segmentation, targeting and positioning. / Statement II: Marketing channels are sets of interdependent organizations participating in the process of making the product available for use or consumption.
+   OPTIONS: 1) Statement II is correct, but I is incorrect  2) Both statements I and II are incorrect  3) Both statements I and II are correct  4) Statement I is correct, but II is incorrect
+   ANSWER: (3) Both statements I and II are correct
+   WHY: Statement II is Kotler's definition of a marketing channel. Channel choice must also fit the STP strategy so that the product reaches the chosen segment in a way that matches its positioning. Both are correct.
+
+[TWO-STATEMENT] (Jan 2017 · Paper III) Statement I: The firm should "stick to its niching" but not necessarily to its niche. / Statement II: Multiple niching is not preferable to single niching.
+   OPTIONS: 1) Both the Statements are true  2) Both the Statements are false  3) Statement I is true, but Statement II is false  4) Statement II is true, but Statement I is false
+   ANSWER: (3) Statement I is true, but Statement II is false
+   WHY: Kotler: a nicher should keep the niching strategy but be ready to move to new niches; and multiple niching is better than single niching because it spreads risk. So I true, II false.
+
+[MULTI-STATEMENT] (Dec 2024) Which one of the following conditions is not true in case of marketing skimming as the pricing objective?
+   OPTIONS: 1) The market is highly price-sensitive  2) A sufficient number of buyers signal a high demand  3) The high initial price does not attract more competitors to the market  4) The high price communicates the image of a superior product
+   ANSWER: (1) The market is highly price-sensitive
+   WHY: Market skimming works when demand is high/inelastic, the high price signals quality and doesn't invite competitors. If the market is highly price-sensitive, penetration pricing is preferred.
+
+[MULTI-STATEMENT] (Jun 2026) Which of the following statements are true: / A. Correlational points of parity are negative associations that arise from the existence of positive associations for the brand. / B. Points of Parity are associations designed to overcome perceived weakness of the brand with regard to competitors’ points of difference. / C. The key to positioning is not so much in achieving a point of difference as is in achieving a point of parity. / D. Points of Parity are attributes that consumers view as essential to a legitimate offering within a certain product category / E. Perceptual Maps allow a firm to only identify points of difference and not points of parity / Choose the most appropriate answer fro
+   OPTIONS: 1) A, B, C and D only  2) B, C, D and E only.  3) A, B, D and E only  4) A, B, C and E only
+   ANSWER: (1) A, B, C and D only
+   WHY: Keller: correlational POPs are negative associations that arise from the brand's positive ones (e.g. 'cheap' may imply 'low quality') - A true. Competitive POPs neutralise a competitor's points of difference - B true. Kotler-Keller note the key to positioning 
+
+[MULTI-STATEMENT] (Jan 2017 · Paper II) Which of the following is not a reason for a firm to lose its market share to competitors?
+   OPTIONS: 1) A product/model is perceived by the target customer group as satisfying needs  2) Customers not being covered by the company's sales force and distribution outlets  3) Customers may have been lost to competitors due to poor service by the firm or its sales personnel or product becoming obsolete or more expensive  4) All the above are correct reasons for given condition
+   ANSWER: (1) A product/model is perceived by the target customer group as satisfying needs
+   WHY: If customers see the product as meeting their needs, that is a reason to keep share, not lose it. Poor coverage and poor service/obsolescence are real reasons for losing share.
+
+[DIRECT] (Dec 2025) Which of the followings are the myths about Rural Market ? / A. All Villages are equally populated / B. Rural Consumers are a heterogeneous lot / C. Being illiterate, rural consumer is not able to discriminate between products and brands / D. Only low priced products will sell in rural India / E. Rural markets are the consumer durable markets / Choose the correct answer from the options given below :
+   OPTIONS: 1) A, B, C and D Only  2) A, C and D Only  3) C, D and E Only  4) B, C, D and E Only
+   ANSWER: (2) A, C and D Only
+   WHY: Myths about rural markets: all villages are equally populated (A), illiterate consumers cannot discriminate between brands (C), only low-priced products sell (D). The truth: rural consumers ARE heterogeneous (B is a fact).
+
+[DIRECT] (Dec 2025) Ecofresh use of digital campaigns, social media and discounts reflects decisions related to :
+   OPTIONS: 1) Distribution Mix  2) Promotion Mix  3) Product Mix  4) Pricing Policy
+   ANSWER: (2) Promotion Mix
+   WHY: Case passage: digital campaigns, social media and discounts are promotion-mix decisions (advertising, digital marketing, sales promotion).
+
+[DIRECT] (Dec 2025) The use of loyalty points is an example of :
+   OPTIONS: 1) Advertising  2) Sales Promotion  3) Personal Selling  4) Sponsorship
+   ANSWER: (2) Sales Promotion
+   WHY: Loyalty points are a sales-promotion tool (short-term incentive to encourage repeat purchase).
+
+[DIRECT] (Dec 2025) By selling through online platforms, retail stores and direct sales agents, Ecofresh is focusing on :
+   OPTIONS: 1) Pricing Strategies  2) Promotional Mix  3) Service Marketing  4) Multi Channel distribution
+   ANSWER: (4) Multi Channel distribution
+   WHY: Using online platforms, retail stores and direct agents together = multi-channel distribution.
+
+[DIRECT] (Dec 2025) Ecofresh's emphasis on biodegradable safe product reflects which marketing approach ?
+   OPTIONS: 1) Production approach  2) Selling approach  3) Societal marketing approach  4) Product approach
+   ANSWER: (3) Societal marketing approach
+   WHY: Emphasis on biodegradable, safe products = societal marketing concept (Kotler): satisfy customers while protecting society's long-term well-being.
+
+[DIRECT] (Dec 2025) The launch of herbal air freshener during its introduction stage of the product life cycle primarily requires heavy investment in promotion and awareness building activity. It will lead to (in short run) :
+   OPTIONS: 1) High Profit  2) Low/Negative Profit  3) High Revenue, low cost  4) High Revenue, High cost
+   ANSWER: (2) Low/Negative Profit
+   WHY: In the introduction stage of the PLC, sales are low and promotion/distribution costs are high, so profits are low or negative.
+
+[DIRECT] (Jun 2025) Symbols, Icons, Rituals and values are the manifestations of:
+   OPTIONS: 1) Social class  2) Culture  3) Sub-culture  4) Social Factors
+   ANSWER: (2) Culture
+   WHY: Symbols, heroes, rituals and values are the layers of culture (Hofstede's "onion" model).
+
+[DIRECT] (Jun 2025) The term ‘marketing myopia’ was coined by:
+   OPTIONS: 1) Philip Kotler  2) Gary Armstrong  3) Peter Drucker  4) Theodore Levitt
+   ANSWER: (4) Theodore Levitt
+   WHY: Theodore Levitt coined "marketing myopia" (HBR, 1960) — defining a business by its product instead of customer needs (e.g., railroads).
+
+[DIRECT] (Jun 2025) According to Levitt and Drucker, the essence of marketing is:
+   OPTIONS: 1) Profit Orientation  2) Product Orientation  3) Market Orientation  4) Customer Orientation
+   ANSWER: (4) Customer Orientation
+   WHY: Levitt and Drucker held that the essence of marketing is customer orientation — creating and keeping customers.
+
+[DIRECT] (Jun 2025) Which of the following methods belong to the category of demand/market-based pricing? / A. Surge pricing / B. Premium pricing / C. ‘What the traffic can bear’ pricing / D. Discount pricing / E. Parity pricing / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C and D Only  2) B, C and D Only  3) A, B and C Only  4) C, D and E Only
+   ANSWER: (3) A, B and C Only
+   WHY: Demand-based pricing: surge pricing, premium/prestige pricing and "what the traffic can bear". Discount pricing and parity (going-rate) pricing are promotional/competition-based.
+
+[DIRECT] (Jun 2025) Geographical Price differentials include which of the following? / A. F.O.B Factory Pricing / B. Zone Pricing / C. Loss Leader Pricing / D. Postage Stamp Pricing / E. Basing Point Pricing / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C and D Only  2) B, C, D and E Only  3) A, B, D and E Only  4) B, D and E Only
+   ANSWER: (3) A, B, D and E Only
+   WHY: Geographical pricing: FOB origin, zone pricing, uniform delivered (postage-stamp) pricing, basing-point pricing, freight absorption. Loss-leader pricing is promotional pricing.
+
+[DIRECT] (Jun 2024) The rate of diffusion of any innovation depends upon the following factors: / A. The relative advantage of the innovation over previous solutions / B. The compatibility of the innovation with existing values and norms / C. A lack of complexity in using the innovation / D. The divisibility of the innovation facilitating low-risk trial / E. The communicability of the advantages of the innovation / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, C & E Only  2) A, B, C & E only  3) A, B, C, D & E  4) B & D Only
+   ANSWER: (3) A, B, C, D & E
+   WHY: Rogers' factors affecting rate of adoption: relative advantage, compatibility, complexity (simplicity), divisibility (trialability) and communicability (observability). All five.
+
+[DIRECT] (Jun 2024) Which one of the following is NOT an issue (to be tackled) of conceptual component of a CRM programme?
+   OPTIONS: 1) Choosing the technology  2) Setting out the objectives in clear terms  3) Processing all customer requests coming in through multiple channels  4) Putting customers first
+   ANSWER: (3) Processing all customer requests coming in through multiple channels
+   WHY: Conceptual issues of CRM: putting customers first, setting clear objectives and choosing technology. Processing customer requests through multiple channels is an operational issue.
+
+[DIRECT] (Jun 2024) Which one of the following is NOT a marketing principle ?
+   OPTIONS: 1) Focus on the customer  2) Markets are homogeneous  3) Customers do not buy products  4) Marketing is too important to leave to the marketing department
+   ANSWER: (2) Markets are homogeneous
+   WHY: Marketing principles: focus on the customer, customers buy benefits (not products), marketing is too important to leave to the marketing department. Markets are HETEROGENEOUS (hence segmentation).
+
+[DIRECT] (Jun 2024) Which one of the following refers to the need on the part of the customer that gets satisfied by the service?
+   OPTIONS: 1) Service Benefits  2) Service Expectations  3) Service Offer  4) Service Level
+   ANSWER: (1) Service Benefits
+   WHY: Service benefit = the customer need that is satisfied by the service (the core benefit). Service offer = what is provided; service level = quality standard.
+
+[DIRECT] (Jun 2024) Which of the following are social factors influencing consumer buying behavior? / A. Culture / B. Reference groups / C. Social Class / D. Roles assumed / E. Sub-culture / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B & C Only  2) B & D Only  3) A, C & D Only  4) B. D & E Only
+   ANSWER: (2) B & D Only
+   WHY: Kotler: social factors = reference groups, family, roles and status. Culture, sub-culture and social class are CULTURAL factors.
+
+[DIRECT] (Jun 2024) Which one of the following cost-value-price trio, a manufacturer would like to seek?
+   OPTIONS: 1) Value > Price > Costs  2) Price > Value > Costs  3) Price > Costs > Value  4) Price = Value > Costs
+   ANSWER: (4) Price = Value > Costs
+   WHY: Official key: Price = Value > Costs — the manufacturer wants to capture the full perceived value as price while keeping costs below it (profit). Note: many texts say customers should get Value > Price > Cost for customer delight.
+
+[DIRECT] (Dec 2023) _______ is a marketing term for any design to prompt an immediate response or encourage an immediate sale.
+   OPTIONS: 1) Call for Promotion  2) Call for Activity  3) Call to Action  4) Call to Aspiration
+   ANSWER: (3) Call to Action
+   WHY: Call to Action (CTA) = a marketing prompt designed to get an immediate response, e.g., "Buy now", "Sign up today".
+
+[DIRECT] (Dec 2023) Companies use _______ when they lack financial resources to carry out direct marketing and when they can earn more by doing so.
+   OPTIONS: 1) Intermediaries  2) Internationalisation  3) Influencers  4) Innovation
+   ANSWER: (1) Intermediaries
+   WHY: Firms use intermediaries (middlemen) when they lack resources for direct marketing or when intermediaries are more efficient at reaching markets.
+
+[DIRECT] (Dec 2023) Which amongst the following methods is not a method of generating sales leads in personal selling?
+   OPTIONS: 1) Referrals  2) Networking  3) Coupons  4) Cold calls
+   ANSWER: (3) Coupons
+   WHY: Lead-generation methods: referrals, networking, cold calls, trade shows, databases. Coupons are a sales-promotion tool, not a lead-generation method.
+
+[DIRECT] (Dec 2023) _______ takes into account a host of inputs, such as buyer's image of the product performance, the channel deliverables, the warranty quality, customer support and softer attributes such as the suppliers reputation, trust worthiness and esteem.
+   OPTIONS: 1) Target rate-of-return pricing  2) Auction-type pricing  3) Economic-value-to-customer pricing  4) Competitive pricing
+   ANSWER: (3) Economic-value-to-customer pricing
+   WHY: Economic-Value-to-Customer (perceived-value) pricing considers the buyer's image of product performance, channel deliverables, warranty, support and soft attributes like reputation and trust.
+
+[DIRECT] (Dec 2023) The present value of future profits, the individual or segment will generate over a lifetime relationship with a brand or firm, is known as
+   OPTIONS: 1) Lifelong Value  2) Lifetime Value  3) Longlife Value  4) Longterm value
+   ANSWER: (2) Lifetime Value
+   WHY: Customer Lifetime Value (CLV) = present value of the stream of future profits a customer generates over a lifetime relationship.
+
+[DIRECT] (Dec 2023) Channel power is the ability to alter channel members' behaviour so that they take actions they would not have taken otherwise. From the following channel powers, list the ones which are subjective in nature. / a. Legal Power / b. Coercive Power / c. Expert Power / d. Referent Power / e. Reward Power / Choose the correct answer from the options given below:
+   OPTIONS: 1) d, a and c only  2) d, a and b only  3) a, b and e only  4) a, c and e only
+   ANSWER: (1) d, a and c only
+   WHY: Channel power: coercive, reward and legal/legitimate powers are objective (based on rewards/contracts); expert and referent powers are subjective — key includes legal power with them.
+
+[DIRECT] (Dec 2023) The concept of Product Life Cycle is based on which of the following key assumptions? / a. Profits remain stable at different stages of product life cycle / b. Products have an unlimited life / c. Product sales pass through distinct stages, each posing different challenges, opportunities and problems to the seller / d. Products require different marketing, financial, manufacturing, purchasing and human resource strategies in each of the life cycle stages / e. Products have a limited life / Choose the most appropriate answer from the option given below:
+   OPTIONS: 1) b, c and d only  2) a, b and c only  3) a, c and d only  4) c, d and e only
+   ANSWER: (4) c, d and e only
+   WHY: PLC assumptions (Kotler): products have a limited life; sales pass through distinct stages with different challenges; profits rise and fall; different strategies are needed at each stage.
+
+[DIRECT] (Dec 2023) Emotional appeal is one of the types of advertising appeals, based on three ideas, namely / a. Rational appeals generally go unnoticed / b. Consumers watch all ads / c. It can capture attention and foster an attachment / d. Consumers ignore most ads / e. Rational appeal generally gets noticed / Choose the correct answer from the options given below:
+   OPTIONS: 1) c, e and d only  2) c, e and b only  3) c, a and d only  4) c, a and b only
+   ANSWER: (3) c, a and d only
+   WHY: Emotional appeals rest on three ideas: consumers ignore most ads, rational appeals generally go unnoticed, and emotional appeals capture attention and build attachment.
+
+[DIRECT] (Jun 2023) In which of the following segmentation criteria, the predictability of consumer choice behaviour is the highest?
+   OPTIONS: 1) Psychological  2) Demographic  3) Behavioural  4) Geodemographic
+   ANSWER: (3) Behavioural
+   WHY: Behavioural segmentation (usage rate, benefits sought, loyalty, occasions) predicts actual choice behaviour best, because it is based on what consumers actually do.
+
+[DIRECT] (Jun 2023) Which of the following are the tools of consumer promotions? / a) Price off / b) Refunds / c) Coupons / d) Event-sponsorships / e) Off-invoice / Choose the correct answers from the option given below:
+   OPTIONS: 1) a, b and c only  2) b, c, d and e  3) a, d and e only  4) b, c and d only
+   ANSWER: (4) b, c and d only
+   WHY: Consumer promotions (as per key): refunds/rebates, coupons and event sponsorships. Price-offs are usually also consumer tools; off-invoice allowances are TRADE promotions.
+
+[DIRECT] (Jun 2023) Which of the following are the reasons for manufacturers and retailers to brand their offerings? / (a) Helps to gauge the level of product quality / (b) Enables premium pricing / (c) Contributes to corporates identify programmers / (d) Inform about the source of a product / (e) Develops customer loyalty. / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) a, b, c and e only  2) b, c and e only  3) a, b, c and d only  4) a, d and e only
+   ANSWER: (2) b, c and e only
+   WHY: Branding enables premium pricing, supports corporate identity programmes and builds customer loyalty (as per key).
+
+[DIRECT] (Jun 2023) Which of the following are the disadvantage of straight salary sales compensation plan? / a) Sales volume is emphasized over profits / b) Sales representative may overstock the customer / c) Low motivational impact / d) Difficult to attract or retain top sales performers / e) Sales representative may focus on products that require least effort to sell / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) c, d and e only  2) a, b and c only  3) b, d and e only  4) a, c and d only
+   ANSWER: (1) c, d and e only
+   WHY: Straight salary drawbacks: low motivational impact, hard to retain top performers, and reps may push easy-to-sell products. Overstocking and volume over profit are drawbacks of commission plans.
+
+[DIRECT] (Jun 2023) Which one of the advertising planning strategies is suitable for cars and appliances?
+   OPTIONS: 1) Informative strategy  2) Affective strategy  3) Habitual strategy  4) Satisfaction strategy
+   ANSWER: (1) Informative strategy
+   WHY: For high-involvement, thinking products (cars, appliances) the informative (thinker) strategy of the FCB grid is suitable.
+
+[DIRECT] (Jun 2023) For customers, which are the areas of ethical and social responsibility concerns? / a) Product safety / b) Fair Price / c) Fair Wages / d) TQM / e) Proper disclosures and information / Choose the correct answer from the options given below:
+   OPTIONS: 1) c and d only  2) c, d and e only  3) a and e only  4) a, b and e only
+   ANSWER: (4) a, b and e only
+   WHY: Customer-related ethical concerns: product safety, fair price, proper disclosure/information. Fair wages concern employees; TQM is a quality approach.
+
+[DIRECT] (Jun 2023) The sales step in which a salesperson learns as much as possible about a prospective customer before making a sales call is known as
+   OPTIONS: 1) Approach  2) Prospecting  3) Pre-approach  4) Presentation
+   ANSWER: (3) Pre-approach
+   WHY: Pre-approach = learning as much as possible about a prospect before the sales call (Kotler's selling steps: prospecting → pre-approach → approach → presentation → objections → closing → follow-up).
+
+[DIRECT] (Jun 2023) The practice of setting a price target by the firm and then developing a product that would allow the firm to maximize total profits at that price is called:
+   OPTIONS: 1) Prestige pricing  2) Target Costing  3) Price matching  4) Value pricing
+   ANSWER: (2) Target Costing
+   WHY: Target costing: set the target price from the market, deduct desired profit to get target cost, then design the product to meet that cost (Japanese practice).
+
+[DIRECT] (Jun 2023) An attacking strategy which involves introducing new products or technologies that rewrite the rules of competition in the market and avoid direct conflict with a rival is known as
+   OPTIONS: 1) Flanking  2) Bypass  3) Encirclement  4) Guerrilla
+   ANSWER: (2) Bypass
+   WHY: Bypass attack (Kotler): avoid direct conflict by moving into new products/technologies that rewrite the rules (e.g., Pepsi into snacks). Flanking attacks weak spots; encirclement attacks on many fronts; guerrilla = small intermittent attacks.
+
+[DIRECT] (Dec 2019) In the recent years-the major gain in logistical efficiency have come from which one of the following?
+   OPTIONS: 1) Advances in information Technology  2) Reduction in petroleum prices  3) Fast order processing  4) Increase in production of commercial vehicles
+   ANSWER: (1) Advances in information Technology
+   WHY: Major gains in logistical efficiency in recent years have come from information technology — EDI, barcodes, RFID, ERP, GPS tracking.
+
+[DIRECT] (Dec 2019) Michael Porter proposed generic strategies that provide good starting points for strategic thinking. Identify them from the below mentioned strategies. / (a) Overall cost leadership / (b) Innovation / (c) Focus / (d) Differentiation / Choose the correct answer from the options given below:
+   OPTIONS: 1) (a) and (b) only  2) (a), (c) and (d) only  3) (a), (b) and (d) only  4) (a), (b), (c), (d)
+   ANSWER: (2) (a), (c) and (d) only
+   WHY: Porter's three generic strategies: overall cost leadership, differentiation and focus. Innovation is not one of them.
+
+[DIRECT] (Dec 2019) In e-commerce, one of the key design elements of an affective website-community refers to:
+   OPTIONS: 1) Its layout and design  2) The way site enables user to user communication  3) Site’s ability to tailor itself to different users or to allow users to personalize the site  4) Degree that the site is linked to the other sites
+   ANSWER: (2) The way site enables user to user communication
+   WHY: Kotler's 7Cs of website design: context, content, community, customisation, communication, connection, commerce. Community = how the site enables user-to-user communication.
+
+[DIRECT] (Dec 2019) Companies that are becoming skilled in Customer Relationship Management (CRM) focus on:
+   OPTIONS: 1) Understanding the perceived performance and buyer’s expectations  2) Giving benefits to the customers by reducing cost  3) Developing programs to attract and retain the right customers and meeting the individual needs of valued customers  4) Giving the quality in features and characteristics of a product or service that bear on its ability to satisfy stated or implied needs
+   ANSWER: (3) Developing programs to attract and retain the right customers and meeting the individual needs of valued customers
+   WHY: CRM-skilled companies develop programmes to attract and retain the right customers and meet the individual needs of valued customers.
+
+[DIRECT] (Dec 2019) Which of the following is NOT true web marketers?
+   OPTIONS: 1) Web marketers usually try to attract prospects to their site through email, advertisements in newspapers  2) Use attractions like discounts, gifts and contests  3) Ask customers to give their personal data mandatorily  4) Give a lot of publicity to the discount schemes
+   ANSWER: (3) Ask customers to give their personal data mandatorily
+   WHY: Good web marketers attract prospects with emails, ads, discounts and contests and publicise schemes. Making customers give personal data mandatorily is bad practice.
+
+[DIRECT] (Dec 2019) Pepsi could define its ‘target market; as:
+   OPTIONS: 1) Everyone who drinks carbonated soft drinks and are competitors  2) Anyone who drinks liquid  3) Everyone who drinks non-milk drinks  4) Anyone who drinks competitor’s drinks
+   ANSWER: (1) Everyone who drinks carbonated soft drinks and are competitors
+   WHY: Passage-based (Kotler's market definition): Pepsi's target market = everyone who drinks carbonated soft drinks (and competitors' drinks).
+
+[DIRECT] (Dec 2019) Which of the following is the correct market definition of ‘BPCL’?
+   OPTIONS: 1) We distribute oil products  2) We are the largest oil supply company in India  3) We supply energy  4) Bharat’s own oil distribution company
+   ANSWER: (3) We supply energy
+   WHY: Passage-based: a market-oriented definition for BPCL is "We supply energy" (customer need), not "we distribute oil products".
+
+[DIRECT] (Dec 2019) Which of the following is the correct product definition of ‘Blue Star’?
+   OPTIONS: 1) We provide climate control in homes and offices  2) We supply air conditioners  3) We make air cooling systems  4) We make air conditioners
+   ANSWER: (4) We make air conditioners
+   WHY: Passage-based: a PRODUCT definition is narrow — "We make air conditioners". "We provide climate control" would be the market definition.
+
+[DIRECT] (Dec 2019) Which of the following is the correct combination Product definition and Market Definition of Xerox company?
+   OPTIONS: 1) Product definition- We sell photocopies Market Definition- We help improve office efficiency  2) Product definition- we make photo machines Market Definition- We improve copy speeds  3) Product definition -We sell copying equipment Market Definition- We make office more efficient  4) Product definition- We make copying equipment Market Definition- we help improve office productivity
+   ANSWER: (4) Product definition- We make copying equipment Market Definition- we help improve office productivity
+   WHY: Passage-based: Xerox — product definition "We make copying equipment"; market definition "We help improve office productivity".
+
+[DIRECT] (Dec 2019) Which of the following is NOT a major characteristic of a good mission statement?
+   OPTIONS: 1) They have very limited words  2) They focus on a limited number of goals  3) They stress the company’s major competitive spheres in which company will operate  4) They have a long term view
+   ANSWER: (1) They have very limited words
+   WHY: Good mission statements focus on a limited number of goals, stress major policies/values and competitive spheres, and take a long-term view. Having very limited words is not a characteristic (as per key).
+
+[DIRECT] (Dec 2024) Which of the following are the characteristics of a high customer-centric organization? / (A) Market driven / (B) Process oriented / (C) Value driven / (D) Price driven / (E) Making competitor irrelevant / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, E Only  2) A, C, E Only  3) B, C, D Only  4) C, D, E Only
+   ANSWER: (2) A, C, E Only
+   WHY: Highly customer-centric firms are market-driven, value-driven and try to make competitors irrelevant (Blue Ocean thinking). Process-oriented and price-driven are traits of product/sales-centric firms.
+
+[DIRECT] (Dec 2024) Which of the following statements are true regarding the buying dynamics of individual consumers? / (A) To successfully compete in the market and create customer value, managers must fully understand the reality rather than the theory of consumer behavior. / (B) In marketing, perceptions are more important than reality because they affect consumers' actual behavior. / (C) People emerge with the same perceptions of the same object. / (D) Consumers are constructive decision-makers and are subject to many contextual influences. / (E) A consumer's buying behavior is influenced by cultural, social, and personal tactics. Among these, personal factors exert the broadest and deepest influence on peo
+   OPTIONS: 1) B, D Only  2) A, B, D Only  3) A, C, E Only  4) B, C, D, E Only
+   ANSWER: (1) B, D Only
+   WHY: Kotler: perceptions matter more than reality in marketing (B) and consumers are constructive decision-makers influenced by context (D). People perceive the same object DIFFERENTLY; CULTURAL factors (not personal) exert the broadest influence.
+
+[DIRECT] (Dec 2024) Which one of the following is not the behavioral factor of the customer profile involved in tactical targeting?
+   OPTIONS: 1) Purchase Frequency  2) Income  3) Purchase Quantity  4) Price Sensitivity
+   ANSWER: (2) Income
+   WHY: Behavioural targeting variables: purchase frequency, quantity, price sensitivity, brand loyalty, usage rate. Income is a demographic variable.
+
+[DIRECT] (Dec 2024) Which one of the following structures of the marketing department will be most suitable for companies that produce many products for many markets?
+   OPTIONS: 1) Geographic Organization  2) Product or Brand Organization  3) Functional Organization  4) Matrix Organization
+   ANSWER: (4) Matrix Organization
+   WHY: A matrix (product-market) organisation suits firms producing many products for many markets — it combines product managers and market managers.
+
+[DIRECT] (Dec 2024) Which one of the following is not a social network of social media platforms?
+   OPTIONS: 1) Facebook  2) Blogs  3) Twitter  4) YouTube
+   ANSWER: (2) Blogs
+   WHY: Facebook, Twitter (X) and YouTube are social networking/media platforms. Blogs are a type of content/publishing medium, not a social network (as per key).
+
+[DIRECT] (Jun 2026) Which of the following marketing systems are based on sustainable marketing principles / A. Consumer-oriented Marketing / B. Societal Marketing / C. Sense-of-mission Marketing / D. Value oriented Marketing / E. Customer value Marketing / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, C, D only  2) A, B, C, E only  3) A, B, D, E only  4) A, C, E only
+   ANSWER: (2) A, B, C, E only
+   WHY: Kotler's five sustainable marketing principles: consumer-oriented marketing, customer-value marketing, innovative marketing, sense-of-mission marketing and societal marketing. 'Value oriented marketing' is not in the list, so A, B, C and E.
+
+[DIRECT] (Jun 2026) The classification of buyer as Innovators, Early Adopters, Early Majority, Late Majority, and Laggards is based on:
+   OPTIONS: 1) Buyers’ readiness to try new products  2) Buyers’ readiness to try existing products  3) Buyers’ capability of trying new products  4) Buyers’ inability to try new products
+   ANSWER: (1) Buyers’ readiness to try new products
+   WHY: Rogers' adopter categories classify buyers by how early they are ready to adopt a NEW product (innovativeness): innovators first, laggards last. It is not about existing products or about capability/inability.
+
+[DIRECT] (Jun 2026) Which one of the following is NOT a non-formal rural-specific media?
+   OPTIONS: 1) Audio-visual publicity vans  2) Puppet shows  3) Radio  4) Decorated bullock carts carrying advertisement panels
+   ANSWER: (3) Radio
+   WHY: Non-formal rural media are local, traditional tools like puppet shows, folk theatre, decorated bullock carts and audio-visual publicity vans. Radio is a formal mass medium, so it is the odd one out.
+
+[DIRECT] (Jun 2026) When the new offerings flood the market and the superiority of the established brand has to be re- emphasized, it is called:
+   OPTIONS: 1) Brand Positioning  2) Brand Repositioning  3) Umbrella Positioning  4) Premier Positioning
+   ANSWER: (2) Brand Repositioning
+   WHY: Repositioning means changing or re-emphasising a brand's position when the market changes; when many new offerings flood the market, an established brand repositions to re-assert its superiority. Umbrella and premier positioning describe other strategies, and 
+
+[DIRECT] (Jun 2026) Which of the following is a channel system that coordinates successive stages of production and distribution through the size and the power of one of the parties?
+   OPTIONS: 1) Corporate Vertical Marketing System  2) Administered Vertical Marketing System  3) Contractual Vertical Marketing System  4) Horizontal Marketing System
+   ANSWER: (2) Administered Vertical Marketing System
+   WHY: In an administered VMS, coordination of production and distribution comes from the size and power of one dominant member (e.g. HUL or P&G with retailers), not from ownership (corporate VMS) or contracts (contractual VMS). A horizontal system is two firms at th
+
+[DIRECT] (Dec 2014 · Paper II) Marketing strategy development is also known as
+   OPTIONS: 1) Marketing Control  2) Marketing Exercise  3) Marketing Planning  4) Situation Analysis
+   ANSWER: (3) Marketing Planning
+   WHY: Developing the marketing strategy (target markets, positioning and the marketing mix) is the core of marketing planning. Situation analysis is only an input to it, and control comes after.
+
+[DIRECT] (Dec 2014 · Paper II) For most people, the purchase of cheese for daily use can be described as a
+   OPTIONS: 1) Completely novel buy  2) Modified re-buy  3) Routine re-buy  4) High involvement product
+   ANSWER: (3) Routine re-buy
+   WHY: Cheese bought regularly is a low-involvement habitual purchase. People simply reorder it without searching, which is a routine (straight) re-buy.
+
+[DIRECT] (Dec 2014 · Paper II) The promotion mix of a company consists of these –
+   OPTIONS: 1) Marketing communication, promotion decisions  2) Personal selling, product objectives  3) Advertising, personal selling, sales promotion, publicity and public relations  4) Consumer psychology, buyers motives, brand equity
+   ANSWER: (3) Advertising, personal selling, sales promotion, publicity and public relations
+   WHY: The promotion (marketing communication) mix is advertising, personal selling, sales promotion, and publicity or public relations. The other options mix in non-promotional items.
+
+[DIRECT] (Dec 2014 · Paper II) Rational buying motives that determine purchase decisions are mostly based on
+   OPTIONS: 1) Price factor  2) Psychological factors  3) Quality of product  4) Advertisement
+   ANSWER: (2) Psychological factors
+   WHY: The printed key links buying motives to psychological factors. Note: in standard texts rational motives are the economic, logical ones (price, quality, durability, economy), while psychological factors drive emotional motives. Price (A) or quality (C) is more 
+
+[DIRECT] (Dec 2014 · Paper III) For promoting sales advertising endeavours may be made as per / I. Competitive parity / II. Objective and task / III. Tied sales / IV. All-one-can-Afford
+   OPTIONS: 1) I and II only  2) II, III and IV only  3) I, II and IV only  4) III and IV only
+   ANSWER: (3) I, II and IV only
+   WHY: The standard ways to set an advertising budget are affordable, percentage of sales, competitive parity, and objective-and-task. Tied sales is a selling practice (buy X to get Y), not an advertising budget method.
+
+[DIRECT] (Dec 2014 · Paper III) Which of the following is not a method of segmenting a market?
+   OPTIONS: 1) Behavioural segmentation  2) Psychographic segmentation  3) Benefits segmentation  4) Customer segmentation
+   ANSWER: (4) Customer segmentation
+   WHY: Behavioural, psychographic and benefit segmentation are bases for dividing a market. 'Customer segmentation' is just another name for segmentation itself, not a method or base.
+
+[DIRECT] (Dec 2014 · Paper III) Consumer attitudes and beliefs about diet, health and nutrition are influenced by
+   OPTIONS: 1) Economic environment  2) Cultural environment  3) Social environment  4) Natural environment
+   ANSWER: (2) Cultural environment
+   WHY: Beliefs about food, health and diet come from culture: shared values, customs and traditions. Examples are vegetarianism, fasting habits and health trends.
+
+[DIRECT] (Dec 2014 · Paper III) Which of the following is not a product-mix strategy?
+   OPTIONS: 1) Trading up  2) Alteration  3) Simplification  4) Value addition
+   ANSWER: (4) Value addition
+   WHY: Product-mix strategies include expansion, contraction or simplification, alteration of existing products, and trading up or down. Value addition is a general goal, not a named product-mix strategy.
+
+[DIRECT] (Dec 2014 · Paper III) "Relationship" in marketing means
+   OPTIONS: 1) Relation between buyer and seller  2) Relation between sales person  3) Relation between company and consumers  4) All of the above
+   ANSWER: (3) Relation between company and consumers
+   WHY: Relationship marketing means building long-term, profitable relationships between the company and its customers, so they stay loyal and keep buying.
+
+[DIRECT] (Dec 2014 · Paper III) Franchising is a practice of:
+   OPTIONS: 1) Leasing for a prescribed period of time, the right to use firm's successful business model and brand.  2) Selling out a successful business model and brand.  3) Hiring a firm's successful business model and brand.  4) None of the above.
+   ANSWER: (1) Leasing for a prescribed period of time, the right to use firm's successful business model and brand.
+   WHY: In franchising, the franchisor grants (in effect leases) the right to use its brand, format and know-how for a set period, in return for fees or royalties. Ownership of the brand is not sold.
+
+[DIRECT] (Dec 2015 · Paper II) Which of the following is not a reason for the failure of new products?
+   OPTIONS: 1) Good idea but overestimated market size.  2) Correctly positioned new product, not promoted effectively or overpriced.  3) Development costs are lower than or equal to estimated or expected.  4) Competitors fight back harder than expected.
+   ANSWER: (3) Development costs are lower than or equal to estimated or expected.
+   WHY: New products fail when development costs are higher than expected. Costs at or below the estimate help a product, so this is not a cause of failure. The other options are standard reasons for failure.
+
+[DIRECT] (Dec 2015 · Paper II) Which one of the following is true for the calculation of overall market share?
+   OPTIONS: 1) (Customer penetration) × (Customer loyalty) × (Price selectivity)  2) (Customer loyalty) × (Customer selectivity) × (Price selectivity)  3) (Customer selectivity) × (Price selectivity) × (Customer penetration)  4) (Customer penetration) × (Customer loyalty) × (Customer selectivity) × (Price selectivity)
+   ANSWER: (4) (Customer penetration) × (Customer loyalty) × (Customer selectivity) × (Price selectivity)
+   WHY: Kotler breaks overall market share into four parts: customer penetration × customer loyalty × customer selectivity × price selectivity. All four are needed.
+
+[DIRECT] (Dec 2015 · Paper II) _______ is wielded by a manufacturer that threatens to withdraw a resource or terminate a relationship if intermediaries fail to cooperate.
+   OPTIONS: 1) Coercive Power  2) Legitimate Power  3) Expert Power  4) Reference Power
+   ANSWER: (1) Coercive Power
+   WHY: Using threats or punishment (cutting supplies, ending the dealership) to get cooperation from channel members is coercive power. It works in the short run but creates resentment.
+
+[DIRECT] (Dec 2015 · Paper II) When the consumers favour those products which offer the most quality, performance or innovative features, then it is called as:
+   OPTIONS: 1) Production concept  2) Product concept  3) Sales concept  4) Marketing concept
+   ANSWER: (2) Product concept
+   WHY: The product concept assumes customers want the best quality, performance or newest features, so the firm focuses on improving the product. The trap is "marketing myopia", where the firm ignores what customers actually need.
+
+[DIRECT] (Dec 2015 · Paper III) Which of the following statements is not true?
+   OPTIONS: 1) One sided messages work best with audiences those are initially predisposed to communicator's position.  2) Two sided arguments work best with audiences who are similar and not opposed.  3) Two sided messages tend to be more effective with better educated audiences.  4) Two sided messages tend to be more effective with audiences those are likely to be exposed to counter propaganda.
+   ANSWER: (2) Two sided arguments work best with audiences who are similar and not opposed.
+   WHY: Research on persuasion shows that two-sided messages work best with audiences who are opposed, better educated, or likely to hear counter-arguments. With audiences who already agree, one-sided messages work best. So statement 2 is false.
+
+[DIRECT] (Dec 2015 · Paper III) In the course of converting to a marketing-oriented company, a company may face which of the following hurdles?
+   OPTIONS: 1) Organised resistance  2) Slow learning  3) Fast forgetting  4) All of the above
+   ANSWER: (4) All of the above
+   WHY: Kotler lists three hurdles to becoming marketing-oriented. Departments resist the new approach (organised resistance), the company adopts it slowly (slow learning), and firms drift back to old habits once success comes (fast forgetting).
+
+[DIRECT] (Dec 2015 · Paper III) A person's distinguishing psychological characteristics that lead to relatively consistent and enduring responses to his or her environment is called:
+   OPTIONS: 1) Life style  2) Self-concept  3) Personality  4) Attitude
+   ANSWER: (3) Personality
+   WHY: This is Kotler's definition of personality. Lifestyle is a pattern of living (activities, interests, opinions), and self-concept is how a person sees themselves.
+
+[DIRECT] (Dec 2015 · Paper III) When electronic markets permit prices to change faster even daily as a function of demand and supply then this practice is called:
+   OPTIONS: 1) competitive pricing  2) e-marketing pricing  3) yield management pricing  4) none of the above
+   ANSWER: (3) yield management pricing
+   WHY: Changing prices often, even daily or hourly, to match current demand and available capacity is yield (revenue) management pricing. Airlines and hotels use it, and online markets make it easy. It is closely related to dynamic pricing.
+
+[DIRECT] (Dec 2015 · Paper III) "Buyers are less price sensitive when they cannot easily compare the quality of substitutes". Which of the following factors of price sensitivity is reflected from this statement?
+   OPTIONS: 1) Substitute-awareness effect  2) Unique value effect  3) Price quality effect  4) None of the above
+   ANSWER: (4) None of the above
+   WHY: In Kotler's list, this is the "difficult comparison effect". The substitute-awareness effect is about not knowing that substitutes exist, unique value is about distinctive products, and price-quality is about high price signalling quality. None of the options 
+
+[DIRECT] (Dec 2015 · Paper III) The model of decision support where there is recommendation of the type of advertisement with humourous and 'slice of life' kinds of appeals to use for given marketing goals and characteristics of products, target markets and competitive situations is known as:
+   OPTIONS: 1) MEDIAC  2) PROMOTOR  3) ADCAD  4) COVERSTORY
+   ANSWER: (3) ADCAD
+   WHY: ADCAD recommends the kind of ad (humour, slice of life, etc.) to fit the marketing goals and the product and market situation. MEDIAC plans media schedules, PROMOTER evaluates sales promotions, and COVERSTORY writes up marketing data findings.
+
+[DIRECT] (Dec 2015 · Paper III) Which of the following statements is not true?
+   OPTIONS: 1) Marketing profitability analysis measures the profitability of different marketing activities.  2) Marketing efficiency studies try to determine how various marketing activities could be carried out more efficiently.  3) Each company needs to reassess periodically its marketing effectiveness through a control instrument called marketing audit.  4) All the above are true
+   ANSWER: (4) All the above are true
+   WHY: All three statements match Kotler's description of marketing control: profitability analysis, efficiency control and the marketing audit for strategic control. So the answer is "All the above are true".
+
+[DIRECT] (Dec 2015 · Paper III) Industry boundaries are blurring at an incredible rate as companies are recognizing that the new opportunities lie at the intersection of two or more industries, it is called:
+   OPTIONS: 1) Globalization  2) Customization  3) Industry convergence  4) Acquisition
+   ANSWER: (3) Industry convergence
+   WHY: Industry convergence is when separate industries (e.g. computing, telecom, entertainment) merge into new opportunities where they meet, which blurs the lines between them.
+
+[DIRECT] (Dec 2015 · Paper III) A picture of two characters is presented, with one making a statement. Respondents are asked to identify with the other and fill in the empty balloon. This description belongs to which one of the following projective techniques?
+   OPTIONS: 1) Thematic Apperception Test  2) Picture Completion Test  3) Sentence Completion Test  4) Story Completion Test
+   ANSWER: (2) Picture Completion Test
+   WHY: Filling in the empty speech balloon of a cartoon character is the picture completion (cartoon/balloon) test. In TAT, the respondent makes up a whole story about an ambiguous picture.
+
+[DIRECT] (Dec 2018) Which among the following is not an internal factor of pricing decision?
+   OPTIONS: 1) Price elasticity as per sales of product  2) Consumers expectation from company by past pricing  3) Consumer behaviour for given product  4) Position of product in product cycle
+   ANSWER: (3) Consumer behaviour for given product
+   WHY: How consumers behave towards a product is a market (external) factor that the firm cannot control. The key treats the other three as internal: the firm's own sales and elasticity data, the price image its past pricing has built, and where its product stands in
+
+[DIRECT] (Dec 2018) Which one of the following demands states consumers are adequately buying all the products put into the marketplace?
+   OPTIONS: 1) Latent demand  2) Irregular demand  3) Full demand  4) Overfull demand
+   ANSWER: (3) Full demand
+   WHY: Kotler calls it full demand when consumers are buying everything put on the market. Overfull demand means more people want the product than can be satisfied. Latent demand is a need that no current product meets. Irregular demand varies by season, day or hour.
+
+[DIRECT] (Dec 2018) Which one of the following is not true for introducing multiple brands in a category?
+   OPTIONS: 1) Increasing shelf presence and retailer dependence in the store  2) Yielding economies of scale in advertising, sales, merchandising and physical distribution  3) Decreasing internal competition within the firm  4) Attracting consumers seeking variety who may otherwise have switched to another brand
+   ANSWER: (3) Decreasing internal competition within the firm
+   WHY: Several brands in one category are meant to create internal competition, with brand managers trying to outdo each other. They also win more shelf space, give economies of scale and keep variety-seekers in the company. Reducing internal competition is the oppos
+
+[DIRECT] (Dec 2018) Which among the following is not included in the seven Ps of marketing given by Booms and Bitner?
+   OPTIONS: 1) Politics  2) Process  3) People  4) Physical Evidence
+   ANSWER: (1) Politics
+   WHY: Booms and Bitner's services mix has seven Ps: Product, Price, Place, Promotion, People, Process and Physical evidence. Politics is not one of them.
+
+[DIRECT] (Dec 2018) To examine whether the company is pursuing its best opportunities with respect to markets, products, and channels is the purpose of which one of the following types of marketing control?
+   OPTIONS: 1) Strategic control  2) Annual-plan control  3) Efficiency control  4) Profitability control
+   ANSWER: (1) Strategic control
+   WHY: In Kotler's scheme, strategic control (the marketing audit and effectiveness review) checks whether the firm is chasing its best market, product and channel opportunities. Annual-plan control checks targets, profitability control checks where money is made or 
+
+[DIRECT] (Dec 2018) Which one of the following modes is not an example of direct and database marketing communication?
+   OPTIONS: 1) Mailings  2) Social media marketing  3) Catalogues  4) Telemarketing
+   ANSWER: (2) Social media marketing
+   WHY: Direct and database marketing reaches named individuals from a customer database through mail, catalogues, telemarketing and e-mail. Social media marketing is a broad, public interactive channel, so it is classed separately.
+
+[DIRECT] (Jan 2017 · Paper II) The marketing task which finds ways to alter the time pattern of demand through flexible pricing, promotion and other incentives is called:
+   OPTIONS: 1) Demarketing  2) Synchromarketing  3) Fleximarketing  4) Gorilla Marketing
+   ANSWER: (2) Synchromarketing
+   WHY: Synchromarketing deals with irregular (seasonal/time-based) demand by shifting it in time, e.g. off-peak fares. Demarketing reduces overall demand.
+
+[DIRECT] (Jan 2017 · Paper II) An elaborated version of the idea expressed in meaningful consumer terms is called:
+   OPTIONS: 1) Product image  2) Product idea  3) Product concept  4) Prototype
+   ANSWER: (3) Product concept
+   WHY: Kotler: a product idea is the firm's own view of a possible product; a product concept is that idea worked out in words the consumer understands; product image is how consumers actually see it.
+
+[DIRECT] (Jan 2017 · Paper III) Creating the capability of making purchases directly from a firm's website is known as:
+   OPTIONS: 1) Electronic Networking  2) Electronic Transactions  3) Electronic Data Interchange  4) Electronic Information Transfer
+   ANSWER: (2) Electronic Transactions
+   WHY: Letting customers buy and pay on the website is enabling electronic transactions (e-commerce). EDI is computer-to-computer exchange of business documents between firms.
+
+[DIRECT] (Jan 2017 · Paper III) Integrating the specialist functions of product management with the line function of sales, a major challenge to top management, can be achieved by which type of marketing organization?
+   OPTIONS: 1) Functional organization  2) Territorial organization  3) Matrix organization  4) None of the above
+   ANSWER: (3) Matrix organization
+   WHY: A matrix structure overlays product managers on functional/sales lines, so each person reports on both axes and the two functions are integrated.
+
+[DIRECT] (Jan 2017 · Paper III) The concept of achieving maximum profits through increased consumer satisfaction for raised market share focuses on:
+   OPTIONS: 1) Product  2) Selling  3) Customer  4) Production
+   ANSWER: (3) Customer
+   WHY: The marketing concept starts with customer needs and earns profit through customer satisfaction. Selling and production concepts start from the firm's output.
+
+[DIRECT] (Jan 2017 · Paper III) Which of the following is not a measure of quality of service for the consumer?
+   OPTIONS: 1) Responsiveness  2) Competition  3) Empathy  4) Tangibility
+   ANSWER: (2) Competition
+   WHY: SERVQUAL's five dimensions are reliability, assurance, tangibles, empathy and responsiveness (RATER). Competition is not one of them.
+
+[DIRECT] (Jan 2017 · Paper III) Which of the following is not a targeting strategy?
+   OPTIONS: 1) Standardization  2) Differentiation  3) Focus  4) All of the above
+   ANSWER: (1) Standardization
+   WHY: Targeting strategies are undifferentiated (mass), differentiated, concentrated (focus) and micro-marketing. "Standardization" is a global product/marketing-mix decision, not a targeting option. Note: the official key gave marks for all options (*) because the 
+
+[DIRECT] (Jan 2017 · Paper III) A descriptive thought that a person holds about something is called:
+   OPTIONS: 1) Belief  2) Learning  3) Attitude  4) Perception
+   ANSWER: (1) Belief
+   WHY: Kotler defines a belief as a descriptive thought about something. An attitude is a lasting favourable or unfavourable evaluation, feeling and tendency towards it.
+
+[DIRECT] (Jan 2017 · Paper III) Deferment, autonomy of object, use of the commonplace, involvement/detachment and use of metaphor are descriptions of which technique?
+   OPTIONS: 1) Brainstorming  2) Synectics  3) Forced Relationship  4) Attribute listing
+   ANSWER: (2) Synectics
+   WHY: These are the steps of Gordon's synectics, a creative idea-generation method that uses analogies and metaphors to make the strange familiar and the familiar strange.
+
+[DIRECT] (Jul 2016 · Paper II) Which type of differentiation is used to gain competitive advantage through the way a firm designs its distribution coverage, expertise and performance?
+   OPTIONS: 1) Channel differentiation  2) Services differentiation  3) People differentiation  4) Product differentiation
+   ANSWER: (1) Channel differentiation
+   WHY: Kotler's channel differentiation means gaining an edge through the design of distribution channels: their coverage, expertise and performance.
+
+[DIRECT] (Jul 2016 · Paper II) Which one of the following is the most likely result of a marketing strategy that attempts to serve all potential customers?
+   OPTIONS: 1) All customers will be delighted.  2) Customer-perceived value will be increased.  3) The company will need to follow up with a demarketing campaign.  4) Not all customers will be satisfied.
+   ANSWER: (4) Not all customers will be satisfied.
+   WHY: Customers have different needs, so a single offer aimed at everyone cannot fit all of them. Some customers will be left unsatisfied, which is why firms segment and target.
+
+[DIRECT] (Jul 2016 · Paper III) Which of the following marketing strategies is/are not used in the 'growth stage' of the product life cycle?
+   OPTIONS: 1) Improving quality and adding new features.  2) Adding new models of product.  3) Entering new market segments.  4) Using awareness and trial communications.
+   ANSWER: (4) Using awareness and trial communications.
+   WHY: Building awareness and encouraging trial is the job of the introduction stage. In growth, the firm improves quality, adds models and enters new segments.
+
+[DIRECT] (Jul 2016 · Paper III) Who among the following take(s) both title to and possession of goods from the preceding member(s) and channelise them to the subsequent members? / (a) Agent intermediaries / (b) Merchant intermediaries
+   OPTIONS: 1) (a) only  2) (b) only  3) Both (a) and (b)  4) Neither (a) nor (b)
+   ANSWER: (2) (b) only
+   WHY: Merchant middlemen (wholesalers, retailers) buy the goods, so they take title and possession. Agents only arrange sales for a commission and do not take title.
+
+[DIRECT] (Jul 2016 · Paper III) Which of the following is not a determinant of service quality?
+   OPTIONS: 1) Reliability  2) Responsiveness  3) Sensitivity  4) Assurance
+   ANSWER: (3) Sensitivity
+   WHY: The SERVQUAL (RATER) dimensions are reliability, assurance, tangibles, empathy and responsiveness. Sensitivity is not one of them.
+
+[DIRECT] (Jul 2016 · Paper III) Which of the following passes through the four stages of distinctiveness, emulation, mass fashion and decline?
+   OPTIONS: 1) Style  2) Fashion  3) Fad  4) Style and Fashion
+   ANSWER: (2) Fashion
+   WHY: Kotler describes the fashion cycle as distinctiveness, emulation, mass fashion and decline. A style lasts for generations, and a fad rises and falls quickly.
+
+[DIRECT] (Jul 2016 · Paper III) Which of the following positioning strategies is adopted by marketers to position their product in two categories simultaneously?
+   OPTIONS: 1) Point of Difference  2) Point of Parity  3) Straddle Positioning  4) Emotional Positioning
+   ANSWER: (3) Straddle Positioning
+   WHY: Straddle positioning places a brand in two frames of reference at once (e.g. a car that is both a sports car and a family car), using points of parity and difference in each.
+
+[DIRECT] (Jul 2016 · Paper III) Statement (I): Marketing is the process by which a firm profitably translates customer needs into revenue. Statement (II): Marketing is the messages and/or actions that cause messages and/or actions.
+   OPTIONS: 1) (I) is correct but (II) is not correct.  2) (II) is correct but (I) is not correct.  3) (I) and (II) both are correct.  4) (I) and (II) both are incorrect.
+   ANSWER: (3) (I) and (II) both are correct.
+   WHY: Both are accepted definitions: (I) stresses turning customer needs into profitable revenue; (II) is a communication view in which marketing messages trigger responses (actions and further messages).
+
+[DIRECT] (Jul 2016 · Paper III) Name the process in which a buyer posts its interest in buying a certain quantity of an item and sellers compete for the business by submitting lower bids until there is only one seller left.
+   OPTIONS: 1) Internet  2) Reverse auction  3) B2B market place  4) B2C market place
+   ANSWER: (2) Reverse auction
+   WHY: In a reverse auction the roles are flipped: sellers bid prices down, and the lowest bidder wins the buyer's order.
+
+[DIRECT] (Jul 2016 · Paper III) An advertising method in which an advertisement is broadcast simultaneously on several radio stations and/or television channels is known as:
+   OPTIONS: 1) Black-out  2) Consolidation  3) Road-block  4) Cornering
+   ANSWER: (3) Road-block
+   WHY: A road-block runs the same ad at the same time on many channels, so viewers who switch channels still see it.
+
+[DIRECT] (Jul 2018) The tangible goods for which a consumer wants to compare quality, price and perhaps style in several stores before making a purchase are called:
+   OPTIONS: 1) Convenience Goods  2) Shopping Goods  3) Speciality Goods  4) Unsought Goods
+   ANSWER: (2) Shopping Goods
+   WHY: Shopping goods (clothes, appliances) are bought only after comparing quality, price and style across stores. Convenience goods are bought quickly with little effort, and speciality goods are bought for their unique brand with little comparison.
+
+[DIRECT] (Jul 2018) When a company treats each single customer as a separate segment, this is called:
+   OPTIONS: 1) Niche Marketing  2) Nano Marketing  3) Single Marketing  4) Micro Marketing
+   ANSWER: (4) Micro Marketing
+   WHY: Micromarketing tailors offers to local groups and, at its extreme, to individuals (individual or one-to-one marketing). The key takes micro marketing as the answer, since individual marketing is its most extreme form.
+
+[DIRECT] (Jul 2018) Under which of the following conditions, the level of consumer's involvement will not be high?
+   OPTIONS: 1) The consumer considers the amount of money involved to be large.  2) The product is seen as having low potential for providing significant benefits.  3) The consumer lacks information about alternatives for satisfying the need.  4) The product has considerable social importance.
+   ANSWER: (2) The product is seen as having low potential for providing significant benefits.
+   WHY: Involvement is high when the money, risk, social importance or uncertainty is high. If the product offers little benefit, the buyer does not care much, so involvement stays low.
+
+[DIRECT] (Jul 2018) The statements relate to concepts of marketing. Statement (I): The mindset which is commonly associated with a long-ago era when the demand for goods generally exceeded the supply, and the primary focus in business was to effectively produce medium quantities of products; finding the customers was viewed as a relatively major function. Statement (II): The firms with product orientation typically focus on the quality and quantity of offerings while assuming that customers will seek out and buy reasonably priced, well made products. Indicate the correct code of the statements being correct or incorrect.
+   OPTIONS: 1) Both the statements (I) and (II) are not correct.  2) Both the statements (I) and (II) are correct.  3) Statement (I) is correct but statement (II) is not correct.  4) Statement (I) is not correct but statement (II) is correct.
+   ANSWER: (4) Statement (I) is not correct but statement (II) is correct.
+   WHY: In the production era, firms aimed to produce large quantities efficiently and finding customers was seen as a minor task, so Statement I is distorted. Statement II correctly describes product orientation.
+
+[DIRECT] (Jul 2018) These statements relate to channel strategies of products/services. Statement (I): Designing a distribution system for a service (for-profit or non-business context) involves to select the parties only through which ownership will pass. Statement (II): The ownership channel for most of the services is long and quite complex because of inseparability characteristic. Statement (III): Short channels usually mean more control on the part of the seller. Identify the correct code of the statements being correct or incorrect.
+   OPTIONS: 1) Statements (I) and (II) are correct but (III) is not correct.  2) Statements (I) and (III) are correct but (II) is not correct.  3) Statements (I) and (II) are not correct but (III) is correct.  4) Statements (I), (II) and (III) all are not correct.
+   ANSWER: (1) Statements (I) and (II) are correct but (III) is not correct.
+   WHY: Because services are inseparable (produced and consumed together), their channels are usually short and direct, so II is wrong; service distribution also involves location and access, not only ownership transfer, so I is doubtful. Short channels do give the se
+
+[DIRECT] (Jul 2018) An enormous collection of data on various topics from a variety of internal and external sources, compiled by a firm for its own use or for use by its clients, is called:
+   OPTIONS: 1) Data-base  2) Data warehouse  3) Data mining  4) M.I.S.
+   ANSWER: (2) Data warehouse
+   WHY: A huge store of data from many internal and external sources, built for analysis, is a data warehouse; data mining is the analysis of it. Note: the book's printed key says (4); the correct answer is (2) because an MIS is a system that delivers reports to manag
+
+[DIRECT] (Jul 2018) Statement (I): A form of non-store retailing that uses advertising to contact consumers who, in turn, purchase products without visiting a retail store is called Direct selling. Statement (II): A form of non-store retailing in which personal contact between a sales person and a consumer occurs away from a retail store is called Direct Marketing. / In the light of above statements, identify the correct code of statements being correct or incorrect.
+   OPTIONS: 1) Statement (I) is correct but Statement (II) is not correct.  2) Statement (I) is not correct but Statement (II) is correct.  3) Both the statements are correct.  4) Both the statements are not correct.
+   ANSWER: (4) Both the statements are not correct.
+   WHY: The two definitions are swapped. Using advertising so that people buy without visiting a store is direct marketing, and face-to-face selling away from a store is direct selling. Note: the book's printed key says (3); the correct answer is (4) because each stat
+
+[DIRECT] (Jul 2018) 34% of the customers who fall in one of the categories of diffusion process who are deliberate customers to accept an innovation just before the average adopter in a social system. Such customers who are above average in social and economic measures, rely quite a bit on advertisements and salesmen are known as:
+   OPTIONS: 1) Early Adopters  2) Early Majority  3) Late Majority  4) Late Adopters
+   ANSWER: (2) Early Majority
+   WHY: In Rogers' diffusion model the 'deliberate' 34% who adopt just before the average member are the early majority. Note: the book's printed key says (1); the correct answer is (2) because early adopters are only 13.5% and are respected opinion leaders, not delib
+
+[DIRECT] (Jul 2018) The G. / E. Business Model is explained on which one of the following parameters?
+   OPTIONS: 1) Market Attractiveness and Business Position.  2) Business Attractiveness and Market Position.  3) Industry Growth rate and Company's Market share.  4) Company's Growth rate and Industry's Position.
+   ANSWER: (1) Market Attractiveness and Business Position.
+   WHY: The GE-McKinsey nine-cell matrix uses industry (market) attractiveness and business strength or competitive position. Note: the book's printed key says (3); the correct answer is (1) because industry growth rate and market share are the axes of the BCG matrix,
+
+[DIRECT] (Jul 2018) A reduction from the list price that is offered by a seller to buyers in payment for marketing functions the buyers will perform is known as:
+   OPTIONS: 1) Trade Discount  2) Functional Discount  3) Cash Discount  4) Both Trade and Functional Discount
+   ANSWER: (1) Trade Discount
+   WHY: A discount given to channel members (wholesalers, retailers) for performing functions like selling, storing and record-keeping is a trade discount. Note: Kotler says the same discount is 'also called' a functional discount, so (4) is arguably better; the print
+
+[DIRECT] (Jun 2014 · Paper II) Which one of the following stages of the marketing research process is most expensive?
+   OPTIONS: 1) Data analysis  2) Data collection  3) Developing the research plan  4) Report writing
+   ANSWER: (2) Data collection
+   WHY: Collecting data (field work, surveys, interviewers, travel) costs the most and is also the most error-prone stage of marketing research (Kotler).
+
+[DIRECT] (Jun 2014 · Paper II) The people to adopt a new product first are called
+   OPTIONS: 1) Early adopters  2) First users  3) Initial adopters  4) Innovators
+   ANSWER: (4) Innovators
+   WHY: In Rogers' diffusion of innovation, the first 2.5% to adopt are Innovators, followed by early adopters (13.5%), early majority, late majority and laggards.
+
+[DIRECT] (Jun 2014 · Paper II) A concept in retailing that helps explain the emergence of new retailers is called the ______ hypothesis.
+   OPTIONS: 1) Product life cycle  2) Service assortment  3) Retail life cycle  4) 'Wheel-of-retailing'
+   ANSWER: (4) 'Wheel-of-retailing'
+   WHY: The wheel-of-retailing hypothesis says new retailers enter as low-cost, low-price, low-margin stores, then trade up, which leaves room for the next low-cost entrant.
+
+[DIRECT] (Jun 2014 · Paper II) Manufacturers of cars and motor cycles typically seek _______ distribution.
+   OPTIONS: 1) selective  2) intensive  3) exclusive  4) restrictive
+   ANSWER: (4) restrictive
+   WHY: Vehicle makers give rights to only a few authorised dealers per area who also provide service and spares — i.e. they restrict the number of outlets. Note: textbooks (Kotler) call this exclusive distribution (C); the printed key says (D) restrictive, which desc
+
+[DIRECT] (Jun 2014 · Paper II) Which method of setting advertising budget is most scientific and logical?
+   OPTIONS: 1) All-you-can-afford method  2) Competitive parity method  3) Objective-and-task method  4) Percentage-of-sales method
+   ANSWER: (3) Objective-and-task method
+   WHY: The objective-and-task method first sets specific objectives, then decides the tasks needed and costs them, so the budget follows from goals. The other methods are rules of thumb that ignore what advertising must achieve.
+
+[DIRECT] (Jun 2014 · Paper III) A primary group influencing buyer behaviour is a
+   OPTIONS: 1) Family  2) Professional association  3) Religious group  4) Trade union
+   ANSWER: (1) Family
+   WHY: Primary groups have frequent, informal, face-to-face contact — family, friends, neighbours, co-workers. Professional, religious and union groups are secondary (more formal, less frequent) groups.
+
+[DIRECT] (Jun 2014 · Paper III) After conducting the business analysis for developing a new product, a company must do
+   OPTIONS: 1) Idea generation  2) Product positioning  3) Product development and testing  4) Test marketing
+   ANSWER: (3) Product development and testing
+   WHY: New-product stages: idea generation → screening → concept development and testing → marketing strategy → business analysis → product development → test marketing → commercialisation. So product development comes right after business analysis.
+
+[DIRECT] (Jun 2014 · Paper III) Which type of retail stores generally has the highest operating costs?
+   OPTIONS: 1) Department store  2) Supermarket  3) Chain store  4) Co-operative store
+   ANSWER: (1) Department store
+   WHY: Department stores offer wide assortments, central locations, many sales staff, credit, delivery and other services, so their operating costs are the highest. Supermarkets and chains cut costs through self-service and bulk buying.
+
+[DIRECT] (Jun 2014 · Paper III) Indicate the correct statement:
+   OPTIONS: 1) India has been a pioneer in social marketing.  2) Advertising Standards Council of India is a statutory body set up by the Government of India.  3) Both (A) and (B) are incorrect.  4) Both (A) and (B) are correct.
+   ANSWER: (1) India has been a pioneer in social marketing.
+   WHY: India was a pioneer: the 1960s 'Nirodh' condom programme for family planning is a classic early social-marketing case. ASCI is a voluntary self-regulatory body formed by the advertising industry (1985), not a statutory body, so B is false.
+
+[DIRECT] (Jun 2014 · Paper III) Which one is not a major component of holistic marketing?
+   OPTIONS: 1) Relationship marketing  2) Integrated marketing  3) Internal marketing  4) Socially responsible marketing
+   ANSWER: (3) Internal marketing
+   WHY: Kotler's holistic marketing has four components: relationship marketing, integrated marketing, internal marketing and socially responsible (later 'performance') marketing — so every option is in fact a component. Note: the question is flawed; the printed key s
+
+[DIRECT] (Jun 2014 · Paper III) The final step in target marketing is
+   OPTIONS: 1) Market analysis  2) Market positioning  3) Market segmentation  4) Market targeting
+   ANSWER: (2) Market positioning
+   WHY: Target marketing follows STP: Segmentation → Targeting → Positioning. Positioning (creating a distinct place in the target customer's mind) is the last step.
+
+[DIRECT] (Jun 2014 · Paper III) The most recent consideration in product packaging is
+   OPTIONS: 1) Cost effectiveness  2) Product protection  3) Product promotion  4) Economy
+   ANSWER: (3) Product promotion
+   WHY: Packaging began as protection and economy, but with self-service retail it has become a promotional tool — the "silent salesman" that attracts attention and communicates brand value at the shelf.
+
+[DIRECT] (Jun 2014 · Paper III) Distribution logistics (also termed 'market logistics') does not include
+   OPTIONS: 1) Distribution channel  2) Inventory  3) Transportation  4) Warehouses
+   ANSWER: (1) Distribution channel
+   WHY: Market logistics covers the physical flow of goods: order processing, warehousing, inventory and transportation. Choosing and managing the distribution channel (intermediaries) is a separate channel decision.
+
+[DIRECT] (Jun 2014 · Paper III) Most of the money spent in measuring the effectiveness of advertising is spent on
+   OPTIONS: 1) Communication-response research  2) Pre-testing the advertisements  3) Post-testing the advertisements  4) Sales-response research
+   ANSWER: (2) Pre-testing the advertisements
+   WHY: According to Kotler, most advertisers spend the bulk of their research budget pre-testing ads (copy testing) before release, rather than post-testing or measuring sales effects.
+
+[DIRECT] (Jun 2015 · Paper II) The service marketing mix is an extended marketing mix and includes: / (i) People / (ii) Process / (iii) Service / (iv) Physical evidence
+   OPTIONS: 1) (ii), (iii) and (iv)  2) (i), (ii) and (iii)  3) (i), (ii) and (iv)  4) (i), (iii) and (iv)
+   ANSWER: (3) (i), (ii) and (iv)
+   WHY: The 7Ps of services add People, Process and Physical evidence to the 4Ps (product, price, place, promotion). "Service" itself is the product, not an extra P.
+
+[DIRECT] (Jun 2015 · Paper II) Black box model in marketing relates to:
+   OPTIONS: 1) Marketing planning  2) Marketing mix  3) Marketing control  4) Consumer behaviour
+   ANSWER: (4) Consumer behaviour
+   WHY: The black box (stimulus–response) model treats the buyer’s mind as a box: marketing and environmental stimuli go in, purchase decisions come out, and marketers study what happens inside. It is a consumer behaviour model.
+
+[DIRECT] (Jun 2015 · Paper II) Items considered part of the augmented product do not include:
+   OPTIONS: 1) Guarantee  2) Warranty  3) Complementary products  4) Channels of distribution
+   ANSWER: (4) Channels of distribution
+   WHY: The augmented product is the extra value added around the core product: warranty, guarantee, installation, after-sales service, accessories. Distribution channels are part of "place" in the marketing mix, not of the product.
+
+[DIRECT] (Jun 2015 · Paper II) Which of the following is not a type of direct marketing?
+   OPTIONS: 1) Direct mail marketing  2) Retail marketing  3) Telemarketing  4) Email direct marketing
+   ANSWER: (2) Retail marketing
+   WHY: Direct marketing reaches the customer directly without intermediaries (mail, phone, email, catalogues). Retail marketing works through a store, i.e., an intermediary, so it is not direct marketing.
+
+[DIRECT] (Jun 2015 · Paper II) ‘Press release’ is a part of
+   OPTIONS: 1) Public relations  2) Advertising  3) Sales promotion  4) None of the above
+   ANSWER: (1) Public relations
+   WHY: A press release is news sent free to the media to build publicity and image, which is a public relations tool. Advertising, by contrast, is paid space.
+
+[DIRECT] (Jun 2015 · Paper III) A marketing network consists of
+   OPTIONS: 1) The tasks to devise marketing activities.  2) The tasks of hiring, training and motivating employees.  3) The activities that help in designing and implementing the marketing programmes.  4) The company and its supporting stakeholders with whom it has built mutually profitable business relationships.
+   ANSWER: (4) The company and its supporting stakeholders with whom it has built mutually profitable business relationships.
+   WHY: Kotler defines a marketing network as the company plus its supporting stakeholders (customers, employees, suppliers, distributors, agencies) with whom it has built mutually profitable relationships. Option (2) describes internal marketing.
+
+[DIRECT] (Jun 2015 · Paper III) Target marketing involves which of the following activities? / (a) Market positioning / (b) Market targeting / (c) Market behaviour / (d) Market segmentation
+   OPTIONS: 1) (a) and (b)  2) (b) and (d)  3) (a), (b) and (d)  4) (b), (c) and (d)
+   ANSWER: (3) (a), (b) and (d)
+   WHY: Target marketing is the STP process: segmentation, targeting and positioning. "Market behaviour" is not a step.
+
+[DIRECT] (Jun 2015 · Paper III) The pricing strategy which adjusts the basic price to accommodate differences in customers, products and locations is called:
+   OPTIONS: 1) Differentiated pricing  2) Promotional pricing  3) Geographical pricing  4) Price discounts and allowances
+   ANSWER: (1) Differentiated pricing
+   WHY: Segmented (differentiated/discriminatory) pricing charges different prices for different customer groups, product forms or locations even when costs do not differ. Geographical pricing covers only location, and promotional pricing is a temporary cut.
+
+[DIRECT] (Jun 2015 · Paper III) Horizontal marketing system comprises of:
+   OPTIONS: 1) the producer, wholesaler and retailer acting in a unified system.  2) multichannel marketing.  3) two or more marketing channels to reach one or more customer segments.  4) two or more unrelated companies put together resources to exploit an emerging market.
+   ANSWER: (4) two or more unrelated companies put together resources to exploit an emerging market.
+   WHY: In a horizontal marketing system, companies at the same channel level join forces (e.g. a bank placing ATMs in a supermarket chain). Option (1) is a vertical marketing system and (2)/(3) describe hybrid or multichannel systems.
+
+[DIRECT] (Jun 2015 · Paper III) Which of the following can be used by a company as communication mix to reach the target customers? / (a) Advertising / (b) Sales promotion / (c) Events and experiences / (d) Public relations / (e) Direct marketing (f) Personal selling
+   OPTIONS: 1) (a), (b), (d) and (f)  2) (a), (b), (e) and (f)  3) (a), (b), (d), (e) and (f)  4) (a), (b), (c), (d), (e) and (f)
+   ANSWER: (4) (a), (b), (c), (d), (e) and (f)
+   WHY: Kotler’s marketing communication mix lists advertising, sales promotion, events and experiences, public relations and publicity, direct (and digital) marketing and personal selling, so all six apply.
+
+[DIRECT] (Jun 2015 · Paper III) In addition to motivation, learning and memory, which one of the following is included in the main psychological processes affecting consumer behaviour?
+   OPTIONS: 1) Perception  2) Life cycle  3) Life style  4) Social class
+   ANSWER: (1) Perception
+   WHY: Kotler’s four key psychological processes are motivation, perception, learning and memory. Life cycle and lifestyle are personal factors, and social class is a cultural factor.
+
+[DIRECT] (Jun 2015 · Paper III) Which one of the following is not a stage in the product life cycle?
+   OPTIONS: 1) Introduction  2) Growth  3) Equilibrium  4) Decline
+   ANSWER: (3) Equilibrium
+   WHY: The product life cycle stages are introduction, growth, maturity and decline. "Equilibrium" is not one of them; maturity is the trap it replaces.
+
+[DIRECT] (Jun 2015 · Paper III) Which one of the following is a correct statement in respect of co-branding?
+   OPTIONS: 1) Co-branding is an umbrella branding of goods of a company.  2) In co-branding, two or more well-known existing brands are combined into a joint product.  3) Co-branding is the process of combining two brands for promoting brand equity.  4) All of the above
+   ANSWER: (2) In co-branding, two or more well-known existing brands are combined into a joint product.
+   WHY: Co-branding (dual branding) puts two or more established brands on one joint product or offer, e.g. a bank–airline co-branded credit card. Umbrella branding is one company name across its own products, which is different.
+
+[DIRECT] (Jun 2019) The channel alternative is NOT to be assessed on the basis of:
+   OPTIONS: 1) Economic criteria  2) Control criteria  3) Adaptive criteria  4) Accumulation criteria
+   ANSWER: (4) Accumulation criteria
+   WHY: Kotler evaluates channel alternatives on economic, control and adaptive criteria. 'Accumulation' is a sorting function of intermediaries, not an evaluation criterion.
+
+[DIRECT] (Jun 2019) Building long-term mutually satisfying relations with key customers, suppliers and distributors in order to earn and retain their long-term preference and business is known as:
+   OPTIONS: 1) Relationship marketing  2) Social marketing  3) Niche marketing  4) Service marketing
+   ANSWER: (1) Relationship marketing
+   WHY: This is Kotler's definition of relationship marketing: focus on long-term bonds with key parties rather than single transactions.
+
+[DIRECT] (Jun 2019) When a company distributes its products through a channel structure that includes one or more resellers, it is known as:
+   OPTIONS: 1) Direct marketing  2) Indirect marketing  3) Integrated marketing  4) Multi-level marketing
+   ANSWER: (2) Indirect marketing
+   WHY: Selling through intermediaries (wholesalers, retailers, resellers) is an indirect channel; direct marketing reaches the customer with no intermediary.
+
+[DIRECT] (Jun 2019) Which of the following is NOT a main stage in a customer relationship life cycle?
+   OPTIONS: 1) Customer acquisition  2) Customer development  3) Customer satisfaction  4) Customer annoyance
+   ANSWER: (3) Customer satisfaction
+   WHY: The customer life cycle is described as stages of the relationship: acquiring the customer, developing (growing) the relationship, and later decline when the customer becomes annoyed and may defect. Satisfaction is an outcome you measure at every stage, not a 
+
+[DIRECT] (Jun 2019) Shopping goods have which of the following features? / (a) These products are generally durable in nature / (b) Consumers generally compare the goods of various sellers and then buy such goods / (c) Per unit price of these goods is generally high / (d) These goods are regularly and continuously in demand / (e) These goods are sold as a result of aggressive promotional efforts / Choose the right answer:
+   OPTIONS: 1) (c), (d) and (e)  2) (a), (b) and (c)  3) (b), (c) and (d)  4) (a), (c) and (e)
+   ANSWER: (2) (a), (b) and (c)
+   WHY: Shopping goods (furniture, appliances, clothes) are durable, relatively costly and bought after comparing price, quality and style. Continuous demand describes convenience goods; heavy push promotion describes unsought goods.
+
+[DIRECT] (Jun 2019) Consumer behaviour does NOT consist of which of the following activities?
+   OPTIONS: 1) Obtaining  2) Consuming  3) Disposition  4) Producing
+   ANSWER: (4) Producing
+   WHY: Consumer behaviour covers obtaining (searching, buying), consuming (using) and disposing of products. Producing is a business/producer activity.
+
+[DIRECT] (Jun 2019) In which of the following pricing policies does a firm charge a higher initial price for the product and reduce it over time as the demand at the higher price is satisfied?
+   OPTIONS: 1) Peak load pricing  2) Incremental pricing  3) Skimming  4) Penetration pricing
+   ANSWER: (3) Skimming
+   WHY: Price skimming starts high to 'skim' buyers willing to pay more, then cuts the price step by step. Penetration pricing does the opposite: low entry price to gain share.
+
+[DIRECT] (Jun 2019) The retail supply chain does NOT include:
+   OPTIONS: 1) Manufacturers  2) Retailers  3) Wholesalers  4) Regulators
+   ANSWER: (4) Regulators
+   WHY: The supply chain is the flow of goods from manufacturer through wholesaler/distributor to retailer and consumer. Regulators oversee the market but are not part of the chain.
+
+[DIRECT] (Jun 2019) Peter F. Drucker noted the relationship between selling and marketing in which of the following terms?
+   OPTIONS: 1) Marketing is a subsidiary component of selling  2) The aim of marketing is to make selling superfluous  3) The aim of selling is to make marketing superfluous  4) Selling and marketing are essentially the same thing
+   ANSWER: (2) The aim of marketing is to make selling superfluous
+   WHY: Drucker: the aim of marketing is to know the customer so well that the product fits and sells itself, making selling superfluous.
+
+[DIRECT] (Jun 2019) Which of the following characteristics are related to relationship marketing? / (a) Product feature orientation / (b) Product benefit orientation / (c) Frequent consumer contact / (d) High concern for quality / Choose the correct option from the following:
+   OPTIONS: 1) (b), (c) and (d)  2) (a), (b) and (c)  3) (a), (c) and (d)  4) (a), (b) and (d)
+   ANSWER: (1) (b), (c) and (d)
+   WHY: Compared with transaction marketing (focus on product features, little contact), relationship marketing focuses on benefits to the customer, frequent contact and high concern for quality.
+
+[DIRECT] (Jun 2019) Which of the following reflects the sum of perceived tangible and intangible benefits and costs to a customer?
+   OPTIONS: 1) Customer satisfaction  2) Customer delight  3) Customer value  4) Customer expectation
+   ANSWER: (1) Customer satisfaction
+   WHY: Kotler defines customer (perceived) value as the difference between total perceived benefits (tangible and intangible) and total costs, while satisfaction compares performance with expectations. Note: by this definition the answer should be customer value (3);
+
+[DIRECT] (Nov 2017 · Paper II) When Walt Disney World's Magic Kingdom lets customers visit a fairy kingdom, a pirate ship, or a haunted house, then what is marketed in this example?
+   OPTIONS: 1) Services  2) Events  3) Experiences  4) Ideas
+   ANSWER: (3) Experiences
+   WHY: Kotler uses Disney's Magic Kingdom as the classic example of marketing experiences: the firm orchestrates several services and goods into an immersive experience.
+
+[DIRECT] (Nov 2017 · Paper II) Which one of the following statements is true according to VALS framework of psychographic segmentation?
+   OPTIONS: 1) The consumers who are primarily motivated by ideals are guided by knowledge and principles.  2) The consumers who are motivated by achievement look for knowledge and principles.  3) The consumers who are motivated by self expression don't desire social or physical activity, variety, and risk.  4) The consumers who are motivated by achievement desire social or physical activity, variety, and risk.
+   ANSWER: (1) The consumers who are primarily motivated by ideals are guided by knowledge and principles.
+   WHY: In VALS, ideals-motivated consumers are guided by knowledge and principles; achievement-motivated consumers seek products that show success to peers; self-expression-motivated consumers want activity, variety and risk. The other options swap these.
+
+[DIRECT] (Nov 2017 · Paper III) One of the techniques of stimulating creativity for developing new product where you start with an idea, then think of the next idea and link, then think of the next association and do this with all associations that come up with each new idea, is known as:
+   OPTIONS: 1) Attribute Listing  2) Forced Relationship  3) New Contexts  4) Mind Mapping
+   ANSWER: (4) Mind Mapping
+   WHY: Mind mapping starts from a central idea and branches out through successive associations. Attribute listing modifies product attributes; forced relationships combine unrelated objects.
+
+[DIRECT] (Nov 2017 · Paper III) Statement-I: We are motivated to re-evaluate our beliefs, attitudes, opinions or values occurred at two different times. Statement-II: The difference due to some intervention occurred at either point of time motivates us to search a newer option and thus satisfies our mind/anxiety.
+   OPTIONS: 1) Statement-I is correct, Statement-II is not correct.  2) Statement-II is correct, Statement-I is not correct.  3) Both statements are correct.  4) Both statements are incorrect.
+   ANSWER: (1) Statement-I is correct, Statement-II is not correct.
+   WHY: An inconsistency between what we believed at two points in time (cognitive dissonance) motivates us to re-evaluate, so I is accepted. II is rejected by the key: the drive is to reduce the inconsistency, often by changing or justifying beliefs, not necessarily 
+
+[DIRECT] (Nov 2017 · Paper III) A research technique used particularly in retailing (online and offline), in which consumers are recruited by researchers to act as anonymous buyers in order to evaluate customer satisfaction, service quality and customer's own evaluation of their experiences, is known as:
+   OPTIONS: 1) Consumer Jury  2) Projective Technique  3) Mystery Shopping  4) Semiotic Research
+   ANSWER: (3) Mystery Shopping
+   WHY: Mystery shoppers pose as ordinary customers to assess service quality first-hand. A consumer jury rates ads or products; projective techniques uncover hidden motives indirectly.
+
+[DIRECT] (Nov 2017 · Paper III) Which of the statements are correct? Statement (I): Opinions can be described as the slow responses we might give to opinion poll questions about any issue. Statement (II): Attitudes are held with a greater degree of conviction, over longer duration and more likely to influence behaviour. Statement (III): Values are held more strongly than attitudes and underpin our attitudinal behaviour.
+   OPTIONS: 1) (I) and (II)  2) (II) and (III)  3) (I) and (III)  4) (I), (II) and (III)
+   ANSWER: (2) (II) and (III)
+   WHY: Opinions are quick, top-of-mind responses, not slow ones, so (I) is wrong. Attitudes are firmer and longer-lasting than opinions, and values are deeper still and underlie attitudes.
+
+[DIRECT] (Nov 2017 · Paper III) Which of the following is not a major aspect of digital marketing?
+   OPTIONS: 1) Jurisdiction  2) Ownership  3) Security  4) Entertainment
+   ANSWER: (4) Entertainment
+   WHY: Jurisdiction, ownership (of data and content) and security are key issues in digital marketing. Entertainment is not treated as one of its major aspects.
+
+[DIRECT] (Nov 2017 · Paper III) Which of the following statements are correct? Statement (I): Horizontal conflict between channel members is caused due to channel members impinging on the market territory of other intermediaries at different level. Statement (II): Vertical conflict is caused due to intense price competition, disagreement about promotional activities, attempts to bypass intermediary and distribute direct, differing expectations as to channel or intermediary performance. Statement (III): Hybrid channel conflict arises due to grey marketing.
+   OPTIONS: 1) (I) and (III)  2) (I) and (II)  3) (II) and (III)  4) (I), (II) and (III)
+   ANSWER: (3) (II) and (III)
+   WHY: Horizontal conflict is between members at the same level, not a different level, so (I) is wrong. (II) correctly lists causes of vertical conflict, and the key accepts (III).

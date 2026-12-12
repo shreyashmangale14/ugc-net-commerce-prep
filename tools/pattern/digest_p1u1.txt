@@ -1,0 +1,571 @@
+UNIT p1u1 — 114 PYQs. Formats: {"DIRECT":69,"MATCH":18,"TWO-STATEMENT":10,"A-R":5,"ORDER":11,"MULTI-STATEMENT":1}
+
+[ORDER] (Jun 2025) Arrange the levels of Bloom’s Taxonomy from lower to higher order in the cognitive domain. / A. Analyzing / B. Understanding / C. Applying / D. Evaluating / E. Remembering / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, E, C, A, D  2) E, B, C, A, D  3) E, B, C, D, A  4) E, B, D, A, C
+   ANSWER: (2) E, B, C, A, D
+   WHY: Revised Bloom's Taxonomy (Anderson & Krathwohl, 2001), lower to higher: Remembering → Understanding → Applying → Analysing → Evaluating → Creating. Trick: "RUA-AEC".
+
+[ORDER] (Dec 2025) Arrange the following psychomotor domains of development from simple level to more complex one: / A. Perception / B. Set / C. Guided response / D. Mechanism / E. Complex overt response / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D, E  2) A, C, D, E, B  3) A, B, D, E, C  4) B, D, A, C, E
+   ANSWER: (1) A, B, C, D, E
+   WHY: Simpson's psychomotor taxonomy: Perception → Set → Guided response → Mechanism → Complex overt response → Adaptation → Origination. Trick: "People Sit Getting Medals,Ceremonies Are Over".
+
+[ORDER] (Jun 2026) Arrange the following operations according to phases of Teaching as per Philip W. Jackson’s view: / A. Diagnosis of the learners / B. Setting goals and contents / C. Decision about strategies / D. Actions and Reactions / E. Appropriate Testing Devices / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D, E  2) C, D, E, B, A  3) B, C, A, D, E  4) B, A, C, D, E
+   ANSWER: (3) B, C, A, D, E
+   WHY: Jackson split teaching into three phases. Pre-active (planning): setting goals and content (B), then deciding strategies (C). Interactive (in class): diagnosing the learners (A), then actions and reactions (D). Post-active (evaluation): choosing appropriate te
+
+[ORDER] (Sep 2026) Which of the following is the correct order of steps in a general lesson plan? / A. Recapitulation / B. Linking previous knowledge / C. Content selection / D. Formulating objectives / E. Presentation / Choose the correct answer from the options given below:
+   OPTIONS: 1) E, C, B, A, D  2) D, E, B, A, C  3) D, C, B, E, A  4) B, C, D, E, A
+   ANSWER: (3) D, C, B, E, A
+   WHY: A lesson plan starts by formulating objectives (D), then selecting content to meet them (C), then in class linking it to previous knowledge (B), presenting the new material (E), and finally recapitulating (A). So D, C, B, E, A.
+
+[ORDER] (Sep 2026) The Rights of Persons with Disabilities (RPwD) Act, 2016 defines Inclusive Education as a system of education wherein : / A. Disabled students are arranged in separate classrooms. / B. Students with and without disabilities learn together / C. Different curricula are prescribed for learners with and without disabilities / D. System of teaching and learning is suitably adapted to meet the learning needs of different types of students with disabilities / Choose the correct answer from the options given below :
+   OPTIONS: 1) A, B and C Only  2) B and C Only  3) C and D Only  4) B and D Only
+   ANSWER: (4) B and D Only
+   WHY: Section 2(m) of the RPwD Act 2016 defines inclusive education as a system where students with and without disabilities learn together (B) and teaching-learning is suitably adapted to meet the needs of students with different disabilities (D). Separate classroo
+
+[ORDER] (2026) For a general Lesson Plan, arrange the following in appropriate order: / A. Assessment / B. Selection of text-teaching material / C. Recapitulation / D. Content Delivery / E. Formulation of Objectives
+   OPTIONS: 1) E, B, D, C, A  2) A, C, E, B, D  3) A, D, C, B, E  4) E, C, D, B, A
+   ANSWER: (1) E, B, D, C, A
+   WHY: A lesson plan starts by framing objectives (E), then selecting teaching material (B), delivering the content (D), recapitulating (C), and finally assessing (A).
+
+[ORDER] (Dec 2024) Arrange the different stages of the Team-Pair-Solo strategy in the correct sequence. / A. Complete the task individually / B. Choose a topic / C. Collaborate on a problem as a large team / D. Work in pairs on a similar problem / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, C, D, A  2) C, A, D, B  3) B, C, A, D  4) D, A, B, C
+   ANSWER: (1) B, C, D, A
+   WHY: Team-Pair-Solo gradually hands responsibility to the learner. A topic is chosen (B), the whole team solves a problem (C), pairs then work on a similar problem (D), and finally each student completes the task alone (A).
+
+[ORDER] (2024 · Shift 2) Arrange the steps of the cycle of self-regulated learning in logical order: / (A) Setting goals / (B) Regulating learning / (C) Enacting Tactics and Strategies / (D) Analysing the task / (E) Devising plans / Choose the correct answer from the options given below:
+   OPTIONS: 1) (E), (D), (B), (A), (C)  2) (B), (C), (E), (D), (A)  3) (D), (A), (E), (C), (B)  4) (A), (E), (C), (B), (D)
+   ANSWER: (3) (D), (A), (E), (C), (B)
+   WHY: The self-regulated learning cycle begins by analysing the task (D), then setting goals (A), devising plans (E), enacting tactics and strategies (C), and finally monitoring and regulating learning (B).
+
+[ORDER] (Mar 2023 · Shift 2) Arrange the five phases of "Constructivist Learning Approach" in a sequence. / A. Explore / B. Elaborate / C. Evaluate / D. Explain / E. Engage / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, E, D, C  2) D, A, B, E, C  3) C, D, A, E, B  4) E, A, D, B, C
+   ANSWER: (4) E, A, D, B, C
+   WHY: The 5E constructivist model runs Engage, Explore, Explain, Elaborate, Evaluate, which gives the order E, A, D, B, C.
+
+[ORDER] (Mar 2023 · Shift 1) The sequence of using cognitive apprenticeship model in the classroom is?
+   OPTIONS: 1) Modelling, coaching, scaffolding, articulation, reflection and exploration  2) Coaching, mentoring, assimilation. Socialisation, retention and effect  3) Identifying, memorisation, coaching, socialisation, assimilation adaptation  4) Exploration, memorisation, retention, remembering, visualisation and implication
+   ANSWER: (1) Modelling, coaching, scaffolding, articulation, reflection and exploration
+   WHY: Collins, Brown and Newman's cognitive apprenticeship methods come in this order: modelling, coaching, scaffolding, articulation, reflection, and exploration.
+
+[ORDER] (2022 · Shift 1) Put the following in correct sequence in the light of process of Evaluation systems. / A. Development and use of measurement instruments. / B. Interpretation of Data. / C. Setting objectives and criteria / D. Formulation of judgements and taking of appropriate action. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D  2) B, C, A, D  3) C, A, B, D  4) A, C, B, D
+   ANSWER: (3) C, A, B, D
+   WHY: Evaluation begins by setting objectives and criteria (C), then developing and using measuring instruments (A), interpreting the data (B), and finally making judgements and taking action (D).
+
+[MATCH] (Jun 2024) Match the List – I with / List – II: / List I (Swayamprabha Channel No.) / a. Channel 03 (PRABODH) / b. Channel 04 (SAARASWAT) / c. Channel 05 (PRABANDHAN) / d. Channel 06 (VIDHIK) / List II (Theme) / i. Education and Home Science / ii. Information, Communication and Management Studies / iii. Law and Legal Studies / iv. Social and Behavioural Sciences / Choose the correct answer from the options given below:
+   OPTIONS: 1) a-ii, b-iv, c-iii, d-i  2) a-iii, b-i, c-iv, d-ii  3) a-iv, b-i, c-ii, d-iii  4) a-i, b-iii, c-ii, d-iv
+   ANSWER: (3) a-iv, b-i, c-ii, d-iii
+   WHY: SWAYAM PRABHA DTH channels: Ch-03 Prabodh = Social & Behavioural Sciences; Ch-04 Saaraswat = Education & Home Science; Ch-05 Prabandhan = Information, Communication & Management Studies; Ch-06 Vidhik = Law & Legal Studies.
+
+[MATCH] (Jun 2024) Match the LIST - I with / LIST – II / LIST I (Term) / a. Decision making / b. Confirmation bias / c. Belief perseverance / d. Overconfidence bias / LIST II (Meaning) / i. The tendency to hold on a belief in the face of contradictory evidence. / ii. The tendency to have more confidence in judgement and decisions than we should based on probability. / iii. The tendency to search for and use information that supports our ideas rather than refuses them. / iv. Evaluating alternatives and making choices among them. / Choose the correct answer from the options given below:
+   OPTIONS: 1) a-iii, b-iv, c-ii, d-i  2) a-ii, b-iii, c-iv, d-i  3) a-iv, b-iii, c-i, d-ii  4) a-i, b-ii, c-iv, d-iii
+   ANSWER: (3) a-iv, b-iii, c-i, d-ii
+   WHY: Decision making = evaluating alternatives and choosing (iv). Confirmation bias = seeking information that supports our ideas (iii). Belief perseverance = holding a belief despite contrary evidence (i). Overconfidence bias = more confidence than warranted (ii).
+
+[MATCH] (Jun 2025) Match the List-I with / List-II / List-I (Principle) / A. Encouraging student’s deep approaches to learning objectives / B. The summative and formative assessments to be learning oriented / C. Facilitating dialogic forms of feedback / D. Involving some personal student investment / List-II (Implication) / I. Feedback should be embedded within assessment practices. / II. Task design should be approached from a program-wide perspective. / III. Greater sense of ownership by students. / IV. A variety of assessment for student motivation. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A–I, B–II, C–III, D–IV  2) A–II, B–IV, C–I, D–III  3) A–IV, B–II, C–III, D–I  4) A–III, B–I, C–II, D–IV
+   ANSWER: (2) A–II, B–IV, C–I, D–III
+   WHY: Deep approaches → program-wide task design (II). Learning-oriented summative/formative assessment → a variety of assessments for motivation (IV). Dialogic feedback → feedback embedded in assessment (I). Personal investment → ownership (III).
+
+[MATCH] (Dec 2025) Match the LIST-I with / LIST-II: / LIST-I / A. Reliability / B. Validity / C. Objectivity / D. Norms / LIST-II / I. Minimization of Personal Error / II. Minimization of Constant Error / III. Minimization of Variable Error / IV. Minimization of Interpretive Error / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-III, B-II, C-I, D-IV  2) A-I, B-II, C-III, D-IV  3) A-III, B-IV, C-II, D-I  4) A-IV, B-II, C-I, D-III
+   ANSWER: (1) A-III, B-II, C-I, D-IV
+   WHY: Reliability reduces variable (random) error; Validity reduces constant (systematic) error; Objectivity reduces personal (scorer) error; Norms reduce interpretive error.
+
+[MATCH] (Sep 2026) Match the LIST-I with / LIST-II / LIST-I – (Learning Structures) / A. Signal Learning / B. Chain Learning / C. Multiple discrimination Learning / D. Concept Learning / LIST-II – (Teaching Tactics) / I. Provide opportunity for practice / II. Make students to see similarities and dissimilarities among stimuli / III. Ignore incorrect response and reinforce correct one / IV. Asking students to give examples / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-IV, B-III, C-II, D-I  2) A-III, B-I, C-II, D-IV  3) A-I, B-II, C-III, D-IV  4) A-II, B-III, C-IV, D-I
+   ANSWER: (2) A-III, B-I, C-II, D-IV
+   WHY: Gagne's learning types and tactics: Signal learning (classical conditioning) – ignore wrong responses and reinforce correct ones (III); Chain learning – linking steps needs practice (I); Multiple discrimination – help students see similarities and differences 
+
+[MATCH] (2026) Match List I with / List II: / List I (Methods of Teaching): / (a) Lecture Method / (b) Demonstration Method / (c) Collaborative Learning / (d) Flipped Classroom / List II (Key Characteristics): / (i) Students learn content at home and apply it in class / (ii) High student-to-student interaction and shared responsibility / (iii) Teacher-centered, efficient for large groups / (iv) Visual and practical showing of a process / Choose the correct answer from the options given below:
+   OPTIONS: 1) a–iii, b–iv, c–ii, d–i  2) a–iv, b–iii, c–i, d–ii  3) a–iii, b–i, c–iv, d–ii  4) a–i, b–iv, c–ii, d–iii
+   ANSWER: (1) a–iii, b–iv, c–ii, d–i
+   WHY: Lecture: teacher-centred and efficient for large groups (iii). Demonstration: the teacher visibly shows a process (iv). Collaborative learning: students interact and share responsibility (ii). Flipped classroom: content is studied at home and applied in class 
+
+[MATCH] (2026) Match List I with / List II: / List I (Function): / (a) To identify learning difficulties during instruction / (b) To grade and certify students at the end of a course / (c) To place students in appropriate groups before instruction / (d) To provide continuous feedback to improve learning / List II (Types of Evaluation): / (i) Placement / (ii) Formative / (iii) Diagnostic / (iv) Summative / Choose the correct answer from the options given below:
+   OPTIONS: 1) a–iii, b–iv, c–i, d–ii  2) a–ii, b–i, c–iv, d–iii  3) a–iii, b–ii, c–iv, d–i  4) a–iv, b–iii, c–ii, d–i
+   ANSWER: (1) a–iii, b–iv, c–i, d–ii
+   WHY: Finding learning difficulties during instruction is diagnostic (iii). Grading and certifying at the end is summative (iv). Placing students before instruction is placement (i). Continuous feedback to improve learning is formative (ii).
+
+[MATCH] (2026) Match List I with / List II: / List I (Teacher-centric vs learner-centric methods): / (a) Direct Instruction / (b) Project-Based Learning / (c) Cooperative Learning / (d) Inquiry-Based Learning / List II (Description / key strategy): / (i) Students work in small groups to achieve shared learning goals / (ii) Structured, teacher-directed approach focusing on step-by- step content delivery / (iii) Learning is driven by questions, problems, or scenarios formulated by students / (iv) Students engage in design and execution of an extended, hands-on investigation / Choose the correct answer from the options given below:
+   OPTIONS: 1) a–ii, b–iv, c–i, d–iii  2) a–ii, b–i, c–iv, d–iii  3) a–iii, b–iv, c–i, d–ii  4) a–iv, b–ii, c–iii, d–i
+   ANSWER: (1) a–ii, b–iv, c–i, d–iii
+   WHY: Direct instruction is structured and teacher-directed (ii). Project-based learning is an extended hands-on investigation (iv). Cooperative learning uses small groups working toward shared goals (i). Inquiry-based learning is driven by questions the students ra
+
+[MATCH] (Mar 2023 · Shift 1) Match List I with / List II: / List I: / (a) Modelling / (b) Coaching / (c) Scaffolding / (d) Articulation / List II: / (i) Helping learner in stating and gradually fading the support / (ii) Observing the performance of an expert / (iii) Giving words to their understanding of the process and content / (iv) Giving external support to learner in the form of hints, feedback, reminders, etc / Choose the correct answer from the options given below:
+   OPTIONS: 1) a–iv, b–i, c–iii, d–ii  2) a–iii, b–ii, c–iv, d–i  3) a–ii, b–iv, c–i, d–iii  4) a–i, b–iii, c–iv, d–ii
+   ANSWER: (3) a–ii, b–iv, c–i, d–iii
+   WHY: In cognitive apprenticeship, modelling means observing an expert (ii), coaching means giving hints, feedback and reminders (iv), scaffolding means support that is gradually faded (i), and articulation means putting one's understanding into words (iii).
+
+[MATCH] (2022 · Shift 2) Match List I with / List II: / List I: / (a) NITTTR / (b) CEC / (c) NPTEL / (d) NIOS / List II: / (i) Out of school children educational programmes / (ii) Engineering UG and PG degree programmes / (iii) Non-technological undergraduate degree programmes / (iv) Teacher training programmes / Choose the correct answer from the options given below:
+   OPTIONS: 1) a–iv, b–i, c–ii, d–iii  2) a–iii, b–ii, c–i, d–iv  3) a–iv, b–iii, c–ii, d–i  4) a–iii, b–i, c–iv, d–ii
+   ANSWER: (3) a–iv, b–iii, c–ii, d–i
+   WHY: NITTTR trains teachers for technical institutions (iv). CEC produces e-content for non-technical undergraduate programmes (iii). NPTEL covers engineering UG and PG courses (ii). NIOS serves out-of-school learners (i).
+
+[MATCH] (2022 · Shift 1) Match List I with / List II: / List I: / (a) Mind maps / (b) Gamifications / (c) Flipped classrooms / (d) ICT based teaching method / List II: / (i) Allow student to explore the lesson before the teacher describes / (ii) Virtual reality / (iii) Use of self-learning tools / (iv) Learning through using quizzes / Choose the correct answer from the options given below:
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iv, b–i, c–iii, d–ii  3) a–iii, b–iv, c–i, d–ii  4) a–ii, b–iii, c–iv, d–i
+   ANSWER: (3) a–iii, b–iv, c–i, d–ii
+   WHY: Mind maps are self-learning tools (iii). Gamification teaches through quizzes and games (iv). A flipped classroom lets students explore the lesson before the teacher explains it (i). ICT-based teaching includes virtual reality (ii).
+
+[MATCH] (2022 · Shift 1) Match List I with / List II: / List I: / (a) Formative Evaluation / (b) Placement Evaluation / (c) Summative evaluation / (d) Diagnostic Evaluation / List II: / (i) The purpose is to check the aptitude of a candidate for the course or subject Entrance exam can be conducted for the same. / (ii) It provides the student with feedback regarding his/her success or failure in attaining the instructional objectives / (iii) This evaluation provides an explanation for the possible causes for problems in learning. / (iv) It is a method of judging the worth of a programme at the end of programme activities. / Choose the correct answer from the options given below:
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iv, b–i, c–iii, d–ii  3) a–ii, b–i, c–iv, d–iii  4) a–ii, b–iii, c–iv, d–i
+   ANSWER: (3) a–ii, b–i, c–iv, d–iii
+   WHY: Formative evaluation gives feedback on progress toward objectives (ii). Placement evaluation checks aptitude, for example through an entrance test (i). Summative evaluation judges a programme's worth at the end (iv). Diagnostic evaluation finds the causes of l
+
+[MATCH] (2021 · Shift 2) Match List I with / List II: / List I (Key behaviours contributing to effective teaching): / (a) Lesson clarity / (b) Instructional variety / (c) Engagement in learning process / (d) Students' success rate / List II (Descriptive features): / (i) Frequency with which students understand and correctly complete exercises / (ii) The amount of time students devotes in learning in the classroom / (iii) Teacher's flexibility of the delivery during presentation of a lesson / (iv) Direct, audible oral delivery to all students. / Choose the correct answer from the options given below:
+   OPTIONS: 1) a–iv, b–iii, c–ii, d–i  2) a–i, b–ii, c–iii, d–iv  3) a–ii, b–i, c–iv, d–iii  4) a–iii, b–iv, c–i, d–ii
+   ANSWER: (1) a–iv, b–iii, c–ii, d–i
+   WHY: In Borich's key behaviours, lesson clarity is direct, audible delivery to all students (iv), instructional variety is flexibility of delivery (iii), engagement is the time students actually spend learning (ii), and success rate is how often students understand
+
+[MATCH] (2021 · Shift 1) Match List I with / List II: / List I (Modalities of teaching): / (a) Instruction / (b) Training / (c) Conditioning / (d) Indoctrination / List II (Implementation): / (i) One way imposition of ideas from the teacher to the students / (ii) Associative presentation of ideas from teacher to students / (iii) Disciplined drill conducted by teacher / (iv) Active interchange of ideas between teacher and students / Choose the correct answer from the options given below:
+   OPTIONS: 1) a–ii, b–i, c–iv, d–iii  2) a–i, b–ii, c–iii, d–iv  3) a–iv, b–iii, c–ii, d–i  4) a–iii, b–iv, c–i, d–ii
+   ANSWER: (3) a–iv, b–iii, c–ii, d–i
+   WHY: Instruction is an active interchange of ideas between teacher and students (iv). Training is a disciplined drill (iii). Conditioning is the associative presentation of ideas (ii). Indoctrination is one-way imposition of ideas (i).
+
+[MATCH] (Dec 2021) Match List I with / List II: / List I: / (a) Cognitive / (b) Emotional / (c) Social / (d) Verbal / List II: / (i) Ability to relate to other / (ii) Ability to articulate the idea / (iii) Ability to read others facial expression / (iv) Ability to solve abstract problem / Choose the correct answer from the options given below:
+   OPTIONS: 1) a–i, b–iii, c–iv, d–ii  2) a–iv, b–iii, c–i, d–ii  3) a–iv, b–iii, c–ii, d–i  4) a–iv, b–i, c–ii, d–iii
+   ANSWER: (2) a–iv, b–iii, c–i, d–ii
+   WHY: Cognitive ability is solving abstract problems (iv). Emotional ability is reading others' facial expressions (iii). Social ability is relating to others (i). Verbal ability is articulating ideas (ii).
+
+[MATCH] (Dec 2021) Match List I with / List II: / List I: / (a) NPTEL / (b) CEC / (c) NCERT and NIOS / (d) NITTTR / List II: / (i) School education / (ii) Engineering programme / (iii) Teacher training programme / (iv) Under graduate education / Choose the correct answer from the options given below:
+   OPTIONS: 1) a–i, b–iii, c–iv, d–ii  2) a–ii, b–iv, c–i, d–iii  3) a–iv, b–iii, c–ii, d–i  4) a–iv, b–i, c–ii, d–iii
+   ANSWER: (2) a–ii, b–iv, c–i, d–iii
+   WHY: NPTEL offers engineering programmes (ii). CEC supports undergraduate education (iv). NCERT and NIOS deal with school education (i). NITTTR provides teacher training (iii).
+
+[MATCH] (2021) There are some best practices of using teaching aids in classroom. Below are given certain teaching media aids, please match them according to the size of the class in terms of number of students and the teaching aid to be used: Set 1 (Class size): / (a) Small size class of 2-3 students / (b) Medium size class of 10-15 students / (c) Large size of 20-25 students / (d) Extra large size class of more than 30 students Set 2 (Teaching aid): / (i) Flip-chart or white board / (ii) PowerPoint slides / (iii) Oral presentation with display screen / (iv) Writing on paper / Choose the correct answer from the options given below:
+   OPTIONS: 1) a–iv, b–i, c–iii, d–ii  2) a–iii, b–ii, c–iv, d–i  3) a–ii, b–iv, c–i, d–iii  4) a–iv, b–i, c–ii, d–iii
+   ANSWER: (4) a–iv, b–i, c–ii, d–iii
+   WHY: A class of 2 or 3 can work from writing on paper (iv). A medium class of 10 to 15 suits a flip-chart or whiteboard (i). A large class of 20 to 25 suits PowerPoint slides (ii). Over 30 students need an oral presentation with a display screen (iii).
+
+[MATCH] (2026) Match / LIST-I (Schedule of Reinforcement) with / LIST-II (Example): / LIST-I / LIST-II / A. Fixed ratio / I. Reinforced after various time intervals / B. Fixed interval / II. Responses occur certain number of times / C. Variable interval / III. Reinforcement after any number of responses / D. Variable ratio / IV. Reinforcement after set interval elapsed
+   OPTIONS: 1) a–ii, b–iv, c–i, d–iii  2) a–iii, b–iv, c–ii, d–i  3) a–i, b–iii, c–ii, d–iv  4) a–iii, b–ii, c–i, d–iv
+   ANSWER: (1) a–ii, b–iv, c–i, d–iii
+   WHY: Fixed ratio: reward after a set number of responses (A-II). Fixed interval: after a set time (B-IV). Variable interval: after varying times (C-I). Variable ratio: after an unpredictable number of responses (D-III).
+
+[A-R] (Dec 2023) Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). / Assertion (A): No test provides a perfect picture of a student’s abilities and skills. / Reason (R): A test is only one small sample of student’s performance. / In the light of the above statements, choose the most appropriate answer from the options given below :
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of A.  2) Both (A) and (R) are correct, but (R) is not the correct explanation of (A).  3) (A) is correct, but (R) is not correct.  4) (A) is not correct, but (R) is correct.
+   ANSWER: (1) Both (A) and (R) are correct and (R) is the correct explanation of A.
+   WHY: A test is only a small sample of behaviour, so it can never give a perfect picture of a learner. R correctly explains A — classic measurement principle; hence multiple assessments are advised.
+
+[A-R] (2026) Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R). / Assertion (A): SWAYAM courses are available free of cost to any learner. / Reason (R): SWAYAM courses are telecasted on Gyanvani, the free DD channel. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A)  2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)  3) (A) is correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (3) (A) is correct but (R) is not correct
+   WHY: SWAYAM courses can be taken free by anyone, so (A) is true (only the optional certificate exam carries a fee). (R) is false: Gyan Vani is an FM radio network, and the free DTH TV channels are SWAYAM Prabha, not a 'Gyanvani DD channel'.
+
+[A-R] (2021 · Shift 2) Given below are two statements: One is labelled as Assertion (A) and the other is labelled as / Reason (R): / Assertion (A): Innovations in evaluation system have to amply safeguard the reliability and validity issues of tools used / Reason (R): The very purpose of evaluation is frustrated. if the evaluation tools do not meet the requirements of reliability and validity / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A)  2) Both (A) and (R) are correct and (R) is NOT the correct explanation of (A  3) (A) is Correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (1) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+   WHY: Evaluation is only meaningful if its tools are reliable and valid, which is exactly why any innovation must protect reliability and validity. R therefore correctly explains A.
+
+[A-R] (2021 · Shift 1) Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason R. / Assertion (A): Teaching support system whether traditional or modern is purportedly put in place for effecting economy and ensuring quality in teaching- learning transactions. / Reason (R): Learning outcomes in order to be congruent with stipulated instructional goals need scaffolds to begin with. / In the light of the above statements, choose the correct answer from the options given below:
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A).  2) Both (A) and (R) are correct but (R) is NOT the correct explanation of (A).  3) (A) is correct but (R) is not correct.  4) (A) is not correct but (R) is correct.
+   ANSWER: (1) Both (A) and (R) are correct and (R) is the correct explanation of (A).
+   WHY: Teaching support systems are put in place to make teaching-learning more economical and of better quality. They do this by giving the scaffolds learners need for outcomes to match the instructional goals, so R explains A.
+
+[A-R] (Dec 2021) Given below are two statements - one is labelled as Assertion (A) and the other is labelled as / Reason (R): / Assertion (A): Motivational aspects of learning and communication efficacy are not interrelated. / Reason (R): Communication as a social product has its own variables in a learning environment. / In the light of the above statements choose the correct option:
+   OPTIONS: 1) Both (A) and (R) are true and (R) is the correct explanation of (A)  2) Both (A) and (R) are true but (R) is not the correct explanation of (A)  3) (A) is true, but (R) is false  4) (A) is false, but (R) is true
+   ANSWER: (4) (A) is false, but (R) is true
+   WHY: Motivation and effective communication in learning are closely linked, so (A) is false. (R) is true because communication, as a social product, has its own variables such as sender, channel, noise and feedback.
+
+[TWO-STATEMENT] (Dec 2023) Given below are two statements: / Statement I: In teacher centred learning the teacher gives up the traditional decision-making role and chooses instead the role of a facilitator who focuses on students feelings. / Statement II: In learner centred method the teacher attempts to see the world as the students see it, creating an atmosphere of empathetic communication. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both statement I and II are correct.  2) Both statement I and statement II are incorrect.  3) Statement I is correct, but statement II is incorrect.  4) Statement I is incorrect, but statement II is correct.
+   ANSWER: (4) Statement I is incorrect, but statement II is correct.
+   WHY: Statement I is wrong: giving up the decision-making role and becoming a facilitator describes LEARNER-centred learning, not teacher-centred. Statement II correctly describes the learner-centred teacher who sees the world through students' eyes with empathy.
+
+[TWO-STATEMENT] (Dec 2023) Given below are two statements: / Statement I: The ability to generate unusual, yet appropriate responses to problems or questions is known as convergent thinking. / Statement II: The ability to produce responses that are based primarily on knowledge and logic is known as divergent thinking. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both statement I and II are correct.  2) Both statement I and statement II are incorrect.  3) Statement I is correct, but statement II is incorrect.  4) Statement I is incorrect, but statement II is correct.
+   ANSWER: (2) Both statement I and statement II are incorrect.
+   WHY: Both are reversed. Unusual yet appropriate responses = DIVERGENT (creative) thinking. Responses based on knowledge and logic leading to one right answer = CONVERGENT thinking (J.P. Guilford).
+
+[TWO-STATEMENT] (2026) Given below are two statements: / Statement I: Choice Based Credit System (CBCS) provides an opportunity for the students to choose courses from the prescribed courses comprising core, elective or minor/soft skill courses. / Statement II: CBCS is purely teacher-centric and does not allow students flexibility in learning. / In the light of the above statements, choose the correct answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is true but Statement II is false  4) Statement I is false but Statement II is true
+   ANSWER: (3) Statement I is true but Statement II is false
+   WHY: Statement I is true because CBCS lets students choose from core, elective and skill or minor courses. Statement II is false because CBCS is learner-centric and is designed to give students flexibility.
+
+[TWO-STATEMENT] (2026) Given below are two statements: / Statement I: In flipped classroom model, students read or watch recorded videos of the lessons at home before the class, and use the classroom time for discussions and problem-solving. / Statement II: Flipped classroom model decreases student engagement because they have to study on their own. / In the light of the above statements, choose the correct answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is true but Statement II is false  4) Statement I is false but Statement II is true
+   ANSWER: (3) Statement I is true but Statement II is false
+   WHY: Statement I correctly describes the flipped classroom. Statement II is false because flipping usually raises engagement: class time is used for discussion and problem-solving instead of passive listening.
+
+[TWO-STATEMENT] (Mar 2023 · Shift 2) Given below are two statements: / Statement I: In adolescence period, foreclosure refers to commitment with going through the period of crises. / Statement II: In adolescence period, moratorium is the period without going through the period of crises. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct and Statement II is incorrect  4) Statement I is incorrect and Statement II is correct
+   ANSWER: (2) Both Statement I and Statement II are incorrect
+   WHY: In Marcia's identity statuses, foreclosure means commitment without going through a crisis, and moratorium means being in crisis without commitment yet. Both statements swap these meanings, so both are incorrect.
+
+[TWO-STATEMENT] (2022 · Shift 2) Given below are two statements / Statement I: Drupal is a paid software that enables users to upload content to server. / Statement II: Joomla is a free and open-source content management system. In light of the above statements, choose the most appropriate answers from the options given below
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statemen II are incorrect  3) Statement I is correct but Statement II is incorrect  4) Statement I is incorrect but Statement II is correct
+   ANSWER: (4) Statement I is incorrect but Statement II is correct
+   WHY: Drupal is free, open-source content management software released under the GPL, so Statement I is false. Joomla is also a free, open-source CMS, so Statement II is true.
+
+[TWO-STATEMENT] (2021 · Shift 2) Given below are two statements: / Statement I: Promoting classroom dialogue that encourages students to examine alternatives is an example of direct instruction. / Statement II: Probing refers to teacher statements that encourage students to elaborate an answer. / In the light of the above statements. choose the correct answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is true but Statement II is false  4) Statement I is false but Statement II is true
+   ANSWER: (4) Statement I is false but Statement II is true
+   WHY: Encouraging students to examine alternatives through dialogue is indirect, not direct, instruction, so Statement I is false. Probing means teacher prompts that ask students to elaborate an answer, so Statement II is true.
+
+[TWO-STATEMENT] (2021 · Shift 1) Given below are two statements: / Statement I: Computer based testing promotes objectivity in assessment processes. / Statement II: Choice-based credit system in Indian Higher Education is a new entry. / In the light of the above statements, choose the correct answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are correct.  2) Both Statement I and Statement II are incorrect.  3) Statement I is correct but Statement II is incorrect.  4) Statement I is incorrect but Statement II is correct.
+   ANSWER: (1) Both Statement I and Statement II are correct.
+   WHY: Computer-based testing uses machine scoring, which increases objectivity. CBCS was introduced in Indian higher education only around 2015, so it is a relatively new entry. Both statements are taken as correct.
+
+[TWO-STATEMENT] (Oct 2021) Given below are two statements: / Statement I: Use of support materials during teaching can replace teaching act if used carefully. / Statement II: Online methods are effective supplements for improving quality of teaching and learning. / In the light of the above statements. choose the connect answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is correct, but Statement II is false  4) Statement I is incorrect, but Statement II is true
+   ANSWER: (4) Statement I is incorrect, but Statement II is true
+   WHY: Support materials supplement teaching but cannot replace the teacher, so Statement I is false. Online methods are effective supplements for improving quality, so Statement II is true.
+
+[TWO-STATEMENT] (Oct 2021) Given below are two statements: / Statement I: Measurement is a set of rules for assigning numbers to represent objects, traits, attributes and behaviours. / Statement II: A test is a procedure in which a sample of an individual's behaviour is obtained. evaluated and scored using standardized procedures. / In the light of the above statements, choose the correct answer from the options given below :
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is correct, but Statement II is false  4) Statement I is incorrect, but Statement II is true
+   ANSWER: (1) Both Statement I and Statement II are true
+   WHY: Both statements are standard textbook definitions. Measurement means assigning numbers to attributes by rules (Stevens), and a test is a standardized procedure for sampling, evaluating and scoring behaviour.
+
+[MULTI-STATEMENT] (Jun 2026) Which of the following action verbs are not from the psychomotor objectives in respect of learners? / A. Stretch / B. Begin / C. Balance / D. Change / E. Justify / Choose the correct answer from the options given below:
+   OPTIONS: 1) A and B only  2) B and C only  3) C and D only  4) D and E only
+   ANSWER: (4) D and E only
+   WHY: Psychomotor verbs describe body movement or physical readiness: stretch, begin (a movement), balance. Justify is a cognitive (evaluation-level) verb, and change is treated here as a non-physical (attitude/thinking) verb. So D and E are not psychomotor.
+
+[DIRECT] (Jun 2024) The number of digits an individual can report back without error in a single presentation represents
+   OPTIONS: 1) chunking  2) memory span  3) phonological loop  4) Time Zone
+   ANSWER: (2) memory span
+   WHY: Memory span = the number of items (digits) a person can recall correctly in order after one presentation (Miller: 7 ± 2). Chunking is grouping items to increase this span.
+
+[DIRECT] (Jun 2024) A collection of the student's work in an area, showing growth, self reflection, and achievements is known as:
+   OPTIONS: 1) Modelling  2) Portfolio  3) Mastery goal  4) Problem solving
+   ANSWER: (2) Portfolio
+   WHY: A portfolio is a purposeful collection of a student's work over time showing growth, self-reflection and achievement — a tool of authentic/formative assessment.
+
+[DIRECT] (Dec 2023) Which of the following are the components of pedagogical analysis of teaching and learning? / A. Objective formulation / B. Selection of teaching methods and materials / C. Content analysis / D. Selection of evaluation devices. / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, C and D only  2) A and D only  3) A, B, C and D  4) B and C only
+   ANSWER: (3) A, B, C and D
+   WHY: Pedagogical analysis covers the whole teaching plan: formulating objectives, analysing content, choosing methods/materials and choosing evaluation devices. All four (A, B, C, D) are its components.
+
+[DIRECT] (Dec 2023) The organized bodies of information stored in memory that bias the way new information is interpreted, stored, and recalled is known as:
+   OPTIONS: 1) Constructive process  2) Schemas  3) Chunks  4) Association
+   ANSWER: (2) Schemas
+   WHY: Schemas are organised mental frameworks stored in memory. They act like filters that shape how new information is interpreted, stored and recalled (Bartlett/Piaget). Chunks are units of grouped info; association links ideas.
+
+[DIRECT] (Jun 2025) The role of a teacher in supporting experiential learning can’t be of a/the _______.
+   OPTIONS: 1) Coach  2) Mentor  3) Tutor  4) Technology
+   ANSWER: (4) Technology
+   WHY: In experiential learning (Kolb) the teacher acts as a coach, mentor, tutor or facilitator. Technology is only a tool — it cannot be the teacher's role.
+
+[DIRECT] (Jun 2025) Which of the following is not considered as self-generated feedback?
+   OPTIONS: 1) Assurance  2) Previewing  3) Retracing  4) Observation
+   ANSWER: (1) Assurance
+   WHY: Self-generated feedback comes from the learner's own actions — previewing, retracing steps, observing one's performance. Assurance is given by others (external feedback).
+
+[DIRECT] (Jun 2025) What among the following are known as Assessment Instruments? / A. Tests / B. Examinations / C. Rubrics / D. Worksheets / E. Quizzes / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and E Only  2) B, C, D and E Only  3) D and E Only  4) A, B, D and E Only
+   ANSWER: (4) A, B, D and E Only
+   WHY: Assessment instruments are tools used to collect evidence of learning: tests, examinations, worksheets and quizzes. A rubric is a scoring guide used to judge work, not an instrument as per the key.
+
+[DIRECT] (Dec 2025) Choose the correct statements from the following: / A. The capacity to think about our own thinking is Metacognition. / B. Metacognition is instrumental in controlling our own cognitive and motivational processes. / C. Teaching people how to learn stems from the idea of fostering a sense of agency and responsibility within learners. / D. Metacognition anyhow does not help in teaching people how to learn. / E. Metacognition knowledge and self-regulation are related components. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, D and E Only  2) A, C and D Only  3) B, D and E Only  4) A, B, C and E Only
+   ANSWER: (4) A, B, C and E Only
+   WHY: Metacognition = "thinking about thinking" (Flavell). It controls cognitive/motivational processes, supports learner agency and links metacognitive knowledge with self-regulation. D is false — metacognition is the core of learning how to learn.
+
+[DIRECT] (Dec 2025) Which of the following behavioural ability is associated with affective domain of a learner?
+   OPTIONS: 1) Evaluation  2) Synthesis  3) Characterization  4) Skilled movements
+   ANSWER: (3) Characterization
+   WHY: Krathwohl's affective domain: Receiving → Responding → Valuing → Organisation → Characterisation (by a value). Evaluation & synthesis are cognitive; skilled movements are psychomotor.
+
+[DIRECT] (Dec 2025) Which of the following is NOT correct about the Criterion-Referenced Testing?
+   OPTIONS: 1) It is also called Domain-Referenced Testing.  2) It is also called Objective-Referenced Testing.  3) Its principal uses are in mastery tests.  4) It is useful in testing the relative position of an individual in a group.
+   ANSWER: (4) It is useful in testing the relative position of an individual in a group.
+   WHY: Criterion-referenced tests (domain/objective-referenced) compare a learner against a fixed standard — used for mastery. Finding a person's relative position in a group is the job of NORM-referenced tests.
+
+[DIRECT] (Jun 2026) The core objective of National Policy for Skill Development and Entrepreneurship 2015 is to empower the individuals, enabling them to realize their full potential through a process of -
+   OPTIONS: 1) Skill Based Education  2) Higher Education  3) Research Based Education  4) Life-long learning
+   ANSWER: (4) Life-long learning
+   WHY: The National Policy for Skill Development and Entrepreneurship 2015 aims to empower each individual to realise his/her full potential through a process of lifelong learning, where competencies are gained through instruments like credible certification and cred
+
+[DIRECT] (Jun 2026) The essential components of cooperative process of evaluation are : / A. Parents / B. Students / C. Peer-groups / D. School Administration / E. Teachers / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C and E only  2) B, C, D and E only  3) C and D only  4) A, B, D and E only
+   ANSWER: (4) A, B, D and E only
+   WHY: Cooperative evaluation means everyone connected with the child's education takes part: teachers, students, parents and the school administration (A, B, D, E). Peer groups are not listed as an essential formal component.
+
+[DIRECT] (Jun 2026) Effective learning requires a comprehensive approach that involves - / A. Appropriate School Building / B. Appropriate Curriculum / C. Open book Examination System / D. Engaging Pedagogy / E. Adequate students support / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C only  2) B, C and D only  3) C, D and E only  4) B, D and E only
+   ANSWER: (4) B, D and E only
+   WHY: NEP 2020 (para 12.1) says effective learning requires a comprehensive approach involving appropriate curriculum, engaging pedagogy, continuous formative assessment and adequate student support. School building and open-book exams are not in that list, so B, D 
+
+[DIRECT] (Sep 2026) According to Bloom’s Taxonomy, what are the three domains of Learning ?
+   OPTIONS: 1) Translation, Interpretation, Extrapolation  2) Interpretation, Communication, Evaluation  3) Affective, Psychomotor, Cognitive  4) Learners, Content, Teaching Methods
+   ANSWER: (3) Affective, Psychomotor, Cognitive
+   WHY: Bloom and associates classified learning objectives into three domains: Cognitive (knowing/thinking), Affective (feelings/attitudes) and Psychomotor (physical skills). Translation, interpretation and extrapolation are sub-levels of comprehension, not domains. 
+
+[DIRECT] (Sep 2026) Choose the simple hardwares from the following used by the teacher in classroom instruction : / A. Epidiascope / B. Slide projector / C. Teaching machine / D. Television / Choose the correct answer from the options given below :
+   OPTIONS: 1) A and C Only  2) A and B Only  3) C and D Only  4) C and B Only
+   ANSWER: (2) A and B Only
+   WHY: Simple (light) hardware devices are easy-to-use projection aids such as the epidiascope and slide projector. Teaching machines and television are complex/electronic hardware systems. So A and B.
+
+[DIRECT] (2026) Which of the following are the characteristics of adolescent learners? / A. They are highly dependent on their parents for decision-making. / B. They seek peer approval and acceptance. / C. They experience rapid physical and emotional changes. / D. They have a fully developed prefrontal cortex. / E. They begin to develop abstract thinking capabilities. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C only  2) B, C and E only  3) C, D and E only  4) B, D and E only
+   ANSWER: (2) B, C and E only
+   WHY: Adolescents look to peers for approval (B), go through rapid physical and emotional change at puberty (C), and start thinking abstractly as they enter Piaget's formal operational stage (E). They want more independence from parents, so (A) is wrong, and the pre
+
+[DIRECT] (2026) Which of the following evaluation systems is used during the instructional process to monitor student learning and provide ongoing feedback?
+   OPTIONS: 1) Summative Evaluation  2) Formative Evaluation  3) Diagnostic Evaluation  4) Placement Evaluation
+   ANSWER: (2) Formative Evaluation
+   WHY: Formative evaluation happens during instruction to monitor progress and give feedback so teaching can be adjusted. Summative comes at the end, diagnostic pinpoints persistent difficulties, and placement happens before instruction begins.
+
+[DIRECT] (2026) According to Cognitive Development Theory of Jean Piaget, in which stage do children develop the concept of conservation?
+   OPTIONS: 1) Sensory-motor stage  2) Pre-operational stage  3) Concrete operational stage  4) Formal operational stage
+   ANSWER: (3) Concrete operational stage
+   WHY: Conservation (knowing that quantity stays the same when shape changes) develops in the concrete operational stage (about 7 to 11 years). Pre-operational children fail conservation tasks because of centration.
+
+[DIRECT] (2026) Which of the following are the key components of the SWAYAM platform? / A. Video lectures / B. Specially prepared reading material that can be downloaded/printed / C. Self-assessment tests through tests and quizzes / D. An online discussion forum for clearing doubts / E. Face-to-face classroom sessions
+   OPTIONS: 1) A, B, C and D only  2) B, C, D and E only  3) A, C, D and E only  4) A, B, D and E only
+   ANSWER: (1) A, B, C and D only
+   WHY: SWAYAM courses follow a four-quadrant format: video lectures, downloadable or printable e-content, self-assessment quizzes, and an online discussion forum. Face-to-face classroom sessions are not part of this online platform.
+
+[DIRECT] (2026) Which of the following factors affect teaching? / A. Teacher's communication skills / B. Teacher's subject knowledge / C. Socio-economic background of the student / D. Classroom environment and resources / E. Student's readiness and motivation
+   OPTIONS: 1) A, B, D and E only  2) A, B, C and D only  3) B, C, D and E only  4) A, C, D and E only
+   ANSWER: (1) A, B, D and E only
+   WHY: The printed key counts the teacher's communication skills, the teacher's subject knowledge, the classroom environment and resources, and the learner's readiness and motivation as factors that directly affect teaching. Socio-economic background is treated here 
+
+[DIRECT] (2026) Which of the following is NOT a correct statement?
+   OPTIONS: 1) Operant behavior is emitted in the presence of discriminative stimuli.  2) Learning is the encoding of information in long-term-memory.  3) Language doesn't play any role in self-regulation.  4) Respondent behavior is elicited in the presence of unconditioned stimuli.
+   ANSWER: (3) Language doesn't play any role in self-regulation.
+   WHY: Statement 3 is the incorrect one: language, including Vygotsky's 'private speech', plays a major role in self-regulation. The other statements are standard: operant behaviour is emitted in the presence of a discriminative stimulus, respondent behaviour is elic
+
+[DIRECT] (2026) Identify the characteristics of 'Field-Dependent' learners: / A. They perceive global aspects of concepts and materials. / B. They prefer to work independently. / C. They are highly socialized and responsive to social reinforcement. / D. They seek guidance and demonstration from the teacher. / E. They prefer to work on structured tasks with clear directions. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C and D only  2) A, C, D and E only  3) B, C, D and E only  4) A, B, D and E only
+   ANSWER: (2) A, C, D and E only
+   WHY: Witkin's field-dependent learners see things globally, are socially oriented and responsive to social reinforcement, look to the teacher for guidance, and prefer structured tasks. Preferring to work independently (B) is a field-independent trait.
+
+[DIRECT] (2026) Which of the following assessment strategies is specifically designed to provide a comprehensive, longitudinal record of a student's learning progress, achievements, and reflective self- assessments over time?
+   OPTIONS: 1) Portfolio Assessment  2) Rubrics Assessment  3) Peer Assessment  4) Criterion-Referenced Assessment
+   ANSWER: (1) Portfolio Assessment
+   WHY: A portfolio is a purposeful collection of a student's work gathered over time, including self-reflection, so it shows growth longitudinally. Rubrics are scoring guides, peer assessment is done by classmates, and criterion-referenced tests compare performance w
+
+[DIRECT] (Dec 2024) Which of the following are the objectives of the Inquiry Training Model? / A. To develop skills related to the scientific process / B. To develop strategies for creative inquiry among students / C. To develop the capacity for tolerance towards ambiguity among students / D. To develop a spirit of creativity among students / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C and D  2) B and C Only  3) A and D Only  4) A, B and D Only
+   ANSWER: (1) A, B, C and D
+   WHY: Suchman's Inquiry Training Model aims to build scientific-process skills, strategies for creative inquiry, a spirit of creativity, and tolerance for ambiguity, along with learner autonomy. All four statements are objectives of the model.
+
+[DIRECT] (Dec 2024) This explains how learners monitor and control their cognitive processes?
+   OPTIONS: 1) Metacognitive regulation  2) Metacognitive apprenticeship  3) Metacognitive load  4) Convergent thinking
+   ANSWER: (1) Metacognitive regulation
+   WHY: Metacognitive regulation is the part of metacognition where learners plan, monitor, control and evaluate their own thinking. The other component is metacognitive knowledge, which is knowing about cognition.
+
+[DIRECT] (Dec 2024) Direct Instruction by teachers is best used when doing which of the following?
+   OPTIONS: 1) Assigning critical thinking exercises.  2) Teaching fundamental skills and explicit knowledge.  3) Having students use various methods/ways to solve a mathematical problem.  4) Encouraging students to refine their creativity in the field of art.
+   ANSWER: (2) Teaching fundamental skills and explicit knowledge.
+   WHY: Direct instruction is explicit, step-by-step and teacher-led, so it works best for basic skills and clear factual knowledge. Open-ended critical, creative or multi-method tasks suit indirect, learner-centred approaches better.
+
+[DIRECT] (Dec 2024) Which of the following tools are more suitable for creating videos for teaching and learning? / A. Kahoot / B. Edpuzzle / C. Screen Cast-O-Matic / D. MindMeister / E. Jamboard / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, C and D Only  2) B and C Only  3) C and E Only  4) D and E Only
+   ANSWER: (2) B and C Only
+   WHY: Edpuzzle turns videos into interactive video lessons, and Screencast-O-Matic records screens and lectures, so both are video tools. Kahoot is a quiz game, MindMeister is for mind maps, and Jamboard is a digital whiteboard.
+
+[DIRECT] (2024 · Shift 2) In a biology class, a teacher wants to conduct a formative assessment to gauge students' understanding of cell structure and function. Which of the following tools would be most effective for creating interactive quizzes with immediate feedback? / (A) Google Forms / (B) Adobe Illustrator / (C) Kahoot / (D) Audacity / (E) Camtasia / Choose the correct answer from the options given below:
+   OPTIONS: 1) (B), (C) and (E) Only  2) (A), (C), (D) and (E) Only  3) (A) and (C) Only  4) (B), (D) and (E) Only
+   ANSWER: (3) (A) and (C) Only
+   WHY: Google Forms (in quiz mode, with automatic grading) and Kahoot (live game-based quizzes) both give instant feedback. Adobe Illustrator is for graphics, Audacity for audio editing and Camtasia for screen-video editing.
+
+[DIRECT] (2024 · Shift 2) Anna sits at her kitchen table and is able to think about what she needs to buy from the grocery store. She is using her ability to:
+   OPTIONS: 1) Recognise  2) Recite  3) Recall  4) Memorize
+   ANSWER: (3) Recall
+   WHY: Anna retrieves the grocery list from memory with no cues in front of her, which is recall. Recognition needs the item to be present, and reciting or memorizing are not retrieval without cues.
+
+[DIRECT] (2024 · Shift 2) When the content that we have previously learned interferes with the recall of something newly learned, then the interference is:
+   OPTIONS: 1) Retroactive Inhibition  2) Proactive Inhibition  3) Attention Inhibition  4) Response Inhibition
+   ANSWER: (2) Proactive Inhibition
+   WHY: When old learning interferes with new learning, it is proactive inhibition (the interference works forward). Retroactive inhibition is the reverse: new learning disrupts recall of old material.
+
+[DIRECT] (Jun 2023 · Shift 2) Which of the following factors influence the effectiveness of support material? / A. Clarity and comprehensibility / B. Quantity of material / C. Appropriateness for the learner's age and level / D. Relevance to the learning objectives / Choose the correct answer from the options given below:
+   OPTIONS: 1) A  2) A, C and D  3) C and D  4) B and D
+   ANSWER: (2) A, C and D
+   WHY: Support material is effective when it is clear (A), suited to the learner's age and level (C), and relevant to the objectives (D). More material does not automatically mean better material, so quantity (B) is left out.
+
+[DIRECT] (Jun 2023 · Shift 2) An art teacher wants to create an interactive gallery (wall) of famous artists for her students. Which of the following tools would be most suitable?
+   OPTIONS: 1) Screen castomatic  2) Padlet  3) Edpuzzle  4) Mentimeter
+   ANSWER: (2) Padlet
+   WHY: Padlet is a digital wall where images, links and notes can be pinned, which makes it ideal for a virtual gallery. Screencast-O-Matic records the screen, Edpuzzle adds questions to videos, and Mentimeter runs live polls.
+
+[DIRECT] (Jun 2023 · Shift 2) If the mobile number of your friend changes, and you often continue to dial his former number, it is an example of
+   OPTIONS: 1) Positive transfer of learning  2) Negative transfer of learning  3) Zero transfer of learning  4) Bilateral transfer of learning
+   ANSWER: (2) Negative transfer of learning
+   WHY: Dialling the old number is an old habit interfering with a new task, which is negative transfer of learning. Positive transfer would help the new task, and zero transfer would have no effect.
+
+[DIRECT] (Jun 2023 · Shift 2) Which of the following are the ways to increase motivational climate in the class? / A. Use a variety of instructional strategies to maintain student interest. / B. Give students opportunities to share their experiences and learning with each other / C. Allow sarcasm and superiority to exhibit in classroom / D. Fostering classroom atmosphere which is based on trust and cooperation / Choose the correct answer from the options given below:
+   OPTIONS: 1) B and C  2) C and D  3) A, B and D  4) A, C and D
+   ANSWER: (3) A, B and D
+   WHY: Varied strategies (A), chances for students to share experiences (B), and an atmosphere of trust and cooperation (D) all raise motivation. Sarcasm and displays of superiority (C) damage the motivational climate.
+
+[DIRECT] (Jun 2023 · Shift 1) Which of the following are the examples of scaffolding? / A. Providing hints and clues to solve problem. / B. Allowing the students to figure out the problem on their own. / C. Providing the students with all the answers and solutions to a problem. / D. Asking leading question to guide the students thinking. / Choose the correct answer from the options given below:
+   OPTIONS: 1) B and C only  2) A and D only  3) B and D only  4) A, B, C and D
+   ANSWER: (2) A and D only
+   WHY: Scaffolding is temporary support that helps a learner just beyond their current level, such as hints and clues (A) and leading questions (D). Leaving students entirely on their own (B) gives no support, and handing over all the answers (C) removes the learning
+
+[DIRECT] (Jun 2023 · Shift 1) Which of the following are the humanistic approaches to learning? / A. It emphasizes on self-motivation for better learning. / B. Its emphasis is on learning at the higher level / C. It fosters curiosity. / D. It increases learner's reactivity. / E. It believes that learning becomes effective when it is need-based. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A and D only  2) B, C and E only  3) C, D and E  4) B and D only
+   ANSWER: (3) C, D and E
+   WHY: The printed key is (3): curiosity (C), active responsiveness of the learner (D), and need-based learning (E) as humanistic ideas (Rogers, Maslow). Note: self-motivation (A) is also a core humanistic idea, so this item is debatable; the printed key says (3).
+
+[DIRECT] (Jun 2023 · Shift 1) In swayamprabha, channel no-08 (Physical sciences. Mathematics, Physics, Chemistry and related subjects) is named as -
+   OPTIONS: 1) Vageesh  2) Saaraswat  3) Aryabhatt  4) Prabandhan
+   ANSWER: (3) Aryabhatt
+   WHY: SWAYAM Prabha is a group of free DTH educational TV channels, each covering a subject area. Channel 08, for physical sciences and mathematics, is named 'Aryabhatt' after the ancient Indian mathematician-astronomer.
+
+[DIRECT] (Jun 2023 · Shift 1) Which of the following is an example of innovative approach to evaluation systems?
+   OPTIONS: 1) Norm referenced testing  2) Peer Evaluation  3) Standardized testing  4) Traditional grading
+   ANSWER: (2) Peer Evaluation
+   WHY: Peer evaluation is an innovative practice because it involves learners in judging one another's work and builds reflection. Norm-referenced tests, standardized tests and traditional grading are conventional evaluation methods.
+
+[DIRECT] (Mar 2023 · Shift 2) Which of the following processes are for observational learning proposed by Bandura? / A. Attention / B. Adaptation / C. Retention / D. Behavioural rehearsal / E. Motivation / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, C, D  2) B, C, E  3) A, B, D  4) A, C, D, E
+   ANSWER: (4) A, C, D, E
+   WHY: Bandura's observational learning has four processes: attention, retention, reproduction (behavioural rehearsal), and motivation. 'Adaptation' comes from Piaget, not Bandura.
+
+[DIRECT] (Mar 2023 · Shift 2) __________ is the process of observation, scaffolding and increasingly independent practice through which a learner can advance towards expertise.
+   OPTIONS: 1) Cognitive Apprenticeship  2) Adaptation  3) Modification  4) Concept mapping
+   ANSWER: (1) Cognitive Apprenticeship
+   WHY: In cognitive apprenticeship (Collins, Brown and Newman), the learner moves toward expertise by watching an expert (modelling), receiving scaffolding, and then practising more and more independently.
+
+[DIRECT] (Mar 2023 · Shift 2) SWAYAM is a programme initiated by the Government of India and designed to achieve the __________ cardinal principles of Education Policy viz., access, equity and quality.
+   OPTIONS: 1) Five  2) Four  3) Three  4) Six
+   ANSWER: (3) Three
+   WHY: SWAYAM was designed to achieve the three cardinal principles of education policy: access, equity and quality.
+
+[DIRECT] (Mar 2023 · Shift 1) Summative evaluation is also known as?
+   OPTIONS: 1) Content evaluation  2) Primary evaluation  3) Cost evaluation  4) Impact evaluation
+   ANSWER: (4) Impact evaluation
+   WHY: Summative evaluation judges the overall outcome or worth of a course or programme at its end, so it is also called impact (outcome) evaluation.
+
+[DIRECT] (Mar 2023 · Shift 1) Which of the following are the key elements of cooperative learning? / A. Groups consisting of high, average and low achievers are heterogenous. / B. Students are mostly passive / C. Students work in groups to master academic materials / D. Reward system is individually oriented / E. Students receive information transmitted only from teachers. / Choose the correct answer from the options given below:
+   OPTIONS: 1) B and D  2) A and C  3) A, B and E  4) C, D and E
+   ANSWER: (2) A and C
+   WHY: Cooperative learning uses heterogeneous groups of high, average and low achievers (A) who work together to master material (C). Students are active, rewards are group-based, and information does not come only from the teacher, so B, D and E describe the opposi
+
+[DIRECT] (Mar 2023 · Shift 1) Akshay, an eight-year-old boy, was emotionally stable and performed well in school. His parents have divorced recently. Due to this, he has become a very anxious child. What can Akshay's teacher do to help alleviate his anxiety in the classroom?
+   OPTIONS: 1) His teacher could provide structure, organizational tools and choices  2) His teacher could respect Akshay's emotional state and leave him alone  3) His teacher could provide Akshay with counselling regarding his anxiety  4) His teacher could tell the other children that Akshay is anxious, and that they must be extra nice to him
+   ANSWER: (1) His teacher could provide structure, organizational tools and choices
+   WHY: A child made anxious by sudden family change benefits from predictability and some control, which structure, organisational tools and choices provide. Ignoring him neglects him, counselling is the counsellor's job, and telling classmates about his anxiety woul
+
+[DIRECT] (Mar 2023 · Shift 1) Which of the following statement best describes 'formative evaluation' in evaluation procedure?
+   OPTIONS: 1) A teacher awards grades to students after having transacted the course work.  2) The teacher clarifies the doubt of the students in the class itself  3) The overall performance of students is reported to parents every six months  4) The teacher gives marks to students in the final examination at the end of the year.
+   ANSWER: (2) The teacher clarifies the doubt of the students in the class itself
+   WHY: Clearing students' doubts during the lesson is ongoing feedback, which is the essence of formative evaluation. Awarding grades after the course, six-monthly reports and final-exam marks are all summative.
+
+[DIRECT] (2022 · Shift 2) In which mode of learning, learners participate in active discussion and get immediate feedback from the teachers?
+   OPTIONS: 1) Synchronous mode of Learning  2) Asynchronous mode of learning  3) Spatial mode of learning  4) Relativist mode of learning
+   ANSWER: (1) Synchronous mode of Learning
+   WHY: Synchronous learning takes place in real time, so learners can discuss live and get immediate feedback. Asynchronous learning happens at different times, through forums or email for example.
+
+[DIRECT] (2022 · Shift 2) If a teacher needs to prepare a small animated video related to his/her topic of teaching which of the following software would be most appropriate? / A. Mind Mapping tools / B. Ani maker / C. Powtoon / D. Plotagon / Choose the correct answer from the options given below:
+   OPTIONS: 1) A and D only  2) A, C and D only  3) B, D and E only  4) B and C only
+   ANSWER: (4) B and C only
+   WHY: Animaker and Powtoon are built for quickly creating short animated explainer videos. Mind-mapping tools organise ideas, and option 3 refers to an item E that does not exist in the list.
+
+[DIRECT] (2022 · Shift 2) Under the rubric oriental learning programmes in India. The role of learner was considered to be relatively more:
+   OPTIONS: 1) Active  2) Passive  3) Neutral  4) Silent
+   ANSWER: (1) Active
+   WHY: In ancient Indian (oriental) learning such as the gurukul, much depended on the learner's own effort: listening, reflecting, meditating, serving and debating (shastrartha). The learner's role was therefore relatively active.
+
+[DIRECT] (2022 · Shift 1) Which of the following is/are the feature/s of Reflective level of teaching? / A. Students learn by understanding the facts and information. / B. Teaching is nothing but learning the subject by rote. / C. Development of problem-solving ability / D. The student's original thinking and creative abilities. / E. The pupils are kept-in strict discipline and cramming is insisted. / Choose the correct answer from the options given below:
+   OPTIONS: 1) B and C  2) D and E  3) A and B  4) C and D
+   ANSWER: (4) C and D
+   WHY: The reflective level of teaching (Hunt) develops problem-solving ability (C) and original, creative thinking (D). Understanding facts (A) belongs to the understanding level, while rote learning, strict discipline and cramming (B, E) belong to the memory level.
+
+[DIRECT] (2022 · Shift 1) In which of the learner- centred methods students are first presented with challenges?
+   OPTIONS: 1) Self-learning  2) Active learning  3) Inductive teaching and learning  4) Cooperative learning
+   ANSWER: (3) Inductive teaching and learning
+   WHY: Inductive teaching, which covers inquiry-, problem- and case-based approaches, presents students with a challenge or problem first. Students then work out the concepts and principles from it.
+
+[DIRECT] (2021 · Shift 2) In which level of teaching 'Seeing of relationship' is promoted as an objective?
+   OPTIONS: 1) Memory level  2) Understanding level  3) Reflective level  4) Autonomous development level
+   ANSWER: (2) Understanding level
+   WHY: Morrison's understanding level aims at seeing relationships between facts and forming generalisations. The memory level stops at facts, and the reflective level goes on to problem-solving.
+
+[DIRECT] (2021 · Shift 2) Identify from the following spectrum of teaching methods which are called dialogic. / (A) Team teaching and demonstration. / (B) Tutorials and case studies / (C) Group discussions and interactive presentation / (D) Simulation and role playing / (E) Computer Aided instruction and Practical tasks / Choose the correct answer from the options given below:
+   OPTIONS: 1) (A) and (C) only  2) (B) and (D) only  3) (B) and (C) only  4) (D) and (E) only
+   ANSWER: (3) (B) and (C) only
+   WHY: Dialogic methods rely on two-way discussion: tutorials and case studies (B), and group discussions and interactive presentations (C). Team teaching and demonstration are mainly presentational, and computer-aided instruction is individual.
+
+[DIRECT] (2021 · Shift 1) Which of the following is designated as key behaviour of effectiveness of teaching as evident from researches?
+   OPTIONS: 1) Using student ideas and contribution  2) Structuring  3) Teacher task-orientation  4) Teacher affect
+   ANSWER: (3) Teacher task-orientation
+   WHY: Research on effective teaching (Borich) lists five key behaviours: lesson clarity, instructional variety, teacher task-orientation, student engagement, and success rate. Using student ideas, structuring and teacher affect are 'helping' behaviours, not key ones
+
+[DIRECT] (2021 · Shift 1) Identify the indirect teaching strategies from the following list: / (A) Gaining attention, informing the learner of the objective, and presenting the stimulus material / (B) Concept building through examples and non-examples / (C) Explaining, exemplification, and practice / (D) Problem based presentation with pair-share technique / (E) Encouraging students to use references from their own experiences / Choose the correct answer from the options given below:
+   OPTIONS: 1) (B), (D) and (E)  2) (A), (B) and (C)  3) (B), (C) and (D)  4) (C), (D) and (E)
+   ANSWER: (1) (B), (D) and (E)
+   WHY: Indirect strategies build understanding through students' own thinking: concept learning with examples and non-examples (B), problem-based work with think-pair-share (D), and drawing on students' own experiences (E). Gagné-style events (A) and explain-exemplif
+
+[DIRECT] (Oct 2021) Which of the following will be considered correct' when T-L model is adhered to?
+   OPTIONS: 1) Teaching and learning are independent acts  2) Teaching and learning are in integral relationship  3) Teaching can be so called even if there is no learning  4) There can be learning with no act of teaching taking place
+   ANSWER: (2) Teaching and learning are in integral relationship
+   WHY: The teaching-learning (T-L) model treats teaching and learning as integrally related: teaching is judged by the learning it produces. Options saying they are independent, or that teaching can exist without learning, contradict the model.
+
+[DIRECT] (Oct 2021) Facts and information get focused in which level of teaching?
+   OPTIONS: 1) Memory level  2) Autonomous development level  3) Understanding level  4) Reflective level
+   ANSWER: (1) Memory level
+   WHY: The memory level of teaching (Herbart) concentrates on facts and information and their retention, largely through rote learning.
+
+[DIRECT] (Oct 2021) A teacher intends to use transformational approach in teaching in order to ensure effective way of influencing student's learning. Which of the following activities will be deemed appropriate in this context? / (A) Providing a sense respect and trust for students. / (B) Promoting contingent rewards for efforts of students. / (C) Intervening in student's task only if standards are not met. / (D) Communicating high level expectation. / (E) Promoting careful problem solving and individual consideration. / Choose the correct answer from the options given below:
+   OPTIONS: 1) (A), (B) and (C) only  2) (B), (C) and (D) only  3) (C), (D) and (E) only  4) (A), (D) and (E)only
+   ANSWER: (4) (A), (D) and (E)only
+   WHY: Transformational teaching builds respect and trust (idealised influence), communicates high expectations (inspirational motivation), and encourages careful problem-solving with individual consideration. Contingent rewards (B) and stepping in only when standard
+
+[DIRECT] (Oct 2021) Online platforms make teaching and learning a sub-type of:
+   OPTIONS: 1) Technology-induced diversion  2) Complex learning culture  3) Commercial collaboration  4) Alternative education
+   ANSWER: (4) Alternative education
+   WHY: Teaching and learning through online platforms is a non-traditional mode of delivery, so it is classed as a form of alternative education.
+
+[DIRECT] (Dec 2021) Which among the following is least important for the academic success of students?
+   OPTIONS: 1) Cognitive competence  2) Emotional competence  3) Legal competence  4) Social competence
+   ANSWER: (3) Legal competence
+   WHY: Cognitive, emotional and social competence all support academic success directly. 'Legal competence' has little bearing on it.
+
+[DIRECT] (Jun 2021) Brain storming as a method can be used to:
+   OPTIONS: 1) Out-of-box thinking  2) Coherent thinking  3) Generate new ideas in the area of interest  4) Critical thinking
+   ANSWER: (3) Generate new ideas in the area of interest
+   WHY: Brainstorming (Osborn) encourages free, judgement-free production of many ideas, so it is used to generate new ideas in an area of interest.
+
+[DIRECT] (Jun 2021) A workshop is meant for
+   OPTIONS: 1) Hands-on - experience  2) Learning with interaction  3) Listening to scholarly lectures  4) Discussing over one's own work
+   ANSWER: (1) Hands-on - experience
+   WHY: A workshop is a practical session where participants learn by doing, so it offers hands-on experience. Scholarly lectures and paper discussions belong to seminars and conferences.
+
+[DIRECT] (Jun 2021) Learning objectives mean
+   OPTIONS: 1) Learning experience  2) Concise outcomes  3) Academic achievement  4) Intended learning outcomes
+   ANSWER: (4) Intended learning outcomes
+   WHY: Learning objectives state the intended learning outcomes, meaning what learners should know or be able to do after instruction.
+
+[DIRECT] (Jun 2021) For optimising self-learning which of the following motivational principles will be most helpful?
+   OPTIONS: 1) Using reward and punishment  2) Creating scope for fulfilling relatedness need  3) Providing scope for satisfying need for competence  4) Promoting concerns for meeting status needs
+   ANSWER: (3) Providing scope for satisfying need for competence
+   WHY: Self-learning depends on intrinsic motivation, and in self-determination theory the need for competence (feeling capable) is the main driver of persisting at learning alone. Rewards, punishment and status are extrinsic.
+
+[DIRECT] (Jun 2021) Which of the following indicate the pillars of learning contained in the UNESCO Report, 1996 'Learning the Treasure Within'. / (a) Learning to know / (b) Learning to be / (c) Learning to learn / (d) Learning to understand / (e) Learning to live together / Choose the correct answer from the options given below:
+   OPTIONS: 1) (a), (b), (c) and (d)  2) (a), (c), (d) and (e)  3) (b), (c), (d) and (e)  4) (a), (b), (e) and (c)
+   ANSWER: (4) (a), (b), (e) and (c)
+   WHY: The Delors Report (1996) names four pillars: learning to know, to do, to live together, and to be. No option lists all four; option 4 has know, be and live together, plus 'learning to learn', which is part of 'learning to know', so it is the best fit.
+
+[DIRECT] (2021) According to Bloom's traditional taxonomy, the highest level of learning in cognitive domain is?
+   OPTIONS: 1) Application  2) Evaluation  3) Analysis  4) Comprehension
+   ANSWER: (2) Evaluation
+   WHY: Bloom's original 1956 hierarchy runs knowledge, comprehension, application, analysis, synthesis, evaluation, so evaluation is the highest level. In the 2001 revised taxonomy, 'creating' is at the top.
+
+[DIRECT] (2021) Assignment method of teaching is a combination of which of the following?
+   OPTIONS: 1) Heuristic method and problem-solving method  2) Lecture-cum-demonstration method and laboratory method  3) Project method and lecture method  4) lecture method and field visit method
+   ANSWER: (2) Lecture-cum-demonstration method and laboratory method
+   WHY: In the assignment method, the teacher first explains or demonstrates and students then complete the set work themselves, much like laboratory practice. The printed key therefore treats it as a combination of lecture-cum-demonstration and laboratory methods.
+
+[DIRECT] (2021) Heuristic Method of teaching was developed by:
+   OPTIONS: 1) John Dewey  2) Friedrich Froebel  3) H.E. Armstrong  4) Anne Sullivan
+   ANSWER: (3) H.E. Armstrong
+   WHY: H.E. Armstrong developed the heuristic ('to find out') method, originally for science and chemistry teaching, in which students discover facts for themselves.
+
+[DIRECT] (2021) There are teaching aids which are centred around certain skills such as reading, listening and pronunciation etc. Such teaching aids are called as:
+   OPTIONS: 1) Skill based teaching aids  2) Audio-lingual teaching aids  3) General knowledge teaching aids  4) Scientific teaching aids
+   ANSWER: (1) Skill based teaching aids
+   WHY: Aids designed around particular skills such as reading, listening or pronunciation are called skill-based teaching aids.
+
+[DIRECT] (Dec 2021) In educational institutions, students usually have group journals/magazines and write in them on regular basis. Which of the following statements are correct about journaling as a method of informal assessment. / (a) As a tool that provides opportunity to the students to express their thoughts and ideas / (b) As an opportunity to showcase what they have learned / (c) As a way to cope with the stress / (d) As a tool to settle scores with the authority / Choose the correct answer from the options given below:
+   OPTIONS: 1) (a) and (c) only  2) (b) and (c) only  3) (a) and (b) only  4) (c) and (d) only
+   ANSWER: (3) (a) and (b) only
+   WHY: As informal assessment, journaling lets students express their thoughts and ideas (a) and show what they have learned (b). Coping with stress is a personal benefit rather than an assessment purpose, and settling scores is a misuse.

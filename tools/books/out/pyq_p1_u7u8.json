@@ -1,0 +1,2275 @@
+{
+ "paper": 1,
+ "source": "pyq10.pdf (Professors Adda Paper 1 unit-wise PYQ book) Unit VII DI & Unit VIII ICT",
+ "passages": {
+  "p1_u7u8-p1": "<p>Number of tourists who visited six cities using five modes of transport in a given month of 2024.</p><table><tr><th>City</th><th>Air</th><th>Bike</th><th>Train</th><th>Bus</th><th>Car</th></tr><tr><td>Shimla</td><td>348</td><td>382</td><td>376</td><td>344</td><td>384</td></tr><tr><td>Jaipur</td><td>364</td><td>374</td><td>332</td><td>356</td><td>360</td></tr><tr><td>Delhi</td><td>296</td><td>388</td><td>362</td><td>326</td><td>312</td></tr><tr><td>Agra</td><td>296</td><td>340</td><td>370</td><td>284</td><td>264</td></tr><tr><td>Goa</td><td>366</td><td>298</td><td>318</td><td>310</td><td>298</td></tr><tr><td>Manali</td><td>348</td><td>284</td><td>326</td><td>316</td><td>336</td></tr></table>",
+  "p1_u7u8-p2": "<p>Number of laptops sold by five stores (A–E) from January to May 2025.</p><table><tr><th>Store</th><th>January</th><th>February</th><th>March</th><th>April</th><th>May</th></tr><tr><td>A</td><td>430</td><td>376</td><td>440</td><td>346</td><td>408</td></tr><tr><td>B</td><td>312</td><td>506</td><td>336</td><td>380</td><td>366</td></tr><tr><td>C</td><td>370</td><td>556</td><td>470</td><td>324</td><td>460</td></tr><tr><td>D</td><td>428</td><td>360</td><td>530</td><td>356</td><td>306</td></tr><tr><td>E</td><td>420</td><td>382</td><td>384</td><td>484</td><td>500</td></tr></table>",
+  "p1_u7u8-p3": "<p>Percentage of students in the low-income group in five colleges and the male : female ratio among students with and without low income. (Cells marked — are not legible in the source and are not needed for these questions.)</p><table><tr><th>College</th><th>% of low-income students</th><th>M : F with low income</th><th>M : F without low income</th></tr><tr><td>A</td><td>35%</td><td>—</td><td>—</td></tr><tr><td>B</td><td>25%</td><td>4 : 5</td><td>—</td></tr><tr><td>C</td><td>24%</td><td>1 : 2</td><td>2 : 3</td></tr><tr><td>D</td><td>19%</td><td>3 : 2</td><td>—</td></tr><tr><td>E</td><td>15%</td><td>3 : 2</td><td>3 : 2</td></tr></table>",
+  "p1_u7u8-p4": "<p>Percentage of population below the poverty line (BPL) and the male : female ratio below (BPL) and above (APL) the poverty line in six states, 2023-24.</p><table><tr><th>State</th><th>% BPL</th><th>M : F (BPL)</th><th>M : F (APL)</th></tr><tr><td>A</td><td>16%</td><td>5 : 3</td><td>4 : 3</td></tr><tr><td>B</td><td>10%</td><td>3 : 7</td><td>5 : 4</td></tr><tr><td>C</td><td>22%</td><td>6 : 5</td><td>7 : 6</td></tr><tr><td>D</td><td>28%</td><td>3 : 4</td><td>5 : 7</td></tr><tr><td>E</td><td>12%</td><td>1 : 3</td><td>6 : 5</td></tr><tr><td>F</td><td>20%</td><td>2 : 3</td><td>3 : 5</td></tr></table>",
+  "p1_u7u8-p5": "<p>Table I: Year-wise sale of ice-cream (₹ crore)</p><table><tr><th>Year</th><th>Sale (₹ crore)</th></tr><tr><td>2018</td><td>7500</td></tr><tr><td>2019</td><td>8200</td></tr><tr><td>2020</td><td>8500</td></tr><tr><td>2021</td><td>8000</td></tr><tr><td>2022</td><td>8500</td></tr><tr><td>2023</td><td>9500</td></tr></table><p>Table II: Company-wise percentage market share (2020)</p><table><tr><th>Company</th><th>Share</th></tr><tr><td>Amul</td><td>28%</td></tr><tr><td>Wadilal</td><td>13%</td></tr><tr><td>Baskin Robbins</td><td>10%</td></tr><tr><td>Warna</td><td>6%</td></tr><tr><td>Kwality</td><td>35%</td></tr><tr><td>Others</td><td>8%</td></tr></table>",
+  "p1_u7u8-p6": "<p>Number of employees of five companies (A–E) who prefer their own vehicle to reach office, and the percentage who prefer Metro and Bus. There are only these three modes.</p><table><tr><th>Company</th><th>Own vehicle (number)</th><th>Metro (%)</th><th>Bus (%)</th></tr><tr><td>A</td><td>184</td><td>68%</td><td>24%</td></tr><tr><td>B</td><td>78</td><td>60%</td><td>35%</td></tr><tr><td>C</td><td>384</td><td>55%</td><td>30%</td></tr><tr><td>D</td><td>182</td><td>70%</td><td>16%</td></tr><tr><td>E</td><td>220</td><td>72.5%</td><td>15%</td></tr></table>",
+  "p1_u7u8-p7": "<p>Percentage distribution of children in five villages (total 5800) and of children attending school (total 3600).</p><table><tr><th>Village</th><th>% of children (total 5800)</th><th>% of children attending school (total 3600)</th></tr><tr><td>V1</td><td>16%</td><td>15%</td></tr><tr><td>V2</td><td>24%</td><td>28%</td></tr><tr><td>V3</td><td>11%</td><td>14%</td></tr><tr><td>V4</td><td>18%</td><td>21%</td></tr><tr><td>V5</td><td>31%</td><td>22%</td></tr></table>",
+  "p1_u7u8-p8": "<p>Distribution of women staff across Professional and Managerial grades in a ‘five stars’ corporation.</p><table><tr><th>Grade</th><th>Department/Role</th><th>Number of women</th></tr><tr><td>Professional</td><td>Legal</td><td>30</td></tr><tr><td>Professional</td><td>Technical</td><td>15</td></tr><tr><td>Professional</td><td>HR</td><td>15</td></tr><tr><td>Professional</td><td>Financial</td><td>20</td></tr><tr><td>Professional</td><td>Other</td><td>10</td></tr><tr><td>Managerial</td><td>Team manager</td><td>25</td></tr><tr><td>Managerial</td><td>Executive</td><td>1</td></tr><tr><td>Managerial</td><td>Head of department</td><td>4</td></tr></table><p>Notes: (a) There are five times as many men in Professional grades as women. (b) The corporation employs a total of 1300 staff in Professional and Managerial grades. (c) 8% of the total workforce is employed in Professional and Managerial grades.</p>",
+  "p1_u7u8-p9": "<p>Department-wise break-up of employees.</p><table><tr><th>Department</th><th>% of total employees (total 1800)</th><th>% of male employees (total 1020)</th><th>% of recently promoted employees (total 600)</th></tr><tr><td>Accounts</td><td>20%</td><td>5%</td><td>6%</td></tr><tr><td>Productions</td><td>35%</td><td>50%</td><td>35%</td></tr><tr><td>IT</td><td>15%</td><td>20%</td><td>26%</td></tr><tr><td>HR</td><td>12%</td><td>10%</td><td>11%</td></tr><tr><td>Marketing</td><td>18%</td><td>15%</td><td>22%</td></tr></table>",
+  "p1_u7u8-p10": "<p>Total seats in each college (in brackets) and number of students admitted to different streams in a particular year.</p><table><tr><th>Stream</th><th>College W (500)</th><th>College X (500)</th><th>College Y (1000)</th><th>College Z (1000)</th></tr><tr><td>Science</td><td>100</td><td>150</td><td>350</td><td>300</td></tr><tr><td>Art</td><td>100</td><td>100</td><td>300</td><td>350</td></tr><tr><td>Engineering</td><td>50</td><td>50</td><td>150</td><td>150</td></tr><tr><td>Medical</td><td>150</td><td>50</td><td>50</td><td>100</td></tr></table>",
+  "p1_u7u8-p11": "<p>Production and profit of two items (I and II) by seven companies A–G. Cost of the total production of both items together by the seven companies is ₹25 crore.</p><table><tr><th>Company</th><th>% of total production</th><th>Ratio of production I : II</th><th>% profit on Item I</th><th>% profit on Item II</th></tr><tr><td>A</td><td>15%</td><td>2 : 3</td><td>25%</td><td>20%</td></tr><tr><td>B</td><td>11%</td><td>3 : 2</td><td>32%</td><td>35%</td></tr><tr><td>C</td><td>22%</td><td>4 : 1</td><td>20%</td><td>22%</td></tr><tr><td>D</td><td>8%</td><td>3 : 5</td><td>15%</td><td>25%</td></tr><tr><td>E</td><td>27%</td><td>5 : 3</td><td>28%</td><td>30%</td></tr><tr><td>F</td><td>5%</td><td>1 : 4</td><td>35%</td><td>25%</td></tr><tr><td>G</td><td>12%</td><td>1 : 2</td><td>30%</td><td>24%</td></tr></table>",
+  "p1_u7u8-p12": "<p>Enrolment of students in five activities in a school during 2020-21. A total of 3000 students, including 1750 girls, are enrolled.</p><table><tr><th>Activity</th><th>% of students enrolled (of 3000)</th><th>% of girls enrolled (of 1750)</th></tr><tr><td>Swimming</td><td>16%</td><td>14%</td></tr><tr><td>Singing</td><td>21%</td><td>28%</td></tr><tr><td>Drawing</td><td>14%</td><td>16%</td></tr><tr><td>Dancing</td><td>24%</td><td>20%</td></tr><tr><td>Handicraft</td><td>25%</td><td>22%</td></tr></table>",
+  "p1_u7u8-p13": "<p>Oil import (in million tonnes) from six countries, 2015–2019.</p><table><tr><th>Year</th><th>Saudi Arabia</th><th>Iran</th><th>Iraq</th><th>Nigeria</th><th>Kuwait</th><th>Venezuela</th></tr><tr><td>2015</td><td>28.8</td><td>20.5</td><td>15.8</td><td>11.6</td><td>13.9</td><td>7.2</td></tr><tr><td>2016</td><td>29.9</td><td>21.8</td><td>14.4</td><td>10.5</td><td>14.8</td><td>7.6</td></tr><tr><td>2017</td><td>27.2</td><td>21.2</td><td>15</td><td>13.2</td><td>11.8</td><td>7.3</td></tr><tr><td>2018</td><td>27.4</td><td>18.5</td><td>17.2</td><td>15.9</td><td>11.5</td><td>10.3</td></tr><tr><td>2019</td><td>32.6</td><td>17.5</td><td>24.6</td><td>14.2</td><td>17.8</td><td>9.6</td></tr></table>",
+  "p1_u7u8-p14": "<p>Percentage profit earned by two companies A and B, 2013–2018. Profit % = (Income − Expenditure)/Expenditure × 100.</p><table><tr><th>Year</th><th>A (% profit)</th><th>B (% profit)</th></tr><tr><td>2013</td><td>20%</td><td>35%</td></tr><tr><td>2014</td><td>32%</td><td>30%</td></tr><tr><td>2015</td><td>40%</td><td>50%</td></tr><tr><td>2016</td><td>25%</td><td>40%</td></tr><tr><td>2017</td><td>30%</td><td>30%</td></tr><tr><td>2018</td><td>15%</td><td>40%</td></tr></table>",
+  "p1_u7u8-p15": "<p>Percent profit earned by companies ABC and XYZ, 2011–2016. Profit % = (Income − Expenditure)/Expenditure × 100.</p><table><tr><th>Year</th><th>ABC (% profit)</th><th>XYZ (% profit)</th></tr><tr><td>2011</td><td>50</td><td>55</td></tr><tr><td>2012</td><td>70</td><td>60</td></tr><tr><td>2013</td><td>50</td><td>45</td></tr><tr><td>2014</td><td>40</td><td>50</td></tr><tr><td>2015</td><td>60</td><td>50</td></tr><tr><td>2016</td><td>80</td><td>75</td></tr></table>",
+  "p1_u7u8-p16": "<p>Number of candidates who appeared (A), passed (P) and were selected (S) in a competitive examination in two states, 2010–2015.</p><table><tr><th>Year</th><th>X (A)</th><th>X (P)</th><th>X (S)</th><th>Y (A)</th><th>Y (P)</th><th>Y (S)</th></tr><tr><td>2010</td><td>990</td><td>195</td><td>48</td><td>1120</td><td>240</td><td>60</td></tr><tr><td>2011</td><td>650</td><td>150</td><td>44</td><td>960</td><td>180</td><td>52</td></tr><tr><td>2012</td><td>840</td><td>180</td><td>50</td><td>885</td><td>177</td><td>64</td></tr><tr><td>2013</td><td>780</td><td>160</td><td>64</td><td>1040</td><td>220</td><td>60</td></tr><tr><td>2014</td><td>1020</td><td>220</td><td>72</td><td>980</td><td>280</td><td>68</td></tr><tr><td>2015</td><td>930</td><td>215</td><td>70</td><td>900</td><td>228</td><td>48</td></tr></table>",
+  "p1_u7u8-p17": "<p>A class (shown in a diagram) has students from State X, State Y and other states. Given: A. Number of students in the class = 1000; B. Students from State X = 200; C. Students from State Y = 300.</p>"
+ },
+ "q": [
+  {
+   "n": 7001,
+   "label": "2026",
+   "q": "What is the respective ratio of the number of Tourists who visited Jaipur by Car to the number of Tourists who visited Goa by Bus?",
+   "o": [
+    "35 : 32",
+    "37 : 32",
+    "36 : 31",
+    "32 : 27"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "Jaipur by Car = 360, Goa by Bus = 310. 360 : 310 = 36 : 31.",
+   "pid": "p1_u7u8-p1"
+  },
+  {
+   "n": 7002,
+   "label": "2026",
+   "q": "What is the difference between the total number of Tourists who travelled by Air and the total number of Tourists who travelled by Bus across all six cities?",
+   "o": [
+    "82",
+    "84",
+    "78",
+    "80"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "Air total = 348+364+296+296+366+348 = 2018. Bus total = 344+356+326+284+310+316 = 1936. Difference = 2018 − 1936 = 82.",
+   "pid": "p1_u7u8-p1"
+  },
+  {
+   "n": 7003,
+   "label": "2026",
+   "q": "What is the average number of Tourists who travelled by Bike to different cities?",
+   "o": [
+    "320",
+    "290",
+    "340",
+    "268"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "Bike total = 382+374+388+340+298+284 = 2066; average = 2066/6 ≈ 344.3. The nearest option is 340. Note: none of the options is exact; 340 is the closest and is the printed key (3).",
+   "pid": "p1_u7u8-p1"
+  },
+  {
+   "n": 7004,
+   "label": "2026",
+   "q": "Number of Tourists who visited different cities using all the five modes of transport is more than 1600 for exactly ____ cities:",
+   "o": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "City totals: Shimla 1834, Jaipur 1786, Delhi 1684, Agra 1554, Goa 1590, Manali 1610. Above 1600: Shimla, Jaipur, Delhi, Manali = 4 cities (Goa at 1590 just misses).",
+   "pid": "p1_u7u8-p1"
+  },
+  {
+   "n": 7005,
+   "label": "2026",
+   "q": "Total number of Tourists who visited Shimla by using all the five modes of transport is approximately ____ % more than those who visited Manali by using all the five modes of transport.",
+   "o": [
+    "11.67%",
+    "14.34%",
+    "12.87%",
+    "13.91%"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "Shimla = 1834, Manali = 1610. % more = (1834 − 1610)/1610 × 100 = 224/1610 × 100 ≈ 13.91%. Divide by Manali (the base), not Shimla.",
+   "pid": "p1_u7u8-p1"
+  },
+  {
+   "n": 7006,
+   "label": "2026",
+   "q": "Number of Laptops sold by store D in February and May together is approximately what % more than that by store B in January and March together?",
+   "o": [
+    "3.24%",
+    "1.98%",
+    "2.18%",
+    "2.78%"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "D (Feb + May) = 360 + 306 = 666. B (Jan + Mar) = 312 + 336 = 648. % more = 18/648 × 100 ≈ 2.78%.",
+   "pid": "p1_u7u8-p2"
+  },
+  {
+   "n": 7007,
+   "label": "2026",
+   "q": "What is the average number of Laptops sold by store C in February, March and April together?",
+   "o": [
+    "390",
+    "450",
+    "480",
+    "410"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "C: 556 + 470 + 324 = 1350; 1350/3 = 450.",
+   "pid": "p1_u7u8-p2"
+  },
+  {
+   "n": 7008,
+   "label": "2026",
+   "q": "By store A, the number of Laptops sold in May is approximately what % of that in March?",
+   "o": [
+    "94.39%",
+    "84.77%",
+    "92.73%",
+    "88.52%"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "A: May 408, March 440. 408/440 × 100 ≈ 92.73%.",
+   "pid": "p1_u7u8-p2"
+  },
+  {
+   "n": 7009,
+   "label": "2026",
+   "q": "The number of Laptops sold in all the five months combined is more than 2000 for exactly how many stores?",
+   "o": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "Totals: A 2000, B 1900, C 2180, D 1980, E 2170. Only C and E are MORE than 2000; A is exactly 2000, so it does not count. Answer: 2.",
+   "pid": "p1_u7u8-p2"
+  },
+  {
+   "n": 7010,
+   "label": "2026",
+   "q": "If the total number of males without low income in College E is 2295, then find the total student enrollment in College E:",
+   "o": [
+    "4000",
+    "5000",
+    "4500",
+    "5500"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "Without low income in E = 85% of T; males = 3/5 of that. T × 0.85 × 0.6 = 0.51T = 2295, so T = 4500.",
+   "pid": "p1_u7u8-p3"
+  },
+  {
+   "n": 7011,
+   "label": "2026",
+   "q": "What is the total number of male students without low income in College C, if the total number of students in that college is 5000?",
+   "o": [
+    "1520",
+    "3800",
+    "1620",
+    "1630"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "Without low income = 76% of 5000 = 3800. Males = 2/5 × 3800 = 1520. (3800 is the trap — that is all non-low-income students.)",
+   "pid": "p1_u7u8-p3"
+  },
+  {
+   "n": 7012,
+   "label": "2026",
+   "q": "Which college has the least absolute number of female students with low income, assuming that every college has the same total number of students?",
+   "o": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "Take 1000 students each. Females with low income: B 250 × 5/9 ≈ 139; C 240 × 2/3 = 160; D 190 × 2/5 = 76; E 150 × 2/5 = 60. Least = E.",
+   "pid": "p1_u7u8-p3"
+  },
+  {
+   "n": 7013,
+   "label": "2026",
+   "q": "Which college has the least absolute number of male students with low income, assuming that every college has an equal number of total students?",
+   "o": [
+    "B",
+    "C",
+    "D",
+    "E"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "Take 1000 students each. Males with low income: B 250 × 4/9 ≈ 111; C 240 × 1/3 = 80; D 190 × 3/5 = 114; E 150 × 3/5 = 90. Least = C.",
+   "pid": "p1_u7u8-p3"
+  },
+  {
+   "n": 7014,
+   "label": "2026",
+   "q": "Which college has the least percentage of students without low income?",
+   "o": [
+    "A",
+    "B",
+    "C",
+    "D"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "Without low income = 100% − low-income %: A 65%, B 75%, C 76%, D 81%. The college with the HIGHEST low-income share (A, 35%) has the least — 65%.",
+   "pid": "p1_u7u8-p3"
+  },
+  {
+   "n": 7015,
+   "label": "Dec 2024",
+   "q": "If the population of state C is 90 lakh, then what is the population of males above the poverty line in that state?",
+   "o": [
+    "42.6 lakh",
+    "35.9 lakh",
+    "37.8 lakh",
+    "34.5 lakh"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "APL in C = 78% of 90 = 70.2 lakh. Males = 7/13 × 70.2 = 37.8 lakh.",
+   "pid": "p1_u7u8-p4"
+  },
+  {
+   "n": 7016,
+   "label": "Dec 2024",
+   "q": "If the ratio of total population of state C and D is 7:4, then what is the ratio of the population of males below the poverty line in state C to the population of females above the poverty line in state D?",
+   "o": [
+    "1:2",
+    "2:1",
+    "2:7",
+    "7:2"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "C = 7x, D = 4x. Males BPL in C = 6/11 × (0.22 × 7x) = 0.84x. Females APL in D = 7/12 × (0.72 × 4x) = 1.68x. Males BPL (C) : Females APL (D) = 0.84 : 1.68 = 1 : 2. Note: the book's printed key says (2) 2:1; by calculation the answer is (1) 1:2 — 2:1 is the reverse ratio.",
+   "pid": "p1_u7u8-p4"
+  },
+  {
+   "n": 7017,
+   "label": "Dec 2024",
+   "q": "If the population of males above the poverty line in state D is 27 lakh, then what is the total population of state D?",
+   "o": [
+    "60 lakh",
+    "70 lakh",
+    "80 lakh",
+    "90 lakh"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "Males are 5/12 of APL, so APL = 27 × 12/5 = 64.8 lakh. APL is 72% of the state, so total = 64.8/0.72 = 90 lakh.",
+   "pid": "p1_u7u8-p4"
+  },
+  {
+   "n": 7018,
+   "label": "Dec 2024",
+   "q": "If the total population of state A is 70 lakh, then what is the difference between the population of males below the poverty line and the population of females above the poverty line in that state?",
+   "o": [
+    "18.2 lakh",
+    "16.4 lakh",
+    "20.6 lakh",
+    "19.8 lakh"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "BPL = 16% of 70 = 11.2 lakh; males = 5/8 × 11.2 = 7 lakh. APL = 58.8 lakh; females = 3/7 × 58.8 = 25.2 lakh. Difference = 25.2 − 7 = 18.2 lakh.",
+   "pid": "p1_u7u8-p4"
+  },
+  {
+   "n": 7019,
+   "label": "Dec 2024",
+   "q": "What is the ratio of the population of females below the poverty line to the population of males above the poverty line in state F?",
+   "o": [
+    "2:5",
+    "5:2",
+    "2:3",
+    "3:2"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "Take population P. Females BPL = 3/5 × 0.20P = 0.12P. Males APL = 3/8 × 0.80P = 0.30P. Females BPL : Males APL = 0.12 : 0.30 = 2 : 5. Note: the book's printed key says (2) 5:2; by calculation the answer is (1) 2:5 — 5:2 is the reverse ratio.",
+   "pid": "p1_u7u8-p4"
+  },
+  {
+   "n": 7020,
+   "label": "2024 · Shift 2",
+   "q": "The market share of companies in 2023 is same as in 2020. In 2024, the ice-cream sale increases by 10% but the market share of Amul falls to 23%. What is the percentage change in the turnover of Amul from 2023 to 2024?",
+   "o": [
+    "9.64% increase",
+    "9.64% decrease",
+    "17.86% increase",
+    "17.86% decrease"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "Amul 2023 = 28% × 9500 = 2660 cr. 2024 sale = 10450 cr; Amul = 23% × 10450 = 2403.5 cr. Change = −256.5/2660 ≈ −9.64% (a decrease). 17.86% is the trap: it only compares the shares 28% → 23%.",
+   "pid": "p1_u7u8-p5"
+  },
+  {
+   "n": 7021,
+   "label": "2024 · Shift 2",
+   "q": "What is the average annual rate of increase in the Ice-Cream sale in 2023 in comparison to the year 2018?",
+   "o": [
+    "5.33%",
+    "26.67%",
+    "6.67%",
+    "10%"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "Total rise = (9500 − 7500)/7500 = 26.67% over 5 years (2018→2023). Simple average = 26.67/5 ≈ 5.33% per year.",
+   "pid": "p1_u7u8-p5"
+  },
+  {
+   "n": 7022,
+   "label": "2024 · Shift 2",
+   "q": "If the percentage market share of companies remains the same in 2021 as that in 2020, then what is the increase/decrease in the turnover of Amul from 2020 to 2021?",
+   "o": [
+    "175 crore increase",
+    "140 crore decrease",
+    "175 crore decrease",
+    "140 crore increase"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "Amul = 28% each year. Sales fell 8500 → 8000 (−500), so Amul changes by 28% × (−500) = −140 crore, a decrease.",
+   "pid": "p1_u7u8-p5"
+  },
+  {
+   "n": 7023,
+   "label": "2024 · Shift 2",
+   "q": "If the sale of Wadilal increases by 38% from 2020 to 2023, and the percent sale of other companies accordingly stands reduced then what would be the market share of Wadilal in 2023?",
+   "o": [
+    "17.5%",
+    "18%",
+    "16.94%",
+    "16.05%"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "Wadilal 2020 = 13% × 8500 = 1105 cr. 2023 = 1105 × 1.38 = 1524.9 cr. Share = 1524.9/9500 ≈ 16.05%.",
+   "pid": "p1_u7u8-p5"
+  },
+  {
+   "n": 7024,
+   "label": "2024 · Shift 2",
+   "q": "What is the difference between the sales of Amul and Warna in 2020? (in crore)",
+   "o": [
+    "1804",
+    "2380",
+    "1870",
+    "1760"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "(28% − 6%) × 8500 = 22% × 8500 = 1870 crore.",
+   "pid": "p1_u7u8-p5"
+  },
+  {
+   "n": 7025,
+   "label": "Jun 2023 · Shift 2",
+   "q": "What is the difference between the number of employees who prefer travelling by Metro from companies D and E together and the number of employees who prefer travelling by bus from companies A, D and E?",
+   "o": [
+    "1142",
+    "1162",
+    "1122",
+    "1194"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "First get totals: own-vehicle % = 100 − metro − bus. A 8% → 184/0.08 = 2300; D 14% → 1300; E 12.5% → 1760. Metro D+E = 910 + 1276 = 2186. Bus A+D+E = 552 + 208 + 264 = 1024. Difference = 1162.",
+   "pid": "p1_u7u8-p6"
+  },
+  {
+   "n": 7026,
+   "label": "Jun 2023 · Shift 2",
+   "q": "What is the total number of employees who prefer travelling by Metro from A, B and C?",
+   "o": [
+    "3908",
+    "3710",
+    "3308",
+    "4028"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "Totals: A 184/0.08 = 2300, B 78/0.05 = 1560, C 384/0.15 = 2560. Metro = 68% × 2300 + 60% × 1560 + 55% × 2560 = 1564 + 936 + 1408 = 3908.",
+   "pid": "p1_u7u8-p6"
+  },
+  {
+   "n": 7027,
+   "label": "Jun 2023 · Shift 2",
+   "q": "What is the ratio of number of employees who prefer travelling by Bus from company C to that of D?",
+   "o": [
+    "48 : 19",
+    "48 : 23",
+    "48 : 13",
+    "48 : 11"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "C bus = 30% × 2560 = 768; D bus = 16% × 1300 = 208. 768 : 208 = 48 : 13 (divide by 16).",
+   "pid": "p1_u7u8-p6"
+  },
+  {
+   "n": 7028,
+   "label": "Jun 2023 · Shift 2",
+   "q": "What is the average number of employees in A, B and D?",
+   "o": [
+    "1850",
+    "1750",
+    "1620",
+    "1720"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "Totals: A 2300, B 1560, D 1300 (own-vehicle number ÷ own-vehicle %). Average = 5160/3 = 1720.",
+   "pid": "p1_u7u8-p6"
+  },
+  {
+   "n": 7029,
+   "label": "2021–2023",
+   "q": "What is the ratio of the total number of children from village V4 to the number of children attending school from the same village?",
+   "o": [
+    "22:21",
+    "29:28",
+    "29:21",
+    "31:23"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "V4 children = 18% × 5800 = 1044; attending = 21% × 3600 = 756. 1044 : 756 = 29 : 21 (divide by 36).",
+   "pid": "p1_u7u8-p7"
+  },
+  {
+   "n": 7030,
+   "label": "2021–2023",
+   "q": "What is the total number of children who do not attend school from the village V2 and V3 together?",
+   "o": [
+    "528",
+    "508",
+    "518",
+    "628"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "V2: 1392 − 1008 = 384. V3: 638 − 504 = 134. Total = 518.",
+   "pid": "p1_u7u8-p7"
+  },
+  {
+   "n": 7031,
+   "label": "2021–2023",
+   "q": "What is the average number of children who do not attend school from village V2, V3 and V5 together?",
+   "o": [
+    "512",
+    "508",
+    "540",
+    "532"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "Not attending: V2 384, V3 134, V5 1798 − 792 = 1006. Average = 1524/3 = 508.",
+   "pid": "p1_u7u8-p7"
+  },
+  {
+   "n": 7032,
+   "label": "2021–2023",
+   "q": "The total number of children from the village V4 and V5 together is approximately ________ % more than the total number of children who do not attend school from the same two villages.",
+   "o": [
+    "118",
+    "124",
+    "122",
+    "120"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "Children V4+V5 = 1044 + 1798 = 2842. Attending = 756 + 792 = 1548, so not attending = 1294. % more = (2842 − 1294)/1294 × 100 ≈ 119.6% ≈ 120.",
+   "pid": "p1_u7u8-p7"
+  },
+  {
+   "n": 7033,
+   "label": "2021–2023",
+   "q": "The number of children attending school from village V1 is approximately ___________ % of the total number of children from that village.",
+   "o": [
+    "58",
+    "60",
+    "53",
+    "54"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "V1 children = 16% × 5800 = 928; attending = 15% × 3600 = 540. 540/928 × 100 ≈ 58%.",
+   "pid": "p1_u7u8-p7"
+  },
+  {
+   "n": 7034,
+   "label": "2021–2023",
+   "q": "In total, how many staff members (both men and women) are employed in Professional grades in the corporation?",
+   "o": [
+    "540",
+    "450",
+    "360",
+    "270"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "Professional women = 30+15+15+20+10 = 90; men = 5 × 90 = 450. Total = 540. (450 is the trap — men only.)",
+   "pid": "p1_u7u8-p8"
+  },
+  {
+   "n": 7035,
+   "label": "2021–2023",
+   "q": "How many of the total staff in Professional and Managerial grades are men?",
+   "o": [
+    "1210",
+    "1180",
+    "1160",
+    "1140"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "Managerial staff = 1300 − 540 = 760; managerial women = 25+1+4 = 30, so managerial men = 730. Men in all = 450 + 730 = 1180.",
+   "pid": "p1_u7u8-p8"
+  },
+  {
+   "n": 7036,
+   "label": "2021–2023",
+   "q": "How many men are in Managerial Grades?",
+   "o": [
+    "640",
+    "680",
+    "730",
+    "660"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "Managerial total = 1300 − 540 = 760; minus 30 women = 730 men.",
+   "pid": "p1_u7u8-p8"
+  },
+  {
+   "n": 7037,
+   "label": "2021–2023",
+   "q": "How many people does the corporation employ?",
+   "o": [
+    "16250",
+    "14950",
+    "13650",
+    "12650"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "8% of workforce = 1300, so workforce = 1300/0.08 = 16250.",
+   "pid": "p1_u7u8-p8"
+  },
+  {
+   "n": 7038,
+   "label": "2021–2023",
+   "q": "What percentage of women in Professional Grades is in Legal and HR combined?",
+   "o": [
+    "50%",
+    "45%",
+    "33%",
+    "30%"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "Legal + HR = 30 + 15 = 45 out of 90 professional women = 50%.",
+   "pid": "p1_u7u8-p8"
+  },
+  {
+   "n": 7039,
+   "label": "2021–2023",
+   "q": "The number of employees who got promoted from the HR department is approximately ____% of the number of employees working in the department.",
+   "o": [
+    "36.18",
+    "30.56",
+    "47.22",
+    "28.16"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "HR promoted = 11% × 600 = 66; HR employees = 12% × 1800 = 216. 66/216 × 100 ≈ 30.56%.",
+   "pid": "p1_u7u8-p9"
+  },
+  {
+   "n": 7040,
+   "label": "2021–2023",
+   "q": "The total number of employees who got promoted from all the departments together is approximately ___% of the total number of employees working in all the departments together.",
+   "o": [
+    "56",
+    "21",
+    "45",
+    "33"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "600/1800 × 100 = 33.3% ≈ 33.",
+   "pid": "p1_u7u8-p9"
+  },
+  {
+   "n": 7041,
+   "label": "2021–2023",
+   "q": "The total number of female employees working in the production and marketing departments together is?",
+   "o": [
+    "234",
+    "406",
+    "291",
+    "486"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "Production: 630 total − 510 male = 120 female. Marketing: 324 − 153 = 171 female. Total = 291.",
+   "pid": "p1_u7u8-p9"
+  },
+  {
+   "n": 7042,
+   "label": "2021–2023",
+   "q": "If half of the number of employees who got promoted from the IT department were males, then the approximate percentage of males who got promoted from the IT department was __?",
+   "o": [
+    "61%",
+    "29%",
+    "54%",
+    "38%"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "IT promoted = 26% × 600 = 156; males promoted = 78. IT males = 20% × 1020 = 204. 78/204 × 100 ≈ 38%.",
+   "pid": "p1_u7u8-p9"
+  },
+  {
+   "n": 7043,
+   "label": "2021–2023",
+   "q": "How many females work in the accounts department?",
+   "o": [
+    "309",
+    "296",
+    "283",
+    "312"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "Accounts = 20% × 1800 = 360; males = 5% × 1020 = 51. Females = 360 − 51 = 309.",
+   "pid": "p1_u7u8-p9"
+  },
+  {
+   "n": 7044,
+   "label": "2021–2023",
+   "q": "In which stream the number of admitted students is highest?",
+   "o": [
+    "Medical",
+    "Science",
+    "Arts",
+    "Engineering"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "Stream totals: Science 900, Arts 850, Engineering 400, Medical 350. Highest = Science.",
+   "pid": "p1_u7u8-p10"
+  },
+  {
+   "n": 7045,
+   "label": "2021–2023",
+   "q": "What is the percentage of vacant seats?",
+   "o": [
+    "17.66",
+    "15.66",
+    "14.22",
+    "16.67"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "Seats = 3000. Admitted = 400 + 350 + 850 + 900 = 2500. Vacant = 500 → 500/3000 × 100 = 16.67%.",
+   "pid": "p1_u7u8-p10"
+  },
+  {
+   "n": 7046,
+   "label": "2021–2023",
+   "q": "What is the ratio of students admitted to science stream and engineering stream?",
+   "o": [
+    "9 : 4",
+    "7 : 4",
+    "11 : 5",
+    "9 : 5"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "Science 900 : Engineering 400 = 9 : 4.",
+   "pid": "p1_u7u8-p10"
+  },
+  {
+   "n": 7047,
+   "label": "2021–2023",
+   "q": "What is the percentage of students admitted to medical stream among the total number of admissions of the college?",
+   "o": [
+    "13%",
+    "15%",
+    "14%",
+    "16%"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "Medical = 350 of 2500 admissions = 14%. (Use admissions, not seats.)",
+   "pid": "p1_u7u8-p10"
+  },
+  {
+   "n": 7048,
+   "label": "2021–2023",
+   "q": "What is the average number of Arts students admitted to each college?",
+   "o": [
+    "~214",
+    "~212",
+    "~215",
+    "~217"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "Arts = 100 + 100 + 300 + 350 = 850; 850/4 = 212.5, taken as ~212 in the key.",
+   "pid": "p1_u7u8-p10"
+  },
+  {
+   "n": 7049,
+   "label": "2021–2023",
+   "q": "Cost of production of item I by company F is what percent (%) of the cost of production of item II by company D?",
+   "o": [
+    "16%",
+    "66.67%",
+    "33.33%",
+    "20%"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "F = 5% × 25 = 1.25 cr; Item I = 1/5 × 1.25 = 0.25 cr. D = 8% × 25 = 2 cr; Item II = 5/8 × 2 = 1.25 cr. 0.25/1.25 × 100 = 20%. Note: the book's printed key says (1) 16%; by calculation the answer is (4) 20%.",
+   "pid": "p1_u7u8-p11"
+  },
+  {
+   "n": 7050,
+   "label": "2021–2023",
+   "q": "What is the total profit earned by company G for items I and II together?",
+   "o": [
+    "78 lakhs",
+    "1.62 crores",
+    "7.8 crores",
+    "16.2 lakhs"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "G = 12% × 25 = 3 cr, split 1 : 2 → Item I 1 cr, Item II 2 cr. Profit = 30% × 1 + 24% × 2 = 0.30 + 0.48 = 0.78 cr = 78 lakh.",
+   "pid": "p1_u7u8-p11"
+  },
+  {
+   "n": 7051,
+   "label": "2021–2023",
+   "q": "What is the ratio of the cost of production of item I by company A to the cost of production of item I by company D?",
+   "o": [
+    "3:5",
+    "2:1",
+    "3:1",
+    "2:3"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "A = 3.75 cr; Item I = 2/5 × 3.75 = 1.5 cr. D = 2 cr; Item I = 3/8 × 2 = 0.75 cr. 1.5 : 0.75 = 2 : 1.",
+   "pid": "p1_u7u8-p11"
+  },
+  {
+   "n": 7052,
+   "label": "2021–2023",
+   "q": "What is the total cost of production of item II by companies B and C together?",
+   "o": [
+    "2.2 crores",
+    "2.6 crores",
+    "3.2 crores",
+    "3.6 crores"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "B = 2.75 cr; Item II = 2/5 × 2.75 = 1.1 cr. C = 5.5 cr; Item II = 1/5 × 5.5 = 1.1 cr. Total = 2.2 cr.",
+   "pid": "p1_u7u8-p11"
+  },
+  {
+   "n": 7053,
+   "label": "2021–2023",
+   "q": "What is the approximate percentage (%) of boys in the school?",
+   "o": [
+    "42%",
+    "28%",
+    "34%",
+    "50%"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "Boys = 3000 − 1750 = 1250; 1250/3000 × 100 ≈ 41.67% ≈ 42%.",
+   "pid": "p1_u7u8-p12"
+  },
+  {
+   "n": 7054,
+   "label": "2021–2023",
+   "q": "How many boys are enrolled in Singing and Handicraft taken together?",
+   "o": [
+    "485",
+    "505",
+    "420",
+    "585"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "Students: Singing 630 + Handicraft 750 = 1380. Girls: 490 + 385 = 875. Boys = 1380 − 875 = 505.",
+   "pid": "p1_u7u8-p12"
+  },
+  {
+   "n": 7055,
+   "label": "2021–2023",
+   "q": "What is the total number of girls enrolled in Swimming and Drawing taken together?",
+   "o": [
+    "505",
+    "515",
+    "525",
+    "535"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "(14% + 16%) × 1750 = 30% × 1750 = 525.",
+   "pid": "p1_u7u8-p12"
+  },
+  {
+   "n": 7056,
+   "label": "2021–2023",
+   "q": "The number of girls enrolled in Dancing forms what percent (%) of the total number of students in the school? (Round-off to two digits)",
+   "o": [
+    "9.32%",
+    "11.67%",
+    "10.67%",
+    "14.67%"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "Girls in Dancing = 20% × 1750 = 350; 350/3000 × 100 ≈ 11.67%.",
+   "pid": "p1_u7u8-p12"
+  },
+  {
+   "n": 7057,
+   "label": "2021–2023",
+   "q": "What is the ratio of the number of girls enrolled in Swimming to the number of boys enrolled in Swimming?",
+   "o": [
+    "59 : 49",
+    "23 : 29",
+    "33 : 43",
+    "49 : 47"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "Swimming = 16% × 3000 = 480; girls = 14% × 1750 = 245; boys = 235. 245 : 235 = 49 : 47.",
+   "pid": "p1_u7u8-p12"
+  },
+  {
+   "n": 7058,
+   "label": "2021–2023",
+   "q": "What is the ratio of average of oil imports from Iraq to that from Venezuela for all the years together?",
+   "o": [
+    "14 : 29",
+    "29 : 14",
+    "39 : 23",
+    "23 : 39"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "Iraq total = 87 (avg 17.4); Venezuela total = 42 (avg 8.4). 17.4 : 8.4 = 174 : 84 = 29 : 14. (Same years, so the ratio of totals 87 : 42 gives the same answer.)",
+   "pid": "p1_u7u8-p13"
+  },
+  {
+   "n": 7059,
+   "label": "2021–2023",
+   "q": "In which of the following years the percentage increase/decrease in oil import from Nigeria over its previous year is the maximum?",
+   "o": [
+    "2016",
+    "2018",
+    "2017",
+    "2019"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "Nigeria: 2016 −9.5%, 2017 +25.7% (10.5→13.2), 2018 +20.5%, 2019 −10.7%. Largest change = 2017.",
+   "pid": "p1_u7u8-p13"
+  },
+  {
+   "n": 7060,
+   "label": "2021–2023",
+   "q": "What is the approximate percentage of oil import from Iran in the year 2017 with respect to the total oil import from Iran in all the years together?",
+   "o": [
+    "20%",
+    "23%",
+    "21%",
+    "25%"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "Iran total = 20.5+21.8+21.2+18.5+17.5 = 99.5. 21.2/99.5 × 100 ≈ 21.3% ≈ 21%.",
+   "pid": "p1_u7u8-p13"
+  },
+  {
+   "n": 7061,
+   "label": "2021–2023",
+   "q": "What is the approximate average of percentage increase or decrease in oil import from Iran over its previous year for the given period?",
+   "o": [
+    "4%",
+    "5%",
+    "15%",
+    "21%"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "Yearly changes for Iran: +6.3%, −2.8%, −12.7%, −5.4%. Average = −14.6/4 ≈ −3.6%, i.e. about a 4% average decrease.",
+   "pid": "p1_u7u8-p13"
+  },
+  {
+   "n": 7062,
+   "label": "2021–2023",
+   "q": "If P and Q are the average oil import from all the countries in the year 2019 and 2017 respectively, then P-Q is approximately equal to:",
+   "o": [
+    "3.43 million tonnes",
+    "3.34 million tonnes",
+    "2.43 million tonnes",
+    "2.34 million tonnes"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "2019 total = 116.3 → P ≈ 19.38. 2017 total = 95.7 → Q = 15.95. P − Q = 20.6/6 ≈ 3.43 million tonnes.",
+   "pid": "p1_u7u8-p13"
+  },
+  {
+   "n": 7063,
+   "label": "2021–2023",
+   "q": "If the expenditure of company B in the year 2013 was ₹17 lakhs, then what was its income in that year?",
+   "o": [
+    "22.95 lakhs",
+    "23.15 lakhs",
+    "24.50 lakhs",
+    "25.65 lakhs"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "Income = 17 × 1.35 = 22.95 lakh.",
+   "pid": "p1_u7u8-p14"
+  },
+  {
+   "n": 7064,
+   "label": "2021–2023",
+   "q": "If the income of company A in the year 2017 is ₹26 lakhs, then what is the expenditure of company A in that year?",
+   "o": [
+    "33.8 lakhs",
+    "22.5 lakhs",
+    "21.6 lakhs",
+    "20.0 lakhs"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "Income = Expenditure × 1.30, so Expenditure = 26/1.3 = 20 lakh. (33.8 is the trap of multiplying instead of dividing.)",
+   "pid": "p1_u7u8-p14"
+  },
+  {
+   "n": 7065,
+   "label": "2021–2023",
+   "q": "In which year is the ratio of income to expenditure of company A the maximum?",
+   "o": [
+    "2013",
+    "2017",
+    "2015",
+    "2018"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "Income/Expenditure = 1 + profit%. It is highest when profit % is highest: A earns 40% in 2015 (ratio 1.40).",
+   "pid": "p1_u7u8-p14"
+  },
+  {
+   "n": 7066,
+   "label": "2021–2023",
+   "q": "If the expenditure of company A in the year 2013 and company B in the year 2018 are the same, and the income of company B in the year 2018 is ₹77 lakhs, then what is the income of company A in the year 2013?",
+   "o": [
+    "55 lakhs",
+    "66 lakhs",
+    "56 lakhs",
+    "64 lakhs"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "B 2018: E = 77/1.40 = 55 lakh. A 2013 income = 55 × 1.20 = 66 lakh. (55 is the expenditure, not the answer.)",
+   "pid": "p1_u7u8-p14"
+  },
+  {
+   "n": 7067,
+   "label": "2021–2023",
+   "q": "What is the average percentage profit earned by company B during the period 2013 to 2018?",
+   "o": [
+    "35%",
+    "42%",
+    "37.5%",
+    "39.17%"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "(35 + 30 + 50 + 40 + 30 + 40)/6 = 225/6 = 37.5%.",
+   "pid": "p1_u7u8-p14"
+  },
+  {
+   "n": 7068,
+   "label": "2021–2023",
+   "q": "If the income of company ABC in 2013 and that in 2015 were equal and the amount invested (Expenditure) in 2013 was Rs. 8,00,000, what was the amount invested (Expenditure) in 2015?",
+   "o": [
+    "7,50,000",
+    "9,00,000",
+    "10,50,000",
+    "12,00,000"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "Income 2013 = 8,00,000 × 1.50 = 12,00,000. In 2015 the same income at 60% profit: E = 12,00,000/1.60 = 7,50,000. Higher profit % needs less investment for the same income.",
+   "pid": "p1_u7u8-p15"
+  },
+  {
+   "n": 7069,
+   "label": "2021–2023",
+   "q": "If the amount of profit earned by company XYZ in 2012 was Rs. 9 lakh, what was the total investment (Expenditure)?",
+   "o": [
+    "12,00,000",
+    "15,00,000",
+    "16,00,000",
+    "18,00,000"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "XYZ 2012 profit = 60% of expenditure. E = 9,00,000/0.60 = 15,00,000.",
+   "pid": "p1_u7u8-p15"
+  },
+  {
+   "n": 7070,
+   "label": "2021–2023",
+   "q": "If each of the companies ABC and XYZ invested Rs. 20 lakh in 2014, what was the average profit earned by the two companies?",
+   "o": [
+    "Rs. 8 lakh",
+    "Rs. 10 lakh",
+    "Rs. 9 lakh",
+    "Rs. 12 lakh"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "2014: ABC 40% of 20 = 8 lakh; XYZ 50% of 20 = 10 lakh. Average = 9 lakh.",
+   "pid": "p1_u7u8-p15"
+  },
+  {
+   "n": 7071,
+   "label": "2021–2023",
+   "q": "If the amounts invested by the two companies in 2015 were equal, what was the ratio of the total income of company ABC to that of company XYZ in 2015?",
+   "o": [
+    "5 : 6",
+    "6 : 5",
+    "15 : 16",
+    "16 : 15"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "Same investment E: ABC income = 1.60E, XYZ income = 1.50E. Ratio = 16 : 15.",
+   "pid": "p1_u7u8-p15"
+  },
+  {
+   "n": 7072,
+   "label": "2021–2023",
+   "q": "In the year 2015, the % of candidates who passed in State X and Y taken together was nearly:",
+   "o": [
+    "10%",
+    "25%",
+    "50%",
+    "66%"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "2015: passed 215 + 228 = 443 out of 930 + 900 = 1830 appeared. 443/1830 ≈ 24.2% ≈ 25%.",
+   "pid": "p1_u7u8-p16"
+  },
+  {
+   "n": 7073,
+   "label": "2021–2023",
+   "q": "In State X, the overall pass % during the period 2010 - 2015 was nearly:",
+   "o": [
+    "5%",
+    "40%",
+    "20%",
+    "50%"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "State X: passed 1120, appeared 5210. 1120/5210 ≈ 21.5%, nearest option 20%.",
+   "pid": "p1_u7u8-p16"
+  },
+  {
+   "n": 7074,
+   "label": "2021–2023",
+   "q": "What is the percentage (%) of students from States other than X and Y in the class?",
+   "o": [
+    "10%",
+    "20%",
+    "30%",
+    "50%"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "Others = 1000 − (200 + 300) = 500, i.e. 50% of the class.",
+   "pid": "p1_u7u8-p17"
+  },
+  {
+   "n": 7075,
+   "label": "2021–2023",
+   "q": "Suppose that 40% of the students in the class are female students. The number of female students from State X is 50 while the number of female students from State Y is 180. What is the number of female students from other states in the class?",
+   "o": [
+    "170",
+    "150",
+    "130",
+    "100"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "Females = 40% × 1000 = 400. Others = 400 − (50 + 180) = 170.",
+   "pid": "p1_u7u8-p17"
+  },
+  {
+   "n": 8001,
+   "label": "2026",
+   "q": "Given below are two statements:\nAssertion (A): Search Engine is a hardware device that searches for any website on the World Wide Web.\nReason (R): Google and Microsoft's Bing are two popular search engines.\nIn the light of the above statements, choose the most appropriate answer:",
+   "o": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+    "(A) is correct but (R) is not correct",
+    "(A) is not correct but (R) is correct"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "A search engine is web-based software, not hardware, so (A) is false. Google and Bing are indeed popular search engines, so (R) is true.",
+   "pid": null
+  },
+  {
+   "n": 8002,
+   "label": "2026",
+   "q": "Which of the following pair of acronym and its expansion is incorrectly matched?",
+   "o": [
+    "FTP - File Transfer Protocol",
+    "SMTP - Simple Mail Technology Protocol",
+    "UDP - User Datagram Protocol",
+    "ROM - Read Only Memory"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "SMTP stands for Simple Mail Transfer Protocol (used to send e-mail). The other three expansions are correct.",
+   "pid": null
+  },
+  {
+   "n": 8003,
+   "label": "2026",
+   "q": "Which of the following made a significant contribution to growth of ICT usage?\nA. Exponential progress of the semiconductor technology paving the way for low-cost hardware.\nB. Introduction of user-friendly software and interfaces to computers.\nC. Merging of computer and communication technology to produce smart and mobile devices.\nD. Rise of cloud computing leading to services like Google Docs and Microsoft 365, without the need for large investments in hardware.",
+   "o": [
+    "A, B, C and D",
+    "B, C and D Only",
+    "A and B Only",
+    "A and C Only"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "All four drove ICT growth: cheap chips made hardware affordable, GUIs made computers easy, convergence of computing and telecom gave smartphones, and cloud services removed the need for costly hardware.",
+   "pid": null
+  },
+  {
+   "n": 8004,
+   "label": "2026",
+   "q": "Match List I with List II:\nList I (Task) | List II (Appropriate Software)\nA. Producing a letter to send out to patients | I. Database\nB. Creating graphs to show attendance statistics | II. Word Processing\nC. Creating queries from patients' details | III. Presentation\nD. Creating an interactive display of services offered | IV. Spreadsheet",
+   "o": [
+    "A–III, B–IV, C–I, D–II",
+    "A–II, B–IV, C–I, D–III",
+    "A–I, B–III, C–II, D–IV",
+    "A–IV, B–II, C–I, D–III"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "Letter → word processor (A–II); graphs from figures → spreadsheet (B–IV); queries on records → database (C–I); interactive display → presentation software (D–III).",
+   "pid": null
+  },
+  {
+   "n": 8005,
+   "label": "2026",
+   "q": "If [L]M represents a number L in base-M number system, then identify the correct descending order of the following numbers A–D when converted to decimal.\nA. [22]4\nB. [1101]2\nC. [15]8\nD. [E]16",
+   "o": [
+    "B, C, D, A",
+    "D, A, B, C",
+    "C, D, B, A",
+    "D, C, B, A"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "A = 2×4 + 2 = 10; B = 8+4+0+1 = 13; C = 1×8 + 5 = 13; D = E = 14. Descending: D (14), C (13) = B (13), A (10) → D, C, B, A.",
+   "pid": null
+  },
+  {
+   "n": 8006,
+   "label": "2026",
+   "q": "Given below are two statements:\nAssertion A: Random Access Memory (RAM) is a volatile memory.\nReason R: RAM does not need power supply continuously to retain data.",
+   "o": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+    "(A) is correct but (R) is not correct",
+    "(A) is not correct but (R) is correct"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "RAM is volatile — it loses its contents when power is cut — so A is true. R is false, because RAM needs continuous power to keep data.",
+   "pid": null
+  },
+  {
+   "n": 8007,
+   "label": "2026",
+   "q": "Match LIST-I (Cell Reference in MS-Excel) with LIST-II (Definition and Feature):\nA. $E$5 | I. Absolute reference. Column and row are fixed when fill handle is used.\nB. E$5 | II. Mixed reference. Row is fixed and column is changeable when fill handle is used.\nC. E5 | III. Relative reference. Column and row are changeable when fill handle is used.\nD. $E5 | IV. Mixed reference. Column is fixed and row is changeable when fill handle is used.",
+   "o": [
+    "A–I, B–II, C–III, D–IV",
+    "A–IV, B–II, C–III, D–I",
+    "A–I, B–III, C–II, D–IV",
+    "A–III, B–IV, C–I, D–II"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "A $ sign locks whatever follows it. $E$5 locks both (absolute); E$5 locks the row only; E5 locks nothing (relative); $E5 locks the column only.",
+   "pid": null
+  },
+  {
+   "n": 8008,
+   "label": "2026",
+   "q": "Which of the following pair of acronym and its expansion is incorrectly matched?",
+   "o": [
+    "CPU — Central Processing Unit",
+    "UPS — Uninterruptible Power Software",
+    "DVD — Digital Versatile Disc",
+    "MAN — Metropolitan Area Network"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "UPS is Uninterruptible Power Supply — a hardware battery backup, not software.",
+   "pid": null
+  },
+  {
+   "n": 8009,
+   "label": "2026",
+   "q": "Which of the following computer devices are computer networking devices only?\nA. CD-RW\nB. Hub\nC. Hard Disk\nD. Switch\nE. Router",
+   "o": [
+    "A and C Only",
+    "B, D and E Only",
+    "A, B and C Only",
+    "A, B, D and E Only"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "Hub, switch and router connect devices and move data across networks. CD-RW and hard disk are storage devices.",
+   "pid": null
+  },
+  {
+   "n": 8010,
+   "label": "2026",
+   "q": "Arrange the following in ascending order of physical size:\nA. Mini Computer\nB. Notebook Computer\nC. Desktop Computer\nD. Tablet",
+   "o": [
+    "D, B, A, C",
+    "A, B, D, C",
+    "D, B, C, A",
+    "B, A, D, C"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "Tablet < notebook < desktop < minicomputer (a multi-user mid-range machine, much bigger than a PC). So D, B, C, A.",
+   "pid": null
+  },
+  {
+   "n": 8011,
+   "label": "2026",
+   "q": "Which of the following is related to computer software?",
+   "o": [
+    "Spreadsheet",
+    "Mouse",
+    "Stylus",
+    "Pen drive"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "A spreadsheet (e.g. MS Excel) is a program. Mouse, stylus and pen drive are physical hardware.",
+   "pid": null
+  },
+  {
+   "n": 8012,
+   "label": "2026",
+   "q": "Which of the following are system software?\nA. Compiler\nB. Word Processor\nC. Interpreter\nD. Linker\nE. Assembler",
+   "o": [
+    "A, C, D and E only",
+    "A, B and D only",
+    "A, B, C and E only",
+    "B, C and D only"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "Compiler, interpreter, assembler (language translators) and linker are system software. A word processor is application software.",
+   "pid": null
+  },
+  {
+   "n": 8013,
+   "label": "2026",
+   "q": "Match LIST-I (Transmission Mode) with LIST-II (Description):\nA. Simplex | I. Multiple bits are sent simultaneously along multiple channels.\nB. Serial | II. Data flows in one direction only.\nC. Full-duplex | III. Bits are sent one after another along a single channel.\nD. Parallel | IV. Data flows in both directions simultaneously.",
+   "o": [
+    "A–II, B–I, C–IV, D–III",
+    "A–II, B–III, C–IV, D–I",
+    "A–III, B–II, C–I, D–IV",
+    "A–III, B–II, C–IV, D–I"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "Simplex = one direction only (II); serial = one bit after another on one channel (III); full-duplex = both directions at once (IV); parallel = many bits at once on many lines (I).",
+   "pid": null
+  },
+  {
+   "n": 8014,
+   "label": "2026",
+   "q": "A person who uses his expertise to gain access to other people's computers to get information illegally or to cause damage, is a:",
+   "o": [
+    "Hacker",
+    "Analyst",
+    "Messenger",
+    "Spammer"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "A hacker (in the malicious sense) exploits weaknesses to break into systems. A spammer sends bulk unwanted messages; an analyst designs systems.",
+   "pid": null
+  },
+  {
+   "n": 8015,
+   "label": "Dec 2024",
+   "q": "Which of the following is the first fully open-source mobile operating system developed by Google, i.e., it is free for any cellphone mobile network?",
+   "o": [
+    "Symbian",
+    "iOS",
+    "Android",
+    "Windows"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "Android (bought by Google and released as open source) is Google's open mobile OS. iOS and Windows Phone are proprietary; Symbian was Nokia's.",
+   "pid": null
+  },
+  {
+   "n": 8016,
+   "label": "Dec 2024",
+   "q": "Match List I with List II:\nList I (Examples of Automated Data Capture) | List II (Appropriate Direct Data Entry Device)\nA. Contactless credit card | I. Bar Code Reader\nB. Multiple-choice answers on an exam paper | II. RFID Reader\nC. Scanning items at a computerized till | III. OCR\nD. Converting printed or handwritten documents into editable electronic format | IV. OMR",
+   "o": [
+    "A–II, B–I, C–IV, D–III",
+    "A–III, B–IV, C–I, D–II",
+    "A–I, B–III, C–II, D–IV",
+    "A–II, B–IV, C–I, D–III"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "Contactless card → RFID (A–II); OMR sheets → OMR (B–IV); till items → barcode reader (C–I); printed/handwritten text to editable text → OCR (D–III).",
+   "pid": null
+  },
+  {
+   "n": 8017,
+   "label": "Dec 2024",
+   "q": "If (L)M represents the number L in base-M number system, then identify the ascending order of the following numbers A–D when converted to the decimal number system:\nA. (11101.11)2\nB. (130.2)4\nC. (34.5)8\nD. (15.6)16",
+   "o": [
+    "A, D, B, C",
+    "B, A, C, D",
+    "C, A, D, B",
+    "D, B, C, A"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "A = 16+8+4+1+0.5+0.25 = 29.75; B = 16+12+0+2/4 = 28.5; C = 24+4+5/8 = 28.625; D = 16+5+6/16 = 21.375. Ascending: D, B, C, A. Note: the book's printed key says (1) A, D, B, C; by calculation the answer is (4) D, B, C, A.",
+   "pid": null
+  },
+  {
+   "n": 8018,
+   "label": "Dec 2024",
+   "q": "In the context of cybersecurity, which of the following is a threat of phishing for targeted users?",
+   "o": [
+    "Combination defect",
+    "Data deletion",
+    "Fraudulent activity",
+    "Power reduction"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "Phishing tricks users into revealing passwords or card details by pretending to be a trusted sender; the aim is fraud (identity or money theft).",
+   "pid": null
+  },
+  {
+   "n": 8019,
+   "label": "2024 · Shift 2",
+   "q": "Which of the following electronic technologies is the key technology for making the fourth generation electronic computer?",
+   "o": [
+    "Transistor based",
+    "Integrated Circuit (IC) based",
+    "Vacuum Tube based",
+    "Microprocessor based"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "Generations: 1st vacuum tubes, 2nd transistors, 3rd ICs, 4th microprocessors (whole CPU on one chip, from 1971).",
+   "pid": null
+  },
+  {
+   "n": 8020,
+   "label": "2024 · Shift 2",
+   "q": "Many websites require the following to be confirmed: I AM NOT A ROBOT. This is an example of which data issue?",
+   "o": [
+    "Accuracy",
+    "Matching",
+    "Quality",
+    "Security"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "The \"I am not a robot\" check (CAPTCHA) blocks bots from abusing forms and accounts — it is a security measure.",
+   "pid": null
+  },
+  {
+   "n": 8021,
+   "label": "2024 · Shift 2",
+   "q": "Match List-I with List-II:\nList-I (Computer Terms) | List-II (Purpose)\nA. Motherboard | I. Stores the date, time and system configuration for BIOS\nB. BIOS | II. Allows processor and other hardware to function and communicate with each other\nC. CMOS | III. Transfers the contents of web pages into a web browser for viewing\nD. HTTP | IV. Initializes and tests the system hardware components and loads an OS when a computer is turned on",
+   "o": [
+    "A–II, B–I, C–IV, D–III",
+    "A–III, B–IV, C–I, D–II",
+    "A–II, B–IV, C–I, D–III",
+    "A–IV, B–III, C–II, D–I"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "Motherboard links all parts (A–II); BIOS runs the start-up self-test and loads the OS (B–IV); battery-backed CMOS keeps date, time and settings (C–I); HTTP carries web pages to the browser (D–III).",
+   "pid": null
+  },
+  {
+   "n": 8022,
+   "label": "2024 · Shift 2",
+   "q": "Identify the sequence of words A–E that correctly fills the blanks in the following paragraph:\n_____ is small amount of memory located on the CPU itself. _____ is a form of ROM that is commonly used in embedded devices such as washing machines, smart phones, etc. _____ is mainly used in a PC to store the tiny OS called the BIOS. _____ is a storage allocation scheme in which secondary memory can be addressed as though it were part of the main memory. _____ is a type of very fast memory that is used to temporarily hold data about currently running programs.\nA. ROM\nB. RAM\nC. Cache memory\nD. Flash memory\nE. Virtual memory",
+   "o": [
+    "D, C, A, E, B",
+    "C, D, A, E, B",
+    "C, D, B, E, A",
+    "B, D, A, C, E"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "On-CPU memory = cache (C); ROM-type memory in gadgets = flash (D); holds BIOS = ROM (A); disk used as if it were main memory = virtual memory (E); fast temporary memory for running programs = RAM (B).",
+   "pid": null
+  },
+  {
+   "n": 8023,
+   "label": "2024 · Shift 2",
+   "q": "If (L)M represents a number L in base-M number system, then which of the following numbers are equivalent to (19)16?\nA. (11001)2\nB. (201)4\nC. (121)3\nD. (101)5\nE. (25)10",
+   "o": [
+    "A, C and E Only",
+    "B and D Only",
+    "A, B and D Only",
+    "A, B, C, D and E"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "(19)16 = 16 + 9 = 25. (11001)2 = 25 ✓ and (25)10 ✓. (201)4 = 33 and (101)5 = 26, so B and D are out. Note: (121)3 actually equals 9+6+1 = 16 (25 would be (221)3), so strictly only A and E match; the printed key (1) treats C as correct, probably a misprint for (221)3.",
+   "pid": null
+  },
+  {
+   "n": 8024,
+   "label": "Jun 2023 · Shift 2",
+   "q": "Given below are two statements:\nStatement I: The tool which is used to insert decorative text in a document is called clipart.\nStatement II: The purpose of using keyboard shortcut CTRL + X followed by CTRL + V for a selected text paragraph in a document is to cut and paste.",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "Decorative text is inserted with WordArt; Clip Art means ready-made pictures, so I is false. Ctrl+X cuts and Ctrl+V pastes, so II is true.",
+   "pid": null
+  },
+  {
+   "n": 8025,
+   "label": "Jun 2023 · Shift 2",
+   "q": "Which of the following pairs of acronyms and its expanded form is incorrectly matched?",
+   "o": [
+    "CMOS - Consistent Metal Oxide Semiconductor",
+    "DRAM - Dynamic Random Access Memory",
+    "MICR - Magnetic Ink Character Reader",
+    "VLSI - Very Large-Scale Integration"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "CMOS = Complementary Metal-Oxide-Semiconductor, not \"Consistent\". The other expansions are right.",
+   "pid": null
+  },
+  {
+   "n": 8026,
+   "label": "Jun 2023 · Shift 2",
+   "q": "Which MS-EXCEL formulas are equivalent to each other?\nA. =A3 + A4 + A5 + A6\nB. =SUM(A3:A6)\nC. =SUM(A3, A6)\nD. =SUM(A3, A4, A5, A6)",
+   "o": [
+    "A, B and C",
+    "A, B and D",
+    "B and D",
+    "C and D"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "A, B and D all add A3, A4, A5 and A6 (B uses the range A3:A6). C uses a comma, so it adds only A3 and A6. (In the paper D is printed with the last comma missing, a typo.)",
+   "pid": null
+  },
+  {
+   "n": 8027,
+   "label": "Jun 2023 · Shift 2",
+   "q": "Which of the following statements A–C is/are correct about cyber attacks?\nA. Spyware prevents access to a website\nB. Virus is self-replicating malicious code on a computer\nC. Denial of service (DoS) captures all data entered using a keyboard to obtain personal data",
+   "o": [
+    "A only",
+    "B only",
+    "C only",
+    "A and B only"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "Only B is right: a virus copies itself and spreads. Spyware secretly collects information (it does not block websites); DoS floods a server to deny service; capturing keystrokes is a keylogger.",
+   "pid": null
+  },
+  {
+   "n": 8028,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Which of the following ICT tools are associated with mind mapping?\nA. MindMeister\nB. XMind\nC. CmapTools\nD. Screencast-O-Matic\nE. Adobe Photoshop",
+   "o": [
+    "B and D",
+    "A, B and C",
+    "A, C and E",
+    "D and E"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "MindMeister, XMind and CmapTools (concept maps) are mapping tools. Screencast-O-Matic records screens; Photoshop edits images.",
+   "pid": null
+  },
+  {
+   "n": 8029,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Which of the following pair of acronyms and its expansion is incorrectly matched?",
+   "o": [
+    "GPS - Global Positioning System",
+    "GSM - Global System for Management",
+    "SIM - Subscriber Identity Module",
+    "WiMAX - Worldwide Interoperability for Microwave Access"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "GSM = Global System for Mobile Communications, not \"Management\".",
+   "pid": null
+  },
+  {
+   "n": 8030,
+   "label": "Jun 2023 · Shift 1",
+   "q": "One component of the internal memory of a computer is Random Access Memory. Which of the following statements are correct about characteristics of RAM?\nA. RAM can be read from and written to\nB. RAM is volatile memory\nC. RAM is temporary storage\nD. Modern PCs typically have from 2TB up to 32 TB",
+   "o": [
+    "C and D only",
+    "A, B and C only",
+    "A and B only",
+    "A, B, C and D"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "RAM is read-write, volatile and temporary (A, B, C). PC RAM is measured in GB (e.g. 8–32 GB), not TB — terabytes describe disks, so D is wrong.",
+   "pid": null
+  },
+  {
+   "n": 8031,
+   "label": "Jun 2023 · Shift 1",
+   "q": "What does the following MS-EXCEL formula do?\n=SUM(Sheet1:Sheet4!D18)",
+   "o": [
+    "It adds data from all D18 cells in sheet 1, sheet 2, sheet 3 and sheet 4",
+    "It adds data from cell D18 of sheet 1 and cell D18 of Sheet4",
+    "It adds all data in the range A1:D18 in sheet 1, sheet 2, sheet 3 and sheet 4",
+    "It adds data from cell A1 of Sheet 1 and cell D18 of Sheet 4"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "Sheet1:Sheet4 is a 3-D reference covering every sheet from Sheet1 to Sheet4 (including Sheets 2 and 3), so it adds cell D18 on all four sheets.",
+   "pid": null
+  },
+  {
+   "n": 8032,
+   "label": "Mar 2023 · Shift 2",
+   "q": "A website hosts videos that users can stream. The company uploads new videos to the website. The videos are compressed before they are uploaded to the website. Which statement is a benefit of compressing the videos?",
+   "o": [
+    "Data is encrypted.",
+    "Duration of each video will be reduced.",
+    "Less storage space on the web server is required",
+    "More bandwidth is required when viewing the videos."
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "Compression shrinks file size, so the server needs less storage (and viewers need less bandwidth). It does not encrypt the data or shorten the video.",
+   "pid": null
+  },
+  {
+   "n": 8033,
+   "label": "Mar 2023 · Shift 2",
+   "q": "Identify the correct chronological order of the following computers based on their release date from earliest to most recent.\nA. IBM 701\nB. Altair 8800\nC. Apple Macintosh\nD. IBM 1620\nE. Apple iMac",
+   "o": [
+    "C, E, B, A, D",
+    "B, A, D, C, E",
+    "C, B, D, A, E",
+    "A, D, B, C, E"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "IBM 701 (1952) → IBM 1620 (1959) → Altair 8800 (1975) → Apple Macintosh (1984) → Apple iMac (1998).",
+   "pid": null
+  },
+  {
+   "n": 8034,
+   "label": "Mar 2023 · Shift 2",
+   "q": "Given below are two statements:\nStatement I: An Intranet is a private network accessible only to an organisation's staff.\nStatement II: The Internet is one super computer.",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct but Statement II is incorrect",
+    "Statement I is incorrect but Statement II is correct"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "An intranet is a private network for an organisation's members, so I is correct. The Internet is a global network of networks, not one supercomputer, so II is wrong.",
+   "pid": null
+  },
+  {
+   "n": 8035,
+   "label": "Mar 2023 · Shift 2",
+   "q": "Anita is buying a new computer that has an LED display. Which of the following statements about LED displays are true?\nA. It is a flat panel display.\nB. It creates images using red, green and blue diodes.\nC. It is not very energy efficient and gives off heat.\nD. It can be used in mobile devices such as smart phones and tablets.\nE. It is a front-lit display.",
+   "o": [
+    "A, B, D",
+    "C, E",
+    "B, D, E",
+    "D, E"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "LED displays are flat panels that use red, green and blue diodes and are common in phones and tablets (A, B, D). They are energy-efficient and run cool, and they are back-lit or self-lit, not front-lit.",
+   "pid": null
+  },
+  {
+   "n": 8036,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Which of the following are features that allow you to manage the Windows desktop environment?\nA. Creating folders\nB. Renaming folders\nC. Videoconferencing\nD. Creating auto shapes\nE. Adjusting icon size",
+   "o": [
+    "C and D",
+    "D and E",
+    "A, B and E",
+    "A and B"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "Creating and renaming folders and changing icon size organise the desktop itself. Videoconferencing and AutoShapes belong to particular applications.",
+   "pid": null
+  },
+  {
+   "n": 8037,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Which of the following statements about networked computers are true?\nA. Network users can communicate by email and instant messenger.\nB. Files can easily be shared between users.\nC. Viruses cannot be spread to other computers throughout a computer network.\nD. It is possible for many users to access and share one printer on a network.",
+   "o": [
+    "A, B and D",
+    "A and C",
+    "B, C and D",
+    "A and B"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "Networks allow messaging, file sharing and shared printers (A, B, D). They also let viruses spread, so C is false.",
+   "pid": null
+  },
+  {
+   "n": 8038,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Using broadband to connect to the internet has many benefits. Which of the following statements are TRUE in this context?\nA. This connection does not allow you to use the land phone at the same time as being connected to the internet.\nB. This connection allows a wireless connection.\nC. You are always connected to the Internet.",
+   "o": [
+    "A and B",
+    "A and C",
+    "B and C",
+    "A, B and C"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "Broadband is always on and can be shared over Wi-Fi (B, C). Blocking the phone line while online was a dial-up limitation, so A is false.",
+   "pid": null
+  },
+  {
+   "n": 8039,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: In an email system, Bcc: allows recipients to be visible to all other recipients of the message.\nStatement II: VoIP is the use of Internet to make phone calls.",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct but Statement II is incorrect",
+    "Statement I is incorrect but Statement II is correct"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "Bcc (blind carbon copy) HIDES those addresses from other recipients, so I is wrong. VoIP (Voice over Internet Protocol) carries phone calls over the Internet, so II is right.",
+   "pid": null
+  },
+  {
+   "n": 8040,
+   "label": "Mar 2023 · Shift 1",
+   "q": "What exactly is cloud computing?",
+   "o": [
+    "A way to organise desktop computers",
+    "Software that takes up little space on a hard drive",
+    "Computing resources that can be accessed on demand, like electricity from a utility",
+    "The world wide web"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "Cloud computing delivers servers, storage and software over the Internet on demand, usually pay-as-you-use — like a utility.",
+   "pid": null
+  },
+  {
+   "n": 8041,
+   "label": "2022 · Shift 2",
+   "q": "In Microsoft Office PowerPoint, 'SmartArt' provides predefined sets of diagrams for users to use. Which of the following are types of diagrams provided by the SmartArt feature?\nA. Layer\nB. Process\nC. Hierarchy\nD. Cycle\nE. Relationship",
+   "o": [
+    "A, B, C and D only",
+    "B, C, D and E only",
+    "C and D only",
+    "A, B and D only"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "SmartArt categories include List, Process, Cycle, Hierarchy, Relationship, Matrix, Pyramid and Picture. \"Layer\" is not a category.",
+   "pid": null
+  },
+  {
+   "n": 8042,
+   "label": "2022 · Shift 2",
+   "q": "Which of the following storage media from A–E given below are optical storage media only?\nA. DVD RAM\nB. Pen drive\nC. Magnetic tape\nD. SSD\nE. Blu-ray disc",
+   "o": [
+    "B, C and D only",
+    "A and B only",
+    "D and E only",
+    "A and E only"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "Optical media are read by laser: DVD-RAM and Blu-ray. Pen drive and SSD use flash memory; tape is magnetic.",
+   "pid": null
+  },
+  {
+   "n": 8043,
+   "label": "2022 · Shift 2",
+   "q": "Which of the following are examples of fraudulent use of the Internet?\nA. Blogging\nB. Booking a cinema ticket\nC. Pharming\nD. Phishing",
+   "o": [
+    "A and B only",
+    "C and D only",
+    "B and C only",
+    "A and D only"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "Pharming (redirecting users to fake sites) and phishing (fake messages to steal details) are frauds. Blogging and online ticket booking are normal uses.",
+   "pid": null
+  },
+  {
+   "n": 8044,
+   "label": "2022 · Shift 1",
+   "q": "What is the full form of CAD and CAM?",
+   "o": [
+    "Control Aided Data and Computer Aided Man",
+    "Computer Aided Design and Computer Aided Manufacturing",
+    "Computer Aided Design and Computer Aided Maintenance",
+    "Computer Aided Design and Computer Aided Man"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "CAD = Computer-Aided Design; CAM = Computer-Aided Manufacturing (software controlling machine tools).",
+   "pid": null
+  },
+  {
+   "n": 8045,
+   "label": "2022 · Shift 1",
+   "q": "Which two of the following tasks are carried out by all operating systems?\nA. Repairing mouse\nB. Data Logging\nC. Managing system resources including memory\nD. Transferring data to printer\nE. Drawing image",
+   "o": [
+    "A, D",
+    "B, C",
+    "C, D",
+    "C, E"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "Every OS manages resources such as memory and handles input/output, including sending data to the printer. Repairing hardware, data logging and drawing are not core OS jobs.",
+   "pid": null
+  },
+  {
+   "n": 8046,
+   "label": "2022 · Shift 1",
+   "q": "The functional components of a digital computer are:\nA. Input device\nB. Printer\nC. Central Processing Unit\nD. Memory\nE. Output Device",
+   "o": [
+    "A, B, C, D",
+    "A, D, E",
+    "A, C, D, E",
+    "C, D, E"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "The basic functional units are input, CPU (processing), memory and output. A printer is just one example of an output device, not a separate unit.",
+   "pid": null
+  },
+  {
+   "n": 8047,
+   "label": "2022 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: Privacy refers to attempt to gain information from otherwise undisclosed areas.\nStatement II: Hacking refers to the unauthorized duplication of computer software.",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct and Statement II is incorrect",
+    "Statement I is incorrect and Statement II is correct"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "Privacy is the right to control one's personal information; trying to get hidden information is an intrusion. Unauthorised copying of software is piracy; hacking is unauthorised access. Both are wrong.",
+   "pid": null
+  },
+  {
+   "n": 8048,
+   "label": "2022 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: SWAYAM is study web of active learning for young aspiring mind.\nStatement II: SWAYAM is source with active young aspirational mindfulness.",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct and Statement II is incorrect",
+    "Statement I is incorrect and Statement II is correct"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "SWAYAM = Study Webs of Active-Learning for Young Aspiring Minds, India's MOOC platform. Statement II is made up.",
+   "pid": null
+  },
+  {
+   "n": 8049,
+   "label": "2021 · Shift 2",
+   "q": "With respect to Computer Virus, which one of the following statements is True?",
+   "o": [
+    "It is a kind of physical impurity which when present in the CPU causes it to malfunction.",
+    "It is a computer program that infects a computer and thereby sends unsolicited bulk email.",
+    "It is a computer program which copies itself to infect a computer without the permission/knowledge of the user.",
+    "It is an accumulation of dust on the hard disk causing it to malfunction."
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "A virus is a self-copying malicious program that infects files and computers without the user knowing. Sending bulk spam is what some bots do; it is not the definition.",
+   "pid": null
+  },
+  {
+   "n": 8050,
+   "label": "2021 · Shift 2",
+   "q": "Identify the correct order in which the following computer memories are ranked from largest to smallest in terms of storage capacity:\nA. Cache\nB. RAM\nC. Hard Disk\nD. Register",
+   "o": [
+    "C, B, D, A",
+    "D, A, B, C",
+    "B, D, C, A",
+    "C, B, A, D"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "Hard disk (TB) > RAM (GB) > cache (MB) > registers (a few bytes inside the CPU).",
+   "pid": null
+  },
+  {
+   "n": 8051,
+   "label": "2021 · Shift 2",
+   "q": "Given below are two statements:\nStatement I: The largest decimal number that can be represented using a 7-bit binary number is 128.\nStatement II: Minimum number of bits required to store largest 2 digit decimal number is 7.",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "7 bits give 2^7 = 128 values, 0 to 127, so the largest is 127 and I is false. 99 needs 7 bits (6 bits reach only 63), so II is true.",
+   "pid": null
+  },
+  {
+   "n": 8052,
+   "label": "2021 · Shift 2",
+   "q": "Which of the following group of statements, with respect to World Wide Web (WWW) is correct?\nA. A web server is a software used to access and view content on the WWW\nB. A web browser is a computer system that makes files available on the WWW.\nC. Tim Berners-Lee created the WWW.\nD. Mosaic was the first widely used web browser.",
+   "o": [
+    "A and B only",
+    "C and D only",
+    "B and C only",
+    "A and D only"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "A and B swap the roles: the browser views content and the server makes files available. Tim Berners-Lee created the WWW (1989) and Mosaic (1993) was the first popular browser.",
+   "pid": null
+  },
+  {
+   "n": 8053,
+   "label": "2021 · Shift 1",
+   "q": "The next number P in the sequence of binary numbers 0, 10, 100, 110, P ….., is:",
+   "o": [
+    "111",
+    "1000",
+    "1010",
+    "1001"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "In decimal the series is 0, 2, 4, 6 — even numbers. Next is 8 = 1000 in binary.",
+   "pid": null
+  },
+  {
+   "n": 8054,
+   "label": "2021 · Shift 1",
+   "q": "Identify the correct order of following computer memory types ranked from slowest to fastest in terms of access time.\nA. Cache\nB. CDROM\nC. Hard Disk\nD. RAM\nE. Register",
+   "o": [
+    "C, B, A, D, E",
+    "E, A, D, C, B",
+    "B, C, D, A, E",
+    "D, A, E, B, C"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "Slowest to fastest: CD-ROM (optical) < hard disk < RAM < cache < registers.",
+   "pid": null
+  },
+  {
+   "n": 8055,
+   "label": "2021 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: CPU executes software directly from secondary memory.\nStatement II: A software is termed as Open Source Software if it can be downloaded from the Internet.",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "Programs must be loaded into RAM before the CPU runs them, so I is false. Open source means the source code is available under a licence that allows study, change and sharing; being downloadable is not enough, so II is false.",
+   "pid": null
+  },
+  {
+   "n": 8056,
+   "label": "2021 · Shift 1",
+   "q": "Which of the following statements about wikis are True?\nA. Wiki pages can be locked by moderators to prevent vandalism.\nB. Every change that is made to a wiki page is logged and can be viewed in a history list.\nC. A wiki is designed to allow people to collaborate easily.",
+   "o": [
+    "A and B only",
+    "B and C only",
+    "A and C only",
+    "A, B and C"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "All three are true: wikis exist for easy collaborative editing, keep a full page history, and let moderators protect pages from vandalism.",
+   "pid": null
+  },
+  {
+   "n": 8057,
+   "label": "Oct 2021",
+   "q": "To differentiate a primary storage from a secondary storage in a computer system, which of the following statements is correct?",
+   "o": [
+    "Primary storage is slower, more expensive and persistent.",
+    "Primary storage is faster, more expensive and persistent.",
+    "Primary storage is faster, less expensive and not persistent.",
+    "Primary storage is faster, more expensive and not persistent."
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "Primary storage (RAM) is faster and costlier per byte than disks, and it is volatile — it loses data without power (not persistent).",
+   "pid": null
+  },
+  {
+   "n": 8058,
+   "label": "Oct 2021",
+   "q": "Given below are two statements:\nStatement I: 'SWAYAM', an initiative of Government of India, aims at promoting the self-help groups in rural areas.\nStatement II: 'e-Tantra' is an initiative to spread education in Embedded systems and Robotics by IIT, Mumbai through MHRD-NMEICT.",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "SWAYAM is a MOOC platform for online courses, not a self-help-group scheme, so I is false. The IIT Bombay robotics and embedded-systems project is called e-Yantra, not \"e-Tantra\", so II as written is false. (If \"e-Tantra\" was only a misprint, II would describe e-Yantra correctly — the key treats it as false.)",
+   "pid": null
+  },
+  {
+   "n": 8059,
+   "label": "Oct 2021",
+   "q": "Given below are two statements:\nStatement I: Search engines are known as web browsers.\nStatement II: 189.365.250.2 is an example of a valid IP address.",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "A search engine (Google) is a website; a browser (Chrome) is the program that shows web pages, so I is false. Each part of an IPv4 address must be 0–255, and 365 is too big, so II is false.",
+   "pid": null
+  },
+  {
+   "n": 8060,
+   "label": "Oct 2021",
+   "q": "Match List I with List II:\nList I (Computer Components) | List II (Description)\nA. RAM | I. Brain of the Computer\nB. DVD-ROM | II. Performs all computations and comparison operations\nC. ALU | III. Can be written only once\nD. CPU | IV. Holds programmes currently being run on the computer",
+   "o": [
+    "A–II, B–IV, C–I, D–III",
+    "A–I, B–IV, C–II, D–III",
+    "A–IV, B–III, C–II, D–I",
+    "A–III, B–IV, C–II, D–I"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "RAM holds running programs (IV); DVD-ROM data is written once at manufacture (III); the ALU does arithmetic and comparisons (II); the CPU is the brain (I).",
+   "pid": null
+  },
+  {
+   "n": 8061,
+   "label": "Oct 2021",
+   "q": "Consider the following incomplete sentences:\n3G is a ____ range wireless technology. Some activities that require ____ bandwidth cannot be carried out by using 3G.\nBluetooth is a ____ range wireless technology which is used to connect devices together for data transfer. Bluetooth is a ____ cost means of data transfer.\nComplete the sentences by choosing the correct words in order:\nA. Long\nB. Low\nC. Short\nD. High",
+   "o": [
+    "A, D, C, B",
+    "C, D, A, B",
+    "C, B, A, D",
+    "A, B, C, D"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "3G is a long-range cellular technology that struggles with high-bandwidth tasks; Bluetooth is short-range and a low-cost way to transfer data. So Long, High, Short, Low.",
+   "pid": null
+  },
+  {
+   "n": 8062,
+   "label": "Dec 2021",
+   "q": "In a developing country like India which among the following statements is indicative of challenges in the context of computer-based testing?",
+   "o": [
+    "Many teachers do not have knowledge of computer",
+    "Computer will destroy guru-shishya relationship",
+    "Indian government can't afford to buy a large number of computers",
+    "In remote locations availability of computer and electricity is not feasible"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "The real barrier to computer-based testing is infrastructure: computers, power and connectivity are hard to ensure in remote areas. The other options are weaker or opinion-based.",
+   "pid": null
+  },
+  {
+   "n": 8063,
+   "label": "Dec 2021",
+   "q": "With regard to DigiLocker, which of the following statements are correct?\n(a) It is a digital locker system offered by the Government under Digital India Programme\n(b) It provides financial and technical assistance to young start-up entrepreneurs\n(c) It allows users to access their e-documents irrespective of physical location",
+   "o": [
+    "(a) and (b) only",
+    "(a) and (c) only",
+    "(b) and (c) only",
+    "(a), (b) and (c)"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "DigiLocker (MeitY, Digital India) is a cloud wallet for official documents, available anywhere. It does not fund start-ups, so (b) is wrong.",
+   "pid": null
+  },
+  {
+   "n": 8064,
+   "label": "Dec 2021",
+   "q": "Which of the following statements are correct?\n(a) Google's web browser is called Chrome\n(b) Apple's web browser is called Safari\n(c) Mozilla Firefox is an open-source web browsing software",
+   "o": [
+    "(a) and (b) only",
+    "(a) and (c) only",
+    "(b) and (c) only",
+    "(a), (b) and (c)"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "All three are true: Chrome (Google), Safari (Apple), and Firefox (Mozilla) is open source.",
+   "pid": null
+  },
+  {
+   "n": 8065,
+   "label": "Dec 2021",
+   "q": "Which of the following statements is/are correct?\n(a) It is usually faster to access data stored in RAM than that in hard drive\n(b) The hexadecimal number 99 is the same as the decimal number 99",
+   "o": [
+    "(a) only",
+    "(b) only",
+    "Both (a) and (b)",
+    "Neither (a) nor (b)"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "RAM is much faster than a hard disk, so (a) is true. (99)16 = 9×16 + 9 = 153 in decimal, so (b) is false.",
+   "pid": null
+  },
+  {
+   "n": 8066,
+   "label": "Dec 2021",
+   "q": "Select the option that contains only computer input devices.",
+   "o": [
+    "Keyboard, Mouse, Joystick, Printer",
+    "Mouse, Monitor, Joystick, Keyboard",
+    "Joystick, Keyboard, Digitiser, Monitor",
+    "Joystick, Keyboard, Mouse, Digitiser"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "Joystick, keyboard, mouse and digitiser (graphics tablet) are all input devices. Printer and monitor are output devices.",
+   "pid": null
+  },
+  {
+   "n": 8067,
+   "label": "Jun 2021",
+   "q": "Which of the following hardware was used by the first-generation computers?",
+   "o": [
+    "Transistors",
+    "Vacuum tubes",
+    "VLSI",
+    "Integrated circuits"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "1st generation = vacuum tubes; 2nd = transistors; 3rd = ICs; 4th = VLSI microprocessors.",
+   "pid": null
+  },
+  {
+   "n": 8068,
+   "label": "Jun 2021",
+   "q": "Computer uses which number system to store data and perform calculations?",
+   "o": [
+    "Binary",
+    "Octal",
+    "Decimal",
+    "Hexadecimal"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "Circuits have two states (on/off), so all data and arithmetic inside a computer use binary (0 and 1). Octal and hex are just short ways for humans to write binary.",
+   "pid": null
+  },
+  {
+   "n": 8069,
+   "label": "Jun 2021",
+   "q": "What is meant by the term RAM?",
+   "o": [
+    "Memory which can only be read",
+    "Memory which can only be written to",
+    "Memory which is used for permanent storage",
+    "Memory which can be both read and written to"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "RAM (Random Access Memory) is read-write working memory. Read-only memory is ROM, and RAM is volatile, not permanent.",
+   "pid": null
+  },
+  {
+   "n": 8070,
+   "label": "Jun 2021",
+   "q": "Which of the following is an address that specifies the location of a web page?",
+   "o": [
+    "URL",
+    "DNS",
+    "HTML",
+    "HTTP"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "A URL (Uniform Resource Locator) is the web address. DNS turns names into IP addresses, HTML builds pages, HTTP transfers them.",
+   "pid": null
+  },
+  {
+   "n": 8071,
+   "label": "Jun 2021",
+   "q": "Which of the following mobile payment application is developed by the National Payments Corporation of India based on UPI?",
+   "o": [
+    "MYGOV",
+    "BHIM",
+    "UMANG",
+    "PhonePe"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "BHIM (Bharat Interface for Money) is NPCI's own UPI app. PhonePe is a private UPI app; MyGov and UMANG are government service platforms.",
+   "pid": null
+  },
+  {
+   "n": 8072,
+   "label": "2021",
+   "q": "SIM means:",
+   "o": [
+    "Special Identity Module",
+    "Subscriber Identity Module",
+    "Subscriber Information Module",
+    "System Information Module"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "SIM = Subscriber Identity Module, the chip that identifies a subscriber to the mobile network.",
+   "pid": null
+  },
+  {
+   "n": 8073,
+   "label": "2021",
+   "q": "Which of the following printers use dry ink powder?",
+   "o": [
+    "Dot Matrix Printer",
+    "Thermal Printer",
+    "Laser Printer",
+    "Ink Jet Printer"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "Laser printers use toner — dry ink powder fused onto paper by heat. Inkjets spray liquid ink; dot-matrix printers strike a ribbon; thermal printers use heat.",
+   "pid": null
+  },
+  {
+   "n": 8074,
+   "label": "2021",
+   "q": "Firewalls are used to protect a computer on a network against:",
+   "o": [
+    "Fire attacks",
+    "Authorized attacks",
+    "Unauthorized attacks",
+    "Internal attacks"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "A firewall filters network traffic by rules and blocks unauthorised access from outside.",
+   "pid": null
+  },
+  {
+   "n": 8075,
+   "label": "2021",
+   "q": "Internet Explorer, Mozilla Firefox and Opera are referred to as:",
+   "o": [
+    "Web Servers",
+    "System Software",
+    "Application Software",
+    "Browsers"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "They are web browsers, the most specific answer. They are also application software, but \"browsers\" names them exactly.",
+   "pid": null
+  }
+ ]
+}

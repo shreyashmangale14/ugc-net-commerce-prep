@@ -1,0 +1,50 @@
+1|7|Profit = Expenditure × Profit%. 2018: 192 × 15% = 28.8. 2020: 210 × 20% = 42. Increase = (42 − 28.8)/28.8 × 100 = 13.2/28.8 × 100 = 45.83%.
+2|7|Expenditure 2022 = 248 × 1.15 = 285.2. Loss of 12% means Income = 88% of Expenditure = 285.2 × 0.88 = 250.976.
+3|7|Profit 2018 = 28.8, so Loss 2019 = 28.8 + 33.2 = 62. Loss% = Loss/Expenditure = 62/248 × 100 = 25%.
+4|7|Profit% 2021 = 15% + 60% of 15% = 15 + 9 = 24%. Expenditure 2021 = Income/1.24 = 359.6/1.24 = 290. Increase over 2020 (210) = 80/210 × 100 ≈ 38%.
+5|7|Income 2018 = 192 × 1.15 = 220.8; Income 2020 = 210 × 1.20 = 252. Average = (220.8 + 252)/2 = 236.4.
+6|1|Pedagogical analysis covers the whole teaching plan: formulating objectives, analysing content, choosing methods/materials and choosing evaluation devices. All four (A, B, C, D) are its components.
+7|1|Schemas are organised mental frameworks stored in memory. They act like filters that shape how new information is interpreted, stored and recalled (Bartlett/Piaget). Chunks are units of grouped info; association links ideas.
+8|1|Statement I is wrong: giving up the decision-making role and becoming a facilitator describes LEARNER-centred learning, not teacher-centred. Statement II correctly describes the learner-centred teacher who sees the world through students' eyes with empathy.
+9|1|Both are reversed. Unusual yet appropriate responses = DIVERGENT (creative) thinking. Responses based on knowledge and logic leading to one right answer = CONVERGENT thinking (J.P. Guilford).
+10|1|A test is only a small sample of behaviour, so it can never give a perfect picture of a learner. R correctly explains A — classic measurement principle; hence multiple assessments are advised.
+11|2|Positivism (Auguste Comte) says social reality should be studied with the methods of natural science — observation, measurement, objectivity. Interpretivism opposes this and seeks subjective meaning (Verstehen).
+12|2|Both quantitative and qualitative research reduce data (A), study variation (B) and answer research questions (E). Contextual understanding is a qualitative feature; generalisation is a quantitative feature — so C and D are not common.
+13|2|A literature review tells you what is already known, helps build an analytic/theoretical framework, helps interpret findings and suggests further questions/gaps. All four reasons are correct.
+14|2|Online survey sampling problems: people may use several ISPs/emails (A), one computer may have many users (C), and internet users are a biased sample (D). B is false — people often have more than one email ID.
+15|2|R is free, open-source software for statistics. SPSS (IBM), MATLAB (MathWorks) and MINITAB are licensed commercial packages. Other open-source tools: Python, PSPP, Gretl, JASP.
+16|4|Roman Jakobson's functions of language: Referential (conveys information/content), Emotive (speaker's feelings), Conative (influences receiver), Phatic (keeps channel open), Metalingual (code), Poetic (message form).
+17|4|H.P. Grice's Cooperative Principle has four maxims: Quantity (right amount of information), Quality (truthfulness), Relation (relevance), Manner (clarity). Memory trick: "QQRM".
+18|4|Context that shapes meaning includes physical setting/location, the participants and preceding events (history of the interaction). "Nonfunctional goals" and "absence of audience" are not contextual factors.
+19|4|Proxemics (Edward T. Hall) = study of use of space: personal space, territoriality and crowding. Facial expressions belong to kinesics; eye contact is oculesics.
+20|4|Buddhism holds that speech (Right Speech) should reflect a moral stance — Statement I correct. Buddhism strongly encourages critical introspection/mindfulness for intrapersonal communication, so Statement II is false.
+21|5|Sum of AP = n/2 × (first + last) = 50/2 × (3 + 199) = 25 × 202 = 5050.
+22|5|First letters: A, G, M, S, → +6 each → Y. Second letters: M, J, G, D → −3 each → A. Next term = YA.
+23|5|x + y = 19, x − y = 7 → x = 13, y = 6. x² + y² = 169 + 36 = 205. (Shortcut: [(x+y)² + (x−y)²]/2 = (361 + 49)/2 = 205.)
+24|5|(1 + r)⁴ = 2 → 1 + r = 2^(1/4) = 1.1892 → r ≈ 18.9%.
+25|5|Speed = 63 × 5/18 = 17.5 m/s. Distance in 20 s = 350 m = train + platform. Platform = 350 − 100 = 250 m.
+26|6|Contradictory propositions: if one is true the other must be false and vice versa. A-proposition "All mammals are vertebrates" and O-proposition "Some mammals are not vertebrates" (same S and P) are contradictories. A and B (All/No) are contraries — both can be false.
+27|6|E-propositions convert simply: "No liquids are beverages" ≡ "No beverages are liquids" (A and B). C and D are invalid contrapositions of E. So A and B only.
+28|6|"Some rectangles are not squares" is an O-proposition. Its contradictory, the A-proposition "All rectangles are squares", must therefore be false. The I and E forms remain undetermined.
+29|6|False cause (post hoc/non causa pro causa): it wrongly assumes that adding laws caused the rise in crime and concludes laws must be eliminated.
+30|6|The argument is fallacious (Statement I true). But in Nyaya, "audible" belongs only to sound — the middle term is TOO NARROW (asadharana savyabhichara), not too wide. Statement II is wrong.
+31|8|Primary memory (RAM) is faster and more expensive per unit than secondary storage, and it is volatile (not persistent) — data is lost when power goes off.
+32|8|2 hours = 120 minutes × 180 MB = 21,600 MB. In GB = 21,600/1024 ≈ 21.1 GB.
+33|8|(144)₈ = 64 + 32 + 4 = 100. (175)₈ = 64 + 56 + 5 = 125. Sum = 225 = 3×64 + 4×8 + 1 = (341)₈.
+34|8|IPv4 = 32 bits, IPv6 = 128 bits → 4 times larger (Statement I correct). IP address = logical location on a network; MAC address = physical identity of the device's network card (Statement II correct).
+35|8|Window = area on screen showing a program (IV); Icon = small picture representing a folder/program (I); Menu = list of options (II); Pointer = used to select options/icons (III). Remember WIMP = Window, Icon, Menu, Pointer.
+36|9|Producer gas is made by gasification of solid biomass/coal with limited (not zero) air at HIGH temperature. It can run IC engines, and its heating value depends on H₂, CO and CH₄. So A, C and E are true; B and D are false.
+37|9|The Convention on Biological Diversity (Rio Earth Summit, 1992) was conceived as a practical tool for translating the principles of Agenda 21 into reality.
+38|9|Water treatment sequence: Screening (removes floating solids) → Coagulation (alum added) → Sedimentation (flocs settle) → Filtration → Disinfection. Hence C, A, D, B.
+39|9|DDT is fat-soluble and water-insoluble, so it stays in fatty tissues and accumulates — biomagnifies up the food chain. R correctly explains A.
+40|9|MDGs (2000–2015, 8 goals) focused mainly on developing/poor countries. SDGs (2015–2030, 17 goals, 169 targets) are universal — for all countries. Both statements are correct.
+41|10|The Hunter Commission (1882), the first Indian Education Commission, recommended encouraging private enterprise in education with grants-in-aid and gradual withdrawal of the government from direct management.
+42|10|Punjab University (Lahore, 1882) was the 4th university of India, set up to reduce the burden on the University of Calcutta (1857), which had a huge jurisdiction.
+43|10|During the Second Five-Year Plan the UGC introduced the three-year degree course, improved libraries/laboratories and raised teachers' salaries. D and E are incorrect.
+44|10|Saha Institute of Nuclear Physics (1949), Lok Bharati (1953) and Gandhigram Rural Institute (1956) were set up in the Plan era. IISc (1909) and Raman Research Institute (1948) were earlier.
+45|10|Nalanda (5th century CE) attracted students from China, Korea, Tibet, Central Asia etc. It flourished for centuries until destroyed in 1193; it was not overshadowed immediately — Statement II is false.
+46|3|Passage-based: the passage says values are learnt at home, in school and in society, especially during the formative years (ages 5–16). Hence C and E.
+47|3|Passage-based: the passage stresses that value-based education is essential to build the nation of our dreams.
+48|3|Passage-based: parents and teachers together must carry out the integrated mission of education with a good value system at home and in school.
+49|3|Passage-based: a good examination system should recognise creativity and individuality and encourage new thinking; it should not encourage rote learning.
+50|3|Passage-based: the passage says schools should be more than centres of education, and youngsters form a large (not minimal) part of the population. Both statements are false.

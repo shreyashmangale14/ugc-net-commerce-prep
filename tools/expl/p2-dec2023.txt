@@ -1,0 +1,100 @@
+1|1|Niryat Bandhu Scheme (DGFT) mentors new and potential exporters through counselling, training and outreach programmes to help them enter international trade.
+2|8|Call to Action (CTA) = a marketing prompt designed to get an immediate response, e.g., "Buy now", "Sign up today".
+3|1|Piggybacking: a small exporter (rider) uses the established overseas distribution network of another firm (carrier) to sell its products.
+4|1|Under CPT (Carriage Paid To) the seller pays carriage to the named destination, but risk passes to the buyer on handing over to the first carrier; the buyer bears insurance, import clearance and duties. (CIP adds seller-paid insurance.)
+5|2|On retirement/death, continuing partners compensate the retiring partner for goodwill in their GAINING ratio (new share − old share). On admission, the sacrificing ratio is used.
+6|2|Going concern assumes the business will continue indefinitely, so long-lived assets are recorded at historical cost (less depreciation) rather than realisable value.
+7|2|Mr X paid only application money: 200 shares × ₹20 = ₹4,000. Share forfeiture account is credited with the amount actually received (excluding unpaid premium).
+8|2|XBRL (eXtensible Business Reporting Language) is the open international standard for digital business reporting, mandated by MCA for filing financial statements.
+9|3|Empirical studies show that in the real world the substitution effect is usually much larger than the income effect (because most goods form a small part of the budget), which is why demand curves slope downward.
+10|3|High capital investment and specialised inputs are an entry barrier that creates both oligopoly and monopoly.
+11|3|Third-degree price discrimination needs monopoly power, separable markets and different elasticities. It is common in services (cinema, railways, electricity), not mainly in manufacturing.
+12|3|MRTS of labour for capital = amount of capital the firm can give up for one more unit of labour while staying on the same isoquant; it diminishes along a convex isoquant.
+13|4|Static trade-off theory: a firm borrows until the marginal tax benefit of debt equals the marginal expected cost of financial distress/bankruptcy.
+14|4|Pac-Man defence: the target company turns around and bids for the shares of the bidder. Greenmail = buying back shares at a premium; poison pill = making the target unattractive; golden parachute = big exit payments to managers.
+15|4|Walter: P = [D + (r/k)(E − D)]/k. D = 40% × 4 = 1.6; E − D = 2.4. P = [1.6 + (0.16/0.12) × 2.4]/0.12 = (1.6 + 3.2)/0.12 = ₹40.
+16|4|A forward hedge (locking the rate with a forward contract) protects the home-currency value of a foreign-currency-denominated transaction (as per key).
+17|5|A discrete probability distribution assigns a probability to each possible value of the random variable (and the probabilities add up to 1).
+18|5|Area to the right of Z = 1 is 0.5 − 0.3413 = 0.1587, so the firm is among the highest 15.87% of firms.
+19|5|F = MS between/MS within. Both are variances (sums of squares), which can never be negative — so F is never negative.
+20|5|P(Male ∪ Smoker) = P(M) + P(S) − P(M ∩ S) = 0.57 + 0.22 − 0.12 = 0.67.
+21|6|Trust in a mentor reflects competence, consistency, communication ability and readiness to share control.
+22|6|Job context = the environment of the job — physical working conditions, schedule, incentives, social interaction. Job content = tasks and duties.
+23|6|Collectivism: relations are moral, relationships precede tasks, harmony valued. Independent individual opinions describe individualism (Hofstede).
+24|6|Moving from a tall hierarchy to a flat, team-based structure pushes decision-making down — decentralisation.
+25|8|Firms use intermediaries (middlemen) when they lack resources for direct marketing or when intermediaries are more efficient at reaching markets.
+26|7|The Shah Committee (A.C. Shah, 1992) recommended a regulatory framework for NBFCs. (Raj, 1975 and Chakravarty, 1985 dealt with other issues; Vaghul, 1987 with the money market.)
+27|6|Kohlberg's stages of moral development: pre-conventional → conventional → post-conventional (principled).
+28|7|Universal access to financial services promotes financial inclusion. Poor service, high transaction costs and lack of trust are barriers.
+29|7|RuPay (2012) is India's domestic card network developed by NPCI (also UPI, IMPS, NACH, BHIM). Paytm and BharatPe are private fintechs; Mastercard is a US network.
+30|8|Lead-generation methods: referrals, networking, cold calls, trade shows, databases. Coupons are a sales-promotion tool, not a lead-generation method.
+31|8|Economic-Value-to-Customer (perceived-value) pricing considers the buyer's image of product performance, channel deliverables, warranty, support and soft attributes like reputation and trust.
+32|8|Customer Lifetime Value (CLV) = present value of the stream of future profits a customer generates over a lifetime relationship.
+33|10|Services by a 12AB trust relating to yoga (advancement of religion/spirituality/yoga) and coaching in recreational/sports activities are exempt. Skill development for persons over 65 is not specifically exempt → GST is payable on it (as per key).
+34|9|Sec 192: a properly appointed sub-agent is responsible to the agent, not to the principal — there is NO privity of contract between the principal and the sub-agent (except for fraud/wilful wrong).
+35|9|Sec 27, Competition Act: CCI may impose a penalty up to 10% of the average turnover for the last three preceding financial years (for cartels, up to 3 × profit or 10% of turnover, whichever is higher).
+36|9|Doctrine of Indoor Management (Royal British Bank v. Turquand) is the exception to constructive notice: outsiders may assume internal procedures have been complied with.
+37|10|Updated return u/s 139(8A) (Finance Act 2022) could be filed within 24 months from the end of the relevant AY (extended to 48 months by Finance Act 2025).
+38|10|Mr X has substantial interest (≥ 20% voting power), so Mrs X's salary from ABC Ltd is clubbed in his income (s.64(1)(ii)). Salary 2,40,000 − standard deduction 50,000 = 1,90,000. Mr X = 6,00,000 + 1,90,000 = 7,90,000; Mrs X = 3,00,000.
+39|10|Sec 206C(1F): TCS @ 1% on sale of a motor vehicle of value exceeding ₹10 lakh.
+40|10|Sec 16(ii) (only for Government employees): deduction = least of (a) 1/5 of basic salary, (b) ₹5,000, (c) entertainment allowance received.
+41|1|Dunning's eclectic (OLI) paradigm: Ownership, Location and Internalisation advantages together explain FDI.
+42|8|Channel power: coercive, reward and legal/legitimate powers are objective (based on rewards/contracts); expert and referent powers are subjective — key includes legal power with them.
+43|1|Under SAFTA, the Non-Least Developed Contracting States are India, Pakistan and Sri Lanka. Bangladesh, Bhutan, Nepal, Maldives and Afghanistan are LDCs.
+44|4|Investors focus on the debt-equity ratio (financial risk), P/E ratio (valuation) and dividend yield (return). Asset and debtor turnover are management efficiency ratios.
+45|2|Reducing price lowers revenue per unit → sales price variance unfavourable (A); 1000 more units → sales volume variance favourable (B); sales activity (volume) variance at standard price = 1000 × ₹80 = ₹80,000 favourable (D).
+46|2|CVP assumptions/limitations: constant selling price, linear costs with constant efficiency, constant sales mix and inventory levels. Margin of safety and profit obviously change with sales.
+47|3|Most innovations are incremental, involve commercial use of ideas, and carry high risk. Innovation is stimulated by strong domestic rivalry and clusters (Porter) — so d is false; innovations can be shown by isoquant shifts.
+48|3|Differential (incremental) analysis considers opportunity costs/economic profit and incremental & marginal costs. Sunk costs are irrelevant to decisions.
+49|1|Substitution between domestic and MNC goods has increased because of the information revolution (knowledge of foreign products) and very low transport costs.
+50|1|The impossible trinity (Mundell–Fleming): a country cannot simultaneously have a fixed exchange rate, independent monetary policy and free capital mobility — it can choose only two.
+51|1|Rupee weakens when import costs rise, the trade deficit widens and (as per key) with opening of rupee vostro accounts. Rupee trade settlement and rupee UPI abroad are meant to strengthen/internationalise the rupee.
+52|1|Triffin dilemma: a reserve-currency country faces conflict between domestic monetary policy and its external currency/foreign trade policy objectives (it must run deficits to supply the world with its currency).
+53|5|Tukey's five-number summary: minimum, first quartile (Q1), median, third quartile (Q3), maximum — the basis of a box plot. Mean is not included.
+54|6|Conflict avoidance is used for relationship conflicts and some content/process conflicts (as per key: a, c, e). The idea that conflict can be positive (b) is the interactionist view, not avoidance.
+55|5|Pre-experimental designs (no randomisation): one-shot (after-only) case study, one-group pretest–posttest, static group comparison. Pretest-posttest control group is a true experiment; quasi-experiments are separate.
+56|6|Kotter & Schlesinger tactics: education & communication, participation, facilitation & support, negotiation, manipulation/co-optation, coercion. Counselling DOES help; coercion is a last resort with costs.
+57|7|IMPS (NPCI, 2010) objectives: mobile as a channel to access accounts and remit funds, foundation for mobile banking, support RBI's digital-payment goals, and pay using the beneficiary's mobile number (MMID). It ENABLES (not restrains) a nationwide 24×7 system.
+58|7|RBI functions: bank of issue, banker to Government, bankers' bank & lender of last resort, controller of credit, custodian of forex reserves, regulator. Fiscal policy is made by the Government (Ministry of Finance).
+59|8|PLC assumptions (Kotler): products have a limited life; sales pass through distinct stages with different challenges; profits rise and fall; different strategies are needed at each stage.
+60|8|Emotional appeals rest on three ideas: consumers ignore most ads, rational appeals generally go unnoticed, and emotional appeals capture attention and build attachment.
+61|10|Special-category states with ₹10 lakh threshold (for goods and services): Manipur, Mizoram, Nagaland, Tripura. States with ₹20 lakh threshold for all suppliers include Arunachal Pradesh, Meghalaya, Sikkim (as per key).
+62|9|Partners of an LLP can be individuals (resident or not) or bodies corporate — companies (including foreign companies) and LLPs. A corporation sole or co-operative society cannot be a partner (as per key).
+63|9|Trademark spectrum: generic, descriptive, suggestive, arbitrary and fanciful/invented. From the list: descriptive, generic and invented.
+64|10|Deemed dividend u/s 2(22): distribution of debentures/assets to shareholders (b — on reduction of capital to the extent of accumulated profits; c — debentures), and loans/advances by a closely-held company to substantial shareholders (e). Buy-back is excluded (now taxed differently); loans in ordinary course of money-lending business are excluded.
+65|10|Sec 64(1A): a minor's income is clubbed with the parent, except income from manual work or skill/talent (sports earnings). So interest on gifted deposits (c) and lottery winnings (e) are clubbed. Spouse's own professional/ salary income is not clubbed.
+66|1|FDI policy: trading in Transferable Development Rights — prohibited; multi-brand retail — 51% (government route); satellites — 100% (now liberalised); petroleum refining by PSUs — 49% automatic.
+67|2|ABC hierarchy: unit level → direct material & labour (ii); batch level → material handling, set-ups (iv); product level → patents, trademarks, design (i); facility level → plant depreciation & maintenance (iii).
+68|3|Veblen effect → conspicuous consumption (i); snob effect → negative network externality (iii); bandwagon effect → positive network externality (iv); substitution effect → change in relative price (ii).
+69|4|Coupon rate = annual coupon/face value (iv); YTM = market required rate on the bond (i); interest-rate risk = from fluctuating interest rates (iii); current yield = annual coupon/current price (ii).
+70|5|Cooper & Schindler descriptors: time dimension → cross-sectional/longitudinal (iv); purpose → descriptive/causal (iii); topical scope → statistical/case study (ii); degree of crystallisation → exploratory/formal (i).
+71|6|Kurt Lewin → unfreezing–moving–refreezing; Fiedler → position power, task structure, leader–member relations; Fayol → authority & responsibility, unity of command, scalar chain; McClelland → needs for power, affiliation, achievement.
+72|7|NPS (Tier I) asset classes: E = equity (F&O stocks), C = corporate bonds rated ≥ A, G = government securities & SDLs, A = alternative assets (REITs, InvITs, AIFs).
+73|8|Target compatibility = company's ability to create superior customer value (ii); tactical targeting = ways to reach strategically important customers (iv); target attractiveness = segment's ability to create value for the company (i); strategic targeting = customising offerings to needs (iii).
+74|9|Breach of promise to marry → vindictive/exemplary damages (iv); part performance → quantum meruit (iii); absolving from all obligations → rescission (ii); enforcing a negative term → injunction (i).
+75|10|Exemptions: s.54B — agricultural land; s.54 — residential house; s.54EC — land/building (invest in specified bonds); s.54D — compulsory acquisition of land & building of an industrial undertaking.
+76|1|GATT rounds: Geneva (1947) → Annecy (1949) → Torquay (1950–51) → Geneva → Dillon → Kennedy (1964–67) → Tokyo (1973–79) → Uruguay (1986–94) → Doha (2001–). C, D, A, E, B.
+77|7|Book building: appoint merchant banker (book runner) & syndicate → file red herring prospectus with SEBI → generate demand and run the order book → determine the price (price discovery) → allotment & listing.
+78|3|Dominant-firm price leadership: the dominant firm sets the price that maximises its profit → small firms can sell all they want at that price → dominant firm fills the rest of the market → it acts as the residual supplier → small firms behave as price takers. C, A, E, B, D.
+79|1|Evolution of the global monetary system (as per key): increased trade with limited capital flows (gold standard) → protectionism & nationalism (inter-war) → expanded open economies → industrial economies open while emerging nations open slowly (Bretton Woods/after) → capital flows drive development (today).
+80|5|Steps of a well-planned experiment: select relevant variables → specify treatment levels → control the environment/extraneous factors → choose an experimental design → assign subjects & pilot test → conduct.
+81|6|Tuckman: Forming (eager, anxious) → Storming (confront differences, anger) → Norming (less dissatisfied, belonging) → Performing (interdependence, problem solving) → Adjourning (upset, depressed). A, D, C, E, B.
+82|7|By year of formation (as per key): Saurashtra Gramin Bank → Arunachal Pradesh Rural Bank → Madhyanchal Gramin Bank → Rajasthan Marudhara Gramin Bank → Telangana Gramin Bank (formed after Telangana state in 2014).
+83|8|Kotler's service differentiators, in the logical sequence of a purchase: ease of ordering → delivery (speed, timing) → installation → customer training & consulting → maintenance & repair → returns.
+84|9|CCI combination inquiry (Sec 29): show-cause notice to parties → call for DG report → direct parties to publish details → invite objections from affected persons → call for additional information. E, A, C, B, D.
+85|10|TDS rates FY 2023-24: contractor (individual) 194C = 1%; call-centre professional/technical fees 194J = 2%; rent by individual u/s 194-IB = 5%; dividend 194 = 10%; horse-race winnings 194BB = 30%. Ascending: d, e, a, c, b.
+86|9|A is wrong: a person merely associated in a professional capacity (lawyer, accountant) is not a promoter. R is the correct definition (Twycross v. Grant).
+87|6|High self-esteem people are confident, less influenceable and effective in networking because self-esteem shapes behaviour and they experience fewer negative emotions. R explains A.
+88|7|Ordinary T-bills are marketable and issued to the public/FIs. Ad hoc T-bills (discontinued in 1997) were issued only to RBI to replenish cash, against which RBI could issue currency. Both true.
+89|8|Consumers choose channels by shopping goals, price, assortment and convenience, which is why some won't trade up or trade down between retail formats. R explains A.
+90|5|Statement I is true — t has fatter tails, so its critical value exceeds z. Statement II is false — as n (df) increases, t critical value DECREASES and approaches z.
+91|3|Passage-based: crises in economic modelling arise from aggregating billions of micro truths into one macro truth.
+92|3|Passage-based: economics defines how markets discover efficient prices (iv); the Great Depression taught better understanding of aggregate variables (i); macro variables = GDP, employment, inflation (ii); micro's pitfall = assuming rational humans and free information (iii).
+93|3|Passage-based: the major contributions of economics are explaining buyers' behaviour, firms' profit-maximisation and markets' discovery of efficient prices.
+94|3|Passage-based: both statements reflect the passage — macro models can only be back-tested on questionable data and macro variables cannot be tested by repeated experiments.
+95|3|Passage-based: improved models that capture both qualitative and quantitative factors drive more effective macro policy.
+96|4|Passage-based: the recent focus of PE/VC in India has been on value creation.
+97|4|Passage-based: responsible-investing principles have helped build an inclusive, equitable economy and earned the trust of global investors.
+98|4|Passage-based: Startup India, GST facilitation and Alternative Investment Funds made India attractive for investment.
+99|4|Passage-based: entrepreneurship is now accepted as a way of life and livelihood.
+100|4|Passage-based: R (society now celebrates startups and families support career changes) explains A (PE/VC has sparked a renaissance empowering young people).

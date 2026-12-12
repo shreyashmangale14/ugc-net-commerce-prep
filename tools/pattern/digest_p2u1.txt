@@ -1,0 +1,1406 @@
+UNIT p2u1 — 281 PYQs. Formats: {"A-R":26,"DIRECT":179,"ORDER":9,"MATCH":49,"NUMERIC":8,"MULTI-STATEMENT":3,"TWO-STATEMENT":7}
+
+[ORDER] (Dec 2025) Arrange the following institutions as per their year of establishment in ascending order : / A. NAFTA / B. EU / C. ASEAN / D. UNCTAD / Choose the correct answer from the options given below :
+   OPTIONS: 1) A, B, C, D  2) D, A, C, B  3) D, C, B, A  4) B, C, A, D
+   ANSWER: (3) D, C, B, A
+   WHY: UNCTAD 1964 → ASEAN 1967 → EU 1993 (Maastricht) → NAFTA 1994. Order D, C, B, A.
+
+[ORDER] (Jun 2025) Arrange the following theories of international trade in chronological order (old to new): / A. Mercantilism Theory / B. Comparative Advantage Theory / C. Product Life Cycle Theory / D. Heckscher-Ohlin Theory / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D  2) A, B, D, C  3) C, B, A, D  4) B, A, C, D
+   ANSWER: (2) A, B, D, C
+   WHY: Mercantilism (16th–18th C.) → Comparative advantage (Ricardo, 1817) → Heckscher–Ohlin (1919/1933) → Product Life Cycle theory (Vernon, 1966). A, B, D, C.
+
+[ORDER] (Jun 2025) Arrange the following in chronological order of their establishment (Old to New): / A. NAFTA / B. European Union / C. SAARC / D. ASEAN / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D  2) B, A, D, C  3) D, C, B, A  4) C, D, A, B
+   ANSWER: (3) D, C, B, A
+   WHY: ASEAN 1967 → SAARC 1985 → EU 1993 → NAFTA 1994. D, C, B, A.
+
+[ORDER] (Jun 2024) In international trade, factoring is widely used in short-term transactions as a continuous arrangement. Arrange the steps of export factoring operations in sequence - / A. The export factor transfers the invoice to the import factor, who, in return, assumes credit risk and undertakes administration of receivable. / B. The export factor pays cash in advance to the exporter against receivables until the payment is received from the importer. / C. The importer and exporter enter into a sales contract and agree on the terms of sale. / D. The import factor presents invoice to importer, take payment and pays to the export factor. / E. The exporter ships the goods to the importer and submits the i
+   OPTIONS: 1) E, A, B, D, C  2) E, B, A, D, C  3) C, B, E, D, A  4) C, E, B, A, D
+   ANSWER: (4) C, E, B, A, D
+   WHY: Export factoring: sales contract (C) → goods shipped, invoice to export factor (E) → export factor advances cash (B) → invoice transferred to import factor who assumes credit risk (A) → import factor collects and pays export factor (D).
+
+[ORDER] (Dec 2023) Arrange the following rounds for multilateral trade negotiations under GATT/WTO in a chronological order. / a. Kennedy / b. Doha / c. Annecy / d. Torquay / e. Tokyo / Choose the correct answer from the option given below:
+   OPTIONS: 1) C, D, A, E, B  2) D, C, E, A, B  3) B, A, E, C, D  4) B, E, A, D, C
+   ANSWER: (1) C, D, A, E, B
+   WHY: GATT rounds: Geneva (1947) → Annecy (1949) → Torquay (1950–51) → Geneva → Dillon → Kennedy (1964–67) → Tokyo (1973–79) → Uruguay (1986–94) → Doha (2001–). C, D, A, E, B.
+
+[ORDER] (Dec 2023) Sequentially arrange the following impacts of the evolving global monetary system on the economies. / a. Protectionism and nationalism / b. Capital flows driving economic development / c. Increased world trade with limited capital flows / d. Expanded open economies / e. Industrial economies increasingly open and emerging nations open slowly / Choose the correct answer from the option given below:
+   OPTIONS: 1) B, D, A, C, E  2) C, A, D, E, B  3) C, E, D, A, B  4) E, B, D, A, C
+   ANSWER: (2) C, A, D, E, B
+   WHY: Evolution of the global monetary system (as per key): increased trade with limited capital flows (gold standard) → protectionism & nationalism (inter-war) → expanded open economies → industrial economies open while emerging nations open slowly (Bretton Woods/a
+
+[ORDER] (Dec 2024) Arrange the following levels of economic integration in increasing order. / A. Political Union / B. Free Trade Area / C. Customs Union / D. Common Market / E. Economic Union / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, C, D, E, A  2) B, A, C, D, E  3) B, A, D, C, E  4) E, D, B, A, C
+   ANSWER: (1) B, C, D, E, A
+   WHY: Balassa's stages: Free Trade Area → Customs Union → Common Market → Economic Union → Political Union (total integration). B, C, D, E, A.
+
+[ORDER] (Dec 2014 · Paper II) The responsibility of the organization to the workers includes: / (i) The payment of fair wages / (ii) Arrangement of proper training and education of the workers / (iii) The installation of an efficient grievance handling system / (iv) Welfare of family members / (v) The provision of the best possible working conditions Identify the correct combination:
+   OPTIONS: 1) (i), (ii), (iii) and (v)  2) (ii), (iii), (iv) and (v)  3) (i), (ii), (iii) and (iv)  4) (i), (iii), (iv) and (v)
+   ANSWER: (1) (i), (ii), (iii) and (v)
+   WHY: A firm's social responsibility towards its workers covers fair wages, training, grievance handling and good working conditions. Welfare of the workers' family members is not a direct duty of the employer, so (iv) is left out.
+
+[ORDER] (Jun 2014 · Paper III) Indicate the right sequence of the stages of internationalisation: / (i) Multinational company / (ii) Global company / (iii) Transnational company / (iv) International company
+   OPTIONS: 1) (i), (iv), (ii), (iii)  2) (iv), (i), (iii), (ii)  3) (i), (iv), (iii), (ii)  4) (iv), (i), (ii), (iii)
+   ANSWER: (4) (iv), (i), (ii), (iii)
+   WHY: A firm usually moves from International (exports from home base) → Multinational (country-by-country adaptation) → Global (one standard world strategy) → Transnational (global efficiency plus local responsiveness).
+
+[MATCH] (Dec 2025) Match List - I with List - II. / List - I / A. Greenfield Investment / B. Foreign Portfolio Investment / C. Forward Vertical FDI / D. Brownfield Investment / List - II / I. Direct Investment overseas aimed to sell the output of a firm’s domestic production process / II. Overseas investment to acquire existing facilities / III. Overseas investment to create new facilities from the ground up / IV. Investment in foreign financial instruments such as foreign stock, government bonds etc. / Choose the correct answer from the options given below :
+   OPTIONS: 1) A-III, B-IV, C-II, D-I  2) A-I, B-II, C-III, D-IV  3) A-IV, B-III, C-I, D-II  4) A-III, B-IV, C-I, D-II
+   ANSWER: (4) A-III, B-IV, C-I, D-II
+   WHY: Greenfield = new facilities from scratch (III); FPI = foreign stocks/bonds (IV); Forward vertical FDI = investing abroad to sell output of domestic production (I); Brownfield = acquiring existing facilities (II).
+
+[MATCH] (Jun 2025) Match the List–I with / List–II: / List–I (BOP) / A. Balance of payment – current A/C / B. Balance of payment – capital A/C / C. Balance of Trade / D. Balancing item / List–II (Concept) / I. Inflow and outflow of capital / II. International Transactions of goods and services / III. Import and export of goods only / IV. Entry for net errors and omissions / Choose the correct answer from the options given below:
+   OPTIONS: 1) A–I, B–II, C–III, D–IV  2) A–III, B–II, C–IV, D–I  3) A–IV, B–III, C–I, D–II  4) A–II, B–I, C–III, D–IV
+   ANSWER: (4) A–II, B–I, C–III, D–IV
+   WHY: Current account = transactions in goods & services (and transfers) (II); capital account = capital inflows/outflows (I); balance of trade = exports & imports of goods only (III); balancing item = errors & omissions (IV).
+
+[MATCH] (Jun 2025) Match the List–I with / List–II: / List–I (Trade Tariff) / A. Specific Tariff / B. Ad valorem Tariff / C. Compound Tariff / D. Variable Tariff / List–II (Explanation) / I. Fixed percentage of the value of the commodity / II. Fixed amount of money per unit / III. Duty fixed to bring the price of imported commodity to the level of domestic support price / IV. Combination of Ad valorem and Specific Tariff / Choose the correct answer from the options given below:
+   OPTIONS: 1) A–I, B–II, C–III, D–IV  2) A–II, B–I, C–IV, D–III  3) A–III, B–IV, C–II, D–I  4) A–IV, B–III, C–II, D–I
+   ANSWER: (2) A–II, B–I, C–IV, D–III
+   WHY: Specific tariff = fixed amount per unit (II); ad valorem = % of value (I); compound = mix of both (IV); variable tariff = duty adjusted to bring import price to domestic support price (III).
+
+[MATCH] (Jun 2024) Match the List-I with / List-II / LIST I (Trade Agreement Types) / A. Early Harvest Scheme (EHS) / B. Comprehensive Economic Partnership Agreement (CEPA) / C. Preferential Trade Agreement / D. Free Trade Agreement / LIST II (Description) / I. Two or more parties give right of entry to certain products by reducing duties on an agreed number in tariff lines / II. In which two or more countries agree to provide trade terms, tarrif concession to partner countries / III. A Precursor of CECA, thus a step towards enhanced engagement and confidence building / IV. Looks into the regulatory aspect of trade and encompasses an agreement on customs, competition & IPR / Choose the correct answer from the 
+   OPTIONS: 1) A- III, B- IV, C- I, D-II  2) A- IV, B- III, C- II, D-I  3) A- I, B- III, C- II, D-IV  4) A- II, B- I, C- IV, D-III
+   ANSWER: (1) A- III, B- IV, C- I, D-II
+   WHY: Early Harvest Scheme = precursor to a CECA/FTA, confidence building (III); CEPA = covers regulatory aspects (customs, competition, IPR) besides trade (IV); PTA = reduce duties on an agreed list of tariff lines (I); FTA = tariff concessions on most trade among 
+
+[MATCH] (Jun 2024) Match the List-I with / List-II / LIST I (Theories of International Investment) / A. Eclectic Theory / B. Appropriability Theory / C. Market Imperfection Theory D Theory of Capital Movements / LIST II (Outline of Theory) / I. FDI occurs largely in oligopolistic industries rather than in industries operating under near perfect competition / II. Capital as an investment will move from countries where it is abundant to countries where itis scarce because the returns on investment opportunities are higher where capital is limited / III. The firm should be able to keep the benefits resulting from its innovation & Research for its exclusive use / IV. The framework follows three tiers-ownership, lo
+   OPTIONS: 1) A-IV, B-I, C-III, D-II  2) A-I, B-III, C-II, D-IV  3) A-III, B-IV, C-II, D-I  4) A-IV, B-III, C-I, D-II
+   ANSWER: (4) A-IV, B-III, C-I, D-II
+   WHY: Eclectic (Dunning's OLI) = ownership, location, internalisation (IV); appropriability (Magee) = firm keeps innovation benefits (III); market imperfection (Hymer, Kindleberger) = FDI in oligopolistic industries (I); capital movements theory = capital moves to w
+
+[MATCH] (Dec 2023) Match List I with / List II: / List I (Nature of Business Activity) / a. Trading in Transferable Development Rights (TDR) / b. Multi-Brand Retail Trading / c. Satellite (Establishment and Operations) / d. Petroleum Refining (by PSUs) / List II (FDI Permitted under Automatic Route) / i. 49% / ii. Prohibited / iii. 51% / iv. 100% / Choose the correct answer from the option given below:
+   OPTIONS: 1) a-iv, b-ii, c-iii, d-i  2) a-ii, b-iii, c-iv, d-i  3) a-i, b-iii, c-ii, d-iv  4) a-iv, b-ii, c-i, d-iii
+   ANSWER: (2) a-ii, b-iii, c-iv, d-i
+   WHY: FDI policy: trading in Transferable Development Rights — prohibited; multi-brand retail — 51% (government route); satellites — 100% (now liberalised); petroleum refining by PSUs — 49% automatic.
+
+[MATCH] (Jun 2023) Match the list I and II / List-I (A.T Kearney Globalization Index) / A. Economic Integration / B. Personal Integration / C. Technological Integration / D. Political Integration / List-II (Variables) / I. International Tourism and Travel / II. Internet Users / III. Foreign Direct Investment / IV. Ratification and multilateral treaties / Choose the correct answer from the option given below:
+   OPTIONS: 1) A-IV, B-III, C-II, D-I  2) A-III, B-I, C-II, D-IV  3) A-III, B-II, C-I, D-IV  4) A-IV, B-I, C-II, D-III
+   ANSWER: (2) A-III, B-I, C-II, D-IV
+   WHY: A.T. Kearney/Foreign Policy Globalization Index: economic integration → FDI; personal contact → international travel & tourism; technology → internet users; political engagement → treaties ratified.
+
+[MATCH] (Dec 2019) Math List I with / List II / List I / (a) Size of the market / (b) Demographic environment / (c) Export-oriented units / (d) Multinational corporations / List II / (i) Globalization of business / (ii) Foreign trade policy / (iii) Macro-environment / (iv) Non-economic environment / Choose the correct option from those given below: Codes
+   OPTIONS: 1) (a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)  2) (a)-(ii), (b)-(i), (c)-(iii), (d)-(iv)  3) (a)-(iv), (b)-(iii), (c)-(ii), (d)-(i)  4) (a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)
+   ANSWER: (4) (a)-(iii), (b)-(iv), (c)-(ii), (d)-(i)
+   WHY: Size of market → macro environment; demographic environment → non-economic environment; export-oriented units → foreign trade policy; MNCs → globalisation of business.
+
+[MATCH] (Dec 2024) Match the LIST-I with / LIST-II: / LIST-I (Concept) / A. Exchange Rate / B. Forward market / C. Arbitrage / D. Direct Quotation / LIST-II (Meaning) / I. It refers to the price of one unit of foreign currency in terms of some units of home currency / II. It is the process of making risk less profits by exploiting price differences of assets in different market. / III. Where transactions are entered into for settlement on a future date / IV. It is a price of one unit of a currency in terms of some units of another currency / Choose the correct answer from the following options:
+   OPTIONS: 1) A-IV, B-III, C-II, D-I  2) A-III, B-IV, C-II, D-I  3) A-I, B-II, C-III, D-IV  4) A-I, B-III, C-II, D-IV
+   ANSWER: (1) A-IV, B-III, C-II, D-I
+   WHY: Exchange rate = price of one currency in terms of another (IV); forward market = settlement on a future date (III); arbitrage = riskless profit from price differences (II); direct quote = foreign currency price in home currency units (I), e.g., $1 = ₹84.
+
+[MATCH] (Dec 2024) Match the LIST-I with / LIST-II / LIST-I (Theory) / A. Theory of Comparative Cost Advantage / B. Theory of Opportunity Cost / C. Theory of Factor Endowment / D. Theory of Absolute Advantage / LIST-II (Author(s)) / I. Heckseher & Ohlin / II. David Ricardo / III. Haberler / IV. Adam Smith / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-II, B-III, C-I, D-IV  2) A-II, B-III, C-IV, D-I  3) A-III, B-II, C-I, D-IV  4) A-IV, B-III, C-II, D-I
+   ANSWER: (1) A-II, B-III, C-I, D-IV
+   WHY: Comparative cost → David Ricardo; Opportunity cost → Gottfried Haberler; Factor endowment → Heckscher & Ohlin; Absolute advantage → Adam Smith.
+
+[MATCH] (Dec 2024) Match the LIST-I with / LIST-II / LIST-I (Institution) / A. UNCTAD / B. WTO / C. NAFTA / D. ASEAN / LIST-II (Year of Establishment) / I. 1967 / II. 1994 / III. 1964 / IV. 1995 / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-III, B-IV, C-II, D-I  3) A-I, B-III, C-IV, D-II  4) A-I, B-II, C-IV, D-III
+   ANSWER: (2) A-III, B-IV, C-II, D-I
+   WHY: UNCTAD 1964; WTO 1 Jan 1995; NAFTA 1994; ASEAN 1967.
+
+[MATCH] (Jun 2026) Match the LIST-I with / LIST-II / LIST-I / A. Conglomerate FDI / B. Efficiency-seeking FDI / C. Market-seeking FDI / D. Resource-seeking FDI / LIST-II / I. Direct investment overseas with sizeable market and growth in order to protect existing markets, counteract competitors, and to preclude rivals from gaining new markets. / II. Direct investment overseas so as to gain privileged access to resources vis-à-vis competitors. / III. Direct investment overseas so as to improve efficiency and/or seek advantages of process specialization or product rationalization. / IV. Direct investment overseas aimed at manufacturing products not manufactured by the firm in the home country. / Choose the correc
+   OPTIONS: 1) A-III, B-I, C-IV, D-II  2) A-III, B-IV, C-II, D-I  3) A-IV, B-III, C-I, D-II  4) A-IV, B-I, C-II, D-III
+   ANSWER: (3) A-IV, B-III, C-I, D-II
+   WHY: Conglomerate FDI = making abroad products the firm does not make at home (IV). Efficiency-seeking = gain process specialisation/product rationalisation (III). Market-seeking = invest in large, growing markets to protect them and block rivals (I). Resource-seek
+
+[MATCH] (Jun 2026) Match the LIST-I with / LIST-II / LIST-I / A. Ethnocentric Orientation / B. Polycentric Orientation / C. Regiocentric Orientation / D. Geocentric Orientation / LIST-II / I. Home-country centred approach / II. Host-country centred approach / III. World-centred approach / IV. Region-centred approach / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-II, B-III, C-I, D-IV  2) A-I, B-III, C-IV, D-II  3) A-I, B-II, C-IV, D-III  4) A-II, B-I, C-IV, D-III
+   ANSWER: (3) A-I, B-II, C-IV, D-III
+   WHY: EPRG framework (Perlmutter): Ethnocentric = home-country centred (I); Polycentric = host-country centred (II); Regiocentric = region-centred (IV); Geocentric = world-centred (III). Example: a firm using the same Indian ad everywhere is ethnocentric; one making
+
+[MATCH] (Sep 2026 RE) Match List - I with List - II. / List - I (EPRG Approach) / List - II (Core Orientation / Belief) / A. Ethnocentric Approach / I. The world is a single market; standardised global strategy / B. Polycentric Approach / II. Headquarters' practices are best; foreign markets are extension of home market / C. Regioncentric Approach / III. Each subsidiary develops its own local strategy based on regional integration / D. Geocentric Approach / IV. "Local is best"; subsidiaries operate autonomously to suit local conditions / Choose the correct answer from the options given below:
+   OPTIONS: 1) AII, BIV, CIII, DI  2) AI, BII, CIII, DIV  3) AII, BIII, CIV, DI  4) AIV, BII, CI, DIII
+   ANSWER: (1) AII, BIV, CIII, DI
+   WHY: EPRG (Perlmutter). Ethnocentric: home-country (HQ) practices are best; foreign markets are an extension of home (II). Polycentric: 'local is best'; subsidiaries act autonomously (IV). Regiocentric: strategy built around a region, e.g. one plan for all of South
+
+[MATCH] (Sep 2026 RE) Match List - I with List - II. / List - I (Type of FDI) / List - II (Description) / A. Horizontal FDI / I. Investment made to acquire an unrelated business abroad, overcoming barriers of foreign entry and new industry simultaneously / B. Forward Vertical FDI / II. Carrying out different types of activities abroad; bringing the company nearer to a market / C. Backward Vertical FDI / III. Doing the same activities abroad as at home / D. Conglomerate FDI / IV. Carrying out different types of activities abroad; integrating backwards towards raw materials / Choose the correct answer from the options given below :
+   OPTIONS: 1) A-III, B-II, C-IV, D-I  2) A-I, B-II, C-III, D-IV  3) A-III, B-IV, C-II, D-I  4) A-II, B-III, C-IV, D-I
+   ANSWER: (1) A-III, B-II, C-IV, D-I
+   WHY: Horizontal FDI = doing the same activity abroad as at home (III), e.g. a car maker building cars abroad. Forward vertical = moving closer to the market abroad, e.g. setting up distribution (II). Backward vertical = moving towards raw materials abroad (IV). Con
+
+[MATCH] (Dec 2014 · Paper II) Match / List-I (Act) with / List-II (Year): / List I: / (a) Industries (Development and Regulation) Act | / (b) Imports and Exports (Control) Act | / (c) Foreign Exchange Management Act | / (d) Factories Act / List II: / (i) 1947 | / (ii) 1948 | / (iii) 1951 | / (iv) 1999
+   OPTIONS: 1) a–i, b–iii, c–iv, d–ii  2) a–iii, b–i, c–ii, d–iv  3) a–iii, b–i, c–iv, d–ii  4) a–iii, b–iv, c–ii, d–i
+   ANSWER: (3) a–iii, b–i, c–iv, d–ii
+   WHY: IDRA 1951 (a–iii), Imports and Exports (Control) Act 1947 (b–i), FEMA 1999 (c–iv), Factories Act 1948 (d–ii). Now (FY 2025-26): the 1947 import-export Act was replaced by the Foreign Trade (Development and Regulation) Act, 1992.
+
+[MATCH] (Dec 2014 · Paper II) Match List-I with / List-II (Balance of Payments): / List I: / (a) Current Account | / (b) Capital Account | / (c) Unilateral Payments | / (d) Official Settlement Account / List II: / (i) Official Capital | / (ii) Reserves from foreign countries | / (iii) Reparations | / (iv) Visible Exports and Imports
+   OPTIONS: 1) a–i, b–iii, c–ii, d–iv  2) a–iv, b–i, c–ii, d–iii  3) a–iv, b–i, c–iii, d–ii  4) a–iii, b–ii, c–i, d–iv
+   ANSWER: (3) a–iv, b–i, c–iii, d–ii
+   WHY: The current account records visible trade (a–iv), and official capital flows go in the capital account (b–i). War reparations are one-way (unilateral) transfers (c–iii). The official settlement account shows changes in reserves (d–ii).
+
+[MATCH] (Dec 2014 · Paper II) Match / List-I (Scheme) with / List-II (Description): / List I: / (a) Vishesh Krishi Upaj Yojana | / (b) EPCG | / (c) DFRC | / (d) DEPB / List II: / (i) Scheme intended to reduce difficulties of exporters | / (ii) Duty Entitlement Pass Book | / (iii) To boost exports of fruits, vegetables, flowers, minor forest produce etc. | / (iv) Relating to import of duty free fuel
+   OPTIONS: 1) a–iv, b–i, c–ii, d–iii  2) a–iv, b–iii, c–i, d–ii  3) a–iii, b–iv, c–ii, d–i  4) a–iii, b–i, c–iv, d–ii
+   ANSWER: (4) a–iii, b–i, c–iv, d–ii
+   WHY: Two anchors decide it. VKUY boosted farm, horticulture and forest-produce exports (a–iii), and DEPB is literally the Duty Entitlement Pass Book (d–ii). Only code (D) has both, giving EPCG–i and DFRC–iv. Now (FY 2025-26): VKUY, DFRC and DEPB have been discontin
+
+[MATCH] (Dec 2014 · Paper III) Match / List-I (International Economic Group) with / List-II (Year of Establishment): / List I: / (a) European Union (EU) | / (b) European Free Trade Association (EFTA) | / (c) Caribbean Community (CARICOM) | / (d) South Asian Association for Regional Cooperation (SAARC) / List II: / (i) 1973 | / (ii) 1992 | / (iii) 1985 | / (iv) 1960
+   OPTIONS: 1) a–ii, b–iv, c–iii, d–i  2) a–ii, b–iv, c–i, d–iii  3) a–iv, b–ii, c–i, d–iii  4) a–iii, b–i, c–ii, d–iv
+   ANSWER: (2) a–ii, b–iv, c–i, d–iii
+   WHY: EU: Maastricht Treaty 1992 (a–ii). EFTA: 1960 (b–iv). CARICOM: 1973 (c–i). SAARC: 1985 (d–iii).
+
+[MATCH] (Dec 2015 · Paper III) Match the items of List-I with the items of / List-II and select the correct answer with the codes given below: / List-I: / (a) SAARC | / (b) ASEAN | / (c) EU | / (d) NAFTA / List-II: / (i) Philippines | / (ii) Canada | / (iii) Afghanistan | / (iv) Hungary
+   OPTIONS: 1) a–ii, b–iv, c–i, d–iii  2) a–iv, b–ii, c–i, d–iii  3) a–iii, b–i, c–iv, d–ii  4) a–iii, b–iv, c–ii, d–i
+   ANSWER: (3) a–iii, b–i, c–iv, d–ii
+   WHY: Afghanistan joined SAARC in 2007, the Philippines is a founder of ASEAN, Hungary has been in the EU since 2004, and Canada was in NAFTA. Now: NAFTA was replaced by the USMCA (CUSMA) on 1 July 2020.
+
+[MATCH] (Dec 2018) Match List I with List II. / List I: / (a) Rival firms | / (b) Technology | / (c) Improving quality | / (d) Ethics in business / List II: / (i) External environment | / (ii) Social and cultural environment | / (iii) Internal environment | / (iv) Global environment
+   OPTIONS: 1) a–ii, b–iii, c–iv, d–i  2) a–iv, b–i, c–ii, d–iii  3) a–i, b–ii, c–iii, d–iv  4) a–iii, b–i, c–iv, d–ii
+   ANSWER: (1) a–ii, b–iii, c–iv, d–i
+   WHY: The printed key pairs rival firms with the social and cultural environment, technology with the internal environment, improving quality with the global environment and ethics with the external environment. Note: this matching is weak. By textbook logic, rival 
+
+[MATCH] (Dec 2018) Match List I with List II. / List I: / (a) Balance of trade | / (b) Current account | / (c) Balance of payments | / (d) Capital account / List II: / (i) Imports and exports of goods and services and unilateral transfers | / (ii) Transactions leading to changes in the financial assets and liabilities of a country | / (iii) All economic transactions between a country's residents and residents of other countries | / (iv) Value of exports and imports of a country
+   OPTIONS: 1) a–iii, b–ii, c–iv, d–i  2) a–i, b–ii, c–iii, d–iv  3) a–iv, b–iii, c–ii, d–i  4) a–iv, b–i, c–iii, d–ii
+   ANSWER: (4) a–iv, b–i, c–iii, d–ii
+   WHY: Balance of trade is the value of exports minus imports. The current account adds services and unilateral transfers to trade. The BoP records all transactions with non-residents. The capital account records changes in financial assets and liabilities.
+
+[MATCH] (Dec 2018) Match List I with List II. / List I: / (a) Direct investment overseas aimed at manufacturing products not manufactured by the firm in the home country | / (b) Direct investment in a foreign country aimed to sell the output of the firm's domestic production | / (c) Direct investment overseas aimed at providing inputs for the firm's production process in the home country | / (d) Foreign firms investing in the country and taking control over its assets / List II: / (i) Inward FDI | / (ii) Backward vertical FDI | / (iii) Conglomerate FDI | / (iv) Forward vertical FDI
+   OPTIONS: 1) a–iv, b–iii, c–ii, d–i  2) a–iii, b–iv, c–ii, d–i  3) a–i, b–iv, c–ii, d–iii  4) a–iii, b–ii, c–i, d–iv
+   ANSWER: (2) a–iii, b–iv, c–ii, d–i
+   WHY: Making unrelated products abroad is conglomerate FDI. Investing abroad to sell home output (downstream) is forward vertical FDI. Investing abroad to secure inputs (upstream) is backward vertical FDI. Foreign firms taking control of local assets is inward FDI.
+
+[MATCH] (Jan 2017 · Paper II) Match List-I with List-II. / List I: / (a) Planning Commission | / (b) Competition Act | / (c) Adrian Cadbury Committee | / (d) Rangarajan Committee on Disinvestment in PSEs / List II: / (i) 1993 | / (ii) 2002 | / (iii) 1951 | / (iv) 1991
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iii, b–i, c–iv, d–ii  3) a–iii, b–ii, c–iv, d–i  4) a–iii, b–ii, c–i, d–iv
+   ANSWER: (3) a–iii, b–ii, c–iv, d–i
+   WHY: Planning Commission – 1951 (as printed; set up March 1950, First Plan 1951); Competition Act – 2002; Cadbury Committee – 1991 (report 1992); Rangarajan Committee on disinvestment – 1993.
+
+[MATCH] (Jan 2017 · Paper II) Match List-I with List-II. / List I: / (a) Absolute Cost Advantage Theory | / (b) Comparative Cost Advantage Theory | / (c) Factor Endowment Theory | / (d) Leontief Paradox / List II: / (i) Empirical evidence based on US export of labour-intensive goods challenging the factor endowment theory | / (ii) A country having a direct cost advantage in production of a product on account of greater efficiency | / (iii) A country should produce and export a commodity that primarily uses a factor abundantly available within the country | / (iv) A country should specialize in production and export of a commodity in which it possesses greatest relative advantage
+   OPTIONS: 1) a–ii, b–iv, c–iii, d–i  2) a–ii, b–iv, c–i, d–iii  3) a–ii, b–i, c–iii, d–iv  4) a–i, b–iv, c–iii, d–ii
+   ANSWER: (1) a–ii, b–iv, c–iii, d–i
+   WHY: Absolute (Smith) – direct cost advantage; comparative (Ricardo) – greatest relative advantage; Heckscher–Ohlin – use abundant factor; Leontief – capital-rich USA exported labour-intensive goods.
+
+[MATCH] (Jan 2017 · Paper II) Match List-I with List-II. / List I: / (a) Accommodating capital flow | / (b) Autonomous capital flow | / (c) SDR Allocation | / (d) Statistical discrepancy / List II: / (i) Creation of international reserve assets by the IMF and their allocation among member countries to improve international liquidity | / (ii) Estimate of foreign exchange flow on account of variations in collection of figures or unrecorded illegal transactions | / (iii) Inflow of foreign exchange to meet the BoP deficit, normally from the IMF | / (iv) Flow of loans/investments in normal course of business
+   OPTIONS: 1) a–i, b–ii, c–iv, d–iii  2) a–iii, b–iv, c–i, d–ii  3) a–iii, b–iv, c–ii, d–i  4) a–iii, b–i, c–ii, d–iv
+   ANSWER: (2) a–iii, b–iv, c–i, d–ii
+   WHY: Accommodating flows plug a BoP gap; autonomous flows happen for their own business reasons; SDRs are IMF-created reserve assets; errors and omissions (statistical discrepancy) balance the unrecorded gap.
+
+[MATCH] (Jan 2017 · Paper III) Match List-I with List-II. / List I: / (a) Indian Railways | / (b) Unit Trust of India | / (c) Bharat Heavy Electricals Limited / List II: / (i) Government Company | / (ii) Departmental Undertaking | / (iii) Statutory Corporation
+   OPTIONS: 1) a–i, b–ii, c–iii  2) a–ii, b–iii, c–i  3) a–ii, b–i, c–iii  4) a–iii, b–ii, c–i
+   ANSWER: (2) a–ii, b–iii, c–i
+   WHY: Railways is run directly by a ministry (departmental undertaking); UTI was created by the UTI Act, 1963 (statutory corporation); BHEL is registered under the Companies Act (government company).
+
+[MATCH] (Jan 2017 · Paper III) Match List-I with List-II. / List I: / (a) International Bank for Reconstruction and Development | / (b) International Finance Corporation | / (c) Asian Development Bank | / (d) Export-Import Bank of India / List II: / (i) 1945 | / (ii) 1956 | / (iii) 1966 | / (iv) 1981
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iv, b–iii, c–ii, d–i  3) a–i, b–iii, c–ii, d–iv  4) a–ii, b–i, c–iv, d–iii
+   ANSWER: (1) a–i, b–ii, c–iii, d–iv
+   WHY: IBRD 1945 (Bretton Woods, 1944), IFC 1956, ADB 1966, EXIM Bank 1981 – the dates simply run in order.
+
+[MATCH] (Jan 2017 · Paper III) Match List-I with / List-II relating to benefits and costs of economic integration. / List I: / (a) Trade creation | / (b) Trade diversion | / (c) Trade deflection | / (d) Polarisation forces / List II: / (i) Movement of production and resources in opposite directions | / (ii) Member country does not augment exports but simply shifts imports from a low-cost source to a high-cost source | / (iii) Shifting the locus of production from high-cost to low-cost centre within the union | / (iv) Goods produced in a third country entering a free trade area through a member with lower tariff
+   OPTIONS: 1) a–ii, b–iii, c–iv, d–i  2) a–ii, b–iv, c–i, d–iii  3) a–iii, b–i, c–iv, d–ii  4) a–iii, b–ii, c–i, d–iv
+   ANSWER: (3) a–iii, b–i, c–iv, d–ii
+   WHY: Trade creation = production moves to the cheaper member; trade deflection = third-country goods enter via the low-tariff member. The key pairs trade diversion with (i) and polarisation with (ii). Note: by textbook definitions, trade diversion fits (ii) (shift 
+
+[MATCH] (Jan 2017 · Paper III) Match / List-I (type of MNC) with / List-II (basic feature). / List I: / (a) Ethnocentric firms | / (b) Polycentric firms | / (c) Geocentric firms / List II: / (i) Maintain a balance between home and host market oriented policy | / (ii) Seldom distinguish between domestic and global operation policies | / (iii) Follow a host market policy
+   OPTIONS: 1) a–iii, b–i, c–ii  2) a–iii, b–ii, c–i  3) a–ii, b–iii, c–i  4) a–ii, b–i, c–iii
+   ANSWER: (3) a–ii, b–iii, c–i
+   WHY: Ethnocentric firms apply home-country policies everywhere; polycentric firms adapt to each host market; geocentric firms take a balanced global view.
+
+[MATCH] (Jul 2016 · Paper II) Match the items of List I with / List II and indicate the correct code: / List I: / (a) Fiscal Policy | / (b) Technology Policy | / (c) Macro-Economic Policy | / (d) Monetary Policy / List II: / (i) Mitigation of natural hazards | / (ii) Balance of Payment | / (iii) Fiscal Federalism | / (iv) Inflation
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iii, b–i, c–ii, d–iv  3) a–iv, b–iii, c–i, d–ii  4) a–ii, b–i, c–iv, d–iii
+   ANSWER: (2) a–iii, b–i, c–ii, d–iv
+   WHY: Fiscal policy (taxes and spending shared between Centre and States) links to fiscal federalism; technology policy covers tools for mitigating natural hazards; overall macro policy targets external balance (BoP); monetary policy's main target is inflation.
+
+[MATCH] (Jul 2016 · Paper II) Match the items of List I with List II with regard to Balance of Payments equilibrium: / List I: / (a) Exchange control | / (b) Trade policy measure | / (c) Expenditure reducing policy | / (d) Expenditure switching policy / List II: / (i) Exporters surrender foreign exchange to the central bank | / (ii) Bank rate raised by the central bank | / (iii) Reduction in foreign exchange rate | / (iv) Enhancing exports by granting subsidies
+   OPTIONS: 1) a–i, b–iv, c–ii, d–iii  2) a–i, b–ii, c–iii, d–iv  3) a–iii, b–ii, c–iv, d–i  4) a–iv, b–iii, c–ii, d–i
+   ANSWER: (1) a–i, b–iv, c–ii, d–iii
+   WHY: Exchange control makes exporters surrender forex (i); export subsidies are a trade measure (iv); raising bank rate cuts spending (expenditure reducing, ii); changing the exchange rate (devaluation) switches spending from imports to home goods (iii).
+
+[MATCH] (Jul 2016 · Paper III) Match the items of Column I with Column II: Column I: / (a) Exchange control | / (b) Price control | / (c) Import control | / (d) Legislative control Column II: / (i) Adverse BOP | / (ii) Domestic firms | / (iii) Mass consumption product | / (iv) Industrial location
+   OPTIONS: 1) a–ii, b–i, c–iii, d–iv  2) a–iv, b–ii, c–iii, d–i  3) a–iii, b–ii, c–i, d–iv  4) a–ii, b–iii, c–i, d–iv
+   ANSWER: (4) a–ii, b–iii, c–i, d–iv
+   WHY: Exchange control regulates domestic firms' use of foreign exchange (ii); price control is applied to mass consumption goods (iii); import control is used to correct an adverse BoP (i); legislative control (licensing) decided industrial location (iv).
+
+[MATCH] (Jul 2016 · Paper III) Match the items of List I with List II with regard to the International Monetary Fund's various schemes: / List I: / (a) Extended Fund Facility (EFF) | / (b) Stand-by Arrangements | / (c) Supplemental Reserve Facility (SRF) | / (d) Poverty Reduction and Growth Facility (PRGF) / List II: / (i) Repayment period 4 to 10 years | / (ii) Repayment period 3 to 5 years | / (iii) Repayment period 2 to 5 years | / (iv) Repayment period 10 years
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iv, b–iii, c–ii, d–i  3) a–iv, b–ii, c–iii, d–i  4) a–i, b–iv, c–ii, d–iii
+   ANSWER: (1) a–i, b–ii, c–iii, d–iv
+   WHY: EFF supports medium-term structural reform with the longest normal repayment (about 4-10 years); Stand-by Arrangements are short-term BoP help (about 3-5 years); SRF was for sudden crises with shorter repayment; PRGF was concessional lending to poor countries 
+
+[MATCH] (Jul 2018) Match the items of List-II with the items of / List-I relating to liberalisation of agricultural trade. / List I: / (a) Tariffication | / (b) Prohibited subsidies | / (c) Actionable subsidies | / (d) Non-actionable subsidies / List II: / (i) They have demonstrably adverse effects on other member countries | / (ii) They act on goods which are contingent upon export performance | / (iii) Replacement of existing non-tariff restrictions | / (iv) For industrial research in disadvantaged regions
+   OPTIONS: 1) a–ii, b–iii, c–i, d–iv  2) a–iv, b–i, c–ii, d–iii  3) a–iii, b–ii, c–i, d–iv  4) a–ii, b–iv, c–iii, d–i
+   ANSWER: (3) a–iii, b–ii, c–i, d–iv
+   WHY: Tariffication converts non-tariff barriers into tariffs (iii); prohibited (red) subsidies are tied to export performance (ii); actionable (amber) subsidies are those shown to harm other members (i); non-actionable (green) subsidies covered research and regiona
+
+[MATCH] (Jul 2018) Match the items of List-II with the items of / List-I relating to WTO impact. / List I: / (a) NAMA | / (b) GATS | / (c) TRIMs | / (d) TRIPs / List II: / (i) Liberalisation of international investments | / (ii) Includes industrial goods, textile, jewellery, fish and fisheries product manufacturing industries | / (iii) Liberalisation of trade in goods and services | / (iv) Provides monopoly power to owners of intellectual property
+   OPTIONS: 1) a–ii, b–i, c–iv, d–iii  2) a–iv, b–ii, c–iii, d–i  3) a–ii, b–iii, c–i, d–iv  4) a–iii, b–ii, c–iv, d–i
+   ANSWER: (3) a–ii, b–iii, c–i, d–iv
+   WHY: NAMA (Non-Agricultural Market Access) covers industrial goods, textiles, jewellery and fish products (ii); GATS liberalises trade in services (iii); TRIMs deals with trade-related investment measures (i); TRIPs gives exclusive rights to IP owners (iv).
+
+[MATCH] (Jul 2018) Match the items of List-II with the items of List-I. The items relate to International Trade Theories. / List I: / (a) Comparative Cost Theory | / (b) Opportunity Cost Theory | / (c) Factor Endowment Theory | / (d) Absolute Cost Theory / List II: / (i) Adam Smith | / (ii) Gottfried Haberler | / (iii) David Ricardo | / (iv) Eli Heckscher and Bertil Ohlin
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iii, b–ii, c–iv, d–i  3) a–iv, b–iii, c–ii, d–i  4) a–i, b–iv, c–iii, d–ii
+   ANSWER: (2) a–iii, b–ii, c–iv, d–i
+   WHY: Ricardo gave comparative cost (iii), Haberler restated it as opportunity cost (ii), Heckscher-Ohlin gave factor endowment (iv), and Adam Smith gave absolute advantage (i).
+
+[MATCH] (Jun 2014 · Paper II) Match the items given in / List-I and List-II. / List I: / (a) Economic liberalisation | / (b) Outsourcing | / (c) Corporate frauds | / (d) Second generation reforms / List II: / (i) IT-enabled services | / (ii) SFIO | / (iii) Macro economic stability | / (iv) Increased competition
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–i, b–iii, c–ii, d–iv  3) a–ii, b–iii, c–iv, d–i  4) a–iv, b–i, c–ii, d–iii
+   ANSWER: (4) a–iv, b–i, c–ii, d–iii
+   WHY: Liberalisation opened markets, so competition increased (a–iv); outsourcing is the base of IT-enabled services/BPO (b–i); corporate frauds are probed by the Serious Fraud Investigation Office (c–ii); second-generation reforms aimed at lasting macro-economic st
+
+[MATCH] (Jun 2014 · Paper II) Match the items/terms given in List-I with those given in List-II. / List I: / (a) BIS | / (b) CERC | / (c) CACP | / (d) PCI / List II: / (i) Print media | / (ii) Minimum support price for agricultural products | / (iii) Quality of manufactured products | / (iv) Comparative product testing
+   OPTIONS: 1) a–iv, b–iii, c–ii, d–i  2) a–i, b–ii, c–iii, d–iv  3) a–iii, b–iv, c–ii, d–i  4) a–ii, b–iii, c–iv, d–i
+   ANSWER: (3) a–iii, b–iv, c–ii, d–i
+   WHY: BIS (Bureau of Indian Standards) certifies quality of manufactured goods (a–iii); CERC here is the Consumer Education and Research Centre, Ahmedabad, known for comparative product testing (b–iv); the Commission for Agricultural Costs and Prices recommends MSP 
+
+[MATCH] (Jun 2014 · Paper III) Match the items given in List-I with the most appropriate items in / List-II: / List I: / (a) UNCTAD | / (b) WTO | / (c) TRIMs | / (d) ITC / List II: / (i) Foreign investment | / (ii) Developing countries | / (iii) UNDP | / (iv) General Council
+   OPTIONS: 1) a–ii, b–iv, c–i, d–iii  2) a–iii, b–iv, c–i, d–ii  3) a–iv, b–ii, c–i, d–iii  4) a–iii, b–ii, c–i, d–iv
+   ANSWER: (1) a–ii, b–iv, c–i, d–iii
+   WHY: UNCTAD works for trade and development of developing countries (a–ii); the WTO is run day to day by its General Council (b–iv); TRIMs covers trade-related investment measures, i.e. foreign investment (c–i); the International Trade Centre runs technical-assista
+
+[MATCH] (Jun 2015 · Paper II) Match the items in List-I with the items in / List-II: / List I: / (a) Bretton Woods conference | / (b) Soft loan window | / (c) Geneva | / (d) Loan to private sector / List II: / (i) WTO | / (ii) World Bank | / (iii) IFC | / (iv) IDA
+   OPTIONS: 1) a–i, b–iii, c–ii, d–iv  2) a–iv, b–iii, c–ii, d–i  3) a–ii, b–iv, c–i, d–iii  4) a–iv, b–ii, c–iii, d–i
+   ANSWER: (3) a–ii, b–iv, c–i, d–iii
+   WHY: Bretton Woods (1944) created the World Bank (IBRD) and IMF (a–ii); IDA is the World Bank’s soft-loan window for the poorest countries (b–iv); the WTO is headquartered in Geneva (c–i); IFC lends to the private sector (d–iii).
+
+[MATCH] (Jun 2015 · Paper III) Match the items of List-I with items of / List-II: / List I: / (a) Carroll Model | / (b) Corlett–Hague Rule | / (c) Heckscher–Ohlin Theorem | / (d) Knut Wicksell’s Theory / List II: / (i) International trade | / (ii) Interest rate | / (iii) Principles of taxation | / (iv) Social responsibility of business
+   OPTIONS: 1) a–iv, b–iii, c–i, d–ii  2) a–iii, b–ii, c–i, d–iv  3) a–iii, b–i, c–ii, d–iv  4) a–ii, b–iii, c–i, d–iv
+   ANSWER: (1) a–iv, b–iii, c–i, d–ii
+   WHY: Carroll’s pyramid is a model of CSR (economic, legal, ethical, philanthropic). The Corlett–Hague rule is about optimal commodity taxation. Heckscher–Ohlin explains trade by factor endowments. Wicksell distinguished the natural and market rates of interest.
+
+[MATCH] (Jun 2019) Match List-I with / List-II: / List I: / (a) Fiscal, monetary and industrial policies | / (b) Social obligations towards several stakeholders | / (c) Consumers, shareholders, suppliers, creditors etc. | / (d) Moral principles that define right or wrong / List II: / (i) Social responsibilities | / (ii) Stakeholders/interest groups | / (iii) Business ethics | / (iv) Economic policies
+   OPTIONS: 1) a–iii, b–i, c–iv, d–ii  2) a–i, b–ii, c–iv, d–iii  3) a–ii, b–iv, c–iii, d–i  4) a–iv, b–i, c–ii, d–iii
+   ANSWER: (4) a–iv, b–i, c–ii, d–iii
+   WHY: Fiscal/monetary/industrial policies are economic policies; obligations to stakeholders are social responsibility; consumers, shareholders etc. are stakeholders; moral principles of right and wrong are business ethics.
+
+[MATCH] (Jun 2019) Match / List-I (Trade and finance institution) with / List-II (Headquarters): / List I: / (a) WTO | / (b) IMF | / (c) FAO | / (d) EU / List II: / (i) Brussels | / (ii) Geneva | / (iii) Washington | / (iv) Rome
+   OPTIONS: 1) a–ii, b–iii, c–iv, d–i  2) a–i, b–ii, c–iii, d–iv  3) a–iii, b–ii, c–i, d–iv  4) a–i, b–iii, c–ii, d–iv
+   ANSWER: (1) a–ii, b–iii, c–iv, d–i
+   WHY: WTO – Geneva; IMF – Washington DC; FAO – Rome; EU (Commission) – Brussels.
+
+[MATCH] (Nov 2017 · Paper II) Match items of List-I with / List-II relating to macro environment of business: / List I: / (a) Economic environment | / (b) Political and government environment | / (c) Socio-cultural environment | / (d) Demographic environment / List II: / (i) Ethical issues | / (ii) Trade and transport policies | / (iii) Economic stratification of population | / (iv) Judiciary powers
+   OPTIONS: 1) a–ii, b–iv, c–i, d–iii  2) a–i, b–iii, c–ii, d–iv  3) a–iv, b–ii, c–iii, d–i  4) a–iii, b–i, c–iv, d–ii
+   ANSWER: (1) a–ii, b–iv, c–i, d–iii
+   WHY: Trade and transport policies are part of the economic environment; judiciary powers belong to the political-government set-up; ethics is a socio-cultural matter; stratification (classes, income groups) of the population is demographic.
+
+[MATCH] (Nov 2017 · Paper II) Match the items of List-I with / List-II: / List I: / (a) Micro external environment | / (b) Macro external environment | / (c) Non-price competition | / (d) Desire competition / List II: / (i) Economic and political factors | / (ii) Competition among diverse products targeting disposable income of consumers | / (iii) Input suppliers | / (iv) Sponsoring of events like sports
+   OPTIONS: 1) a–iii, b–i, c–iv, d–ii  2) a–ii, b–iii, c–iv, d–i  3) a–iv, b–ii, c–iii, d–i  4) a–iv, b–i, c–ii, d–iii
+   ANSWER: (1) a–iii, b–i, c–iv, d–ii
+   WHY: Suppliers are a micro (task) environment actor; economic and political forces are macro. Sponsoring events is competing on something other than price, and desire competition is the fight between very different products for the same consumer's spending money.
+
+[MATCH] (Nov 2017 · Paper II) Match the IMF facilities (List-I) with year (List-II): / List I: / (a) Poverty Reduction and Growth Facility (PRGF) | / (b) Supplemental Reserve Facility (SRF) | / (c) Extended Fund Facility (EFF) / List II: / (i) 1997 | / (ii) 1974 | / (iii) 1999
+   OPTIONS: 1) a–iii, b–i, c–ii  2) a–iii, b–ii, c–i  3) a–ii, b–i, c–iii  4) a–i, b–iii, c–ii
+   ANSWER: (1) a–iii, b–i, c–ii
+   WHY: PRGF 1999 (replacing ESAF), SRF 1997 (Asian crisis), EFF 1974. Now: the SRF was abolished in 2009 and the PRGF was replaced in 2010 by the Extended Credit Facility under the PRGT; the EFF still exists.
+
+[MATCH] (Nov 2017 · Paper III) Match roles played by government in an economy (List-I) with examples (List-II): / List I: / (a) Regulatory role | / (b) Promotional role | / (c) Entrepreneurial role | / (d) Planning role / List II: / (i) Deciding timing and usage of resources | / (ii) Capital intensive projects of public sector | / (iii) Imposing of high import duty | / (iv) Measures to control and cover risk in priority sectors
+   OPTIONS: 1) a–iv, b–ii, c–i, d–iii  2) a–iii, b–i, c–iv, d–ii  3) a–iii, b–iv, c–ii, d–i  4) a–i, b–iii, c–iv, d–ii
+   ANSWER: (3) a–iii, b–iv, c–ii, d–i
+   WHY: High import duties regulate trade; covering risk in priority sectors promotes them; public sector projects show the state as entrepreneur; deciding timing and use of resources is planning.
+
+[MATCH] (Nov 2017 · Paper III) Match forms of economic integration (List-I with / List-II): / List I: / (a) It abolishes all restrictions on trade among the members | / (b) It not only eliminates all restrictions on trade among members but also adopts a uniform commercial policy against the non-members | / (c) It allows free movement of labour and capital within the common market | / (d) It achieves some degree of harmonization of national economic policies, through a common central bank, unified monetary and fiscal policy, etc. / List II: / (i) Common Market | / (ii) Economic Union | / (iii) Free Trade Area | / (iv) Customs Union
+   OPTIONS: 1) a–iv, b–ii, c–i, d–iii  2) a–iv, b–iii, c–i, d–ii  3) a–iii, b–iv, c–i, d–ii  4) a–ii, b–i, c–iv, d–iii
+   ANSWER: (3) a–iii, b–iv, c–i, d–ii
+   WHY: Balassa's stages: free trade area (no internal barriers) → customs union (plus common external tariff) → common market (plus free factor movement) → economic union (plus harmonised policies).
+
+[NUMERIC] (Jun 2024) India's export through online platforms in comparison to China in 2022-23 was-
+   OPTIONS: 1) 9%  2) 6%  3) 12%  4) 3%
+   ANSWER: (4) 3%
+   WHY: Passage-based: India's exports through online platforms were about 3% of China's in 2022-23.
+
+[NUMERIC] (Dec 2019) In which of the following years, the Bretton Woods Agreement was signed by the delegates from 44 nations which led to the establishment of the IMF?
+   OPTIONS: 1) 1940  2) 1952  3) 1944  4) 1957
+   ANSWER: (3) 1944
+   WHY: The Bretton Woods Agreement was signed in July 1944 by 44 nations, creating the IMF and IBRD.
+
+[NUMERIC] (Dec 2024) _____ is the result of the Bretton Woods Conference of nations held in 1944. 1. WTO 2. IMF 3. IBRD 4. ADB Select the correct answer using the codes given below.
+   OPTIONS: 1) 1 and 2  2) 2 and 3  3) 3 and 4  4) 1, 3 and 4
+   ANSWER: (2) 2 and 3
+   WHY: The Bretton Woods Conference (July 1944) created the IMF and the IBRD (World Bank). WTO came in 1995; ADB in 1966.
+
+[NUMERIC] (Dec 2014 · Paper II) Which among the following is not a correct combination?
+   OPTIONS: 1) Industrial Policy – 1948  2) Industrial Policy Statement – 1977  3) Industrial Policy Statement – 1980  4) Industrial Policy Statement – 1993
+   ANSWER: (4) Industrial Policy Statement – 1993
+   WHY: India's industrial policies came in 1948, 1956, 1977, 1980 and 1991. There was no Industrial Policy Statement in 1993.
+
+[NUMERIC] (Dec 2014 · Paper III) Identify the incorrect combination (Finance Commission – Constituted – Report Submitted – Chairman):
+   OPTIONS: 1) 1st – 1951 – 1953 – K.C. Neogi  2) 7th – 1977 – 1978 – J.M. Shelat  3) 11th – 1998 – 2000 – N.K.P. Salve  4) 13th – 2007 – 2009 – V.L. Kelkar
+   ANSWER: (3) 11th – 1998 – 2000 – N.K.P. Salve
+   WHY: The 11th Finance Commission was chaired by Prof. A.M. Khusro. N.K.P. Salve chaired the 9th. The other rows are correct.
+
+[NUMERIC] (Dec 2014 · Paper III) As per the South Asia Free Trade Agreement, 1993 of SAARC, the member countries have to bring their duties down to
+   OPTIONS: 1) 25 percent by 2006  2) 15 percent by 2006  3) 10 percent by 2007  4) 20 percent by 2007
+   ANSWER: (4) 20 percent by 2007
+   WHY: Under SAFTA's trade liberalisation programme, members first had to cut tariffs to 20% within about two years (by 2007–08), then to 0–5% in later phases. Note: the 1993 agreement was actually SAPTA (preferential); SAFTA was signed in 2004 and came into force in
+
+[NUMERIC] (Jan 2017 · Paper II) From which Five Year Plan has "Growth with Social Justice" received emphasis?
+   OPTIONS: 1) 5th  2) 6th  3) 7th  4) 10th
+   ANSWER: (1) 5th
+   WHY: The key links "growth with social justice" to the 5th Plan (1974–79), which focused on removal of poverty (Garibi Hatao) along with growth. Trap: the 9th Plan's theme was the similar-sounding "Growth with Social Justice and Equality".
+
+[NUMERIC] (Jul 2016 · Paper III) Sector-specific policy of the Government of India in case of B2B (e-commerce) is when:
+   OPTIONS: 1) FDI is up to 100%  2) FDI is up to 49%  3) FDI is up to 100% subject to the condition that divestment in favour of the Indian public to the tune of 20% is done within 5 years  4) FDI is up to 100% subject to the condition that divestment in favour of the Indian public to the tune of 26% is done within 10 years
+   ANSWER: (3) FDI is up to 100% subject to the condition that divestment in favour of the Indian public to the tune of 20% is done within 5 years
+   WHY: The key reflects an older condition attached to 100% FDI in B2B e-commerce (dilution of 20% to the Indian public within 5 years). Now (FY 2025-26): 100% FDI is allowed in B2B e-commerce under the automatic route with no such divestment condition.
+
+[A-R] (Dec 2025) Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R). / Assertion (A) : Heckscher and Ohlin developed a theory to explain the reasons for differences in relative commodity prices and competitive advantages between two nations. According to this theory, a nation will export the commodity whose production requires intensive use of the nation's relatively abundant and cheap factors and import the commodity whose production requires intensive use of the nation's scarce and expensive factors. / Reason (R) : Thus, a country with an abundance of cheap labour would import labour intensive products and export capital intensive goods and vice-versa.
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A)  2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)  3) (A) is correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (3) (A) is correct but (R) is not correct
+   WHY: A is the correct Heckscher–Ohlin (factor endowment) theory. R reverses it: a labour-abundant country would EXPORT labour-intensive goods and import capital-intensive goods.
+
+[A-R] (Jun 2023) Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason R. / Assertion A: By removing barriers between national markets, trading blocks create competition due to bigger trading area. / Reason R: Increased competition can lead to the closure of local industry and harm domestic consumption. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both A and R are correct and R is the correct explanation of A  2) Both A and R are correct but R is not the correct explanation of A  3) A is correct but R is not correct  4) A is not correct but R is correct
+   ANSWER: (3) A is correct but R is not correct
+   WHY: A is correct — trade blocs widen markets and increase competition. R as a negative effect is not generally true in this context (as per key, R is incorrect).
+
+[A-R] (Dec 2019) Given below are two statements – one is labelled as Assertion A and the other is labelled as Reason R. / Assertion A: Globalization refers to the free cross-border movement of goods, services, capital, information and people. / Reasons R: Countries are consistently evolving innovative marketing barriers that are WTO compatible. / In the light of the above stated two statements, choose the correct option from the choices given below:
+   OPTIONS: 1) Both A and R are true and R is the correct explanation of A  2) Both A and R are true and R is not the correct explanation of A  3) A is true, but R is false  4) A is false, but R is true
+   ANSWER: (2) Both A and R are true and R is not the correct explanation of A
+   WHY: A is a correct definition of globalisation. R is also true (countries create WTO-compatible non-tariff barriers) but it does not explain A.
+
+[A-R] (Dec 2014 · Paper III) Assertion (A): The industrial growth in India has been hampered by the burden of many controls and regulations. / Reason (R): The New Industrial Policy seeks to liberate the industry from the shackles of Licensing System.
+   OPTIONS: 1) Assertion (A) is correct, but Reason (R) is not correct.  2) Assertion (A) is correct and Reason (R) is right explanation of (A).  3) Both Assertion (A) and Reason (R) are correct.  4) Both Assertion (A) and Reason (R) are incorrect.
+   ANSWER: (1) Assertion (A) is correct, but Reason (R) is not correct.
+   WHY: The printed key treats only A as correct. A is the standard criticism of the licence-permit raj. Note: R describes the 1991 policy accurately too (it abolished licensing for most industries), so (C) looks more defensible, but the printed key says (A).
+
+[A-R] (Dec 2014 · Paper III) Assertion (A): The USA remains the world's largest FDI recipient country. / Reason (R): The global economic crisis of 2009, causes a reduction of global FDI flows took place to USA.
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A).  2) (A) is correct, but (R) is not correct.  3) Both (A) and (R) are incorrect.  4) Both (A) and (R) are correct, but (R) is not correct explanation of (A).
+   ANSWER: (1) Both (A) and (R) are correct and (R) is the correct explanation of (A).
+   WHY: UNCTAD's reports at the time showed the USA as the largest FDI recipient, and the 2008–09 crisis cut global FDI flows, including to the USA. The printed key treats R as explaining A. Note: a fall in flows doesn't really explain why the USA stays top, so (D) is
+
+[A-R] (Dec 2014 · Paper III) Assertion (A): The impact of depreciating Indian Rupee leads to less competition for Indian firms from imports. / Reason (R): The depreciating Indian Rupee results in downward pressure on inflation.
+   OPTIONS: 1) Both (A) and (R) are correct.  2) (A) is false, but (R) is correct.  3) Both (A) and (R) are false.  4) (A) is true, but (R) is false.
+   ANSWER: (4) (A) is true, but (R) is false.
+   WHY: A weaker rupee makes imports dearer, so domestic firms face less import competition (A true). But dearer imports, especially oil, push prices up, so depreciation adds upward pressure on inflation and R is false.
+
+[A-R] (Dec 2015 · Paper II) Assertion (A): Industrialization of an economy is considered synonymous with growth. Reasoning (R): The transfer of resources from agrarian to industrial may be capital or labour or both.
+   OPTIONS: 1) Both (A) and (R) are true and (R) is the correct explanation of (A)  2) Both (A) and (R) are true but (R) is not the correct explanation of (A)  3) (A) is true but (R) is false  4) (A) is false but (R) is true
+   ANSWER: (2) Both (A) and (R) are true but (R) is not the correct explanation of (A)
+   WHY: Industrialization is widely seen as the engine of growth, so (A) is true. (R) is also true, since capital, labour or both can shift from farming to industry, but it only describes how resources move; it does not explain why industrialization equals growth.
+
+[A-R] (Dec 2015 · Paper III) Assertion (A): In 1991 Government decided to allow all foreign investments to any industry without any restrictions. / Reason (R): Government has enhanced the investment limit of small scale industrial units.
+   OPTIONS: 1) Both (A) and (R) are true and (R) is the correct explanation of (A)  2) Both (A) and (R) are true but (R) is not the correct explanation of (A)  3) (A) is true but (R) is false  4) (A) is false but (R) is true
+   ANSWER: (4) (A) is false but (R) is true
+   WHY: The 1991 policy gave automatic approval to foreign investment only up to 51% in listed high-priority industries; it did not remove all restrictions, so (A) is false. The government did raise the investment ceiling for small scale units, so (R) is true.
+
+[A-R] (Dec 2015 · Paper III) Assertion (A): International business has grown in more recent years at a faster pace than global production. / Reason (R): Growth through trade has increased, but growth through foreign direct investment has not.
+   OPTIONS: 1) Both (A) and (R) are correct  2) (A) is correct but (R) is incorrect  3) (A) is incorrect but (R) is correct  4) Both (A) and (R) are incorrect
+   ANSWER: (2) (A) is correct but (R) is incorrect
+   WHY: World trade and investment have grown faster than world output, so (A) is correct. But FDI has also grown strongly, not just trade, so (R) is wrong.
+
+[A-R] (Dec 2018) Assertion (A): The multilateral trading system is an attempt by governments to make the business environment stable and predictable. / Reason (R): Promising not to raise trade barriers can be as important as lowering one, because the promise gives businesses a clearer view of their future market opportunities.
+   OPTIONS: 1) (A) is correct but (R) is incorrect  2) Both (A) and (R) are correct and (R) is the right explanation of (A)  3) Both (A) and (R) are correct but (R) is not the right explanation of (A)  4) Both (A) and (R) are incorrect
+   ANSWER: (2) Both (A) and (R) are correct and (R) is the right explanation of (A)
+   WHY: Under the WTO, members "bind" their tariff commitments. That promise not to raise barriers is what makes trade predictable for business, so R explains A.
+
+[A-R] (Jan 2017 · Paper II) Assertion (A): Corporate culture is generally considered as either closed and threatening or as open and participatory. / Reason (R): Corporate culture and style of functioning of top managers is an important factor for determining the internal environment of a company.
+   OPTIONS: 1) (A) is correct, but (R) is incorrect  2) Both (A) and (R) are correct and (R) is the correct explanation of (A)  3) Both (A) and (R) are correct, but (R) is not the correct explanation of (A)  4) (R) is correct, but (A) is incorrect
+   ANSWER: (2) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+   WHY: Culture is usually described on a closed/threatening vs open/participatory scale, and because culture and top-management style shape the internal environment, R explains why culture is classified this way. Both true, R explains A.
+
+[A-R] (Jan 2017 · Paper II) Assertion (A): Revenue from indirect taxes was the major source of tax revenue till tax reforms were taken during the nineties. / Reason (R): Traditionally India's tax regime relied heavily on indirect taxes including customs and excise.
+   OPTIONS: 1) (A) and (R) both are correct, but (R) is not the correct explanation of (A)  2) (A) is correct, but (R) is not correct  3) (A) and (R) both are correct and (R) is the correct explanation of (A)  4) (A) and (R) both are incorrect
+   ANSWER: (3) (A) and (R) both are correct and (R) is the correct explanation of (A)
+   WHY: Before the 1990s reforms, customs and excise brought in most tax revenue. That heavy reliance (R) is why indirect taxes were the main source (A).
+
+[A-R] (Jan 2017 · Paper III) Assertion (A): International Finance Corporation (IFC) contributes to increasing sustainable agriculture opportunities, improving health and education and increasing access to financing for microfinance and business clients. Reasoning (R): The IFC has focused on a set of development goals to ensure that its projects are expected to achieve the target.
+   OPTIONS: 1) Both (A) and (R) are correct, but (R) is not the correct explanation of (A)  2) Both (A) and (R) are correct and (R) is the correct explanation of (A)  3) (A) is correct but (R) is incorrect  4) Both (A) and (R) are incorrect
+   ANSWER: (2) Both (A) and (R) are correct and (R) is the correct explanation of (A)
+   WHY: IFC set itself development goals (agriculture, health and education, access to finance, etc.) and chooses projects to meet them, which is why it contributes to these areas. R explains A.
+
+[A-R] (Jul 2016 · Paper II) For the following statements of Assertion (A) and Reasoning (R), indicate the correct code: / Assertion (A): Liberalization means corporatisation of departmental undertakings and public undertakings. Reasoning (R): Freedom to public sector undertakings to access capital market.
+   OPTIONS: 1) Both (A) and (R) are true and (R) is the correct explanation of (A).  2) Both (A) and (R) are true but (R) is not a correct explanation of (A).  3) (A) is true but (R) is false.  4) (A) is false but (R) is true.
+   ANSWER: (1) Both (A) and (R) are true and (R) is the correct explanation of (A).
+   WHY: Liberalisation of the public sector meant turning departmental undertakings into companies (corporatisation) so they could work on commercial lines. Once they are companies, they can raise funds from the capital market, so (R) explains (A).
+
+[A-R] (Jul 2016 · Paper II) Assertion (A): Comparative cost theory is static in character. / Reason (R): Comparative cost theory is based on fixed supplies of factors of production.
+   OPTIONS: 1) (A) is correct, but (R) is incorrect.  2) (R) is correct, but (A) is incorrect.  3) (A) and (R) both are correct, but (R) is not the correct explanation of (A).  4) (A) and (R) both are correct and (R) is the correct explanation of (A).
+   ANSWER: (4) (A) and (R) both are correct and (R) is the correct explanation of (A).
+   WHY: Ricardo's comparative cost theory assumes fixed factor supplies, fixed technology and constant costs, so it looks at a single point in time and cannot handle growth or change. That assumption is why it is called static.
+
+[A-R] (Jul 2016 · Paper III) Assertion (A): Under FEMA, the receiver of laundered money is to be made culpable, instead of the sender/distributor. Reasoning (R): FEMA differs from the earlier exchange regulation Act FERA with regard to penalties and punishment in case of violation of the Act.
+   OPTIONS: 1) (A) is correct but (R) is not correct.  2) (A) and (R) both are correct but (R) is not the right explanation of (A).  3) (A) and (R) both are correct and (R) is the right explanation of (A).  4) (A) and (R) both are incorrect.
+   ANSWER: (3) (A) and (R) both are correct and (R) is the right explanation of (A).
+   WHY: (R) is clearly true: FERA was a criminal law with imprisonment, while FEMA is a civil law where violations attract monetary penalties. The key accepts (A) and links it to this change in approach. Note: money laundering itself is dealt with by the Prevention of
+
+[A-R] (Jul 2016 · Paper III) Assertion (A): Capital account convertibility is introduced only some time after the introduction of convertibility on current account, when the exchange rate of the currency of a country is relatively stable. Reasoning (R): Capital account convertibility is necessary for faster growth and development of the economy and it makes the foreign exchange rate more stable.
+   OPTIONS: 1) (A) is correct but (R) is not correct.  2) (A) and (R) both are correct and (R) is the right explanation of (A).  3) (A) and (R) both are correct but (R) is not the right explanation of (A).  4) Both (A) and (R) are incorrect.
+   ANSWER: (1) (A) is correct but (R) is not correct.
+   WHY: Countries move to capital account convertibility only after current account convertibility and macro stability (as the Tarapore Committee advised). Full capital convertibility can bring volatile capital flows that destabilise the exchange rate, so (R) is wrong
+
+[A-R] (Jul 2018) Assertion (A): The volume of imports tends to be very high when there is a conjecture of high rate of economic growth and a sharp fall in the relative price of imports and vice versa. / Reason (R): High rate of growth, ceteris paribus, is associated with rise in imports and increase in the imports, ceteris paribus, is associated with a fall in the relative price of imports.
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the right explanation of (A).  2) Both (A) and (R) are correct but (R) is not the right explanation of (A).  3) (A) is correct but (R) is not correct.  4) (R) is correct but (A) is not correct.
+   ANSWER: (1) Both (A) and (R) are correct and (R) is the right explanation of (A).
+   WHY: Imports rise with income (higher growth raises demand) and rise when imports become relatively cheaper. R states these two links (growth and relative price), so it explains why imports peak when both happen together, as A says.
+
+[A-R] (Jul 2018) Assertion (A): An export processing zone is different from free trade zone as it promotes units primarily devoted to exports. Reasoning (R): Goods imported to a free trade zone may be re-exported without any processing, in the same form. But, goods exported by units in an EPZ are expected to have undergone some value addition by manufacturing/processing.
+   OPTIONS: 1) (A) is correct and (R) is correct explanation of (A).  2) (A) is correct but (R) is not the correct explanation of (A).  3) (A) is correct but (R) is incorrect.  4) (A) is incorrect but (R) is correct.
+   ANSWER: (1) (A) is correct and (R) is correct explanation of (A).
+   WHY: A free trade zone allows goods to be stored and re-exported as they are, whereas EPZ units must manufacture/process for export (value addition). That difference is exactly why EPZs are export-production zones, so R explains A. (India later converted EPZs into 
+
+[A-R] (Jul 2018) Assertion (A): The Government of India has been opening up domestic market to foreign players in baby steps. Reasoning (R): Allowing foreign firms free play in India's retail sector has always been a political hot potato.
+   OPTIONS: 1) (A) and (R) both are correct; and (R) is the right explanation of (A).  2) (A) and (R) both are correct; but (R) is not the right explanation of (A).  3) (A) and (R) both are incorrect.  4) (A) is correct; but (R) is incorrect.
+   ANSWER: (1) (A) and (R) both are correct; and (R) is the right explanation of (A).
+   WHY: Retail FDI was opened step by step (single-brand first, multi-brand later with conditions) because foreign entry in retail is politically sensitive owing to fears for small traders. So R explains the gradual pace in A. Now (FY 2025-26): single-brand retail all
+
+[A-R] (Jun 2015 · Paper II) Assertion (A): The member nations, consistently finding balance of payments crisis, may approach the World Bank seeking financial accommodation to mitigate the crisis. Reasoning (R): The member nations facing balance of payments crisis can approach the IMF seeking redressal of the BOP crisis.
+   OPTIONS: 1) (A) is correct and (R) is correct explanation of (A).  2) (A) is correct but (R) is wrong.  3) (R) is correct and (A) is wrong.  4) Both (A) and (R) are wrong.
+   ANSWER: (3) (R) is correct and (A) is wrong.
+   WHY: BoP support is the IMF’s job; the World Bank gives long-term development and project finance. So (A) is wrong and (R) is right.
+
+[A-R] (Jun 2019) Assertion (A): Reserve Bank of India is an important regulatory and administrative authority to execute FEMA provisions. / Reason (R): Being the monetary authority and custodian of foreign exchange, Reserve Bank of India enjoys the requisite expertise for FEMA administration.
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the right explanation of (A)  2) Both (A) and (R) are correct but (R) is not the right explanation of (A)  3) Both (A) and (R) are incorrect  4) (A) is correct and (R) is not correct
+   ANSWER: (1) Both (A) and (R) are correct and (R) is the right explanation of (A)
+   WHY: RBI frames regulations and administers FEMA through authorised persons, with the Enforcement Directorate handling contraventions. It is given this role because, as monetary authority and custodian of forex reserves, it has the expertise, so R explains A.
+
+[A-R] (Nov 2017 · Paper II) Assertion (A): Industrial liberalisation became an imperative condition for the growth of forces of competition leading to high efficiency and productivity in Indian industries. Reasoning (R): Industrial development and curbing of poverty is only possible through government intervention.
+   OPTIONS: 1) (A) and (R) both are not correct.  2) (A) is correct but (R) is not the correct explanation of (A).  3) (A) is correct and (R) is correct explanation of (A).  4) (A) is not correct but (R) is correct.
+   ANSWER: (2) (A) is correct but (R) is not the correct explanation of (A).
+   WHY: Liberalisation opened Indian industry to competition, which pushes efficiency and productivity, so (A) is right. (R) argues the opposite (that only state intervention works), so it cannot explain (A); the key treats it as not the correct explanation.
+
+[A-R] (Nov 2017 · Paper II) Assertion (A): The fall in aggregate expenditure or aggregate demand in the economy works to reduce imports and help in solving the balance of payment problems. Reasoning (R): The important way to reduce imports and thereby reduce deficit in balance of payments is to adopt monetary and fiscal policies that aims at reducing aggregate expenditure in the economy.
+   OPTIONS: 1) (A) and (R) both are correct and (R) supports (A).  2) (A) and (R) both are correct but (R) does not support (A).  3) (A) is correct but (R) is incorrect.  4) (R) is correct but (A) is incorrect.
+   ANSWER: (1) (A) and (R) both are correct and (R) supports (A).
+   WHY: This is the expenditure-reducing approach to BoP adjustment: lower aggregate demand cuts imports, and tight monetary and fiscal policy is how aggregate expenditure is reduced. So (R) supports (A).
+
+[A-R] (Nov 2017 · Paper III) Assertion (A): Buyers, for several industries, are potential competitors - they may integrate backwards. Reasoning (R): They have different degrees of bargaining power.
+   OPTIONS: 1) (A) and (R) are correct and (R) is the correct reasoning of (A).  2) (A) and (R) are correct but (R) is not the correct reasoning of (A).  3) (A) is incorrect while (R) is a correct statement.  4) Both (A) and (R) are incorrect.
+   ANSWER: (1) (A) and (R) are correct and (R) is the correct reasoning of (A).
+   WHY: In Porter's five-forces model, the threat of backward integration is a key source of buyer bargaining power. The key treats (R) as explaining (A).
+
+[A-R] (Nov 2017 · Paper III) Assertion (A): Indian companies have established subsidiaries and joint ventures in a number of countries in different manufacturing industries and service sectors. Reasoning (R): By restricting the areas of operations and growth, the government policy seriously constrained the potential of Indian companies to make a foray into the foreign countries.
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the right explanation of (A).  2) Both (A) and (R) are correct but (R) is not the right explanation of (A).  3) Both (A) and (R) are incorrect.  4) (A) is correct but (R) is incorrect.
+   ANSWER: (2) Both (A) and (R) are correct but (R) is not the right explanation of (A).
+   WHY: Indian firms do have many foreign subsidiaries and JVs. (R) describes the pre-1991 restrictive policy, which was true, but restriction cannot explain why firms went abroad, so it is not the explanation.
+
+[TWO-STATEMENT] (Dec 2014 · Paper II) Statement I: The industrial policy of the Government of India is aimed at increasing the tempo of industrial development. / Statement II: After the New Industrial Policy – 1991, the Balance of Trade for India has always been positive.
+   OPTIONS: 1) Statement (I) is correct, but (II) is incorrect.  2) Statement (II) is correct, but (I) is incorrect.  3) Both Statements (I) and (II) are correct.  4) Both Statements (I) and (II) are incorrect.
+   ANSWER: (1) Statement (I) is correct, but (II) is incorrect.
+   WHY: Statement I is the stated aim of industrial policy. Statement II is false: India's merchandise trade balance has stayed in deficit (imports more than exports) almost every year since 1991.
+
+[TWO-STATEMENT] (Dec 2014 · Paper III) Statement I: FIIs do not invest in unlisted entities. They participate only through stock exchanges. / Statement II: FIIs cannot invest at the time of initial allotment.
+   OPTIONS: 1) Statements I and II are correct.  2) Statement I is true and II is false.  3) Statement I is false and II is correct.  4) Statements I and II are false.
+   ANSWER: (4) Statements I and II are false.
+   WHY: FIIs could invest in unlisted securities within limits and could subscribe in primary issues (IPOs and private placements), not just buy on exchanges. So both statements are false. Now (FY 2025-26): FIIs are covered by SEBI's Foreign Portfolio Investor (FPI) R
+
+[TWO-STATEMENT] (Dec 2018) For the following two statements regarding infrastructural services in the country, choose the correct code. / Statement I: Most infrastructure services are provided by public monopolies which generally suffer with severe problems like lack of accountability, low productivity, poor financial performance and over-employment. / Statement II: There is a need now to induce more private sector investment and participation in provision of social overheads as it may encourage better risk sharing, accountability, monitoring and management of the infrastructure sector.
+   OPTIONS: 1) Both I and II are correct  2) I is incorrect, but II is correct  3) Both I and II are incorrect  4) I is correct, but II is incorrect
+   ANSWER: (2) I is incorrect, but II is correct
+   WHY: Statement II is the standard case for PPPs and private participation in infrastructure. The key treats Statement I as an over-generalisation, since many services, such as telecom, ports and airports, have been opened to private players. So only II is accepted.
+
+[TWO-STATEMENT] (Jan 2017 · Paper II) Statement I: If the workers develop an attitude of non-cooperation with Management, a repressive economic system may be needed to set right this industrial disorder. / Statement II: By fulfilling social responsibility towards shareholders, employees, consumers, government and community, a business achieves economic growth and increases public image.
+   OPTIONS: 1) Statement I is correct, but II is incorrect  2) Both the statements I and II are correct  3) Statement II is correct but I is incorrect  4) Both the statements are incorrect
+   ANSWER: (2) Both the statements I and II are correct
+   WHY: The key treats both as correct: worker non-cooperation can push the state towards a more controlled (repressive) economic system, and meeting social responsibility to all stakeholders builds growth and public image.
+
+[TWO-STATEMENT] (Jan 2017 · Paper II) Statement I: TRIMs agreement refers to conditions or restrictions imposed on foreign investors. / Statement II: TRIMs agreement specifically forbids imposing restrictions on operations of an enterprise which result in protecting domestic products and making imports disadvantageous.
+   OPTIONS: 1) Statement I is correct, but II is incorrect  2) Statement II is correct, but I is incorrect  3) Both the statements I and II are correct  4) Both the statements I and II are incorrect
+   ANSWER: (3) Both the statements I and II are correct
+   WHY: TRIMs deals with conditions put on foreign investors (e.g. local-content rules) and bans those that discriminate against imports or protect domestic goods, in line with GATT national treatment. Both correct.
+
+[TWO-STATEMENT] (Jan 2017 · Paper III) Statement I: "Working in harmony with the community and environment around us and not cheating our customers and workers, we might not gain anything in the short run but in the long term it means greater profits and shareholder value." / Statement II: According to Mahatma Gandhi, the capitalist class owns wealth or capital as trustees of society.
+   OPTIONS: 1) Statement I is correct, but II is incorrect  2) Statement II is correct, but I is incorrect  3) Both the statements I and II are incorrect  4) Both the statements I and II are correct
+   ANSWER: (4) Both the statements I and II are correct
+   WHY: Statement I is the enlightened self-interest case for CSR (ethical conduct pays in the long run). Statement II is Gandhi's trusteeship idea. Both are correct.
+
+[TWO-STATEMENT] (Jan 2017 · Paper III) Statement I: During the period of prosperity, prices of goods fall and income of people goes down. These changes affect exports and imports and thereby influence the balance of payments. / Statement II: Secular disequilibrium in balance of payments occurs because of short-run changes in an economy.
+   OPTIONS: 1) Statement I is correct, but II is incorrect  2) Statement II is correct, but I is incorrect  3) Both the statements I and II are correct  4) Both the statements I and II are incorrect
+   ANSWER: (4) Both the statements I and II are incorrect
+   WHY: In prosperity prices and incomes rise, not fall (I wrong); cyclical disequilibrium comes from trade cycles. Secular disequilibrium comes from long-run structural changes, not short-run ones (II wrong). Note: the official key gave marks for all options (*); (4)
+
+[MULTI-STATEMENT] (Jun 2024) Which of the following statements are correct based on export related details given in the passage? / A. India's services export declined in 2023-24 over 2022-23 / B. India's export through online platform is less than China in 2022-23 / C. Amazon targets to double or more than double its exports from India in 2024-25 / D. More than 20% of goods in e-commerce are reimported / E. India's merchandize exports increased in 2023-24 over 2022-23 / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B & C Only  2) B, C & D only  3) C, D & E Only  4) A, B & E Only
+   ANSWER: (2) B, C & D only
+   WHY: Passage-based: B, C and D match the passage — India's online exports are far below China's, Amazon targets to double its exports, and a significant share of e-commerce goods is reimported.
+
+[MULTI-STATEMENT] (Sep 2026 RE) Which combination of the following is correct with regard to World Trade Organization (WTO): / A. WTO initiates peace process among the member countries to enhance international trade. / B. WTO avoids the task of "Settlement of Disputes" among the member countries. / C. WTO administers the "Trade Review Mechanism". / D. WTO cooperates in an appropriate manner with the IMF and the World Bank. Codes:
+   OPTIONS: 1) B, C and D  2) A and C  3) C and D  4) A, B and D
+   ANSWER: (3) C and D
+   WHY: WTO administers the Trade Policy Review Mechanism (C) and cooperates with the IMF and World Bank for coherent global economic policy (D). B is false because dispute settlement is a core WTO function; A is false because peace processes are not its role. So C an
+
+[MULTI-STATEMENT] (Jun 2014 · Paper III) Which of the legislation(s) do (does) not form part of the legal environment of business in India?
+   OPTIONS: 1) The Drugs and Cosmetics Act, 1940  2) The Prevention of Food Adulteration Act, 1954  3) The Monopolies and Restrictive Trade Practices Act, 1969  4) Both (B) and (C) above
+   ANSWER: (4) Both (B) and (C) above
+   WHY: The MRTP Act was repealed and replaced by the Competition Act, 2002, and the Prevention of Food Adulteration Act was replaced by the Food Safety and Standards Act, 2006. The Drugs and Cosmetics Act, 1940 is still in force.
+
+[DIRECT] (Dec 2025) A possible cost of FDI to the host country is :
+   OPTIONS: 1) Employment opportunities may increase in the short run but long run competitiveness will be reduced.  2) Technology transfer always leads to dependency and no local innovation gets encouraged.  3) Repatriation of profits may lead to capital outflows.  4) FDI inflows always worsen the host country's BoP position.
+   ANSWER: (3) Repatriation of profits may lead to capital outflows.
+   WHY: A major cost of FDI to the host country is repatriation of profits/dividends/royalties, causing capital outflows and BoP pressure. "Always" statements in other options are too absolute.
+
+[DIRECT] (Dec 2025) Which statement best captures the difference between FDI and FPI ?
+   OPTIONS: 1) FDI is investment with lasting interest and managerial control; FPI is passive investment without control.  2) FDI involves only equity investment; FPI involves both equity and debt security.  3) FDI is recorded in current account; FPI is recorded in capital account.  4) Both FDI and FPI give investors voting rights in the host country.
+   ANSWER: (1) FDI is investment with lasting interest and managerial control; FPI is passive investment without control.
+   WHY: FDI = long-term investment with lasting interest and management control (≥10% equity as per IMF/OECD). FPI = passive investment in securities without control. Both are recorded in the financial/capital account.
+
+[DIRECT] (Dec 2025) Which of the followings is/are the part of external environment (macro) of Business ? / A. Customers / B. Economic factors / C. Natural factors / D. Marketing Intermediaries / E. Competitors / Choose the correct answer from the options given below :
+   OPTIONS: 1) B and D Only  2) B and C Only  3) A, B, C and D Only  4) B, C, D and E Only
+   ANSWER: (2) B and C Only
+   WHY: Macro (general) environment: economic, natural, political-legal, socio-cultural, technological, demographic. Customers, competitors and marketing intermediaries are micro (task) environment.
+
+[DIRECT] (Dec 2025) An empirical test was carried out in 1951 on Heckscher Ohlin model to find out whether or not the US, which has abundant capital resources, exports capital intensive goods and imports labour intensive goods. But, it was found that the US exported more labour -intensive commodities and imported more capital intensive products, which was contrary to the result of Heckscher - Ohlin model. Who has conducted the test ?
+   OPTIONS: 1) Staffan B Linder  2) David Ricardo  3) J. B. Say  4) Wassily Leontief
+   ANSWER: (4) Wassily Leontief
+   WHY: Wassily Leontief (1953, using 1947 US data) found the US — capital-abundant — exported labour-intensive goods. This is the "Leontief Paradox".
+
+[DIRECT] (Dec 2025) Which one of the followings is not a category under Balance of Payments ?
+   OPTIONS: 1) Current Account  2) Capital Account  3) Drawings Account  4) Official Reserve Account
+   ANSWER: (3) Drawings Account
+   WHY: BoP accounts: current account, capital (financial) account and official reserves account (plus errors & omissions). There is no "drawings account" — that is a term from accounting.
+
+[DIRECT] (Dec 2025) Which of the followings is not a core function of WTO ?
+   OPTIONS: 1) Providing a forum for trade negotiation  2) Administering agreement such as GATS, TRIPS and TRIMS  3) Monitoring trade policies  4) Providing Concessional loans and financial aid to developing countries
+   ANSWER: (4) Providing Concessional loans and financial aid to developing countries
+   WHY: WTO's core functions: administer agreements (GATT, GATS, TRIPS, TRIMS), forum for negotiations, dispute settlement, trade policy review, cooperation with IMF/World Bank. Concessional loans are given by the World Bank/IMF, not the WTO.
+
+[DIRECT] (Dec 2025) Select the correct option from the followings. The Balance of payment (BoP):
+   OPTIONS: 1) Includes only exports and imports of goods and services.  2) Is always balanced because every credit entry has a corresponding debit entry.  3) Excludes unilateral transfers like remittance.  4) Shows only the financial account of transactions.
+   ANSWER: (2) Is always balanced because every credit entry has a corresponding debit entry.
+   WHY: BoP follows double-entry bookkeeping, so it always balances in the accounting sense (debits = credits). It includes goods, services, transfers (remittances) and capital/financial flows.
+
+[DIRECT] (Dec 2025) India’s participation in SAARC and ASEAN trade pacts primarily reflects which level of Regional Economic Integration ?
+   OPTIONS: 1) Customs Union  2) Free Trade Area  3) Economic Union  4) Common Market
+   ANSWER: (2) Free Trade Area
+   WHY: SAFTA (SAARC) and the ASEAN–India agreement are Free Trade Areas — tariffs removed among members but each keeps its own external tariff. Stages: FTA → Customs Union → Common Market → Economic Union.
+
+[DIRECT] (Jun 2025) Which of the following is NOT the feature of business environment?
+   OPTIONS: 1) Complex  2) Dynamic  3) Multi-faceted  4) Static
+   ANSWER: (4) Static
+   WHY: Business environment is complex, dynamic (constantly changing), multi-faceted, uncertain and relative. It is never static.
+
+[DIRECT] (Jun 2025) Which of the following is NOT an element of Microenvironment?
+   OPTIONS: 1) Customers  2) Suppliers  3) Technology  4) Competitors
+   ANSWER: (3) Technology
+   WHY: Micro (task) environment = suppliers, customers, competitors, intermediaries, publics and the firm itself. Technology is part of the macro environment.
+
+[DIRECT] (Jun 2025) In PESTLE framework, what does ‘L’ denotes?
+   OPTIONS: 1) Labour  2) Legal  3) Land  4) Latest
+   ANSWER: (2) Legal
+   WHY: PESTLE = Political, Economic, Social, Technological, Legal, Environmental.
+
+[DIRECT] (Jun 2025) Which of the following types of FDI includes creation of new assets and production facilities in the country?
+   OPTIONS: 1) Brownfield investment  2) Merger and Acquisition  3) Strategic alliances  4) Greenfield investment
+   ANSWER: (4) Greenfield investment
+   WHY: Greenfield FDI builds new facilities from the ground up. Brownfield = buying/leasing existing facilities; M&A = acquiring an existing company.
+
+[DIRECT] (Jun 2025) Which of the following countries were part of NAFTA? / A. United States / B. Canada / C. Mexico / D. Brazil / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B Only  2) A, B, C Only  3) B, C, D Only  4) B, C Only
+   ANSWER: (2) A, B, C Only
+   WHY: NAFTA (1994) = USA, Canada, Mexico. It was replaced by USMCA in July 2020. Brazil is in MERCOSUR.
+
+[DIRECT] (Jun 2025) Which of the following are the key objectives of WTO? / A. To set rules for international trade / B. To resolve trade disputes / C. To resolve border disputes / D. To provide a forum for negotiating trade liberalisation / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, D Only  2) A, C Only  3) B, C, D Only  4) A, B, C and D
+   ANSWER: (1) A, B, D Only
+   WHY: WTO objectives: set rules for trade, settle trade disputes, provide a negotiating forum, monitor trade policies. Border disputes are not its job.
+
+[DIRECT] (Jun 2024) Which of the following factors constitute the Economic Environment of a country? / A. Financial System / B. Socio-cultural environment / C. Economic Policies / D. Educational environment / E. Structural Equilibrium / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B & C only  2) A, C & E only  3) B, D & E only  4) C, D & E only
+   ANSWER: (2) A, C & E only
+   WHY: Economic environment includes the financial system, economic policies (fiscal, monetary, trade) and economic structure/conditions. Socio-cultural and educational factors are non-economic environment.
+
+[DIRECT] (Jun 2024) In WTO terminology, subsidies in general are identified by "boxes". Domestic support measure considered to distort production and trade, which is defined in Article 6 of the Agriculture Agreement falls into which box?
+   OPTIONS: 1) Amber Box  2) Jumbo Box  3) Greenfield Box  4) Black Box
+   ANSWER: (1) Amber Box
+   WHY: WTO Agreement on Agriculture boxes: Amber box = trade-distorting domestic support (subject to reduction, Art. 6); Blue box = with production-limiting conditions; Green box = minimally distorting, exempt.
+
+[DIRECT] (Jun 2024) WTO in its 8th Ministerial conference adopted a decision allowing members to waive the provisions of Article II (most favored-National Treatment) of the GATS to allow the granting of preferential treatment to services and service supplies to which countries?
+   OPTIONS: 1) Adjacent Countries  2) Non-Nuclear Countries  3) Least-Developed Countries  4) SAARC Countries
+   ANSWER: (3) Least-Developed Countries
+   WHY: At the 8th Ministerial Conference (Geneva, 2011) WTO adopted the "LDC services waiver", allowing preferential treatment to services and service suppliers of Least-Developed Countries.
+
+[DIRECT] (Jun 2024) A statistical statement in International business that shows at a point the value of financial assets of residents of an economy that are claims on non-residents or are gold bullion held as reserve assets and the liabilities of residents of an economy to non-residents is known as
+   OPTIONS: 1) Currency Composition Table  2) Special Purpose Entities (SPEs)  3) Cross Border Flows  4) The International Investment Position (IIP
+   ANSWER: (4) The International Investment Position (IIP
+   WHY: The International Investment Position (IIP) is a stock statement at a point of time showing a country's external financial assets (claims on non-residents + reserve assets) and liabilities. BoP records flows over a period.
+
+[DIRECT] (Jun 2024) The tool that International Development Association (IDA) uses to address the impact of severe natural disasters, public health emergencies by providing extra finances is known as:
+   OPTIONS: 1) Emergency Response Fund (ERF)  2) Long term Lending system  3) Crisis Response Window (CRW)  4) Monetary Fund
+   ANSWER: (3) Crisis Response Window (CRW)
+   WHY: IDA's Crisis Response Window (CRW, 2011) gives additional resources to IDA countries hit by severe natural disasters, public-health emergencies or economic crises.
+
+[DIRECT] (Jun 2024) Why there is an urgent need for a separate e-commerce export policy? / A. Reimport issues are being addressed by existing export policies B Cross-border e-commerce has gained significantly in last few years / C. Existing export centers have favorable business infrastructure / D. E-commerce export can be managed with existing logistic hubs / E. E-commerce exports need a combination of facilities including warehousing, processing returns, repacking / Choose the correct answer from the options given below:
+   OPTIONS: 1) A & C Only  2) B, C & D Only  3) B & E Only  4) C, D & E Only
+   ANSWER: (3) B & E Only
+   WHY: Passage-based: a separate e-commerce export policy is needed because cross-border e-commerce has grown fast (B) and needs special facilities like warehousing, returns processing and repacking (E).
+
+[DIRECT] (Jun 2024) E-commerce export hub can offer which of the following agglomeration benefits for exporters? / A. Repacking and labelling of products / B. Substantial decrease in upfront cost incurred in export / C. Interconnection of Logistics Custom clearance exemption / D. Custom clearance exemption / E. Assured export orders / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B & C Only  2) B, C & D Only  3) A, B & E Only  4) C, D & E Only
+   ANSWER: (1) A, B & C Only
+   WHY: Passage-based: e-commerce export hubs offer repacking & labelling, lower upfront export costs, and interconnected logistics with customs.
+
+[DIRECT] (Jun 2024) Which enterprise has been identified to mentor the MSMEs for bosting e-commerce exports?
+   OPTIONS: 1) DGFT  2) Walmart  3) Amazon  4) DGCA
+   ANSWER: (3) Amazon
+   WHY: Passage-based: Amazon has been identified to mentor MSMEs for boosting e-commerce exports.
+
+[DIRECT] (Jun 2024) Which of the following power sources have limitation of storage capacity? / A. Wind / B. Solar / C. Thermal / D. Nuclear / E. Hydral / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, C & D Only  2) A, B & E Only  3) B, C & D Only  4) A, B, D & E Only
+   ANSWER: (2) A, B & E Only
+   WHY: Wind, solar and hydro (seasonal) are intermittent — they need storage to supply power steadily. Thermal and nuclear give continuous base-load power.
+
+[DIRECT] (Dec 2023) _______ as defined under the Foreign Trade Policy (FTP), implemented by Director General of Foreign Trade has the main aim to 'mentor new and potential exporters on the intricacies of foreign trade through counselling, training and outreach programmes' so that they can get into international trade.
+   OPTIONS: 1) Niryat Bharat Scheme  2) Niryat Bandhu Scheme  3) Niryat Benefit Scheme  4) Niryat Border Scheme
+   ANSWER: (2) Niryat Bandhu Scheme
+   WHY: Niryat Bandhu Scheme (DGFT) mentors new and potential exporters through counselling, training and outreach programmes to help them enter international trade.
+
+[DIRECT] (Dec 2023) The exporting firm is termed 'rider' where the other firm with an established distribution channel in the target country is termed as 'Carrier'. This phenomenon is known as:
+   OPTIONS: 1) Counter Trade  2) Barter  3) Piggy Backing  4) Switch Trading
+   ANSWER: (3) Piggy Backing
+   WHY: Piggybacking: a small exporter (rider) uses the established overseas distribution network of another firm (carrier) to sell its products.
+
+[DIRECT] (Dec 2023) In International Commercial Terms (INCOTERMES), identify the one under which the delivery of goods to the named place of destination (discharge) takes place at the seller's expense. Buyers assumes the cargo insurance; import custom clearance. payment of custom duties, taxes and other costs and risk.
+   OPTIONS: 1) Carriage and Insurance Paid To (CIP)  2) Cost, Insurance and Freight (CIF)  3) Carriage Paid To (CPT)  4) Cost and Freight (CFR)
+   ANSWER: (3) Carriage Paid To (CPT)
+   WHY: Under CPT (Carriage Paid To) the seller pays carriage to the named destination, but risk passes to the buyer on handing over to the first carrier; the buyer bears insurance, import clearance and duties. (CIP adds seller-paid insurance.)
+
+[DIRECT] (Dec 2023) For Foreign Direct Investment, it is argued that a location in question attracts FDI because it combines the unique advantage of which of the following conditions? / A. Internalisation Advantage / B. First Mover Advantage / C. Knowledge Advantage / D. Ownership Advantage / E. Location Advantage / Choose the correct answer from the options given below:
+   OPTIONS: 1) E, A and C Only  2) E, A and D Only  3) C, B and D Only  4) C, E and D Only
+   ANSWER: (2) E, A and D Only
+   WHY: Dunning's eclectic (OLI) paradigm: Ownership, Location and Internalisation advantages together explain FDI.
+
+[DIRECT] (Dec 2023) SAFTA (South Asian Free Trade Agreement) categorises member nations as Non-Least Developed Contracting States (NLDCS) and Least Developed Contracting States (LDCS). Identify the NLDSC states from the following. / a. Bangladesh / b. Pakistan / c. Bhutan / d. India / e. Sri Lanka / Choose the correct answer from the options given below.
+   OPTIONS: 1) a, b and d only  2) a, c and e only  3) e, a and b only  4) e, d and b only
+   ANSWER: (4) e, d and b only
+   WHY: Under SAFTA, the Non-Least Developed Contracting States are India, Pakistan and Sri Lanka. Bangladesh, Bhutan, Nepal, Maldives and Afghanistan are LDCs.
+
+[DIRECT] (Dec 2023) Which of the following are the reasons for substitution between domestic and MNC goods? / a. Increased knowledge of foreign products due to international information revolution / b. No need to conduct advertising campaigns / c. Transportation costs having fallen to very low levels for most products / d. Restricted international travel / e. Tastes are consistent at the global level / Choose the correct answer from the options given below:
+   OPTIONS: 1) A and C Only  2) D and E Only  3) C and D Only  4) A and B Only
+   ANSWER: (1) A and C Only
+   WHY: Substitution between domestic and MNC goods has increased because of the information revolution (knowledge of foreign products) and very low transport costs.
+
+[DIRECT] (Dec 2023) Which of the following are constituents of the trilemma of international finance? / a. Fixed exchange rate / b. Independent monetary policy / c. Free mobility of capital / d. Global recessionary tendency / e. Rising inflationary conditions / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C Only  2) C, D and E Only  3) B, C and E Only  4) A, C and D Only
+   ANSWER: (1) A, B and C Only
+   WHY: The impossible trinity (Mundell–Fleming): a country cannot simultaneously have a fixed exchange rate, independent monetary policy and free capital mobility — it can choose only two.
+
+[DIRECT] (Dec 2023) Which of the following factors are attributed to the weakening of Indian rupee? / a. Rupee payment for international trade / b. Rising cost of imports / c. Widening trade deficit / d. Opening of Rupee vostro accounts / e. Rupee UPI payments for overseas transactions / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) A, B and C Only  2) C, D and E Only  3) A, D and E Only  4) B, C and D Only
+   ANSWER: (4) B, C and D Only
+   WHY: Rupee weakens when import costs rise, the trade deficit widens and (as per key) with opening of rupee vostro accounts. Rupee trade settlement and rupee UPI abroad are meant to strengthen/internationalise the rupee.
+
+[DIRECT] (Dec 2023) When is a country’s currency accepted as a reserve currency the potential conflict may arise between which of following policy objectives? / a. Domestic monetary policy / b. Domestic fiscal policy / c. External currency policy / d. Foreign trade policy / e. Inland trade policy / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C Only  2) A, C and D Only  3) B, D and E Only  4) C, D and E Only
+   ANSWER: (2) A, C and D Only
+   WHY: Triffin dilemma: a reserve-currency country faces conflict between domestic monetary policy and its external currency/foreign trade policy objectives (it must run deficits to supply the world with its currency).
+
+[DIRECT] (Jun 2023) Regional Economic Integration is an attempt to achieve economic gains from the free flow of trade and investment between countries. One such association is NAFTA. NAFTA comprises of the following countries:
+   OPTIONS: 1) USA, Canada, Mexico  2) USA, Canada, Brazil  3) USA, Mexico, Brazil  4) Canada, Mexico, Panama
+   ANSWER: (1) USA, Canada, Mexico
+   WHY: NAFTA (1994) = USA, Canada and Mexico (now USMCA, 2020).
+
+[DIRECT] (Jun 2023) Which of the following one considered as supply factors affecting the flow of Foreign Direct Investment (FDI)? / a) Customer Access / b) Economic Priorities / c) Resource Availability / d) Avoidance of Trade Barrier / e) Logistics / Choose the most appropriate answer from the option given below:
+   OPTIONS: 1) a and b only  2) b and d only  3) c and e only  4) a and e only
+   ANSWER: (3) c and e only
+   WHY: Supply-side FDI factors: resource availability and logistics (and production cost). Demand-side factors: customer access, marketing advantage; political factors: trade barrier avoidance, economic priorities.
+
+[DIRECT] (Jun 2023) The assumptions of Purchasing Power Parity Theory includes: / a) No costs for converting one currency to another / b) No restrictions on the movement of capital between countries / c) No restrictions on the movement of commodities between countries / d) No transaction costs for buying and selling financial security / e) No transportation costs for transporting a commodity from one country to another. / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) a, b and c only  2) b, d and c only  3) e, a and c only  4) d, a and e only
+   ANSWER: (3) e, a and c only
+   WHY: Absolute PPP assumes no transport costs, no trade barriers on commodities (free movement), and no cost of converting currencies.
+
+[DIRECT] (Jun 2023) Which one group of the following countries are members of ASEAN?
+   OPTIONS: 1) Laos, Cambodia, Brunei  2) Malaysia, Thailand, Taiwan  3) Myanmar, Singapore, Hong Kong  4) Fiji, Laos, Cambodia
+   ANSWER: (1) Laos, Cambodia, Brunei
+   WHY: ASEAN members: Indonesia, Malaysia, Philippines, Singapore, Thailand, Brunei, Vietnam, Laos, Myanmar, Cambodia (+ Timor-Leste, 2025). Taiwan, Hong Kong and Fiji are not members.
+
+[DIRECT] (Jun 2023) In totalitarianism, called authoritarianism, individual freedom is subordinated to the power of the authority of a group or state. Which of the following is NOT a type of totalitarianism?
+   OPTIONS: 1) Theocratic  2) Right Wing  3) Tribal  4) Conservative
+   ANSWER: (4) Conservative
+   WHY: Types of totalitarianism: communist, theocratic, tribal and right-wing. "Conservative" is not a type.
+
+[DIRECT] (Jun 2023) Which of the following describe an intervention currency?
+   OPTIONS: 1) The currency in which exporter choose to invoice their exports  2) The currency in which cross-border transactions are paid for and closed  3) The currency in terms of which a domestic currency is quoted  4) The vehicle currency
+   ANSWER: (3) The currency in terms of which a domestic currency is quoted
+   WHY: Intervention currency = a foreign currency (e.g., US$) in terms of which the domestic currency is quoted and which the central bank uses to intervene in the forex market.
+
+[DIRECT] (Jun 2023) The Directorate General of Foreign Trade (DGFT) facilitates and promotes foreign trade in India and also implements the foreign trade policy of India. Which of the following union ministry governs the DGFT?
+   OPTIONS: 1) Ministry of Commerce and Industry  2) Ministry of Science and Technology  3) Ministry of Finance  4) Ministry of External Affairs
+   ANSWER: (1) Ministry of Commerce and Industry
+   WHY: DGFT is an attached office of the Department of Commerce, Ministry of Commerce and Industry.
+
+[DIRECT] (Jun 2023) In which of the following balance of payment (BoP) accounts changes in holdings of gold and foreign currencies by official monetary institutions are accounted for?
+   OPTIONS: 1) Current Account  2) Capital Account  3) Official Reserves Account  4) Foreign Exchange Account
+   ANSWER: (3) Official Reserves Account
+   WHY: Changes in official holdings of gold, foreign currency and SDRs by the central bank are recorded in the Official Reserves Account of the BoP.
+
+[DIRECT] (Jun 2023) The steps to be followed by a firm while strategizing to go international are as follows: / a) Deciding when to enter / b) Deciding which markets to enter / c) Deciding whether to go global / d) Choosing a mode of entry / e) Deciding how to enter the chosen market. / Choose the correct answer from the options given below:
+   OPTIONS: 1) e, d, c, b, a  2) c, a, e, d, b  3) c, b, a, e, d  4) a, b, c, e, d
+   ANSWER: (3) c, b, a, e, d
+   WHY: Going international (Kotler): decide whether to go abroad → which markets → when to enter → how to enter → choose mode of entry (as per key: c, b, a, e, d).
+
+[DIRECT] (Jun 2023) A multinational company can use which prices to create profits in low tax regimes and loss in high tax regimes?
+   OPTIONS: 1) Divisional prices  2) Inter-Divisional Prices  3) Holding company prices  4) Transfer prices
+   ANSWER: (4) Transfer prices
+   WHY: Transfer prices (prices for intra-company sales between MNC affiliates) can shift profits to low-tax countries and losses to high-tax ones — hence arm's-length pricing rules.
+
+[DIRECT] (Dec 2019) What are the drivers of globalization? / (a) Population mobility especially of labour / (b) Financial flows / (c) Exporting / (d) Assembly operations / Choose the correct answer from the following:
+   OPTIONS: 1) (a) and (d)  2) (b) and (d)  3) (a) and (b)  4) (b) and (c)
+   ANSWER: (3) (a) and (b)
+   WHY: Drivers of globalisation include mobility of people/labour and international financial flows (as per key). Exporting and assembly operations are modes of international business.
+
+[DIRECT] (Dec 2019) Which one is odd?
+   OPTIONS: 1) Economic Policies  2) Economic Planning  3) Socio-cultural factors  4) Macro-economic scenario
+   ANSWER: (3) Socio-cultural factors
+   WHY: Economic policies, economic planning and macro-economic scenario belong to the economic environment; socio-cultural factors are non-economic — the odd one.
+
+[DIRECT] (Dec 2019) Which of the following laws affect business organizations?
+   OPTIONS: 1) Incorporation and Bankruptcy laws  2) Environmental Protection Laws  3) Occupational Health and Safety Laws  4) Competition Laws
+   ANSWER: (1) Incorporation and Bankruptcy laws
+   WHY: Incorporation and bankruptcy laws directly affect the creation and closure of business organisations (key). Others affect operations.
+
+[DIRECT] (Dec 2019) Which of the following are the function of WTO? / (a) To facilitate the implementation, administration and operation of trade agreement / (b) To carry out periodic reviews of the trade policies of its member countries / (c) To assist in the establishment of a multilateral system of payments / (d) To promote international monetary cooperation Choose your answer from the following options:
+   OPTIONS: 1) (a) and (d)  2) (b) and (c)  3) (c) and (d)  4) (a) and (b)
+   ANSWER: (4) (a) and (b)
+   WHY: WTO functions: implement and administer trade agreements, forum for negotiations, dispute settlement, trade policy reviews, cooperation with IMF/World Bank. Multilateral payments and monetary cooperation are IMF functions.
+
+[DIRECT] (Dec 2019) According to FEMA, foreign exchange does NOT include:
+   OPTIONS: 1) Deposits payable in any foreign currency  2) Bills of exchange drawn in Indian currency but payable in any foreign currency  3) Travellers cheques drawn by institutions outside India but payable in Indian currency  4) Drafts drawn by banks outside India and payable in foreign currency
+   ANSWER: (4) Drafts drawn by banks outside India and payable in foreign currency
+   WHY: FEMA s.2(n): foreign exchange includes deposits, drafts, traveller's cheques, LoCs, bills payable in foreign currency, and drafts/TCs drawn by banks outside India payable in Indian currency. The key marks option 4.
+
+[DIRECT] (Dec 2024) Which of the following is a characteristic of the theory of comparative cost advantage?
+   OPTIONS: 1) There are two countries, one commodity, and two factors of production  2) There are two countries, two commodities, and two factors of production  3) There are two countries, two commodities, and one factor of production  4) There is one country, one commodity, and two factors of production
+   ANSWER: (3) There are two countries, two commodities, and one factor of production
+   WHY: Ricardo's comparative cost model assumes 2 countries, 2 commodities and only ONE factor of production — labour (labour theory of value).
+
+[DIRECT] (Dec 2024) Which of the following is a situation of adverse balance of trade?
+   OPTIONS: 1) Import more than exports  2) Exports more than imports  3) Exports equal to imports  4) Export Surplus
+   ANSWER: (1) Import more than exports
+   WHY: An adverse (unfavourable) balance of trade = trade deficit = imports > exports.
+
+[DIRECT] (Dec 2024) Which of the following is not a monetary measure for correcting disequilibrium in the Balance of Payment?
+   OPTIONS: 1) Monetary Contraction  2) Devaluation  3) Exchange Control  4) Abolition of Export Duties
+   ANSWER: (4) Abolition of Export Duties
+   WHY: Monetary measures for BoP disequilibrium: monetary contraction (deflation), devaluation/depreciation and exchange control. Abolishing export duties is a non-monetary (trade/fiscal) measure.
+
+[DIRECT] (Jun 2026) The Millennium Development Goals include: / A. Eradicate extreme poverty and hunger; / B. Addressing constraints to private sector investments; / C. Promote gender equality and empower women; / D. Strengthening and promoting SME sector; / E. Achieve universal primary education. / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) A, B, and C only  2) A, C, and E only  3) A, C, and D only  4) A, D, and E only
+   ANSWER: (2) A, C, and E only
+   WHY: The eight MDGs (2000-2015) include eradicating extreme poverty and hunger (A), achieving universal primary education (E) and promoting gender equality and empowering women (C). Private-sector investment constraints and SME promotion are development-finance age
+
+[DIRECT] (Jun 2026) The major functions of WTO are : / A. To facilitate the implementation, administration, and operation of trade agreements / B. Oversee the international monetary system / C. Settlement of differences and disputes among its member countries / D. Developing domestic financial markets through institution building and the use of innovative financial products / E. To provide a forum for further negotiations among member countries on matters covered by the agreements as well as on new issues falling within its mandate / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) A, B, and C only  2) A, C, and E only  3) A, C, and D only  4) A, D, and E only
+   ANSWER: (2) A, C, and E only
+   WHY: WTO functions (Art. III of the Marrakesh Agreement): implement and administer trade agreements (A), provide a forum for negotiations (E), and settle disputes among members (C). Overseeing the international monetary system is the IMF's job (B); building domesti
+
+[DIRECT] (Jun 2026) The political environment mainly affects international business through:
+   OPTIONS: 1) Laws and regulations only  2) Stability of government, foreign policies, and trade relations  3) Inflation and GDP growth  4) Customer tastes and preferences
+   ANSWER: (2) Stability of government, foreign policies, and trade relations
+   WHY: The political environment works through government stability, foreign policy and trade relations between countries (e.g. sanctions or a sudden policy change after elections). Inflation/GDP are economic factors, tastes are socio-cultural factors, and 'laws only
+
+[DIRECT] (Jun 2026) The International Development Association (IDA) established in 1960 aims at:
+   OPTIONS: 1) Reducing political conflicts among countries  2) Funding countries to deal with complex challenges in International Trade  3) Promoting more equal access to the opportunities created by economic growth.  4) Promoting International peace
+   ANSWER: (3) Promoting more equal access to the opportunities created by economic growth.
+   WHY: The passage says IDA (1960) gives interest-free credits and grants to the poorest countries and reduces inequality by promoting more equal access to opportunities. The other options (political conflict, trade challenges, peace) are not mentioned. The passage s
+
+[DIRECT] (Jun 2026) The International Bank for Reconstruction and Development (IBRD) was established in 1944 to:
+   OPTIONS: 1) Promote exchange stability and orderly exchange relations among its member countries  2) Help Europe recover from the devastation of World War II  3) Encourage private enterprises in developing countries  4) Promote International monetary cooperation
+   ANSWER: (2) Help Europe recover from the devastation of World War II
+   WHY: The passage says IBRD, the oldest institution in the group, was set up in 1944 to help Europe recover from the devastation of World War II and later turned to developing countries. Exchange stability and monetary cooperation (options 1 and 4) are IMF objective
+
+[DIRECT] (Jun 2026) The International Centre for Settlement of Investment Disputes (ICSID) is headquartered in:
+   OPTIONS: 1) Geneva  2) London  3) Washington DC  4) New Delhi
+   ANSWER: (3) Washington DC
+   WHY: The passage says ICSID (1966) is headquartered in Washington DC, and its Administrative Council is chaired by the World Bank President. Geneva hosts the WTO, which can be a tempting wrong choice.
+
+[DIRECT] (Jun 2026) The IFC emphasizes the following strategic priorities for maximizing its sustainable development impact.
+   OPTIONS: 1) Assisting in the establishment of a multilateral system of payments  2) Promote investment in developing countries, while complying with social and environmental guidelines  3) Bringing security and credibility to an investment that is unmatched.  4) Promote tourism
+   ANSWER: (2) Promote investment in developing countries, while complying with social and environmental guidelines
+   WHY: The passage says IFC, the group's private-sector arm, promotes sustainable private investment in developing countries. Its projects must be profitable, help the host economy and meet strict social and environmental guidelines. A multilateral payments system is
+
+[DIRECT] (Jun 2026) The Multilateral Investment Guarantee Agency (MIGA) was established in order to:
+   OPTIONS: 1) Oversee the international monetary system and promote trading activities among emerging countries  2) Serve as a forum for intergovernmental discussions and deliberations  3) Boost investor confidence in developing countries by providing investment guarantee  4) Promote hospitality and real estate.
+   ANSWER: (3) Boost investor confidence in developing countries by providing investment guarantee
+   WHY: The passage says MIGA (1988) provides non-commercial (political risk) guarantees for FDI, giving private investors the confidence to invest in developing countries. Overseeing the monetary system is the IMF's role, and an intergovernmental forum describes bodi
+
+[DIRECT] (Dec 2014 · Paper II) Which among the following is not a correct sequential combination?
+   OPTIONS: 1) Macro Environment → Economic Environment → National Income → Pattern of Income Distribution  2) Business Environment → Internal Environment → Business Ethics → Payment of Fair Wages  3) Business Environment → External Environment → Micro Environment → Suppliers  4) Macro Environment → External Environment → Customers → Prospects of Business Development
+   ANSWER: (4) Macro Environment → External Environment → Customers → Prospects of Business Development
+   WHY: Customers are part of the micro (task) environment, not the macro environment, so chain (D) is wrong. The other chains move correctly from broad to specific.
+
+[DIRECT] (Dec 2014 · Paper II) Which of the following is not ensured to the consumer in the globalization?
+   OPTIONS: 1) Lower prices  2) Better selection  3) Clear origin of goods and services  4) Improved services
+   ANSWER: (3) Clear origin of goods and services
+   WHY: Globalisation brings competition, so prices fall and choice and service improve. But with global supply chains, consumers often can't tell where a product or its parts really come from.
+
+[DIRECT] (Dec 2014 · Paper II) In international trade which of the following is a non-tariff trade barrier?
+   OPTIONS: 1) Quotas  2) Import bans  3) Export controls  4) Anti dumping laws
+   ANSWER: (2) Import bans
+   WHY: An import ban (embargo) is a non-tariff barrier: it blocks trade without any duty. Note: quotas and export controls are also classic non-tariff barriers, so the question is loosely framed; the printed key says (B).
+
+[DIRECT] (Dec 2014 · Paper II) Which of the following is not the agency of World Bank?
+   OPTIONS: 1) MIGA  2) ICSID  3) ADB  4) IDA
+   ANSWER: (3) ADB
+   WHY: The World Bank Group has five bodies: IBRD, IDA, IFC, MIGA and ICSID. The Asian Development Bank is a separate regional bank based in Manila.
+
+[DIRECT] (Dec 2014 · Paper III) The important objectives of WTO are: / (i) To improve the quality of technology in the member countries. / (ii) To improve the standard of living of people in the member countries. / (iii) To ensure full employment and broad increase in effective demand. / (iv) To enlarge production and trade of goods. / (v) To increase trade of services
+   OPTIONS: 1) (i), (ii), (iii) and (iv)  2) (ii), (iii), (iv) and (v)  3) (i), (ii), (iii) and (v)  4) (i), (iii), (iv) and (v)
+   ANSWER: (2) (ii), (iii), (iv) and (v)
+   WHY: The WTO Agreement's preamble lists higher living standards, full employment, growth in real income and effective demand, and expansion of production and trade in goods and services. Improving technology quality is not one of its stated objectives.
+
+[DIRECT] (Dec 2014 · Paper III) Internal environment of a business includes: / (i) Business ethics and moral standards / (ii) Business and managerial policies / (iii) Prospects of business development / (iv) Government rules and regulations / (v) Industrial relations
+   OPTIONS: 1) (i), (ii), (iv) and (v)  2) (ii), (iii), (iv) and (v)  3) (i), (ii), (iii) and (iv)  4) (i), (ii), (iii) and (v)
+   ANSWER: (4) (i), (ii), (iii) and (v)
+   WHY: Ethics, policies, growth prospects and industrial relations all sit inside the firm and are largely under its control. Government rules and regulations are part of the external (macro) environment.
+
+[DIRECT] (Dec 2014 · Paper III) Which of the following is the correct combination about a Global Strategic Alliance (GSA)? / (i) A GSA allows an MNE to enter into activities that might be too costly and risky to pursue on its own. / (ii) A GSA does not allow a firm to enhance economies of scale. / (iii) A GSA does not allow a firm to bypass entry barriers into a target foreign country. / (iv) A GSA allows a firm to acquire partner knowledge.
+   OPTIONS: 1) (i), (iv) are correct.  2) (i), (ii) are correct.  3) (i), (ii), (iii) and (iv) are correct.  4) (ii) and (iii) are correct.
+   ANSWER: (1) (i), (iv) are correct.
+   WHY: Strategic alliances share cost and risk, give access to the partner's knowledge, build economies of scale and help get past entry barriers. So (ii) and (iii) are false, and only (i) and (iv) are correct.
+
+[DIRECT] (Dec 2014 · Paper III) Which of the following are the outcomes of the Sixth Ministerial Conference of WTO held at Hong Kong in December 2005? / (i) Resolve to complete the Doha Work Programme fully and to conclude negotiations in 2006. / (ii) Amendments to TRIPS agreement reaffirmed to address public health concerns of developing countries. / (iii) To continue export subsidies in agriculture upto 2018. / (iv) Duty free, quota free market access for all LDC's products to all developed countries.
+   OPTIONS: 1) (i), (ii) and (iv)  2) (i), (ii), (iii) and (iv)  3) (i) and (iii) only  4) (ii) and (iv) only
+   ANSWER: (1) (i), (ii) and (iv)
+   WHY: Hong Kong 2005 aimed to finish Doha in 2006, reaffirmed the TRIPS public-health amendment and agreed duty-free, quota-free access for LDC exports (at least 97% of tariff lines). On farm export subsidies it agreed to eliminate them by 2013, not continue them to
+
+[DIRECT] (Dec 2014 · Paper III) Which of the following is not a function of Foreign Exchange Market?
+   OPTIONS: 1) Stabilization function  2) Hedging function  3) Credit function  4) Transfer function
+   ANSWER: (1) Stabilization function
+   WHY: The forex market's three classic functions are transfer of purchasing power, credit for international trade and hedging against exchange risk. Stabilising the currency is the central bank's role, not a market function.
+
+[DIRECT] (Dec 2014 · Paper III) In which of the following Stock Exchanges the GDRs are listed? / (i) London Stock Exchange / (ii) New-York Stock Exchange / (iii) Luxembourg Stock Exchange / (iv) Bombay Stock Exchange / (v) Singapore Stock Exchange (vi) Hong Kong Exchange
+   OPTIONS: 1) (i), (ii) and (iii)  2) (i), (iv), (v) and (vi)  3) (iii), (iv), (v) and (vi)  4) (i), (iii), (v) and (vi)
+   ANSWER: (4) (i), (iii), (v) and (vi)
+   WHY: GDRs are issued outside the issuer's home market and the USA, and are typically listed in London, Luxembourg, Singapore or Hong Kong. Instruments listed in New York are ADRs, and the BSE is the home market for the underlying shares.
+
+[DIRECT] (Dec 2014 · Paper III) ADRs and GDRs are an excellent means of investment to invest in India for
+   OPTIONS: 1) NRIs  2) Foreign nationals  3) Both (A) & (B)  4) None of the above
+   ANSWER: (3) Both (A) & (B)
+   WHY: ADRs and GDRs let investors abroad, whether NRIs or foreign nationals, own Indian companies' shares in a foreign currency on a foreign exchange. That avoids direct registration in India.
+
+[DIRECT] (Dec 2015 · Paper II) Environmental degeneration does not consist of:
+   OPTIONS: 1) Land degeneration and soil erosion  2) Problem of over grazing and ecological degeneration  3) Floods  4) None of the above
+   ANSWER: (4) None of the above
+   WHY: Soil erosion, over-grazing and floods (made worse by deforestation) are all forms or results of environmental degradation. Since every listed item is part of it, "None of the above" is the answer.
+
+[DIRECT] (Dec 2015 · Paper II) Which of the following is not the main objective of "Fiscal Policy of India"?
+   OPTIONS: 1) To increase liquidity in economy  2) To promote price stability  3) To minimize the in-equality in income and wealth  4) To promote employment opportunities
+   ANSWER: (1) To increase liquidity in economy
+   WHY: Fiscal policy (government taxation and spending) aims at growth, employment, price stability and reducing inequality. Managing liquidity in the economy is a job of monetary policy run by the RBI, not fiscal policy.
+
+[DIRECT] (Dec 2015 · Paper II) Liberalization means:
+   OPTIONS: 1) Reducing number of reserved industries from 17 to 8  2) Liberating the industry, trade and economy from unwanted restriction  3) Opening up economy to the world by attaining international competitiveness  4) Free determination of interest rate
+   ANSWER: (3) Opening up economy to the world by attaining international competitiveness
+   WHY: The printed key treats liberalization as opening the economy to the world so it can become internationally competitive. Note: most textbooks define liberalization as freeing industry, trade and the economy from unnecessary controls (option 2), and treat "openi
+
+[DIRECT] (Dec 2015 · Paper II) Globalization is the term used to describe process of removal of restriction on which one of the following?
+   OPTIONS: 1) Foreign trade  2) Investment  3) Both (1) and (2)  4) None of the above
+   ANSWER: (3) Both (1) and (2)
+   WHY: Globalization means integrating the domestic economy with the world economy by removing barriers on both foreign trade and foreign investment (and also on technology and people). So both are covered.
+
+[DIRECT] (Dec 2015 · Paper II) Examine the following statements and choose the correct code: Statement (I): Companies with low cash reserves normally prefer Licensing mode rather than Foreign Direct Investment. Statement (II): Cash rich firms normally prefer Foreign Direct Investment.
+   OPTIONS: 1) Both (I) and (II) are correct  2) Both (I) and (II) are wrong  3) (I) is correct but (II) is wrong  4) (I) is not correct but (II) is correct
+   ANSWER: (1) Both (I) and (II) are correct
+   WHY: Licensing needs little capital: the licensee invests and the licensor earns royalties, so cash-poor firms choose it. FDI needs a large investment but gives more control and profit, so cash-rich firms prefer it. Both statements are correct.
+
+[DIRECT] (Dec 2015 · Paper II) Which one of the following is not a feature of Business Process Outsourcing (BPO)?
+   OPTIONS: 1) It enables executives to concentrate on strategy  2) It improves process and saves money  3) It decreases organizational capabilities  4) None of the above
+   ANSWER: (3) It decreases organizational capabilities
+   WHY: BPO hands non-core processes to specialists. This saves cost, improves processes and frees managers to focus on core strategy, so it strengthens the firm. Decreasing organisational capabilities is not an intended feature.
+
+[DIRECT] (Dec 2015 · Paper II) The major outcome of the Bretton Woods Conference was:
+   OPTIONS: 1) Establishment of IMF and IFC  2) Establishment of IBRD and IFC  3) Establishment of IBRD and ADB  4) Establishment of IMF and IBRD
+   ANSWER: (4) Establishment of IMF and IBRD
+   WHY: The Bretton Woods Conference (July 1944) set up the twin institutions: the IMF and the IBRD (World Bank). IFC came in 1956 and the ADB in 1966.
+
+[DIRECT] (Dec 2015 · Paper II) Which one of the following is an important activity of the World Bank borrowings?
+   OPTIONS: 1) It borrows in the international capital market  2) It borrows on currency on swap agreements  3) It borrows under the discount net programme  4) All of the above
+   ANSWER: (4) All of the above
+   WHY: The IBRD raises most of its lending funds by borrowing. It issues bonds in international capital markets, uses currency swaps to get the currencies it needs, and runs short-term discount note programmes. All three are its borrowing activities.
+
+[DIRECT] (Dec 2015 · Paper II) Which one of the following statements is false?
+   OPTIONS: 1) IFC was established in July 1956  2) IFC encourages the growth and development of Public Sector Enterprises in member countries  3) IFC is an affiliate of the World Bank  4) IFC encourages the growth of productive private enterprises in member countries
+   ANSWER: (2) IFC encourages the growth and development of Public Sector Enterprises in member countries
+   WHY: The IFC (set up in July 1956, part of the World Bank Group) exists to promote private-sector enterprises in developing member countries, and it lends without government guarantees. Saying it promotes public sector enterprises is false.
+
+[DIRECT] (Dec 2015 · Paper III) The method being used for Transferring Complex Technology is known as:
+   OPTIONS: 1) Licensing Agreement  2) Transfer of Technology  3) Turnkey Contract  4) None of the above
+   ANSWER: (3) Turnkey Contract
+   WHY: In a turnkey contract, the foreign firm designs, builds and starts up a complete, complex facility (e.g. a refinery or power plant). It then hands over the "key" to the client, so the whole technology is transferred ready to use.
+
+[DIRECT] (Dec 2015 · Paper III) Which of the following is not a 'force' in the "Porter Five Forces Model"?
+   OPTIONS: 1) Buyers  2) Suppliers  3) Complementary produce  4) Industry rivalry
+   ANSWER: (3) Complementary produce
+   WHY: Porter's five forces are rivalry among existing firms, threat of new entrants, threat of substitutes, bargaining power of buyers and bargaining power of suppliers. Complements are sometimes called a "sixth force", but they are not one of the original five.
+
+[DIRECT] (Dec 2015 · Paper III) Which of the following is not a characteristic of bartering internationally?
+   OPTIONS: 1) Bartering can be time-consuming.  2) Bartering can be expensive.  3) Bartering is a type of service export and import.  4) Bartering can be risky.
+   ANSWER: (3) Bartering is a type of service export and import.
+   WHY: International barter (a form of countertrade) swaps goods for goods without money. It is slow to arrange, costly and risky because the goods are hard to value and sell. It is a way of financing trade, not a kind of service export or import.
+
+[DIRECT] (Dec 2015 · Paper III) Identify the multinational corporations (MNCs) from the following: / (a) IOCL / (b) GAIL / (c) SBI / (d) SAIL / (e) Tata Steel (f) Bharat Petroleum
+   OPTIONS: 1) (a), (b), (c), (d)  2) (b), (c), (d), (e)  3) (c), (d), (e), (f)  4) (a), (c), (e), (f)
+   ANSWER: (4) (a), (c), (e), (f)
+   WHY: According to the key, IOCL, SBI, Tata Steel (e.g. Corus/UK, Southeast Asia) and BPCL (overseas upstream assets) are the firms with major operations abroad. GAIL and SAIL are treated as mainly domestic.
+
+[DIRECT] (Dec 2015 · Paper III) Statement-I: Legal agreements between two countries govern how both the countries tax earnings. Statement-II: International Law may determine how and whether companies can operate in a certain locale.
+   OPTIONS: 1) Both the statements are true  2) Both the statements are false  3) Statement-I is true but Statement-II is false  4) Statement-I is false but Statement-II is true
+   ANSWER: (1) Both the statements are true
+   WHY: Bilateral tax treaties (DTAAs) set how each country taxes cross-border income (I true). International law, such as treaties, WTO rules and sanctions, can decide whether and how firms may operate in a place (II true).
+
+[DIRECT] (Dec 2015 · Paper III) Which of the following is an example of an issue for which an agreement has not been made between two or more countries?
+   OPTIONS: 1) Restricting harmful emissions  2) Deep-sea mining in non-coastal areas of the oceans  3) Preserving endangered species  4) Banning the use of certain pesticides
+   ANSWER: (2) Deep-sea mining in non-coastal areas of the oceans
+   WHY: Emissions (Kyoto/Paris), endangered species (CITES) and hazardous pesticides (Stockholm/Rotterdam conventions) all have international agreements. The printed key treats deep-sea mining in the high seas as lacking a settled agreement. The International Seabed A
+
+[DIRECT] (Dec 2015 · Paper III) Which among the following are criticisms given against World Trade Organization (WTO)? / (a) It is not a democratic and transparent institution. / (b) It has domination of international trade by rich countries for the benefit of their individual interests. / (c) It encourages a 'race to the bottom' in wages by pitting workers against each other rather than promoting internationally recognized labor standards. / (d) It is seeking to privatize essential public services.
+   OPTIONS: 1) (b), (c) and (d)  2) (a), (b) and (c)  3) (a), (b) and (d)  4) (a), (b), (c) and (d)
+   ANSWER: (4) (a), (b), (c) and (d)
+   WHY: All four are common criticisms of the WTO: lack of transparency (the "green room" process), domination by rich countries, ignoring labour standards so wages are pushed down ("race to the bottom"), and pushing services such as water and health to open up and pr
+
+[DIRECT] (Dec 2015 · Paper III) Domestic Currency tends to depreciate owing to:
+   OPTIONS: 1) Constant inflation rate  2) Lowering of inflation rate  3) High inflation rate  4) All of the above
+   ANSWER: (3) High inflation rate
+   WHY: By purchasing power parity, a country with higher inflation than its trading partners sees its currency lose value. Its goods become dearer, exports fall and imports rise, so demand for the currency falls.
+
+[DIRECT] (Dec 2018) The companies having business in a large number of countries around the world at present are called
+   OPTIONS: 1) Multinational Enterprises (MNEs)  2) Global Corporations (GCs)  3) Transnational Corporations (TNCs)  4) Multinational Corporations (MNCs)
+   ANSWER: (2) Global Corporations (GCs)
+   WHY: The key says Global Corporations: firms that operate in a very large number of countries and treat the whole world as one market. MNCs, MNEs and TNCs operate in several countries but are usually run country by country or from a home base.
+
+[DIRECT] (Dec 2018) Second generation reforms in our country do not comprise of which one of the following?
+   OPTIONS: 1) Exploiting the knowledge based global economy  2) Population control measures  3) Growing Indian transnational corporations  4) Clean environment
+   ANSWER: (2) Population control measures
+   WHY: Second-generation reforms (from around 2000) aimed at a knowledge economy, global Indian firms, better infrastructure and governance, and a clean environment. Population control is a long-standing social policy, not part of that reform agenda.
+
+[DIRECT] (Dec 2018) Who among the following is not an observer country of the SAARC?
+   OPTIONS: 1) Iran  2) China  3) Canada  4) USA
+   ANSWER: (3) Canada
+   WHY: SAARC's observers are Australia, China, the EU, Iran, Japan, Mauritius, Myanmar, South Korea and the USA. Canada is not one of them.
+
+[DIRECT] (Dec 2018) The Industrial Policy, 1956 has been prompted by which combination of the following developments? / (i) Adoption of the Constitution of India / (ii) Implementation of Economic Planning / (iii) Acceleration of Economic Growth and Industrialisation / (iv) Availability of Sufficient Funds for Investment in Public Sector
+   OPTIONS: 1) Only (i) and (ii)  2) Only (ii), (iii) and (iv)  3) Only (ii) and (iv)  4) Only (i), (ii) and (iv)
+   ANSWER: (4) Only (i), (ii) and (iv)
+   WHY: The 1956 Resolution itself names the adoption of the Constitution (1950), the start of planning (First Plan, 1951) and the socialist pattern of society as the reasons for replacing the 1948 policy. The key also takes the state's greater ability to fund the pub
+
+[DIRECT] (Dec 2018) In which one of the following modes of entry into foreign market are risk and profit potential the highest?
+   OPTIONS: 1) Indirect exporting  2) Direct investment  3) Direct exporting  4) Joint ventures
+   ANSWER: (2) Direct investment
+   WHY: Entry modes rise in commitment, control, risk and profit potential from indirect exporting to direct exporting, licensing, joint ventures and finally direct investment such as a wholly owned subsidiary. Direct investment is at the top.
+
+[DIRECT] (Dec 2018) Foreign investment can be made through which of the following routes? / (i) Foreign Direct Investment (FDI) / (ii) Foreign Portfolio Investment (FPI) / (iii) Private Equity Investment (PEI) / (iv) Foreign Venture Capital Investors (FVCI)
+   OPTIONS: 1) (i), (iii) and (iv)  2) (i), (ii), (iii) and (iv)  3) (i), (ii) and (iv)  4) (i) and (iv)
+   ANSWER: (2) (i), (ii), (iii) and (iv)
+   WHY: Foreign money can come in as direct investment, as portfolio investment by registered FPIs, as private equity and through registered foreign venture capital investors. All four are recognised routes.
+
+[DIRECT] (Dec 2018) Which of the following are included in the international liquidity? / (i) Foreign exchange reserves / (ii) Borrowing capacity of the various countries / (iii) Gold reserves
+   OPTIONS: 1) (ii) and (iii)  2) (i) and (ii)  3) (i) and (iii)  4) (i), (ii) and (iii)
+   ANSWER: (4) (i), (ii) and (iii)
+   WHY: International liquidity is everything a country can use to settle external payments. That includes its gold and foreign exchange reserves and what it can borrow, such as IMF drawing rights and SDRs.
+
+[DIRECT] (Dec 2018) Indicate the most popular route of privatisation adopted by the Government of India in recent decades.
+   OPTIONS: 1) Spontaneous privatisation  2) Cross holdings  3) Management-employee buyout  4) Strategic sale
+   ANSWER: (4) Strategic sale
+   WHY: Apart from minority disinvestment, India's main privatisation route has been the strategic sale: a controlling stake plus management goes to a private buyer, as with Modern Foods, BALCO, VSNL and Air India (2022).
+
+[DIRECT] (Dec 2018) Corporations are controlled and directed by which one of the following?
+   OPTIONS: 1) Corporate codes  2) Corporate governance  3) Corporate ethics  4) Corporate mechanism
+   ANSWER: (2) Corporate governance
+   WHY: The Cadbury Committee (1992) defined corporate governance as "the system by which companies are directed and controlled".
+
+[DIRECT] (Dec 2018) Which one of the following is the main government agency responsible for development and monitoring of international trade in India?
+   OPTIONS: 1) Export Promotion Council  2) Department of Commerce  3) Indian Institute of Foreign Trade  4) Federation of Indian Export Organisations
+   ANSWER: (2) Department of Commerce
+   WHY: The Department of Commerce, in the Ministry of Commerce and Industry, frames and monitors India's foreign trade policy through bodies such as the DGFT. EPCs and FIEO are promotion bodies, and IIFT is a training institute.
+
+[DIRECT] (Dec 2018) Which one of the following is not the basic function of WTO?
+   OPTIONS: 1) To facilitate the expansion and balanced growth of international trade  2) To facilitate the implementation, administration and operation of trade agreements  3) To settle differences and disputes among its member countries  4) To carry out periodic reviews of the trade policies of its member countries
+   ANSWER: (1) To facilitate the expansion and balanced growth of international trade
+   WHY: The WTO's formal functions (Article III of the Marrakesh Agreement) are to administer the trade agreements, provide a forum for negotiations, settle disputes, review trade policies and cooperate with the IMF and World Bank. "Expansion and balanced growth of in
+
+[DIRECT] (Dec 2018) Bretton Woods Conference resulted into the establishment of which of the following?
+   OPTIONS: 1) IBRD and IFC  2) IMF and IDA  3) IDA and ADB  4) IMF and IBRD
+   ANSWER: (4) IMF and IBRD
+   WHY: The 1944 Bretton Woods conference created the IMF and the IBRD (World Bank). IFC (1956), IDA (1960) and ADB (1966) came later.
+
+[DIRECT] (Dec 2018) The theory suggesting that the patterns of international trade are determined by factor endowment rather than productivity was propounded by
+   OPTIONS: 1) Adam Smith  2) Michael Porter  3) David Ricardo  4) Heckscher and Bertil Ohlin
+   ANSWER: (4) Heckscher and Bertil Ohlin
+   WHY: The Heckscher–Ohlin model says a country exports goods that use its abundant factors intensively. Ricardo explained trade by differences in labour productivity, and Smith by absolute advantage.
+
+[DIRECT] (Jan 2017 · Paper II) Which of the following is not the objective of the Competition Act, 2002?
+   OPTIONS: 1) Prohibition of Restrictive Trade Practices  2) Prohibition of Dominant Position  3) Prohibition of Anti-competitive Agreements  4) Regulation of Combinations
+   ANSWER: (1) Prohibition of Restrictive Trade Practices
+   WHY: The Competition Act's three pillars are: prohibit anti-competitive agreements, prohibit abuse of dominant position, and regulate combinations. Restrictive trade practices belonged to the old MRTP Act, 1969, which it replaced. (Strictly, the Act bans abuse of d
+
+[DIRECT] (Jan 2017 · Paper II) Consider the following statements with regard to the "Theory of Absolute Cost Advantage": / (i) Productive efficiency differed among countries because of diversity in natural and acquired resources possessed by them. / (ii) The difference in natural advantage manifests in varying climate, quality of land, availability of minerals, water and other resources. / (iii) The difference in acquired resources manifests in different levels of technology and skills available.
+   OPTIONS: 1) Statement (i) is correct, but (ii) and (iii) are incorrect  2) Statements (i) and (ii) are correct, but (iii) is incorrect  3) All the statements (i), (ii) and (iii) are correct  4) None of the statements is correct
+   ANSWER: (3) All the statements (i), (ii) and (iii) are correct
+   WHY: Adam Smith explained absolute advantage by natural advantages (climate, land, minerals) and acquired advantages (skills, technology). All three statements describe this.
+
+[DIRECT] (Jan 2017 · Paper III) Identify the correct statement:
+   OPTIONS: 1) The liability of the Karta is limited  2) A joint Hindu family business continues to exist on the death of a co-parcener  3) A joint Hindu family business ceases to exist on the death of the Karta  4) A joint Hindu family business comes into existence by Hindu law
+   ANSWER: (2) A joint Hindu family business continues to exist on the death of a co-parcener
+   WHY: An HUF business does not end when a co-parcener (or even the Karta) dies; the senior member takes over as Karta. It arises by operation of Hindu law, not by agreement. The Karta's liability is unlimited. Note: the printed key accepts both (2) and (4).
+
+[DIRECT] (Jan 2017 · Paper III) What is the popular term for the option in the foreign exchange market which gives the holder the right to buy or sell foreign currency at the most favourable exchange rate realized over the life of the option?
+   OPTIONS: 1) Forward reversing option  2) Preference option  3) Look back option  4) Basket option
+   ANSWER: (3) Look back option
+   WHY: A lookback option lets the holder 'look back' and use the best rate during the option's life. A basket option is written on a group of currencies.
+
+[DIRECT] (Jan 2017 · Paper III) What is the term used when a dominant speculator expects a drop in the value of a currency and begins selling it forward (and others follow)?
+   OPTIONS: 1) International Fisher Effect  2) Bandwagon Effect  3) Interest Rate Parity Effect  4) Relative Version Effect
+   ANSWER: (2) Bandwagon Effect
+   WHY: When a big player sells a currency forward, others copy him and the currency falls further. This herd behaviour is the bandwagon effect.
+
+[DIRECT] (Jan 2017 · Paper III) Identify the correct statement.
+   OPTIONS: 1) The Maastricht Treaty signed in February 1992 renamed the European Community (EC) as the European Economic Community (EEC)  2) The main objective of the formation of ASEAN Free Trade Area in 1993 was to soften the restrictions on the movement of professionals and help poorer countries  3) SAARC is a regional grouping among six South Asian countries  4) The European Union, including the European Monetary Union, was the biggest and most important regional integration scheme
+   ANSWER: (4) The European Union, including the European Monetary Union, was the biggest and most important regional integration scheme
+   WHY: Maastricht renamed the EEC as the EC (the reverse of option 1) and created the EU; AFTA aimed at cutting tariffs; SAARC has eight members (seven at founding). The EU with monetary union is the deepest and biggest regional integration scheme.
+
+[DIRECT] (Jan 2017 · Paper III) What is the situation when intra-region trade is duty free but there is variation in the tariff structure for imports from a third country?
+   OPTIONS: 1) Customs Union  2) Common Market  3) Free Trade Area  4) Economic Union
+   ANSWER: (3) Free Trade Area
+   WHY: In a free trade area members remove tariffs among themselves but each keeps its own tariff on outsiders. A customs union adds a common external tariff.
+
+[DIRECT] (Jan 2017 · Paper III) Which of the following statements is not correct relating to comparison of FDI with trade?
+   OPTIONS: 1) Only one market can better be served with differentiated products  2) FDI overcomes tariff and transport cost involved in trade  3) It reduces financial risk through greater diversification  4) It creates harmonious political relations
+   ANSWER: (1) Only one market can better be served with differentiated products
+   WHY: FDI lets a firm serve many markets with products adapted to each local market, not just one market. Avoiding tariffs and transport costs, spreading risk and building political goodwill are accepted benefits.
+
+[DIRECT] (Jul 2016 · Paper II) Which of the following factors is not directly responsible for slowing down the growth of infrastructure?
+   OPTIONS: 1) High level of perceived political risk.  2) High level of sunk cost.  3) High probability of time and cost overrun.  4) Introduction of competition in all sectors.
+   ANSWER: (4) Introduction of competition in all sectors.
+   WHY: Political risk, huge sunk (irrecoverable) costs and time/cost overruns all scare investors away from infrastructure. Competition, on the other hand, usually improves efficiency and attracts investment, so it does not directly slow growth.
+
+[DIRECT] (Jul 2016 · Paper II) Which among the following is closely associated with intellectual property rights?
+   OPTIONS: 1) GATS  2) TRIMS  3) TRIPS  4) MFN
+   ANSWER: (3) TRIPS
+   WHY: TRIPS is the WTO Agreement on Trade-Related Aspects of Intellectual Property Rights. GATS covers services, TRIMs covers investment measures, MFN is the non-discrimination principle.
+
+[DIRECT] (Jul 2016 · Paper II) What is not correct about the International Development Association (IDA)? / (a) Following the earthquake in 2015, IDA has helped Nepal rebuild and recover. / (b) IDA ranks as the highest performing multilateral development bank in 2016. / (c) IDA is a subsidiary bank of IBRD. / (d) India has procured the highest amount of international loan from IDA.
+   OPTIONS: 1) (a) and (b)  2) (c)  3) (d)  4) (a) and (c)
+   ANSWER: (3) (d)
+   WHY: The key treats (d) as the incorrect statement; (a) and (b) were true in 2016. Note: (c) is clearly wrong too, since IDA is a separate World Bank Group institution (the IBRD's sister body sharing its staff), not a subsidiary of the IBRD, and India has historica
+
+[DIRECT] (Jul 2016 · Paper II) As per the Foreign Trade Policy 2015-2020, a Three Star Export House should have:
+   OPTIONS: 1) Export performance (FOB/FOR) of US $100 million during current and previous two years.  2) Export performance (FOB/FOR) of US $500 million during current and previous two years.  3) Export performance (FOB/FOR) of US $1000 million during current and previous two years.  4) Export performance (FOB/FOR) of US $2000 million during current and previous two years.
+   ANSWER: (1) Export performance (FOB/FOR) of US $100 million during current and previous two years.
+   WHY: Under FTP 2015-20 the thresholds were: One Star $3 mn, Two Star $25 mn, Three Star $100 mn, Four Star $500 mn, Five Star $2,000 mn. Now (FY 2025-26): FTP 2023 lowered them to One Star $3 mn, Two Star $15 mn, Three Star $50 mn, Four Star $200 mn, Five Star $800
+
+[DIRECT] (Jul 2016 · Paper III) Which of the following is not a 'Maharatna' industry in India?
+   OPTIONS: 1) CIL  2) SAIL  3) OIL  4) GAIL
+   ANSWER: (3) OIL
+   WHY: In 2016 Coal India, SAIL and GAIL were Maharatnas, while Oil India Ltd (OIL) was a Navratna. Note: OIL was later upgraded to Maharatna (2023), so today all four would be Maharatnas; answer as per the 2016 position.
+
+[DIRECT] (Jul 2016 · Paper III) Under the Foreign Trade Policy 2015-2020, the following additional ports are allowed for export and import: / (a) Calicut Airport, Kerala / (b) Rajkot Airport, Gujarat / (c) Arakonam ICD, Tamil Nadu / (d) Ludhiana Airport, Punjab
+   OPTIONS: 1) (a) and (c)  2) (a) and (d)  3) (b) and (d)  4) (c) and (d)
+   ANSWER: (1) (a) and (c)
+   WHY: FTP 2015-20 added Calicut Airport (Kerala) and Arakonam ICD (Tamil Nadu) to the list of ports for export and import. Rajkot and Ludhiana airports were not in that list.
+
+[DIRECT] (Jul 2016 · Paper III) Which among the following are multinational corporations? / (a) A multinational, decentralised corporation with strong home country presence. / (b) A global, centralised corporation that acquires cost advantage through centralised production when cheaper resources are available. / (c) An international company that builds on the parent corporation's technology and R&D. / (d) A transnational enterprise that combines (a), / (b) and (c).
+   OPTIONS: 1) (a) and (b)  2) (b) and (c)  3) (a), (b) and (c)  4) (a), (b), (c) and (d)
+   ANSWER: (4) (a), (b), (c) and (d)
+   WHY: These are the four Bartlett-Ghoshal forms of firms operating abroad: multinational (decentralised), global (centralised), international (parent's technology) and transnational (a mix). All are multinational corporations in the broad sense.
+
+[DIRECT] (Jul 2016 · Paper III) Which among the following are full member countries of ASEAN? / (a) Brunei Darussalam / (b) Cambodia / (c) Vietnam / (d) Myanmar / (e) Sri Lanka
+   OPTIONS: 1) (a), (b) and (e)  2) (a), (b), (c) and (e)  3) (b), (c), (d) and (e)  4) (a), (b), (c) and (d)
+   ANSWER: (4) (a), (b), (c) and (d)
+   WHY: Brunei, Cambodia, Vietnam and Myanmar are ASEAN members. Sri Lanka is a South Asian country and a SAARC member, not an ASEAN member.
+
+[DIRECT] (Jul 2016 · Paper III) Statement (I): WTO is the only international organisation which deals with the rules of trade between nations. Statement (II): The limit of holding by individual foreign institutional investors in a company has been raised from 5 to 10% of the company's shares, while the aggregate limit has been increased from 24 to 34%.
+   OPTIONS: 1) Statement (I) is correct but Statement (II) is false.  2) Statement (II) is correct but Statement (I) is false.  3) Statements (I) and (II) both are correct.  4) Statements (I) and (II) both are false.
+   ANSWER: (3) Statements (I) and (II) both are correct.
+   WHY: The WTO describes itself as the only global body dealing with trade rules between nations. The key also accepts (II), the FII holding limits as stated in the source of that time.
+
+[DIRECT] (Jul 2018) The central bank can significantly influence the savings, investments and consumer spending in the economy through which of the following policy?
+   OPTIONS: 1) Fiscal Policy  2) Monetary Policy  3) Industrial Policy  4) Foreign Exchange Policy
+   ANSWER: (2) Monetary Policy
+   WHY: The central bank (RBI) controls money supply, interest rates and credit through monetary policy, which shapes saving, investment and spending. Fiscal policy (tax and spending) belongs to the government, not the central bank.
+
+[DIRECT] (Jul 2018) Which one of the following is not the characteristic of capitalism?
+   OPTIONS: 1) Individuals and associations behave with economic motive of maximising their profit with least sacrifice or cost.  2) The country's major means of production are either owned by the Government or their use is controlled by the Government.  3) Producers, consumers and employees compete among themselves, as the resources and opportunities are limited.  4) Price, the invisible hand, plays a predominant role in the flow of the factors of production and consumption.
+   ANSWER: (2) The country's major means of production are either owned by the Government or their use is controlled by the Government.
+   WHY: Under capitalism the means of production are privately owned and guided by the price mechanism and profit motive. State ownership or control of major means of production is a feature of socialism, not capitalism.
+
+[DIRECT] (Jul 2018) Which of the following is not the salient feature of the industrial policy developments since 1991?
+   OPTIONS: 1) The scope of the private sector has been enormously expanded.  2) Public sector has been withdrawing partially or fully from several of the enterprises by divestment.  3) The Indian industry is increasingly exposed to foreign competition.  4) Monopoly or dominant position for the public sector in most of the industries and control of the commanding heights of the economy by the public sector.
+   ANSWER: (4) Monopoly or dominant position for the public sector in most of the industries and control of the commanding heights of the economy by the public sector.
+   WHY: The 1991 New Industrial Policy (LPG reforms) shrank the reserved list for the public sector, opened industries to private and foreign firms, and started disinvestment. Public sector dominance of the 'commanding heights' was the pre-1991 (1956 policy) approach.
+
+[DIRECT] (Jul 2018) Which of the following statements is not correct relating to consumerism?
+   OPTIONS: 1) Consumerism is a manifestation of the failure of the business to guarantee and ensure consumer legitimate rights.  2) The government does not have any role in consumer protection as it is the part of business organisations alone.  3) The consumers should accept consumerism as a means of asserting and enjoying their rights.  4) Consumerism evolution is not a set-back for marketing but rather points to the next stage in the evolution of enlightened marketing.
+   ANSWER: (2) The government does not have any role in consumer protection as it is the part of business organisations alone.
+   WHY: Government plays a central role in consumer protection through laws (e.g. the Consumer Protection Act, 2019), regulators and consumer commissions. So saying it is the job of business alone is wrong.
+
+[DIRECT] (Jul 2018) Which one of the following is not covered in the approach adopted by "Niti Aayog"?
+   OPTIONS: 1) Five year planning approach  2) Three year action agenda  3) Seven year strategy  4) Fifteen year vision
+   ANSWER: (1) Five year planning approach
+   WHY: NITI Aayog (2015) replaced the Planning Commission and dropped Five Year Plans after the 12th Plan (2012-17). It instead proposed a 15-year vision, 7-year strategy and 3-year action agenda.
+
+[DIRECT] (Jul 2018) Which among the following is not a correct statement with regard to Corporate Governance in India?
+   OPTIONS: 1) Every company must appoint an individual or firm as auditor.  2) The independent directors must attend at least three meetings a year.  3) One or more women directors are recommended for certain classes of companies.  4) The maximum number of permissible directors cannot exceed 15 in a public limited company.
+   ANSWER: (4) The maximum number of permissible directors cannot exceed 15 in a public limited company.
+   WHY: Under Section 149 of the Companies Act, 2013, a company may have up to 15 directors, but it can appoint more by passing a special resolution. So 15 is not an absolute ceiling, which makes option (4) the incorrect statement. (Women directors are in fact mandato
+
+[DIRECT] (Jul 2018) The statements relate to the type of transactions recorded in the current/capital accounts of the Balance of Payments. Indicate the correct code of the statements being correct or incorrect. Statement (I): The capital account consists of long-term capital transactions only. Statement (II): The current account includes all transactions which give rise to or use up national income.
+   OPTIONS: 1) Both the statements are correct.  2) Both the statements are incorrect.  3) Statement (I) is correct while Statement (II) is incorrect.  4) Statement (I) is incorrect while Statement (II) is correct.
+   ANSWER: (2) Both the statements are incorrect.
+   WHY: The capital account records both short-term and long-term capital flows, so I is wrong. The key also rejects II because the current account covers trade, services, income and transfers, and unilateral transfers do not create or use national income. Trap: II lo
+
+[DIRECT] (Jul 2018) Select the correct code of the following statements being correct or incorrect. Statement (I): International liquidity encompasses the international reserves only. Statement (II): International liquidity covers only official holdings of gold, foreign exchange, SDRs and reserve position in the IMF available for the settlement of the international transactions.
+   OPTIONS: 1) Both the statements are correct.  2) Both the statements are incorrect.  3) Statement (I) is correct while Statement (II) is incorrect.  4) Statement (I) is incorrect while Statement (II) is correct.
+   ANSWER: (1) Both the statements are correct.
+   WHY: In the narrow (IMF) sense, international liquidity means a country's official reserves: gold, foreign exchange, SDRs and its reserve position in the IMF. Statement II simply lists those reserves, so both statements say the same thing.
+
+[DIRECT] (Jul 2018) Which one of the following is not the guiding principle of the World Bank regarding its lending operations?
+   OPTIONS: 1) Proper assessment of the repayment prospects of loans.  2) Lending should be only for specific projects which are economically and technically sound and of a high priority nature.  3) The lending should be to enable a country to meet foreign exchange content of the project cost.  4) The bank does expect the borrowing country to spend the loan in a particular country.
+   ANSWER: (4) The bank does expect the borrowing country to spend the loan in a particular country.
+   WHY: The World Bank does not tie its loans: borrowers may spend the proceeds in any member country (through competitive bidding). The other three are its stated lending principles.
+
+[DIRECT] (Jul 2018) In recent years which among the following countries has been the largest source of foreign investment in India?
+   OPTIONS: 1) Australia  2) Japan  3) China  4) Mauritius
+   ANSWER: (4) Mauritius
+   WHY: Thanks to the India-Mauritius tax treaty, Mauritius was the largest source of FDI equity inflows for many years up to the time of this paper. Now (FY 2025-26): Singapore has been the top source in recent years, with Mauritius and the USA close behind, and the 
+
+[DIRECT] (Jul 2018) Select the correct code of the following statements being correct or incorrect. Statement (I): A Global Depositary Receipt (GDR) is a bank certificate issued in more than one country for shares in a foreign company. Statement (II): A GDR is very similar to American Depositary Receipt (ADR). Statement (III): GDRs are called EDRs when private markets are attempting to obtain Euros.
+   OPTIONS: 1) Statements (I), (II) and (III) are correct.  2) Statements (I) and (II) are correct but (III) is incorrect.  3) Statements (I) and (III) are correct but (II) is incorrect.  4) Statements (II) and (III) are correct but (I) is incorrect.
+   ANSWER: (1) Statements (I), (II) and (III) are correct.
+   WHY: A GDR is a depositary bank's certificate representing a foreign company's shares, traded in several markets. It works like an ADR (which trades only in the US), and when issued to raise euros it is called a European Depositary Receipt (EDR).
+
+[DIRECT] (Jul 2018) In December 1999, European commission members signed a treaty that committed them to adopting a common currency known as Euro. This is better known as:
+   OPTIONS: 1) Treaty of Rome  2) Treaty of Maastricht  3) Treaty of Lisbon  4) Treaty of London
+   ANSWER: (2) Treaty of Maastricht
+   WHY: The Maastricht Treaty (Treaty on European Union) set up economic and monetary union and the euro. Note: it was agreed in December 1991 and signed in February 1992, so the question's '1999' is a misprint (the euro itself was launched in January 1999). Rome (195
+
+[DIRECT] (Jul 2018) Select the correct code of the following statements being correct or incorrect. Statement (I): The 'law of one price' states that in competitive markets free of transportation costs and barriers to trade, identical products sold in different countries must sell for the same price when their price is expressed in terms of the same currency. Statement (II): An 'Efficient market' has no impediments to the free flow of goods and services, such as trade barriers.
+   OPTIONS: 1) Statement (I) is correct but (II) is incorrect.  2) Statement (II) is correct but (I) is incorrect.  3) Both statements (I) and (II) are correct.  4) Both statements (I) and (II) are incorrect.
+   ANSWER: (3) Both statements (I) and (II) are correct.
+   WHY: The law of one price (the basis of PPP) says identical goods cost the same everywhere in a common currency when there are no transport costs or barriers. In this international-trade sense an efficient market is one with no such impediments, so both statements 
+
+[DIRECT] (Jun 2014 · Paper II) There is acute shortage of electricity in some of the states in India. This reflects a problem in which type of business environment?
+   OPTIONS: 1) Economic  2) Demographic  3) Politico-legal  4) Socio-cultural
+   ANSWER: (1) Economic
+   WHY: Power supply is part of infrastructure, which belongs to the economic environment (along with growth, inflation, credit, transport etc.). It is not about population (demographic), laws (politico-legal) or values (socio-cultural).
+
+[DIRECT] (Jun 2014 · Paper II) Which one among the following is not the salient feature of industrial policy since 1991?
+   OPTIONS: 1) Enormous expansion of the private sector.  2) Redefining the role of public sector.  3) Limited exposure of Indian industry to foreign competition.  4) Pruning of the list of items reserved for SSI units.
+   ANSWER: (3) Limited exposure of Indian industry to foreign competition.
+   WHY: The 1991 New Industrial Policy did the opposite of C: it opened Indian industry to foreign competition through freer FDI, imports and lower tariffs. Expanding the private sector, redefining the PSU role and de-reserving SSI items were all part of it.
+
+[DIRECT] (Jun 2014 · Paper II) International trade theory which provides that a capital-intensive country should export labour-intensive goods and import capital goods is referred to as
+   OPTIONS: 1) Leontief Paradox  2) Heckscher-Ohlin Theory  3) Mercantilism Theory  4) Theory of Comparative Advantage
+   ANSWER: (1) Leontief Paradox
+   WHY: Heckscher-Ohlin predicts that a capital-rich country exports capital-intensive goods. Leontief found the opposite for the capital-rich USA (its exports were labour-intensive) — the Leontief Paradox.
+
+[DIRECT] (Jun 2014 · Paper II) Which of the following is not a form of economic integration in the context of intra-regional trade?
+   OPTIONS: 1) Customs Union  2) European Union  3) Economic Union  4) African Union
+   ANSWER: (4) African Union
+   WHY: Forms of economic integration are FTA, customs union, common market and economic union; the EU is the leading example of an economic union. The African Union is mainly a political/continental body, not a trade-integration arrangement.
+
+[DIRECT] (Jun 2014 · Paper II) 'Crawling Peg System' means
+   OPTIONS: 1) Fixed Exchange Rate System.  2) Floating Exchange Rate System.  3) Hybrid of Fixed and Floating Exchange System.  4) None of the above.
+   ANSWER: (3) Hybrid of Fixed and Floating Exchange System.
+   WHY: Under a crawling peg the currency is pegged (fixed) but the peg is adjusted in small, frequent steps, often by a preset rule — a hybrid of fixed and flexible rates.
+
+[DIRECT] (Jun 2014 · Paper II) From the following modes of international business, identify the mode which involves strategic alliance.
+   OPTIONS: 1) Franchising  2) Leasing  3) Turnkey project  4) Joint venture
+   ANSWER: (4) Joint venture
+   WHY: A joint venture is an equity-based strategic alliance in which partners share ownership, control, risk and profit. Franchising, leasing and turnkey projects are contractual entry modes without shared ownership.
+
+[DIRECT] (Jun 2014 · Paper II) Which of the following expressions amount to import restriction measures? / (i) Currency control / (ii) Establishment of EPZs / (iii) Tariff cuts / (iv) Imposition of tariffs / (v) Imposition of non-tariff barriers
+   OPTIONS: 1) (i), (ii) and (iii)  2) (i), (iv) and (v)  3) (iii), (iv) and (v)  4) (ii), (iii) and (v)
+   ANSWER: (2) (i), (iv) and (v)
+   WHY: Exchange (currency) control, tariffs and non-tariff barriers all restrict imports. EPZs promote exports and tariff cuts liberalise imports, so (ii) and (iii) do not fit.
+
+[DIRECT] (Jun 2014 · Paper III) The Foreign Investment Promotion Board (FIPB) revamps the rules and regulations pertaining to
+   OPTIONS: 1) Accounting of foreign investment  2) Investment by NRIs  3) Foreign investments  4) All of the above
+   ANSWER: (3) Foreign investments
+   WHY: FIPB was the inter-ministerial body that considered and cleared FDI proposals needing government approval. Now (FY 2025-26): FIPB was abolished in 2017; approval-route FDI proposals are handled by the administrative ministries through the Foreign Investment Fa
+
+[DIRECT] (Jun 2014 · Paper III) Which of the following is not one of the components of 'International Reserves'?
+   OPTIONS: 1) Special Drawing Rights  2) Reserve position in IMF  3) Monetary gold  4) Money market instruments
+   ANSWER: (4) Money market instruments
+   WHY: Official reserves consist of foreign currency assets, monetary gold, SDRs and the reserve tranche position in the IMF. Money market instruments as such are not a separate reserve component.
+
+[DIRECT] (Jun 2014 · Paper III) Duty levied on the value of goods imported is referred to as
+   OPTIONS: 1) Ad valorem duty  2) Compound duty  3) Specific duty  4) Import duty
+   ANSWER: (1) Ad valorem duty
+   WHY: Ad valorem means "according to value": a percentage of the value of goods. Specific duty is per unit of quantity; compound duty combines both.
+
+[DIRECT] (Jun 2014 · Paper III) Which of the following can be included in the current account of the balance of payments? / (i) Purchase of goods from abroad / (ii) Sale of services abroad / (iii) Workers' remittances from abroad / (iv) Sale of copyright to foreigners / (v) Direct investment in equity capital
+   OPTIONS: 1) (i), (ii) and (iii)  2) (i), (ii) and (iv)  3) (i), (ii), (iii) and (v)  4) (i), (ii), (iii) and (iv)
+   ANSWER: (1) (i), (ii) and (iii)
+   WHY: Current account = goods, services, income and current transfers such as remittances. Outright sale of a copyright (a non-produced asset) goes to the capital account, and FDI in equity is in the financial/capital account.
+
+[DIRECT] (Jun 2014 · Paper III) The different forms of IMF assistance are given below. Identify the one which is mainly meant for Less Developed Countries (LDCs).
+   OPTIONS: 1) Credit tranche drawing  2) Extended Fund Facility  3) Compensatory Financing Facility  4) Structural Adjustment Facility
+   ANSWER: (3) Compensatory Financing Facility
+   WHY: The Compensatory Financing Facility (1963) helped mainly primary-exporting developing countries hit by temporary falls in export earnings. Note: the Structural Adjustment Facility (1986) gave concessional loans only to low-income countries, so (D) is arguably 
+
+[DIRECT] (Jun 2014 · Paper III) In the context of globalisation, 'Levitt Thesis' means
+   OPTIONS: 1) Standardisation strategy to respond to the worldwide homogenised market and expand the market through aggressive low pricing  2) Customise products to regional markets  3) Customise products to meet the national market  4) None of the above
+   ANSWER: (1) Standardisation strategy to respond to the worldwide homogenised market and expand the market through aggressive low pricing
+   WHY: Theodore Levitt ('The Globalization of Markets', 1983) argued that technology has homogenised world tastes, so firms should sell standardised products worldwide at low prices using scale economies, rather than customise.
+
+[DIRECT] (Jun 2014 · Paper III) Business conglomerates have different names in different countries. Which country's conglomerates are called 'Chaebols'?
+   OPTIONS: 1) Japan  2) South Korea  3) Germany  4) China
+   ANSWER: (2) South Korea
+   WHY: Chaebols are South Korea's family-controlled business groups (e.g. Samsung, Hyundai, LG). Japan's equivalents are keiretsu (earlier zaibatsu).
+
+[DIRECT] (Jun 2015 · Paper II) The Human Development Index (HDI) is introduced by
+   OPTIONS: 1) UNDP  2) UNICEF  3) IMF  4) World Bank
+   ANSWER: (1) UNDP
+   WHY: HDI was launched by the United Nations Development Programme in its first Human Development Report (1990), built on the ideas of Mahbub ul Haq and Amartya Sen. It combines health, education and income.
+
+[DIRECT] (Jun 2015 · Paper II) From the following, identify the tools of fiscal policy: / (i) Public expenditure / (ii) Open market operations / (iii) Deficit financing / (iv) Taxation / (v) Reserve requirements
+   OPTIONS: 1) (i), (iii), (iv) and (v)  2) (i), (ii), (iv) and (v)  3) (ii) and (v)  4) (i), (iii) and (iv)
+   ANSWER: (4) (i), (iii) and (iv)
+   WHY: Fiscal policy is the government’s budget policy: spending, taxation, borrowing and deficit financing. Open market operations and reserve requirements (CRR/SLR) are monetary policy tools of the RBI.
+
+[DIRECT] (Jun 2015 · Paper II) In respect of international business, a project is called a turnkey project because
+   OPTIONS: 1) The licensee agrees to construct an entire plant in his home country and hands over the key.  2) The licensor starts the operation and hands over the key of the operating plant to the licensee.  3) The licensor starts the operation and then invites the licensee and hands over the key to complete the remaining work.  4) The licensor and the licensee jointly carry out the project and agree to share profit equally.
+   ANSWER: (2) The licensor starts the operation and hands over the key of the operating plant to the licensee.
+   WHY: In a turnkey project the contractor (foreign firm) designs, builds and starts up the whole plant, then hands it over ready to run, so the client only has to "turn the key". The client does not finish the remaining work.
+
+[DIRECT] (Jun 2015 · Paper II) In computation of balance of payments, overall balance of payments =
+   OPTIONS: 1) Balance of current account + Balance of capital account + Statistical discrepancy  2) Export of goods and invisibles − Import of goods  3) Foreign exchange inflow − Foreign exchange outflow  4) Export of goods and invisibles + Import of goods and invisibles
+   ANSWER: (1) Balance of current account + Balance of capital account + Statistical discrepancy
+   WHY: Overall BoP = current account balance + capital (and financial) account balance + errors and omissions. This overall balance is what changes the country’s foreign exchange reserves.
+
+[DIRECT] (Jun 2015 · Paper II) The instrument chosen for enhancement of international liquidity is:
+   OPTIONS: 1) Society for Worldwide Interbank Financial Telecommunication (SWIFT)  2) Special Drawing Rights (SDRs)  3) Multilateral Netting  4) Netting of Payments
+   ANSWER: (2) Special Drawing Rights (SDRs)
+   WHY: The IMF created SDRs in 1969 as an international reserve asset to add to world liquidity. SWIFT is only a messaging network, and netting is a cash-management technique of multinationals.
+
+[DIRECT] (Jun 2015 · Paper III) From the following, identify the trading blocs in the world and choose the correct code: / (a) European Union / (b) North American Free Trade Agreement / (c) South Asian Association for Regional Co-operation / (d) Central American Common Market / (e) Central African Customs Union
+   OPTIONS: 1) (a), (b) and (c)  2) (a), (b), (c) and (d)  3) (a), (b), (c), (d) and (e)  4) (a), (b) and (e)
+   ANSWER: (3) (a), (b), (c), (d) and (e)
+   WHY: All five are regional groupings that reduce trade barriers among members (SAARC through SAFTA, the Central African union through UDEAC/CEMAC). Now (FY 2025-26): NAFTA was replaced by the USMCA in 2020.
+
+[DIRECT] (Jun 2015 · Paper III) Any country consistently facing balance of payment deficiency can approach:
+   OPTIONS: 1) The World Bank  2) The Smithsonian Institute  3) IMF  4) The IMF and the IBRD
+   ANSWER: (3) IMF
+   WHY: The IMF lends to member countries to correct balance of payments problems (e.g. stand-by arrangements). The World Bank/IBRD funds long-term development projects, not BoP gaps.
+
+[DIRECT] (Jun 2015 · Paper III) Counter-trade means:
+   OPTIONS: 1) A sort of bilateral trade where one set of goods is exchanged for another set of goods and a seller provides a buyer with deliveries.  2) A company takes full responsibility for making its goods available in the target market by selling directly to the end-users.  3) The companies in two separate sovereigns agree to exchange one set of goods for another set of goods.  4) A set of multilateral trade where one of goods and services may be exchanged for another set of goods and services among the trading partners.
+   ANSWER: (1) A sort of bilateral trade where one set of goods is exchanged for another set of goods and a seller provides a buyer with deliveries.
+   WHY: Counter-trade is reciprocal trade where the seller accepts goods (wholly or partly) instead of cash in return for its deliveries, as in barter, buy-back and counter-purchase. It is mainly bilateral, which is why (1) is preferred over (4).
+
+[DIRECT] (Jun 2015 · Paper III) The floating rate system is characterised by
+   OPTIONS: 1) the market forces that determine the exchange rate between two currencies.  2) the central banking authorities of the two countries mutually agree upon the rate.  3) help realigning the par value of major currencies.  4) the rate of exchange mutually agreed upon between IMF and its member nations.
+   ANSWER: (1) the market forces that determine the exchange rate between two currencies.
+   WHY: Under a floating (flexible) exchange rate, the rate is set by the demand for and supply of currencies in the forex market. Par values and agreed rates belong to fixed-rate systems like Bretton Woods.
+
+[DIRECT] (Jun 2015 · Paper III) A practice of selling a commodity in a foreign market at a price lower than the domestic price, and even at or below the cost of production, to capture the foreign market is known as
+   OPTIONS: 1) Gouging  2) Forging  3) Dumping  4) Forfeiting
+   ANSWER: (3) Dumping
+   WHY: Dumping means exporting at a price below the home-market price (or below cost) to capture a foreign market. WTO rules allow anti-dumping duties against it. Price gouging is the opposite: charging excessively high prices.
+
+[DIRECT] (Jun 2015 · Paper III) The highest percentage of export from India went to which of the following regions in 2013-14?
+   OPTIONS: 1) OECD countries  2) USA  3) SAARC  4) Latin America
+   ANSWER: (1) OECD countries
+   WHY: The OECD group (USA, EU members, Japan and other developed economies) together took the largest share of India’s exports in 2013-14, more than any single country like the USA or regions like SAARC. Such shares are year-specific data.
+
+[DIRECT] (Jun 2015 · Paper III) NAFTA came into force from January 1994 embracing
+   OPTIONS: 1) The USA, Canada, Cuba, Trinidad and Tobago  2) The USA, Canada, Mexico  3) Cuba, Mexico, USA, Havana  4) Trinidad, The USA, Mexico
+   ANSWER: (2) The USA, Canada, Mexico
+   WHY: NAFTA (1 January 1994) was a free trade area of the USA, Canada and Mexico. Now (FY 2025-26): it was replaced by the USMCA (CUSMA/T-MEC) with the same three members from 1 July 2020.
+
+[DIRECT] (Jun 2015 · Paper III) A common market is one where:
+   OPTIONS: 1) all the trading nations agree commonly to levy a common and uniform tariff rate for all goods.  2) all the trading nations agree commonly to rationalise tariff and non-tariff barriers mutually to promote intra-region trade.  3) there is a customs union along with free intra-union movement of factors of production.  4) there is an economic union along with free intra-union movement of residents.
+   ANSWER: (3) there is a customs union along with free intra-union movement of factors of production.
+   WHY: Stages of integration: free trade area → customs union (common external tariff) → common market (customs union plus free movement of labour and capital) → economic union (plus common economic policies).
+
+[DIRECT] (Jun 2015 · Paper III) The Maastricht Treaty of February 1992 renamed the European Community (EC) as:
+   OPTIONS: 1) the European Union (EU)  2) the European Economic Union (EEU)  3) the European Monetary Union (EMU)  4) the European Economic Community (EEC)
+   ANSWER: (1) the European Union (EU)
+   WHY: The Maastricht Treaty (signed February 1992, in force November 1993) created the European Union and laid the path to the euro. Strictly it renamed the EEC as the "European Community" inside the new EU, but the expected answer is the EU.
+
+[DIRECT] (Jun 2019) The One Belt, One Road initiative (BRI) is NOT intended to:
+   OPTIONS: 1) Trade protectionism  2) Strengthening logistics and supply chain  3) Improve cost competitiveness  4) Rebalance trade dominance
+   ANSWER: (1) Trade protectionism
+   WHY: China's Belt and Road Initiative builds ports, railways and roads across Asia, Europe and Africa to improve connectivity, logistics and trade. It promotes trade flows, the opposite of protectionism.
+
+[DIRECT] (Jun 2019) List out from the given statements the important ethical principles that a business should follow: / (a) To take the necessary action for the development of the concerned industry or business / (b) Pay taxes and discharge other obligations promptly / (c) To ensure the best utilization of the human resources / (d) Refrain from secret kickbacks or payoffs to customers, suppliers, administrators, etc. / (e) Ensure payment of fair wages and fair treatment of employees / Choose the correct answer:
+   OPTIONS: 1) (c), (d) and (e)  2) (b), (d) and (e)  3) (a), (b) and (c)  4) (a), (c) and (e)
+   ANSWER: (2) (b), (d) and (e)
+   WHY: Ethics is about doing what is morally right: honest tax payment, no bribes/kickbacks and fair wages are ethical duties. Industry development and best use of human resources are business/efficiency goals, not ethical principles as such.
+
+[DIRECT] (Jun 2019) After the US dollar, which of the following currencies has the largest weightage in determining the value of the SDR?
+   OPTIONS: 1) Japanese Yen  2) Chinese Yuan (Renminbi)  3) Euro  4) British Pound
+   ANSWER: (3) Euro
+   WHY: The SDR basket is USD, Euro, Chinese Renminbi, Japanese Yen and Pound sterling. The Euro has the second-largest weight (about 29% in the 2022 review, after USD at about 43%).
+
+[DIRECT] (Jun 2019) Quantitative import restrictions that limit the quantity of a product being imported are called:
+   OPTIONS: 1) Embargo  2) Quota  3) Trade restraint  4) Import tariff
+   ANSWER: (2) Quota
+   WHY: A quota fixes the maximum quantity (or value) that may be imported. A tariff is a tax, and an embargo is a total ban.
+
+[DIRECT] (Jun 2019) Which of the following is an instance of non-conventional dumping?
+   OPTIONS: 1) Sporadic dumping  2) Predatory dumping  3) Reverse dumping  4) Persistent dumping
+   ANSWER: (3) Reverse dumping
+   WHY: Normal dumping means selling abroad cheaper than at home (sporadic, predatory, persistent are its forms). Reverse dumping is the unusual case of selling cheaper at home than abroad.
+
+[DIRECT] (Jun 2019) Which among the following institutions is NOT a part of the World Bank Group?
+   OPTIONS: 1) International Development Association (IDA)  2) International Monetary Fund (IMF)  3) International Finance Corporation (IFC)  4) Multilateral Investment Guarantee Agency (MIGA)
+   ANSWER: (2) International Monetary Fund (IMF)
+   WHY: The World Bank Group has five members: IBRD, IDA, IFC, MIGA and ICSID. The IMF is a separate Bretton Woods institution.
+
+[DIRECT] (Jun 2019) Currency swap is a method of:
+   OPTIONS: 1) Hedging against foreign exchange risk  2) Speculating in foreign exchange  3) A leverage instrument used by co-operative banks  4) A mode of payment in international trade
+   ANSWER: (1) Hedging against foreign exchange risk
+   WHY: In a currency swap two parties exchange principal and interest in different currencies, locking in exchange rates, so it is mainly a hedge against exchange-rate risk.
+
+[DIRECT] (Jun 2019) Which is the most appropriate mode of entry in international business for an enterprise with little experience of international markets?
+   OPTIONS: 1) Acquisition  2) Strategic Alliance  3) Joint Venture  4) Exporting
+   ANSWER: (2) Strategic Alliance
+   WHY: A strategic alliance lets an inexperienced firm lean on a partner's local knowledge and networks while sharing risk. Note: most textbooks say exporting is the usual low-risk first step for a firm with little international experience, i.e. (4); the printed key 
+
+[DIRECT] (Jun 2019) Which of the following is true about India's Foreign Trade Policy (Export-Import), 2015-2020? / (a) Doubling the exports (both merchandise and services) / (b) Achieve 3.5% share in global exports / (c) Introduced two new schemes (MEIS and SEIS) / (d) Introduced simplified Aayat-Niryat Form / Choose the correct answer:
+   OPTIONS: 1) (a) and (b) only  2) (a) and (c) only  3) (a), (b) and (c) only  4) All are correct
+   ANSWER: (4) All are correct
+   WHY: FTP 2015-20 aimed to raise exports to about USD 900 billion by 2019-20 (roughly doubling) and India's share in world exports to 3.5%; it introduced MEIS and SEIS and a simplified Aayat-Niryat form. Now (FY 2025-26): FTP 2023 (open-ended, from 1 April 2023) is 
+
+[DIRECT] (Nov 2017 · Paper II) Which of the following statements are not correct? Statement (I): Sustainable development means an attempt to achieve the balance between economic growth and conservation / protection of environment. Statement (II): Sustainable development means meeting the needs of industries without compromising the needs of import-export balancing. Statement (III): Sustainable development means creation of sufficient surplus budgets through stock of capital assets including land.
+   OPTIONS: 1) Statements (I) and (III)  2) Statements (II) and (III)  3) Statements (I) and (II)  4) Statements (I), (II) and (III)
+   ANSWER: (2) Statements (II) and (III)
+   WHY: Sustainable development balances growth with protection of the environment for future generations, so (I) is correct. (II) and (III) talk about trade balance and budget surpluses, which are not what the term means, so they are the incorrect ones.
+
+[DIRECT] (Nov 2017 · Paper II) For which one of the basic reasons, the "Structural Adjustment Programme" was undertaken in India in 1991?
+   OPTIONS: 1) Curbing competition among private sector  2) Establishing predominant role of public sector  3) Establishing a free market economy  4) Regional balancing through planning and licensing
+   ANSWER: (3) Establishing a free market economy
+   WHY: The 1991 Structural Adjustment Programme (with the IMF/World Bank) aimed to move India towards a market-driven economy: delicensing, trade liberalisation and a smaller role for the state. The other options describe the pre-1991 model.
+
+[DIRECT] (Nov 2017 · Paper II) Statement (I): Developing countries can borrow more than their quota under Extended Fund Facility (EFF) of IMF. Statement (II): The Extended Fund Facility (EFF) was created in 1984 to help the developing countries over longer period upto 3 years.
+   OPTIONS: 1) Statement (I) is correct but (II) is not correct.  2) Statement (II) is correct but (I) is not correct.  3) Both the statements (I) and (II) are correct.  4) Both the statements (I) and (II) are not correct.
+   ANSWER: (1) Statement (I) is correct but (II) is not correct.
+   WHY: Under the EFF, members can borrow beyond normal quota-based limits for medium-term balance of payments problems. But the EFF was created in 1974, not 1984, so (II) is wrong.
+
+[DIRECT] (Nov 2017 · Paper II) Who among the following has given Absolute Advantage Model of international trade?
+   OPTIONS: 1) Adam Smith  2) David Ricardo  3) Heckscher Ohlin  4) William Petty
+   ANSWER: (1) Adam Smith
+   WHY: Adam Smith (Wealth of Nations, 1776) gave absolute advantage. Ricardo gave comparative advantage and Heckscher-Ohlin the factor-endowment theory.
+
+[DIRECT] (Nov 2017 · Paper II) Which among the following is not an international economic institution?
+   OPTIONS: 1) IMF  2) IBRD  3) ADB  4) IFRS
+   ANSWER: (4) IFRS
+   WHY: IFRS are accounting standards issued by the IASB, not an institution. IMF, IBRD (World Bank) and the Asian Development Bank are international economic institutions.
+
+[DIRECT] (Nov 2017 · Paper III) Which one of the following is the governing factor in deciding the type of redressal agency which will deal with the dispute of a consumer?
+   OPTIONS: 1) Area of sale of goods and services  2) Type of goods and services sold  3) The choice of the consumer  4) The value of goods and services sold
+   ANSWER: (4) The value of goods and services sold
+   WHY: Pecuniary jurisdiction (District, State or National Commission) depends on the value involved. Now (FY 2025-26): under the Consumer Protection Act, 2019 and the 2021 rules it is based on consideration paid: District up to ₹50 lakh, State ₹50 lakh–₹2 crore, Nat
+
+[DIRECT] (Nov 2017 · Paper III) Which one of the following statement is not correct relating to Competition Policy and Law?
+   OPTIONS: 1) Collusion and dominance have potential for unfair competition.  2) The appeal against decisions of Competition Commission of India can be made to the Competition Appellate Tribunal.  3) State monopolies, government's business policies and functioning of Regulatory Authorities cannot be scrutinized under this law.  4) Abuse of dominance rather than dominance should be the key for Competition Policy/Law.
+   ANSWER: (3) State monopolies, government's business policies and functioning of Regulatory Authorities cannot be scrutinized under this law.
+   WHY: The Competition Act applies to government enterprises carrying on commercial activity too (except sovereign functions), so option 3 is wrong. The Act punishes abuse of dominance, not dominance itself. Now (FY 2025-26): COMPAT was merged into the NCLAT in 2017,
+
+[DIRECT] (Nov 2017 · Paper III) Which one among the following is not a part of TRIPS agreement?
+   OPTIONS: 1) Industrial Design  2) Geographical Indications  3) Interior Design  4) Layout Designs of Integrated Circuits
+   ANSWER: (3) Interior Design
+   WHY: TRIPS covers copyright, trademarks, GIs, industrial designs, patents, layout designs (topographies) of ICs and undisclosed information. Interior design is not a separate IP category under it.
+
+[DIRECT] (Nov 2017 · Paper III) Which one among the following is not correct?
+   OPTIONS: 1) IMF's headquarters is in Washington, D.C.  2) IMF has 198 countries as its members.  3) IMF is an outcome of the Bretton Woods Conference.  4) IMF was found on July 7, 1944.
+   ANSWER: (2) IMF has 198 countries as its members.
+   WHY: The IMF had 189 members in 2017, not 198. Now (2025): 191 members. HQ is Washington D.C. and it came out of the Bretton Woods Conference (July 1944); it formally came into being in December 1945, so option 4 is loosely worded, but the key's intended error is o
+
+[DIRECT] (Nov 2017 · Paper III) According to which one of the following theories, differences in nominal interest rates will be eliminated in the exchange rate?
+   OPTIONS: 1) Leontief Paradox Trade Theory  2) Fisher Effect Economic Theory  3) Purchasing Power Parity Theory  4) Combined Equilibrium Theory
+   ANSWER: (2) Fisher Effect Economic Theory
+   WHY: The (International) Fisher Effect says the interest rate differential between two countries is offset by an expected change in the exchange rate. PPP links exchange rates to price levels instead.
+
+[DIRECT] (Nov 2017 · Paper III) According to the Purchasing Power Parity Theory, the level of foreign exchange rate is determined by which of the following?
+   OPTIONS: 1) Domestic Price level (P) divided by foreign price level (P*)  2) P* − P  3) P − P*  4) P*/P
+   ANSWER: (1) Domestic Price level (P) divided by foreign price level (P*)
+   WHY: Absolute PPP: exchange rate (domestic currency per unit of foreign currency) = P/P*. If Indian prices are 80 times US prices, ₹80 = $1.
+
+[DIRECT] (Nov 2017 · Paper III) Statement (I): Automatic variations in the exchange rates, in accordance with the variations in the balance of payments position, tend to automatically restore the balance of payments equilibrium. Statement (II): A deficiency in the balance of payments increases the exchange rate.
+   OPTIONS: 1) Statement (I) is correct but (II) is incorrect.  2) Statement (II) is correct but (I) is incorrect.  3) Both the statements (I) and (II) are incorrect.  4) Both the statements (I) and (II) are correct.
+   ANSWER: (1) Statement (I) is correct but (II) is incorrect.
+   WHY: Under flexible rates, a BoP deficit makes the currency depreciate, which boosts exports and cuts imports, restoring equilibrium. A deficit lowers (not raises) the external value of the currency, so the key treats (II) as wrong.
+
+[DIRECT] (Nov 2017 · Paper III) Identify the incorrect statement from the following:
+   OPTIONS: 1) Broken-date contract is a full-month forward contract.  2) Currency arbitrage refers to making profit by buying a currency cheap in one market and selling it dear in the other market at a particular point of time.  3) Currency Futures Market refers to organised foreign exchange market where a fixed amount of a currency is exchanged on a fixed maturity date in the pit.  4) Currency Options Market refers to market for the exchange of currency where the option buyer enjoys the privilege of not exercising the option if the rate is not favourable.
+   ANSWER: (1) Broken-date contract is a full-month forward contract.
+   WHY: A broken-date contract is a forward contract for a maturity that is not a standard whole month (e.g. 47 days). The other definitions are correct.

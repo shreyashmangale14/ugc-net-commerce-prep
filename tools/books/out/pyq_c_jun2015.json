@@ -1,0 +1,1882 @@
+{
+ "paper": 2,
+ "source": "UGC NET Commerce June 2015 Paper II & Paper III (book.pdf pp. 950–965)",
+ "passages": {},
+ "q": [
+  {
+   "n": 1,
+   "label": "Jun 2015 · Paper II",
+   "q": "The world’s first electronic stock market is",
+   "o": [
+    "KOSPI",
+    "Nikkei",
+    "NASDAQ",
+    "Dow Jones"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "NASDAQ, started in the USA in 1971, was the first stock market to trade fully through computers instead of a trading floor. KOSPI and Nikkei are index names (Korea, Japan) and Dow Jones is a US index, not an electronic exchange.",
+   "pid": null
+  },
+  {
+   "n": 2,
+   "label": "Jun 2015 · Paper II",
+   "q": "The Human Development Index (HDI) is introduced by",
+   "o": [
+    "UNDP",
+    "UNICEF",
+    "IMF",
+    "World Bank"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "HDI was launched by the United Nations Development Programme in its first Human Development Report (1990), built on the ideas of Mahbub ul Haq and Amartya Sen. It combines health, education and income.",
+   "pid": null
+  },
+  {
+   "n": 3,
+   "label": "Jun 2015 · Paper II",
+   "q": "Examine the following statements and choose the correct code.\nAssertion (A): American style option, compared to European style, provides more freedom to option holders in exercising the option.\nReason (R): American style option can be exercised only at a specified date which is generally the expiration date.",
+   "o": [
+    "Both (A) and (R) are correct.",
+    "Both (A) and (R) are wrong.",
+    "(A) is correct, but (R) is wrong.",
+    "(A) is not correct, but (R) is correct."
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "An American option can be exercised on any day up to expiry, so it gives the holder more freedom: (A) is true. (R) describes a European option (exercise only on the expiry date), so (R) is false.",
+   "pid": null
+  },
+  {
+   "n": 4,
+   "label": "Jun 2015 · Paper II",
+   "q": "From the statements given below, identify the correct code:\nStatement (I): The key strategy behind acquiring a company is to create shareholder’s value.\nStatement (II): Conglomeration is a merger between two companies that have common business areas.\nStatement (III): MRTP Act got replaced by the Competition Act, 2002 in India.",
+   "o": [
+    "All the three statements are correct.",
+    "Statements (I) and (II) only are correct.",
+    "Statements (I) and (III) only are correct.",
+    "Statement (II) only is correct."
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Acquisitions aim at creating shareholder value (I true) and the Competition Act, 2002 replaced the MRTP Act, 1969 (III true). A conglomerate merger joins firms in UNRELATED businesses; merging firms in the same line is a horizontal merger, so (II) is false.",
+   "pid": null
+  },
+  {
+   "n": 5,
+   "label": "Jun 2015 · Paper II",
+   "q": "From the following, identify the tools of fiscal policy:\n(i) Public expenditure\n(ii) Open market operations\n(iii) Deficit financing\n(iv) Taxation\n(v) Reserve requirements",
+   "o": [
+    "(i), (iii), (iv) and (v)",
+    "(i), (ii), (iv) and (v)",
+    "(ii) and (v)",
+    "(i), (iii) and (iv)"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "Fiscal policy is the government’s budget policy: spending, taxation, borrowing and deficit financing. Open market operations and reserve requirements (CRR/SLR) are monetary policy tools of the RBI.",
+   "pid": null
+  },
+  {
+   "n": 6,
+   "label": "Jun 2015 · Paper II",
+   "q": "The basic difference between a static budget and flexible budget is that",
+   "o": [
+    "A flexible budget considers only variable costs but a static budget considers all costs.",
+    "Flexible budgets allow management latitude in meeting goals, whereas static budget is based on fixed standards.",
+    "A flexible budget is applicable for a single department only but a static budget for entire production facility.",
+    "A flexible budget can be prepared for any production level within a relevant range but a static budget is based on one specific level of production."
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "A static (fixed) budget is drawn up for one planned activity level; a flexible budget re-states costs for whatever activity level is actually achieved within the relevant range. Both include fixed and variable costs, so (1) is a trap.",
+   "pid": null
+  },
+  {
+   "n": 7,
+   "label": "Jun 2015 · Paper II",
+   "q": "A retiring partner continues to be liable for obligations incurred after his retirement",
+   "o": [
+    "If unpaid amount is transferred to his loan account.",
+    "If he does not give public notice.",
+    "If he starts a similar business elsewhere.",
+    "In all the situations till he survives."
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Under Section 32(3) of the Indian Partnership Act, 1932, a retiring partner stays liable to third parties for acts of the firm after retirement until public notice of the retirement is given. Giving public notice ends that liability.",
+   "pid": null
+  },
+  {
+   "n": 8,
+   "label": "Jun 2015 · Paper II",
+   "q": "In what order are the following assets shown in the balance sheet of a company?\n(i) Trade receivables\n(ii) Cash\n(iii) Furniture and fittings\n(iv) Investment in shares and debentures",
+   "o": [
+    "(ii), (i), (iv), (iii)",
+    "(i), (ii), (iii), (iv)",
+    "(iii), (iv), (i), (ii)",
+    "(iv), (iii), (ii), (i)"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Schedule III lists non-current assets first (property, plant & equipment such as furniture, then non-current investments) and then current assets (trade receivables, then cash and cash equivalents). So: furniture, investments, receivables, cash.",
+   "pid": null
+  },
+  {
+   "n": 9,
+   "label": "Jun 2015 · Paper II",
+   "q": "When opening stock is Rs. 50,000, closing stock is Rs. 60,000 and the cost of goods sold is Rs. 2,20,000, the stock turnover ratio is:",
+   "o": [
+    "2 times",
+    "3 times",
+    "4 times",
+    "5 times"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Average stock = (50,000 + 60,000) / 2 = 55,000. Stock turnover = COGS / average stock = 2,20,000 / 55,000 = 4 times.",
+   "pid": null
+  },
+  {
+   "n": 10,
+   "label": "Jun 2015 · Paper II",
+   "q": "If stock turnover ratio = 6 times, average stock = Rs. 8,000 and selling price = 25% above cost, what is the amount of gross profit?",
+   "o": [
+    "Rs. 2,000",
+    "Rs. 4,000",
+    "Rs. 10,000",
+    "Rs. 12,000"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "Cost of goods sold = 6 × 8,000 = 48,000. Gross profit = 25% of cost = 0.25 × 48,000 = 12,000 (sales = 60,000). Trap: taking 25% of sales instead of cost.",
+   "pid": null
+  },
+  {
+   "n": 11,
+   "label": "Jun 2015 · Paper II",
+   "q": "A rectangular hyperbola shaped demand curve on all its points has:",
+   "o": [
+    "Equal slopes of the price demand curve",
+    "Price elasticity equal to unity",
+    "Varying price elasticity",
+    "Both slope and price elasticity equal"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "On a rectangular hyperbola P × Q is constant, so total spending does not change when price changes. That means price elasticity is exactly 1 at every point, even though the slope keeps changing.",
+   "pid": null
+  },
+  {
+   "n": 12,
+   "label": "Jun 2015 · Paper II",
+   "q": "In case of short-run equilibrium, a perfectly competitive firm while earning abnormal profits operates at an output level where",
+   "o": [
+    "Marginal cost is the minimum",
+    "Average cost is the minimum",
+    "Both marginal cost and average cost are equal",
+    "Marginal cost is higher than average cost"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "The firm produces where P = MC on the rising part of MC. Abnormal profit means P > AC, so at that output MC (= P) is above AC. MC = AC (minimum AC) gives only normal profit.",
+   "pid": null
+  },
+  {
+   "n": 13,
+   "label": "Jun 2015 · Paper II",
+   "q": "Which one of the following statements is false?",
+   "o": [
+    "Normally, a price demand curve slopes downward from left to right.",
+    "Economies of scale and economies of scope are the same.",
+    "For optimization, equality between marginal cost and marginal revenue is a necessary condition but it is not a sufficient one.",
+    "Law of variable proportions denotes input-output relationship during short-run."
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "Economies of scale come from producing MORE of one product (lower average cost with size); economies of scope come from producing SEVERAL products together using shared resources. They are different ideas, so (2) is false.",
+   "pid": null
+  },
+  {
+   "n": 14,
+   "label": "Jun 2015 · Paper II",
+   "q": "Match the items of List-I with the items of List-II:\nList I: (a) Law of diminishing marginal utility | (b) Relationship between price of one commodity and demand for other commodity | (c) Skimming the cream policy | (d) Price rigidity\nList II: (i) Cross demand | (ii) Oligopoly | (iii) Cardinal approach | (iv) Pioneer pricing",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–iii, b–i, c–ii, d–iv",
+    "a–ii, b–iv, c–i, d–iii",
+    "a–iv, b–iii, c–ii, d–i"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "Correct pairs: diminishing marginal utility – cardinal approach (a–iii); price of one good vs demand for another – cross demand (b–i); skimming – pioneer pricing for a new product (c–iv); price rigidity – oligopoly kinked demand (d–ii). Note: no option gives this exact set (option 2 comes closest); the printed key says (3).",
+   "pid": null
+  },
+  {
+   "n": 15,
+   "label": "Jun 2015 · Paper II",
+   "q": "The following are the demand and supply equations in a perfectly competitive market:\nP = 12 + 0.3 Qs\nP = 40 − 0.4 Qd\nThe equilibrium market price would be:",
+   "o": [
+    "24",
+    "10",
+    "40",
+    "20"
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "Set supply price = demand price: 12 + 0.3Q = 40 − 0.4Q, so 0.7Q = 28 and Q = 40. P = 12 + 0.3 × 40 = 24.",
+   "pid": null
+  },
+  {
+   "n": 16,
+   "label": "Jun 2015 · Paper II",
+   "q": "Which of the following is not an accounting software package?",
+   "o": [
+    "Quick Books",
+    "Sage One",
+    "Sage M",
+    "Sage 50"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "QuickBooks (Intuit), Sage One and Sage 50 are real accounting packages. \"Sage M\" is not a Sage accounting product, so it is the odd one out.",
+   "pid": null
+  },
+  {
+   "n": 17,
+   "label": "Jun 2015 · Paper II",
+   "q": "Which one of the following formulae is used to calculate probable error of correlation coefficient between two variables of ‘n’ pairs of observations?",
+   "o": [
+    "0.6745 × (1 − r²)/√n",
+    "0.5758 × (1 − r²)/√n",
+    "0.675 × (1 − r²)/n",
+    "0.5758 × (1 − r²)/n"
+   ],
+   "a": 0,
+   "u": 5,
+   "e": "Standard error of r = (1 − r²)/√n, and probable error = 0.6745 × SE. If r is more than 6 × PE, the correlation is taken as significant.",
+   "pid": null
+  },
+  {
+   "n": 18,
+   "label": "Jun 2015 · Paper II",
+   "q": "If the population is heterogeneous, which one of the following probability sampling methods is more appropriate?",
+   "o": [
+    "Sequential sampling",
+    "Quota sampling",
+    "Double sampling",
+    "Stratified sampling"
+   ],
+   "a": 3,
+   "u": 5,
+   "e": "Stratified sampling splits a mixed population into fairly uniform groups (strata) and samples from each, so every group is represented. Quota sampling looks similar but is a non-probability method.",
+   "pid": null
+  },
+  {
+   "n": 19,
+   "label": "Jun 2015 · Paper II",
+   "q": "Which of the following relating to normal distribution are not correct?\n(i) Coefficient of skewness is three.\n(ii) It is mesokurtic.\n(iii) Mean deviation for it is (2/3)σ.\n(iv) µ ± 2σ covers 95.45% area.\n(v) Mean, median and mode are equal.\n(vi) The standard normal variate z has mean one and SD zero.",
+   "o": [
+    "(i), (iii) and (vi)",
+    "(iii), (iv) and (v)",
+    "(i), (iii) and (v)",
+    "(i), (iii) and (iv)"
+   ],
+   "a": 0,
+   "u": 5,
+   "e": "Wrong: (i) skewness is zero (it is kurtosis β2 that equals 3); (iii) mean deviation is about 0.8σ (4/5 σ), not 2/3 σ; (vi) z has mean 0 and SD 1. The other statements are true.",
+   "pid": null
+  },
+  {
+   "n": 20,
+   "label": "Jun 2015 · Paper II",
+   "q": "Which one of the following statements is false?",
+   "o": [
+    "Both correlation and regression coefficients have same sign.",
+    "Arithmetic mean of the regression coefficients is always more than the correlation coefficient.",
+    "Regression coefficients are independent of both the origin and scale.",
+    "Correlation coefficient is the square root of two regression coefficients."
+   ],
+   "a": 2,
+   "u": 5,
+   "e": "Regression coefficients are independent of change of origin but NOT of scale; only the correlation coefficient is independent of both. So (3) is false. (r is the geometric mean of the two regression coefficients, and their arithmetic mean is at least r.)",
+   "pid": null
+  },
+  {
+   "n": 21,
+   "label": "Jun 2015 · Paper II",
+   "q": "Match the items of List-I with List-II:\nList I: (a) “He who can manage, can manage anything.” | (b) “Due to these experiments, a factory does not remain a factory, it is converted into a laboratory.” | (c) “Management succeeds or fails as human relations in business are intelligently or unintelligently handled.” | (d) “A place for everything, and everything in its place.”\nList II: (i) Henry Fayol | (ii) William B. Cornell | (iii) F.W. Taylor | (iv) Lawrence A. Appley",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–i, b–ii, c–iv, d–iii",
+    "a–iv, b–iii, c–ii, d–i",
+    "a–iii, b–ii, c–i, d–iv"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "a–iv: Appley stressed that management skill is universal. b–iii: Taylor’s scientific experiments turned the shop floor into a laboratory. c–ii: Cornell linked management success to human relations. d–i: \"a place for everything\" is Fayol’s principle of order.",
+   "pid": null
+  },
+  {
+   "n": 22,
+   "label": "Jun 2015 · Paper II",
+   "q": "Assertion (A): Management is mainly associated with economic affairs.\nReasoning (R): Big business houses are the result of effective financial management.",
+   "o": [
+    "(A) is correct and (R) is the right explanation of (A).",
+    "Both (A) and (R) are correct but (R) is not the right explanation of (A).",
+    "(A) is incorrect but (R) is correct in isolation.",
+    "Both (A) and (R) are incorrect."
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "Management is universal: it applies to hospitals, government, clubs and families, not mainly to economic affairs, so (A) is wrong. Taken alone, (R) is acceptable since sound financial management helps large businesses grow.",
+   "pid": null
+  },
+  {
+   "n": 23,
+   "label": "Jun 2015 · Paper II",
+   "q": "Areas of establishing objectives under MBO are:\n(i) Market standing\n(ii) Innovation\n(iii) Industrial relations\n(iv) Public accountability\n(v) Productivity\n(vi) Industrial policy",
+   "o": [
+    "(iii), (iv), (v) and (vi)",
+    "(i), (ii), (iv) and (v)",
+    "(i), (ii), (v) and (vi)",
+    "(ii), (iii), (iv) and (v)"
+   ],
+   "a": 1,
+   "u": 6,
+   "e": "Drucker’s key result areas include market standing, innovation, productivity, physical and financial resources, profitability, manager performance, worker performance and public responsibility. Industrial relations and industrial policy are not on his list.",
+   "pid": null
+  },
+  {
+   "n": 24,
+   "label": "Jun 2015 · Paper II",
+   "q": "Match the items of List-I with List-II:\nList I: (a) Management of Tomorrow | (b) Motivation and Personality | (c) The Motivation to Work | (d) Personality and Organisation\nList II: (i) Chris Argyris | (ii) Frederick Herzberg | (iii) L.F. Urwick | (iv) A.H. Maslow",
+   "o": [
+    "a–i, b–iv, c–ii, d–iii",
+    "a–iii, b–iv, c–i, d–ii",
+    "a–iv, b–iii, c–ii, d–i",
+    "a–iii, b–iv, c–ii, d–i"
+   ],
+   "a": 3,
+   "u": 6,
+   "e": "Urwick – Management of Tomorrow; Maslow – Motivation and Personality (need hierarchy); Herzberg – The Motivation to Work (two-factor theory); Argyris – Personality and Organisation (immaturity–maturity).",
+   "pid": null
+  },
+  {
+   "n": 25,
+   "label": "Jun 2015 · Paper II",
+   "q": "Narayana Murthy Committee revised its recommendations on Corporate Governance on 29th October 2004, which diluted the following areas:\n(i) Independence of directors\n(ii) Whistle blower policy\n(iii) Performance evaluation of non-executive directors\n(iv) Mandatory training of non-executive directors",
+   "o": [
+    "(i), (ii) and (iii) only",
+    "(i) and (iii) only",
+    "(i), (ii) and (iv) only",
+    "All (i), (ii), (iii) and (iv)"
+   ],
+   "a": 3,
+   "u": 6,
+   "e": "After industry objections, the revised Murthy recommendations (which became the 2004 Clause 49) softened all four: the definition of independence, whistle-blower policy (made non-mandatory), evaluation of non-executive directors and their mandatory training. Now (FY 2025-26): corporate governance for listed companies is governed by the SEBI LODR Regulations, 2015, where a vigil (whistle-blower) mechanism is mandatory.",
+   "pid": null
+  },
+  {
+   "n": 26,
+   "label": "Jun 2015 · Paper II",
+   "q": "The service marketing mix is an extended marketing mix and includes:\n(i) People\n(ii) Process\n(iii) Service\n(iv) Physical evidence",
+   "o": [
+    "(ii), (iii) and (iv)",
+    "(i), (ii) and (iii)",
+    "(i), (ii) and (iv)",
+    "(i), (iii) and (iv)"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "The 7Ps of services add People, Process and Physical evidence to the 4Ps (product, price, place, promotion). \"Service\" itself is the product, not an extra P.",
+   "pid": null
+  },
+  {
+   "n": 27,
+   "label": "Jun 2015 · Paper II",
+   "q": "Black box model in marketing relates to:",
+   "o": [
+    "Marketing planning",
+    "Marketing mix",
+    "Marketing control",
+    "Consumer behaviour"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "The black box (stimulus–response) model treats the buyer’s mind as a box: marketing and environmental stimuli go in, purchase decisions come out, and marketers study what happens inside. It is a consumer behaviour model.",
+   "pid": null
+  },
+  {
+   "n": 28,
+   "label": "Jun 2015 · Paper II",
+   "q": "Items considered part of the augmented product do not include:",
+   "o": [
+    "Guarantee",
+    "Warranty",
+    "Complementary products",
+    "Channels of distribution"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "The augmented product is the extra value added around the core product: warranty, guarantee, installation, after-sales service, accessories. Distribution channels are part of \"place\" in the marketing mix, not of the product.",
+   "pid": null
+  },
+  {
+   "n": 29,
+   "label": "Jun 2015 · Paper II",
+   "q": "Which of the following is not a type of direct marketing?",
+   "o": [
+    "Direct mail marketing",
+    "Retail marketing",
+    "Telemarketing",
+    "Email direct marketing"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "Direct marketing reaches the customer directly without intermediaries (mail, phone, email, catalogues). Retail marketing works through a store, i.e., an intermediary, so it is not direct marketing.",
+   "pid": null
+  },
+  {
+   "n": 30,
+   "label": "Jun 2015 · Paper II",
+   "q": "‘Press release’ is a part of",
+   "o": [
+    "Public relations",
+    "Advertising",
+    "Sales promotion",
+    "None of the above"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "A press release is news sent free to the media to build publicity and image, which is a public relations tool. Advertising, by contrast, is paid space.",
+   "pid": null
+  },
+  {
+   "n": 31,
+   "label": "Jun 2015 · Paper II",
+   "q": "In capital budgeting, the term capital rationing implies:",
+   "o": [
+    "that no retained earnings are available.",
+    "that limited funds are available for investment.",
+    "that no external funds can be raised.",
+    "that no fresh investment is required in current year."
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Capital rationing means the firm has more acceptable (positive NPV) projects than funds, so it must pick the best mix within a limited budget. The limit may be internal or external.",
+   "pid": null
+  },
+  {
+   "n": 32,
+   "label": "Jun 2015 · Paper II",
+   "q": "In certainty equivalent approach, adjusted cash flows are discounted at",
+   "o": [
+    "Accounting Rate of Return",
+    "Internal Rate of Return",
+    "Hurdle Rate",
+    "Risk Free Rate"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "Risky cash flows are first converted into certain amounts using certainty-equivalent coefficients. Since risk is already removed from the cash flows, they are discounted at the risk-free rate; using a risk-adjusted rate would count risk twice.",
+   "pid": null
+  },
+  {
+   "n": 33,
+   "label": "Jun 2015 · Paper II",
+   "q": "Combined leverage is calculated as:",
+   "o": [
+    "Operating Leverage + Financial Leverage",
+    "Operating Leverage – Financial Leverage",
+    "Operating Leverage × Financial Leverage",
+    "Operating Leverage + Financial Leverage"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Combined leverage = OL × FL = (Contribution/EBIT) × (EBIT/EBT) = Contribution/EBT. It measures how EPS responds to a change in sales. (Options 1 and 4 are printed identically in the source.)",
+   "pid": null
+  },
+  {
+   "n": 34,
+   "label": "Jun 2015 · Paper II",
+   "q": "Which of the following is not true with reference to capital budgeting?",
+   "o": [
+    "Capital budgeting is related to asset replacement decisions.",
+    "Cost of capital is equal to minimum required return.",
+    "Existing investment in a project is not treated as sunk cost.",
+    "Timing of cash flows is relevant."
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Money already spent on a project cannot be recovered whatever we decide now, so it IS a sunk cost and is ignored in the decision. Only future incremental cash flows count.",
+   "pid": null
+  },
+  {
+   "n": 35,
+   "label": "Jun 2015 · Paper II",
+   "q": "What is Economic Order Quantity?",
+   "o": [
+    "Cost of an order",
+    "Cost of stock",
+    "Reorder level",
+    "Optimum order size"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "EOQ is the order size that minimises total ordering cost plus carrying cost: EOQ = √(2AO/C). Reorder level tells WHEN to order; EOQ tells HOW MUCH.",
+   "pid": null
+  },
+  {
+   "n": 36,
+   "label": "Jun 2015 · Paper II",
+   "q": "Which of the following is not a basic objective of HRM?",
+   "o": [
+    "To attract HR into the organisation",
+    "To develop and motivate HR for better performance",
+    "To have the reward and punishment system for HR",
+    "To integrate and maintain HR in the organisation"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "HRM’s basic objectives are to acquire, develop, motivate, integrate and maintain people. A reward-and-punishment system is only a tool used along the way, not a basic objective.",
+   "pid": null
+  },
+  {
+   "n": 37,
+   "label": "Jun 2015 · Paper II",
+   "q": "What is ‘gate hiring’?",
+   "o": [
+    "To select people who approach on their own for employment in the organisation.",
+    "To select people who are recommended by the employees.",
+    "To select people from public employment exchanges.",
+    "To select people supplied by labour contractors."
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Gate hiring is a direct recruitment method: job seekers come to the factory gate on their own and are picked as needed, common for unskilled labour. Referrals and labour contractors are different sources.",
+   "pid": null
+  },
+  {
+   "n": 38,
+   "label": "Jun 2015 · Paper II",
+   "q": "Matching essential managers and essential positions is a step in the process of",
+   "o": [
+    "Career Cycle",
+    "Succession Planning",
+    "Career Planning",
+    "Career Stages"
+   ],
+   "a": 1,
+   "u": 6,
+   "e": "Succession planning identifies key (essential) positions and prepares suitable managers to fill them when they fall vacant. Matching people to these critical posts is its core step.",
+   "pid": null
+  },
+  {
+   "n": 39,
+   "label": "Jun 2015 · Paper II",
+   "q": "The barriers to effective performance appraisal are\n(i) Psychological blocks of managers\n(ii) Faulty assumptions of the parties concerned\n(iii) Technical pitfalls\n(iv) Faulty written communications",
+   "o": [
+    "All are correct.",
+    "Only (ii) and (iii) are correct.",
+    "Only (i) and (ii) are correct.",
+    "Only (i), (ii) and (iii) are correct."
+   ],
+   "a": 3,
+   "u": 6,
+   "e": "The usual list of appraisal barriers is faulty assumptions, psychological blocks (managers’ discomfort in judging others) and technical pitfalls (rating errors, poor criteria). Written communication is not counted as one of them.",
+   "pid": null
+  },
+  {
+   "n": 40,
+   "label": "Jun 2015 · Paper II",
+   "q": "Who has developed the ‘Systems Approach’ of industrial relations?",
+   "o": [
+    "John Dunlop",
+    "Gary S. Becker",
+    "Michael J. Jucius",
+    "Edwin B. Flippo"
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "John T. Dunlop’s \"Industrial Relations Systems\" (1958) sees IR as a system of three actors (managers, workers, government) working within a context and producing a web of rules.",
+   "pid": null
+  },
+  {
+   "n": 41,
+   "label": "Jun 2015 · Paper II",
+   "q": "In 1992, the banking sector reforms were introduced as per",
+   "o": [
+    "C. Rangarajan Committee Report",
+    "M. Narasimham Committee Report",
+    "Suresh Tendulkar Committee Report",
+    "Sukhamoy Chakravarty Committee Report"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "The first Narasimham Committee (report 1991) recommended cutting CRR/SLR, deregulating interest rates, prudential norms and entry of private banks, which started the banking reforms. A second Narasimham Committee followed in 1998.",
+   "pid": null
+  },
+  {
+   "n": 42,
+   "label": "Jun 2015 · Paper II",
+   "q": "For the purpose of extending rural banking and agro finance, the NABARD",
+   "o": [
+    "Directly lends and monitors the rural borrowers",
+    "Refinances the banks extending rural finance",
+    "Refinances the rural borrowers obtaining credit from banks",
+    "Directly finances the rural borrowers and gets refinance from government"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "NABARD is an apex development bank: it mainly gives refinance to cooperative banks, RRBs and commercial banks that lend to agriculture and rural sectors. It does not normally lend directly to farmers.",
+   "pid": null
+  },
+  {
+   "n": 43,
+   "label": "Jun 2015 · Paper II",
+   "q": "When RBI grants loan to commercial banks and charges interest on it, it is called",
+   "o": [
+    "Repo rate",
+    "Reverse repo rate",
+    "Sweep stack rate, basic rate",
+    "Bank rate"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "Bank rate is the rate at which the RBI lends to (or rediscounts bills of) banks without a repurchase agreement. Repo is short-term borrowing against government securities, and reverse repo is the rate RBI pays to banks. Now (FY 2025-26): the bank rate is aligned with the MSF rate (repo + 0.25%) and is used mainly as a penal-rate benchmark.",
+   "pid": null
+  },
+  {
+   "n": 44,
+   "label": "Jun 2015 · Paper II",
+   "q": "E-banking business is essentially regulated by the Information Technology Act, 2000, under which personal signature is replaced by",
+   "o": [
+    "Encrypted signature",
+    "Image signature",
+    "Digital signature",
+    "Online signature"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "The IT Act, 2000 gave legal recognition to digital signatures (based on asymmetric crypto and hash functions) to authenticate electronic records. Now (FY 2025-26): after the 2008 amendment the Act uses the wider term \"electronic signature\", of which the digital signature is one type.",
+   "pid": null
+  },
+  {
+   "n": 45,
+   "label": "Jun 2015 · Paper II",
+   "q": "In order to control inflation and ensure stability in money market",
+   "o": [
+    "The RBI works under the direction of ministry of finance, government of India.",
+    "The RBI acts independently and can refuse the government directive.",
+    "The RBI acts under the board of directors.",
+    "The RBI’s board of governors shall abide by the government directive."
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "The key treats the RBI as the independent monetary authority that decides interest-rate and liquidity policy to control inflation. Now (FY 2025-26): under the 2016 inflation-targeting framework the Monetary Policy Committee sets the repo rate to keep CPI inflation at 4% (±2%). Note: legally, Section 7 of the RBI Act still lets the government issue directions after consulting the Governor, so \"can refuse\" is an overstatement; the printed key says (2).",
+   "pid": null
+  },
+  {
+   "n": 46,
+   "label": "Jun 2015 · Paper II",
+   "q": "In respect of international business, a project is called a turnkey project because",
+   "o": [
+    "The licensee agrees to construct an entire plant in his home country and hands over the key.",
+    "The licensor starts the operation and hands over the key of the operating plant to the licensee.",
+    "The licensor starts the operation and then invites the licensee and hands over the key to complete the remaining work.",
+    "The licensor and the licensee jointly carry out the project and agree to share profit equally."
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "In a turnkey project the contractor (foreign firm) designs, builds and starts up the whole plant, then hands it over ready to run, so the client only has to \"turn the key\". The client does not finish the remaining work.",
+   "pid": null
+  },
+  {
+   "n": 47,
+   "label": "Jun 2015 · Paper II",
+   "q": "Match the items in List-I with the items in List-II:\nList I: (a) Bretton Woods conference | (b) Soft loan window | (c) Geneva | (d) Loan to private sector\nList II: (i) WTO | (ii) World Bank | (iii) IFC | (iv) IDA",
+   "o": [
+    "a–i, b–iii, c–ii, d–iv",
+    "a–iv, b–iii, c–ii, d–i",
+    "a–ii, b–iv, c–i, d–iii",
+    "a–iv, b–ii, c–iii, d–i"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Bretton Woods (1944) created the World Bank (IBRD) and IMF (a–ii); IDA is the World Bank’s soft-loan window for the poorest countries (b–iv); the WTO is headquartered in Geneva (c–i); IFC lends to the private sector (d–iii).",
+   "pid": null
+  },
+  {
+   "n": 48,
+   "label": "Jun 2015 · Paper II",
+   "q": "Assertion (A): The member nations, consistently finding balance of payments crisis, may approach the World Bank seeking financial accommodation to mitigate the crisis.\nReasoning (R): The member nations facing balance of payments crisis can approach the IMF seeking redressal of the BOP crisis.",
+   "o": [
+    "(A) is correct and (R) is correct explanation of (A).",
+    "(A) is correct but (R) is wrong.",
+    "(R) is correct and (A) is wrong.",
+    "Both (A) and (R) are wrong."
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "BoP support is the IMF’s job; the World Bank gives long-term development and project finance. So (A) is wrong and (R) is right.",
+   "pid": null
+  },
+  {
+   "n": 49,
+   "label": "Jun 2015 · Paper II",
+   "q": "In computation of balance of payments, overall balance of payments =",
+   "o": [
+    "Balance of current account + Balance of capital account + Statistical discrepancy",
+    "Export of goods and invisibles − Import of goods",
+    "Foreign exchange inflow − Foreign exchange outflow",
+    "Export of goods and invisibles + Import of goods and invisibles"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Overall BoP = current account balance + capital (and financial) account balance + errors and omissions. This overall balance is what changes the country’s foreign exchange reserves.",
+   "pid": null
+  },
+  {
+   "n": 50,
+   "label": "Jun 2015 · Paper II",
+   "q": "The instrument chosen for enhancement of international liquidity is:",
+   "o": [
+    "Society for Worldwide Interbank Financial Telecommunication (SWIFT)",
+    "Special Drawing Rights (SDRs)",
+    "Multilateral Netting",
+    "Netting of Payments"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "The IMF created SDRs in 1969 as an international reserve asset to add to world liquidity. SWIFT is only a messaging network, and netting is a cash-management technique of multinationals.",
+   "pid": null
+  },
+  {
+   "n": 101,
+   "label": "Jun 2015 · Paper III",
+   "q": "GNP at market prices − Indirect taxes + Subsidies is referred to as",
+   "o": [
+    "GNP at factor cost",
+    "GDP at factor cost",
+    "NNP at factor cost",
+    "NDP at factor cost"
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "Market price includes indirect taxes and is lowered by subsidies; removing taxes and adding back subsidies converts GNP at market prices to GNP at factor cost. Depreciation is not deducted, so it is not NNP.",
+   "pid": null
+  },
+  {
+   "n": 102,
+   "label": "Jun 2015 · Paper III",
+   "q": "EDI system got legal recognition under which one of the following Acts?",
+   "o": [
+    "Electronics Act, 1996",
+    "Right to Data Act, 1998",
+    "DGFT Act, 1999",
+    "Information Technology Act, 2000"
+   ],
+   "a": 3,
+   "u": 9,
+   "e": "The IT Act, 2000 gave legal recognition to transactions carried out by electronic data interchange (EDI) and other electronic communication. The other Acts named do not exist.",
+   "pid": null
+  },
+  {
+   "n": 103,
+   "label": "Jun 2015 · Paper III",
+   "q": "Following statements are related to futures contracts. Choose the statements that are not true:\n(a) Purchase of a futures contract is called short position.\n(b) Currency futures are traded on an exchange in standardised form and in fixed quantity.\n(c) Default risk in futures contract is high compared to forward contract.",
+   "o": [
+    "only (a) and (b)",
+    "only (a) and (c)",
+    "(a), (b) and (c)",
+    "only (b)"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Buying a futures contract is a LONG position, so (a) is false. Futures have lower default risk than forwards because the clearing house guarantees trades with margins and daily settlement, so (c) is false. (b) is true.",
+   "pid": null
+  },
+  {
+   "n": 104,
+   "label": "Jun 2015 · Paper III",
+   "q": "From the following, identify the trading blocs in the world and choose the correct code:\n(a) European Union\n(b) North American Free Trade Agreement\n(c) South Asian Association for Regional Co-operation\n(d) Central American Common Market\n(e) Central African Customs Union",
+   "o": [
+    "(a), (b) and (c)",
+    "(a), (b), (c) and (d)",
+    "(a), (b), (c), (d) and (e)",
+    "(a), (b) and (e)"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "All five are regional groupings that reduce trade barriers among members (SAARC through SAFTA, the Central African union through UDEAC/CEMAC). Now (FY 2025-26): NAFTA was replaced by the USMCA in 2020.",
+   "pid": null
+  },
+  {
+   "n": 105,
+   "label": "Jun 2015 · Paper III",
+   "q": "Match the items of List-I with items of List-II:\nList I: (a) Carroll Model | (b) Corlett–Hague Rule | (c) Heckscher–Ohlin Theorem | (d) Knut Wicksell’s Theory\nList II: (i) International trade | (ii) Interest rate | (iii) Principles of taxation | (iv) Social responsibility of business",
+   "o": [
+    "a–iv, b–iii, c–i, d–ii",
+    "a–iii, b–ii, c–i, d–iv",
+    "a–iii, b–i, c–ii, d–iv",
+    "a–ii, b–iii, c–i, d–iv"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Carroll’s pyramid is a model of CSR (economic, legal, ethical, philanthropic). The Corlett–Hague rule is about optimal commodity taxation. Heckscher–Ohlin explains trade by factor endowments. Wicksell distinguished the natural and market rates of interest.",
+   "pid": null
+  },
+  {
+   "n": 106,
+   "label": "Jun 2015 · Paper III",
+   "q": "Labour Rate of Pay Variance can be calculated by which one of the following equations?",
+   "o": [
+    "Budgeted Labour Costs − Actual Labour Costs",
+    "(Standard Hours − Actual Hours) × Actual Wage Rate",
+    "(Standard Wage Rate − Actual Wage Rate) × Actual Hours Worked",
+    "(Standard Wage Rate − Actual Wage Rate) × Standard Hours Worked"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Labour rate variance = (SR − AR) × actual hours paid. Rate variances use actual quantity; efficiency variances use standard rate × (SH − AH).",
+   "pid": null
+  },
+  {
+   "n": 107,
+   "label": "Jun 2015 · Paper III",
+   "q": "Given: Margin of Safety Rs. 80,000; Profit Rs. 20,000; Sales Rs. 3,00,000. What is the amount of Fixed Cost?",
+   "o": [
+    "Rs. 1,00,000",
+    "Rs. 75,000",
+    "Rs. 55,000",
+    "Rs. 20,000"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "P/V ratio = Profit / Margin of safety = 20,000 / 80,000 = 25%. Contribution = 25% × 3,00,000 = 75,000. Fixed cost = Contribution − Profit = 75,000 − 20,000 = 55,000.",
+   "pid": null
+  },
+  {
+   "n": 108,
+   "label": "Jun 2015 · Paper III",
+   "q": "Preparation of consolidated statement of accounts as per AS-21 is",
+   "o": [
+    "Optional",
+    "Mandatory for Private Ltd. Companies",
+    "Mandatory for Listed Companies",
+    "Mandatory for all Companies"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "AS-21 itself did not force anyone to consolidate, but SEBI’s listing agreement made consolidated statements compulsory for listed companies, which was the key at the time. Now (FY 2025-26): Section 129(3) of the Companies Act, 2013 requires every company with one or more subsidiaries, associates or joint ventures to prepare consolidated financial statements (Ind AS 110 for Ind AS companies).",
+   "pid": null
+  },
+  {
+   "n": 109,
+   "label": "Jun 2015 · Paper III",
+   "q": "Which one of the following is not true of cash budget?",
+   "o": [
+    "The shortage or excess of cash would appear in a particular period.",
+    "All inflows would arise before outflows for those periods.",
+    "Only revenue nature cash flows are shown.",
+    "Proceeds from issue of share capital is shown as an inflow."
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "A cash budget includes ALL cash receipts and payments, both revenue (sales, wages) and capital (share issue, purchase of machinery), so \"only revenue flows\" is untrue. It is meant to reveal the surplus or shortage of each period.",
+   "pid": null
+  },
+  {
+   "n": 110,
+   "label": "Jun 2015 · Paper III",
+   "q": "Study the following transactions:\n(a) Raising of short term loans\n(b) Goods purchased for cash\n(c) Payment of bonus in the form of shares\n(d) Issue of shares in lieu of raw materials\nFlow of funds is:",
+   "o": [
+    "(a), (b), (c) and (d)",
+    "(b), (c) and (d)",
+    "(c) and (d)",
+    "Only (d)"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "A flow of funds (working capital) happens only when a transaction links a current item with a non-current item. (a) and (b) are current–current; (c) bonus shares are non-current–non-current. (d) share capital (non-current) for raw materials (current) increases working capital.",
+   "pid": null
+  },
+  {
+   "n": 111,
+   "label": "Jun 2015 · Paper III",
+   "q": "When a consumer increases units of X-commodity by giving up some units of Y-commodity to attain the same level of satisfaction, the marginal rate of substitution will be calculated by",
+   "o": [
+    "Change in X-commodity divided by change in Y-commodity",
+    "Change in X-commodity divided by marginal utility of Y-commodity",
+    "Change in Y-commodity divided by change in X-commodity",
+    "Change in Y-commodity divided by marginal utility of X-commodity"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "MRS of X for Y = ΔY/ΔX: the units of Y given up for one more unit of X while staying on the same indifference curve. It also equals MUx/MUy.",
+   "pid": null
+  },
+  {
+   "n": 112,
+   "label": "Jun 2015 · Paper III",
+   "q": "The following is the demand function in a small market: Q = 50 − 5P, where Q denotes quantity in physical units and P denotes price of the commodity. At price Rs. 5, the point price elasticity of demand would be:",
+   "o": [
+    "Zero",
+    "Equal to unity",
+    "Highly elastic",
+    "Highly inelastic"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "At P = 5, Q = 50 − 25 = 25. Elasticity = (dQ/dP) × P/Q = 5 × 5/25 = 1 (ignoring the minus sign). This is the midpoint of the linear demand curve, where elasticity is always unity.",
+   "pid": null
+  },
+  {
+   "n": 113,
+   "label": "Jun 2015 · Paper III",
+   "q": "Match the production functions in List-I with the type of returns to scale in List-II:\nList I: (a) Q = 10.2 K^0.19 L^0.88 | (b) Q = 1.01 L^0.75 K^0.25 | (c) Q = 0.84 L^0.63 K^0.3\nList II: (i) Constant returns to scale | (ii) Diminishing returns to scale | (iii) Increasing returns to scale",
+   "o": [
+    "a–i, b–ii, c–iii",
+    "a–ii, b–i, c–iii",
+    "a–ii, b–iii, c–i",
+    "a–i, b–iii, c–ii"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "In a Cobb-Douglas function add the exponents: (a) 0.19 + 0.88 = 1.07 > 1, increasing; (b) 0.75 + 0.25 = 1, constant; (c) 0.63 + 0.3 = 0.93 < 1, diminishing. So a–iii, b–i, c–ii. Note: none of the options gives this set; the printed key says (3).",
+   "pid": null
+  },
+  {
+   "n": 114,
+   "label": "Jun 2015 · Paper III",
+   "q": "In the short-run, when a simple monopoly firm attains equilibrium and earns only normal profit, its level of output will correspond to",
+   "o": [
+    "Lowest average cost",
+    "Average cost above optimum level of output",
+    "Average cost equals marginal cost",
+    "Marginal cost much below average cost"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "With only normal profit, the monopolist’s downward-sloping AR curve just touches AC, which happens on the FALLING part of AC (left of the minimum). Where AC is falling, MC lies below AC, so output is below the optimum and MC < AC.",
+   "pid": null
+  },
+  {
+   "n": 115,
+   "label": "Jun 2015 · Paper III",
+   "q": "Which one of the following is a false statement?",
+   "o": [
+    "Ramsey pricing relates to the methodology of pricing in situations where firms are regulated and the maximization of allocative efficiency is the objective of pricing together with the objective of profit-maximization.",
+    "Peak-load pricing is a pricing practice where price varies with time of the day.",
+    "Value-pricing is the practice of pricing where the price is set based on its value to the customer.",
+    "Two-part tariff refers to a price structure which has two parts – a lump sum charge and a variable charge."
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "Ramsey pricing is used for regulated utilities to maximise welfare (allocative efficiency) subject to the firm just breaking even, by marking up more on inelastic-demand customers. It does not aim at profit maximisation, so (1) is false; the others are correct definitions.",
+   "pid": null
+  },
+  {
+   "n": 116,
+   "label": "Jun 2015 · Paper III",
+   "q": "All the properties of order, interval and zero origin are simultaneously possessed by:",
+   "o": [
+    "Nominal data",
+    "Interval data",
+    "Ratio data",
+    "Ordinal data"
+   ],
+   "a": 2,
+   "u": 5,
+   "e": "Nominal has only categories; ordinal adds order; interval adds equal distances; ratio adds a true zero, so ratios like \"twice as much\" make sense (e.g. income, weight).",
+   "pid": null
+  },
+  {
+   "n": 117,
+   "label": "Jun 2015 · Paper III",
+   "q": "Under which of the following situations is chi-square test applicable?\n(a) testing homogeneity\n(b) testing goodness of fit\n(c) testing equality of two sample means\n(d) testing equality of two sample proportions\n(e) testing independence of attributes",
+   "o": [
+    "Only (a), (b) and (c)",
+    "Only (a), (b) and (e)",
+    "Only (c), (d) and (e)",
+    "Only (a), (c) and (e)"
+   ],
+   "a": 1,
+   "u": 5,
+   "e": "The three classic uses of chi-square are goodness of fit, independence of attributes and homogeneity. Equality of means needs a t or Z test, and two proportions are usually tested with a Z test.",
+   "pid": null
+  },
+  {
+   "n": 118,
+   "label": "Jun 2015 · Paper III",
+   "q": "Which one of the following is not the correct statement regarding sampling distribution of mean?",
+   "o": [
+    "Sampling distribution of mean is normally distributed for large sized samples.",
+    "Sampling distribution of mean is normally distributed for small sized samples drawn from not normally distributed population.",
+    "‘t’ distribution is not normally distributed.",
+    "Mean of the sampling distribution of mean is equal to the parametric value of mean."
+   ],
+   "a": 1,
+   "u": 5,
+   "e": "By the central limit theorem, sample means become normal only when the sample is large; with small samples from a non-normal population, normality cannot be assumed. So (2) is wrong.",
+   "pid": null
+  },
+  {
+   "n": 119,
+   "label": "Jun 2015 · Paper III",
+   "q": "Consider the following statements and identify the wrong statements:\nStatement I: Accepting null hypothesis, when it is false, is called a level of significance.\nStatement II: 1 − α is called power of a test.\nStatement III: Critical value of Z-statistic for two-tailed test at 5% level of significance is 1.96.",
+   "o": [
+    "Statements I, II and III",
+    "Statements I and III",
+    "Statements II and III",
+    "Statements I and II"
+   ],
+   "a": 3,
+   "u": 5,
+   "e": "Accepting a false H0 is a Type II error (β), not the level of significance (α = probability of Type I error), so I is wrong. Power = 1 − β (1 − α is the confidence level), so II is wrong. III is right: ±1.96.",
+   "pid": null
+  },
+  {
+   "n": 120,
+   "label": "Jun 2015 · Paper III",
+   "q": "The process of thoroughly checking the collected data to ensure optimal quality level is referred to as",
+   "o": [
+    "Validation",
+    "Editing",
+    "Classification",
+    "Entry"
+   ],
+   "a": 0,
+   "u": 5,
+   "e": "The key treats this as data validation: checking collected data for accuracy, completeness and consistency before analysis. Note: many research-methods texts call the scrutiny of filled-in forms \"editing\", so (2) is a close trap; the printed key says (1).",
+   "pid": null
+  },
+  {
+   "n": 121,
+   "label": "Jun 2015 · Paper III",
+   "q": "Statement (I): Management is the art of knowing what you want to do and then seeing that it is done in the best and the cheapest way.\nStatement (II): Management is the process of planning and regulating the activities of an enterprise.",
+   "o": [
+    "Statement (I) is correct, but (II) is incorrect",
+    "Statement (II) is correct, but (I) is incorrect",
+    "Both the statements (I) and (II) are incorrect",
+    "Both the statements (I) and (II) are correct"
+   ],
+   "a": 3,
+   "u": 6,
+   "e": "Statement I is F.W. Taylor’s well-known definition of management. Statement II is also an accepted process definition (planning and controlling activities). Both are valid.",
+   "pid": null
+  },
+  {
+   "n": 122,
+   "label": "Jun 2015 · Paper III",
+   "q": "Assertion (A): No business runs itself, even on momentum; every business needs repeated stimulus.\nReasoning (R): The management is the dynamic, life-giving element in every business; without its leadership, the resources of production remain resources and never become production.",
+   "o": [
+    "Assertion (A) and Reasoning (R) both are correct, and (R) is the correct explanation of (A).",
+    "Assertion (A) and Reasoning (R) both are correct, but (R) is not the correct explanation of (A).",
+    "Assertion (A) is correct, but Reasoning (R) is incorrect.",
+    "Reasoning (R) is correct, but Assertion (A) is incorrect."
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Both ideas come from Drucker. A business needs constant stimulus because management is the active force that turns idle resources into output, so (R) explains (A).",
+   "pid": null
+  },
+  {
+   "n": 123,
+   "label": "Jun 2015 · Paper III",
+   "q": "Match the items of List-I with List-II:\nList I: (a) Crédit Mobilier | (b) Charlton Twist Company | (c) Difference Engine | (d) Commentry-Fourchambault\nList II: (i) Charles Babbage | (ii) Henri Fayol | (iii) Claude Henri Saint-Simon | (iv) Robert Owen",
+   "o": [
+    "a–iii, b–iv, c–i, d–ii",
+    "a–iii, b–i, c–iv, d–ii",
+    "a–i, b–iii, c–iv, d–ii",
+    "a–ii, b–i, c–iv, d–iii"
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Crédit Mobilier, the French investment bank, grew out of Saint-Simon’s ideas (a–iii). The twist (cotton) mill is linked to Robert Owen, the early mill reformer (b–iv). Babbage designed the Difference Engine (c–i). Fayol managed the Commentry-Fourchambault mining company (d–ii).",
+   "pid": null
+  },
+  {
+   "n": 124,
+   "label": "Jun 2015 · Paper III",
+   "q": "Find out the correct combination of statements with regard to business ethics:\n(a) Business ethics is the behaviour that a business adheres to in its daily dealings.\n(b) The ethics of a particular business can be diverse.\n(c) Business ethics has normative and descriptive dimensions.",
+   "o": [
+    "Only (a) and (b)",
+    "Only (a) and (c)",
+    "Only (b) and (c)",
+    "All (a), (b) and (c)"
+   ],
+   "a": 3,
+   "u": 6,
+   "e": "All three are true: ethics shows in daily conduct, it differs across firms and situations, and it can be studied normatively (what should be done) and descriptively (what firms actually do).",
+   "pid": null
+  },
+  {
+   "n": 125,
+   "label": "Jun 2015 · Paper III",
+   "q": "Which one of the following is not correct about business ethics?",
+   "o": [
+    "Business ethics reflects the philosophy of business.",
+    "Business ethics is a form of applied ethics.",
+    "Business ethics are governed by the Government Policies.",
+    "Ethics are the standards which govern decisions on daily basis."
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "Ethics are voluntary moral standards of right and wrong; laws and government policies are external rules. Business ethics often goes beyond what the law requires, so it is not \"governed by government policies\".",
+   "pid": null
+  },
+  {
+   "n": 126,
+   "label": "Jun 2015 · Paper III",
+   "q": "A marketing network consists of",
+   "o": [
+    "The tasks to devise marketing activities.",
+    "The tasks of hiring, training and motivating employees.",
+    "The activities that help in designing and implementing the marketing programmes.",
+    "The company and its supporting stakeholders with whom it has built mutually profitable business relationships."
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "Kotler defines a marketing network as the company plus its supporting stakeholders (customers, employees, suppliers, distributors, agencies) with whom it has built mutually profitable relationships. Option (2) describes internal marketing.",
+   "pid": null
+  },
+  {
+   "n": 127,
+   "label": "Jun 2015 · Paper III",
+   "q": "Target marketing involves which of the following activities?\n(a) Market positioning\n(b) Market targeting\n(c) Market behaviour\n(d) Market segmentation",
+   "o": [
+    "(a) and (b)",
+    "(b) and (d)",
+    "(a), (b) and (d)",
+    "(b), (c) and (d)"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "Target marketing is the STP process: segmentation, targeting and positioning. \"Market behaviour\" is not a step.",
+   "pid": null
+  },
+  {
+   "n": 128,
+   "label": "Jun 2015 · Paper III",
+   "q": "The pricing strategy which adjusts the basic price to accommodate differences in customers, products and locations is called:",
+   "o": [
+    "Differentiated pricing",
+    "Promotional pricing",
+    "Geographical pricing",
+    "Price discounts and allowances"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "Segmented (differentiated/discriminatory) pricing charges different prices for different customer groups, product forms or locations even when costs do not differ. Geographical pricing covers only location, and promotional pricing is a temporary cut.",
+   "pid": null
+  },
+  {
+   "n": 129,
+   "label": "Jun 2015 · Paper III",
+   "q": "Horizontal marketing system comprises of:",
+   "o": [
+    "the producer, wholesaler and retailer acting in a unified system.",
+    "multichannel marketing.",
+    "two or more marketing channels to reach one or more customer segments.",
+    "two or more unrelated companies put together resources to exploit an emerging market."
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "In a horizontal marketing system, companies at the same channel level join forces (e.g. a bank placing ATMs in a supermarket chain). Option (1) is a vertical marketing system and (2)/(3) describe hybrid or multichannel systems.",
+   "pid": null
+  },
+  {
+   "n": 130,
+   "label": "Jun 2015 · Paper III",
+   "q": "Match the items of List-I with the items of List-II:\nList I: (a) Face-to-face interaction with one or more prospective purchasers | (b) Any paid form of non-personal promotion | (c) Short-term incentives to encourage purchase | (d) Programmes to promote company’s image\nList II: (i) Sales promotion | (ii) Public relations | (iii) Personal selling | (iv) Advertising",
+   "o": [
+    "a–iii, b–iv, c–ii, d–i",
+    "a–iii, b–iv, c–i, d–ii",
+    "a–ii, b–i, c–iii, d–iv",
+    "a–ii, b–iii, c–i, d–iv"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "Face-to-face selling is personal selling; paid non-personal promotion is advertising; short-term incentives are sales promotion; image-building programmes are public relations.",
+   "pid": null
+  },
+  {
+   "n": 131,
+   "label": "Jun 2015 · Paper III",
+   "q": "Which of the following techniques for appraisal of investment proposals are based on time value of money?\n(a) Accounting Rate of Return\n(b) Internal Rate of Return\n(c) Profitability Index Method\n(d) Earnings Per Share",
+   "o": [
+    "(a) and (b)",
+    "(b) and (c)",
+    "(a) and (d)",
+    "(a), (b) and (d)"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "IRR and profitability index both discount future cash flows. ARR uses accounting profits without discounting, and EPS is not a project appraisal technique at all.",
+   "pid": null
+  },
+  {
+   "n": 132,
+   "label": "Jun 2015 · Paper III",
+   "q": "On the basis of the following information, what will be the EBIT corresponding to the financial indifference point?\nTotal capital outlay Rs. 60,00,000\nFinancing plans: (a) 100% equity @ Rs. 10 per share; (b) Debt–equity ratio 2 : 1\nRate of interest 18% p.a., corporate tax rate 40%",
+   "o": [
+    "Rs. 10,00,000",
+    "Rs. 12,00,000",
+    "Rs. 10,80,000",
+    "Rs. 12,80,000"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Plan (a): 6,00,000 shares. Plan (b): debt 40 lakh (interest 7.2 lakh), equity 20 lakh = 2,00,000 shares. Equate EPS: EBIT(0.6)/6,00,000 = (EBIT − 7,20,000)(0.6)/2,00,000, so EBIT = 3(EBIT − 7,20,000) and EBIT = 10,80,000.",
+   "pid": null
+  },
+  {
+   "n": 133,
+   "label": "Jun 2015 · Paper III",
+   "q": "Which one of the following assumptions is not included in the James E. Walter valuation model?",
+   "o": [
+    "All financing by retained earnings only",
+    "No change in the key variables such as EPS and DPS",
+    "The firm has finite life",
+    "All earnings are either distributed as dividends or invested internally immediately"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Walter’s model assumes the firm has an INFINITE (perpetual) life, along with internal financing only, constant r and k, and constant EPS and DPS. A finite life is not one of its assumptions.",
+   "pid": null
+  },
+  {
+   "n": 134,
+   "label": "Jun 2015 · Paper III",
+   "q": "Match the formulae in List-I with the type of leverage in List-II:\nList I: (a) Contribution / EBIT | (b) EBIT / Earnings before tax (EBT) | (c) Contribution / EBT\nList II: (i) Financial leverage | (ii) Super leverage | (iii) Operating leverage",
+   "o": [
+    "a–ii, b–iii, c–i",
+    "a–i, b–ii, c–iii",
+    "a–iii, b–ii, c–i",
+    "a–ii, b–i, c–iii"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "Contribution/EBIT is operating leverage (a–iii); EBIT/EBT is financial leverage (b–i); Contribution/EBT is combined or \"super\" leverage (c–ii). Note: none of the options gives this set; the printed key says (1).",
+   "pid": null
+  },
+  {
+   "n": 135,
+   "label": "Jun 2015 · Paper III",
+   "q": "Statement I: Working capital leverage measures the responsiveness of Return on Equity for changes in current assets.\nStatement II: When the annual demand for an item is 3200 units, unit cost Rs. 6, inventory carrying charges 25% p.a. and cost of one procurement Rs. 150, the economic ordering quantity would be 700 units.",
+   "o": [
+    "Both statements are correct",
+    "Both statements are incorrect",
+    "Statement I is correct and Statement II is incorrect",
+    "Statement I is incorrect and Statement II is correct"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Working capital leverage measures how return on capital employed (ROI), not return on equity, responds to changes in current assets, so I is wrong. EOQ = √(2 × 3200 × 150 / (6 × 0.25)) = √(9,60,000/1.5) = √6,40,000 = 800 units, not 700, so II is wrong.",
+   "pid": null
+  },
+  {
+   "n": 136,
+   "label": "Jun 2015 · Paper III",
+   "q": "Match the items of List-I (Conventional HRM) with the items of List-II (Strategic HRM):\nList I: (a) Staff specialists | (b) Slow and reactive | (c) Capital and products | (d) Cost centre\nList II: (i) Fast and proactive | (ii) People and knowledge | (iii) Line managers | (iv) Investment centre",
+   "o": [
+    "a–ii, b–i, c–iii, d–iv",
+    "a–ii, b–iii, c–i, d–iv",
+    "a–iii, b–ii, c–i, d–iv",
+    "a–i, b–ii, c–iii, d–iv"
+   ],
+   "a": 1,
+   "u": 6,
+   "e": "In strategic HRM, responsibility moves from staff specialists to line managers (a–iii), speed changes from slow/reactive to fast/proactive (b–i), the key resource shifts from capital and products to people and knowledge (c–ii), and HR is seen as an investment centre instead of a cost centre (d–iv). Note: none of the options gives this set; the printed key says (2).",
+   "pid": null
+  },
+  {
+   "n": 137,
+   "label": "Jun 2015 · Paper III",
+   "q": "Which one of the following is a traditional method for selection of personnel?",
+   "o": [
+    "Interview",
+    "Selection Test",
+    "Phrenology",
+    "Aptitude Test"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "Phrenology, judging character and ability from the shape of the skull, is an old, unscientific selection method (like astrology or handwriting). Interviews and tests are modern, systematic tools.",
+   "pid": null
+  },
+  {
+   "n": 138,
+   "label": "Jun 2015 · Paper III",
+   "q": "The method of training in crafts, trades and technical areas is known as",
+   "o": [
+    "Vestibule training",
+    "Coaching",
+    "Mentoring",
+    "Apprenticeship"
+   ],
+   "a": 3,
+   "u": 6,
+   "e": "Apprenticeship combines classroom and on-the-job learning under a master worker over a long period and is the standard route for crafts and trades (e.g. electricians, machinists). Vestibule training is short training on similar equipment in a separate area.",
+   "pid": null
+  },
+  {
+   "n": 139,
+   "label": "Jun 2015 · Paper III",
+   "q": "Behaviourally Anchored Rating Scale is a technique used for:",
+   "o": [
+    "Selection",
+    "Succession Planning",
+    "Performance appraisal",
+    "Recruitment"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "BARS is a performance appraisal method that links each point on a rating scale to specific examples of good or poor job behaviour (critical incidents), which cuts down rater bias.",
+   "pid": null
+  },
+  {
+   "n": 140,
+   "label": "Jun 2015 · Paper III",
+   "q": "Which one of the following is not a mechanism of managing stress?",
+   "o": [
+    "Rust out",
+    "Cognitive therapy",
+    "Job enrichment",
+    "Networking"
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Rust-out is itself a form of stress caused by too little challenge (boredom, under-use of skills). Cognitive therapy, job enrichment and social networking are ways to cope with stress.",
+   "pid": null
+  },
+  {
+   "n": 141,
+   "label": "Jun 2015 · Paper III",
+   "q": "Interest earned by a depositor against a deposit with a commercial bank for custodial service",
+   "o": [
+    "is a fund based income",
+    "is a fee based income",
+    "is a combination of fund and fee based gain",
+    "is a commitment based gain"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "Interest arises because funds are placed with (lent to) the bank, so it is fund-based income. Fee-based income comes from services such as lockers, guarantees or advisory work where no funds are lent.",
+   "pid": null
+  },
+  {
+   "n": 142,
+   "label": "Jun 2015 · Paper III",
+   "q": "Match the items in List-I with the items in List-II:\nList I: (a) ATM card | (b) Debts due for more than 30 days | (c) Micro finance | (d) State level finance corporations\nList II: (i) NPA | (ii) John Shepherd-Barron | (iii) State Financial Corporations Act | (iv) NABARD",
+   "o": [
+    "a–i, b–iii, c–ii, d–iv",
+    "a–ii, b–i, c–iv, d–iii",
+    "a–iv, b–iii, c–ii, d–i",
+    "a–ii, b–i, c–iii, d–iv"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "John Shepherd-Barron invented the ATM (1967); overdue debts relate to NPAs; NABARD promotes micro finance (SHG–bank linkage); state finance corporations are set up under the SFC Act, 1951. Now (FY 2025-26): a loan becomes an NPA when interest or principal is overdue for more than 90 days, not 30.",
+   "pid": null
+  },
+  {
+   "n": 143,
+   "label": "Jun 2015 · Paper III",
+   "q": "Assertion (A): A well developed money market is the basis for an effective monetary policy. It is in the money market that the Central Bank comes into contact with the financial sectors of the economy as a whole, and it is through the liquidity in the market that it influences the cost and availability of credit.\nReasoning (R): A well organised money market is an essential condition for the successful operation of the Central Banking policies, and for holding the conditions of liquidity within the bounds of what the monetary authorities consider desirable.",
+   "o": [
+    "(A) is true but (R) is false",
+    "(R) is true but (A) is false",
+    "(A) is true and (R) offers correct explanation to (A)",
+    "Both (A) and (R) are false"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "Monetary policy works through money-market rates and liquidity (repo, call money, T-bills). Because the central bank’s tools act through an organised money market, (R) explains why (A) holds.",
+   "pid": null
+  },
+  {
+   "n": 144,
+   "label": "Jun 2015 · Paper III",
+   "q": "The operations of banks and financial institutions are regulated by:",
+   "o": [
+    "The RBI Act 1934 only",
+    "The Banking Regulation Act 1949 only",
+    "Information Technology Act 2000 only",
+    "All of the above"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "Banks are governed together by the RBI Act, 1934 (central bank powers, CRR), the Banking Regulation Act, 1949 (licensing, management, prudential rules) and the IT Act, 2000 for electronic records and e-banking. The word \"only\" makes options 1–3 wrong.",
+   "pid": null
+  },
+  {
+   "n": 145,
+   "label": "Jun 2015 · Paper III",
+   "q": "To operationalise online, internet, mobile banking, debit card and credit card tools, some of the essential ingredients are:",
+   "o": [
+    "Compliance with the Information Technology Act 2000",
+    "Satellite connection",
+    "Selection of a portal and server",
+    "All of the above"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "Electronic banking needs legal compliance (IT Act for e-records and signatures) as well as technology: network/satellite connectivity and a portal and server. All are needed.",
+   "pid": null
+  },
+  {
+   "n": 146,
+   "label": "Jun 2015 · Paper III",
+   "q": "Any country consistently facing balance of payment deficiency can approach:",
+   "o": [
+    "The World Bank",
+    "The Smithsonian Institute",
+    "IMF",
+    "The IMF and the IBRD"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "The IMF lends to member countries to correct balance of payments problems (e.g. stand-by arrangements). The World Bank/IBRD funds long-term development projects, not BoP gaps.",
+   "pid": null
+  },
+  {
+   "n": 147,
+   "label": "Jun 2015 · Paper III",
+   "q": "Counter-trade means:",
+   "o": [
+    "A sort of bilateral trade where one set of goods is exchanged for another set of goods and a seller provides a buyer with deliveries.",
+    "A company takes full responsibility for making its goods available in the target market by selling directly to the end-users.",
+    "The companies in two separate sovereigns agree to exchange one set of goods for another set of goods.",
+    "A set of multilateral trade where one of goods and services may be exchanged for another set of goods and services among the trading partners."
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Counter-trade is reciprocal trade where the seller accepts goods (wholly or partly) instead of cash in return for its deliveries, as in barter, buy-back and counter-purchase. It is mainly bilateral, which is why (1) is preferred over (4).",
+   "pid": null
+  },
+  {
+   "n": 148,
+   "label": "Jun 2015 · Paper III",
+   "q": "The floating rate system is characterised by",
+   "o": [
+    "the market forces that determine the exchange rate between two currencies.",
+    "the central banking authorities of the two countries mutually agree upon the rate.",
+    "help realigning the par value of major currencies.",
+    "the rate of exchange mutually agreed upon between IMF and its member nations."
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Under a floating (flexible) exchange rate, the rate is set by the demand for and supply of currencies in the forex market. Par values and agreed rates belong to fixed-rate systems like Bretton Woods.",
+   "pid": null
+  },
+  {
+   "n": 149,
+   "label": "Jun 2015 · Paper III",
+   "q": "A practice of selling a commodity in a foreign market at a price lower than the domestic price, and even at or below the cost of production, to capture the foreign market is known as",
+   "o": [
+    "Gouging",
+    "Forging",
+    "Dumping",
+    "Forfeiting"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Dumping means exporting at a price below the home-market price (or below cost) to capture a foreign market. WTO rules allow anti-dumping duties against it. Price gouging is the opposite: charging excessively high prices.",
+   "pid": null
+  },
+  {
+   "n": 150,
+   "label": "Jun 2015 · Paper III",
+   "q": "The highest percentage of export from India went to which of the following regions in 2013-14?",
+   "o": [
+    "OECD countries",
+    "USA",
+    "SAARC",
+    "Latin America"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "The OECD group (USA, EU members, Japan and other developed economies) together took the largest share of India’s exports in 2013-14, more than any single country like the USA or regions like SAARC. Such shares are year-specific data.",
+   "pid": null
+  },
+  {
+   "n": 151,
+   "label": "Jun 2015 · Paper III",
+   "q": "Match the items of List-I with the items of List-II:\nList I: (a) SEBI | (b) RBI | (c) STCI | (d) OTCEI\nList II: (i) Exchange for small companies | (ii) Secondary market in treasury bills | (iii) Regulation of secondary market | (iv) Ad-hoc treasury bills",
+   "o": [
+    "a–iv, b–ii, c–iii, d–i",
+    "a–iii, b–iv, c–ii, d–i",
+    "a–iii, b–i, c–ii, d–iv",
+    "a–ii, b–iii, c–i, d–iv"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "SEBI regulates the securities (secondary) market; the RBI issued ad hoc T-bills to fund the government; STCI (Securities Trading Corporation of India) made a secondary market in T-bills and government securities; OTCEI was set up as an exchange for small companies. Now (FY 2025-26): ad hoc T-bills ended in 1997 (replaced by ways and means advances) and OTCEI was derecognised by SEBI in 2015.",
+   "pid": null
+  },
+  {
+   "n": 152,
+   "label": "Jun 2015 · Paper III",
+   "q": "X Ltd. goes into liquidation and a new company Z Ltd. purchases the business of X Ltd. It is a case of",
+   "o": [
+    "Amalgamation",
+    "Absorption",
+    "Internal reconstruction",
+    "External reconstruction"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "External reconstruction: one company is wound up and a NEW company is formed to take over its business, usually under the same management. Absorption is takeover by an EXISTING company; amalgamation joins two or more companies.",
+   "pid": null
+  },
+  {
+   "n": 153,
+   "label": "Jun 2015 · Paper III",
+   "q": "When the cost incurred on recruiting, training and developing the employees is considered for determining the value of employees, it is called",
+   "o": [
+    "The replacement cost approach",
+    "The historical cost approach",
+    "The opportunity cost approach",
+    "None of the above"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "In human resource accounting, the historical cost approach (Brummet, Flamholtz and Pyle) capitalises the actual costs of recruiting, hiring, training and developing staff and amortises them. Replacement cost uses the cost of replacing staff today.",
+   "pid": null
+  },
+  {
+   "n": 154,
+   "label": "Jun 2015 · Paper III",
+   "q": "In India, NIFTY and SENSEX are calculated on the basis of:",
+   "o": [
+    "Market capitalisation",
+    "Paid up capital",
+    "Free-float market capitalisation",
+    "Authorized share capital"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Both indices are weighted by free-float market capitalisation, i.e., only shares readily available for trading (excluding promoter and locked-in holdings) are counted.",
+   "pid": null
+  },
+  {
+   "n": 155,
+   "label": "Jun 2015 · Paper III",
+   "q": "Financial instruments which are issued with detachable warrants and are redeemable after a certain period are known as:",
+   "o": [
+    "Deep Discount Bonds",
+    "Secured Premium Notes",
+    "Bunny Bonds",
+    "Junk Bonds"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Secured Premium Notes (first issued by TISCO in 1992) carry a detachable warrant that lets the holder get equity shares, and the note is repaid in instalments after a lock-in period. Deep discount bonds are zero-coupon bonds sold at a big discount.",
+   "pid": null
+  },
+  {
+   "n": 156,
+   "label": "Jun 2015 · Paper III",
+   "q": "Which of the following can be used by a company as communication mix to reach the target customers?\n(a) Advertising\n(b) Sales promotion\n(c) Events and experiences\n(d) Public relations\n(e) Direct marketing\n(f) Personal selling",
+   "o": [
+    "(a), (b), (d) and (f)",
+    "(a), (b), (e) and (f)",
+    "(a), (b), (d), (e) and (f)",
+    "(a), (b), (c), (d), (e) and (f)"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "Kotler’s marketing communication mix lists advertising, sales promotion, events and experiences, public relations and publicity, direct (and digital) marketing and personal selling, so all six apply.",
+   "pid": null
+  },
+  {
+   "n": 157,
+   "label": "Jun 2015 · Paper III",
+   "q": "In addition to motivation, learning and memory, which one of the following is included in the main psychological processes affecting consumer behaviour?",
+   "o": [
+    "Perception",
+    "Life cycle",
+    "Life style",
+    "Social class"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "Kotler’s four key psychological processes are motivation, perception, learning and memory. Life cycle and lifestyle are personal factors, and social class is a cultural factor.",
+   "pid": null
+  },
+  {
+   "n": 158,
+   "label": "Jun 2015 · Paper III",
+   "q": "Match the items of List-I with the items of List-II:\nList I: (a) Geographic segmentation | (b) Demographic segmentation | (c) Psychographic segmentation | (d) Behavioural segmentation\nList II: (i) Gender, income, religion | (ii) Knowledge, attitude, response | (iii) Regions, cities, neighbourhoods | (iv) Lifestyle, personality traits, values",
+   "o": [
+    "a–ii, b–iv, c–iii, d–i",
+    "a–ii, b–iv, c–i, d–iii",
+    "a–iv, b–ii, c–i, d–iii",
+    "a–iv, b–i, c–ii, d–iii"
+   ],
+   "a": 0,
+   "u": "X",
+   "e": "Correct pairs: geographic – regions, cities (a–iii); demographic – gender, income, religion (b–i); psychographic – lifestyle, personality, values (c–iv); behavioural – knowledge, attitude, response (d–ii). None of the four options gives this, and the printed key marks the question as having no correct option, so it is excluded.",
+   "pid": null
+  },
+  {
+   "n": 159,
+   "label": "Jun 2015 · Paper III",
+   "q": "Which one of the following is not a stage in the product life cycle?",
+   "o": [
+    "Introduction",
+    "Growth",
+    "Equilibrium",
+    "Decline"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "The product life cycle stages are introduction, growth, maturity and decline. \"Equilibrium\" is not one of them; maturity is the trap it replaces.",
+   "pid": null
+  },
+  {
+   "n": 160,
+   "label": "Jun 2015 · Paper III",
+   "q": "Which one of the following is a correct statement in respect of co-branding?",
+   "o": [
+    "Co-branding is an umbrella branding of goods of a company.",
+    "In co-branding, two or more well-known existing brands are combined into a joint product.",
+    "Co-branding is the process of combining two brands for promoting brand equity.",
+    "All of the above"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "Co-branding (dual branding) puts two or more established brands on one joint product or offer, e.g. a bank–airline co-branded credit card. Umbrella branding is one company name across its own products, which is different.",
+   "pid": null
+  },
+  {
+   "n": 161,
+   "label": "Jun 2015 · Paper III",
+   "q": "Which one of the following is not a major punishment?",
+   "o": [
+    "Withholding of increments",
+    "Demotion",
+    "Transfer",
+    "Suspension"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "Transfer is a normal administrative move and not a penalty in itself. Withholding increments, demotion (reduction in rank) and suspension are disciplinary punishments that cut pay or status.",
+   "pid": null
+  },
+  {
+   "n": 162,
+   "label": "Jun 2015 · Paper III",
+   "q": "Assertion (A): Job evaluation is essentially a job rating process, not unlike the rating of employees.\nReasoning (R): Job evaluation is a practice which seeks to provide a degree of objectivity in measuring the comparative value of jobs within an organisation and among similar organisations.",
+   "o": [
+    "Both Assertion (A) and Reasoning (R) are correct",
+    "Both Assertion (A) and Reasoning (R) are incorrect",
+    "Assertion (A) is correct, but Reasoning (R) is incorrect",
+    "Reasoning (R) is correct, but Assertion (A) is incorrect"
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Job evaluation rates jobs (not the people doing them) in a way similar to how employees are rated, and its purpose is to compare the worth of jobs objectively to set fair pay. Both statements are correct.",
+   "pid": null
+  },
+  {
+   "n": 163,
+   "label": "Jun 2015 · Paper III",
+   "q": "Identify the correct combinations (Skill – Training and development method – Target trainees):\n(a) Knowledge – Deliberation / Lecture – Managerial\n(b) Multi-skills – Vestibule training – Operative\n(c) Decision-making skills – Management game – Managerial\n(d) Behavioural skills – Sensitivity training – Supervisory",
+   "o": [
+    "(a), (b) and (c)",
+    "(a), (c) and (d)",
+    "(b), (c) and (d)",
+    "(a), (b) and (d)"
+   ],
+   "a": 1,
+   "u": 6,
+   "e": "Lectures build knowledge, management games build decision-making skills, and sensitivity (T-group) training builds behavioural skills. Vestibule training teaches operatives one specific job on duplicate equipment; multi-skilling comes from job rotation, so (b) is the wrong pairing.",
+   "pid": null
+  },
+  {
+   "n": 164,
+   "label": "Jun 2015 · Paper III",
+   "q": "Which among the following are not part of the staffing process?\n(a) Human resource planning\n(b) Recruitment\n(c) Selection\n(d) Induction and orientation\n(e) Training and development\n(f) Performance appraisal\n(g) Transfers\n(h) Separations",
+   "o": [
+    "(e), (f), (g) and (h)",
+    "(g) and (h)",
+    "(f) and (h)",
+    "None of the above"
+   ],
+   "a": 3,
+   "u": 6,
+   "e": "In the broad view, staffing covers the whole flow of people: planning, recruitment, selection, induction, training, appraisal, internal mobility (transfers, promotions) and separation. So every item is part of it.",
+   "pid": null
+  },
+  {
+   "n": 165,
+   "label": "Jun 2015 · Paper III",
+   "q": "Match the items of List-I with List-II:\nList I: (a) INTUC | (b) AITUC | (c) CITU | (d) BMS\nList II: (i) 1920 | (ii) 1947 | (iii) 1955 | (iv) 1970",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–ii, b–i, c–iv, d–iii",
+    "a–ii, b–i, c–iii, d–iv",
+    "a–iii, b–i, c–iv, d–ii"
+   ],
+   "a": 1,
+   "u": 6,
+   "e": "AITUC is the oldest central union (1920); INTUC was formed in 1947; BMS in 1955; CITU in 1970 after splitting from AITUC.",
+   "pid": null
+  },
+  {
+   "n": 166,
+   "label": "Jun 2015 · Paper III",
+   "q": "Assertion (A): Amended Patent Act, in compliance with WTO, provides for grant of product patent as well as process patent for a period of 20 years from the date of application.\nReasoning (R): Under the Act, patent may be granted to an invention, which means a new product or process involving an inventive step and capable of industrial application, a technical advance over existing knowledge.",
+   "o": [
+    "Both (A) and (R) are true but (R) is not correct explanation to (A).",
+    "(A) is false but (R) is correct.",
+    "Both (A) and (R) are true and (R) is correct explanation to (A).",
+    "(A) is correct but (R) is false."
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "After the 2005 amendment (TRIPS compliance) India grants both product and process patents for 20 years from the filing date. Such patents are granted to an \"invention\", defined by novelty, inventive step and industrial application, so (R) explains (A) as per the key.",
+   "pid": null
+  },
+  {
+   "n": 167,
+   "label": "Jun 2015 · Paper III",
+   "q": "Which of the following have been recognised as intellectual property eligible for creation of rights as per WTO mandate?\n(a) Computer software, music disc, performing art\n(b) Geographical indicator\n(c) Global positioning system\n(d) Journals, books, seeds, design, brand",
+   "o": [
+    "(a), (b) and (c)",
+    "(d), (c) and (a)",
+    "(a), (b) and (d)",
+    "(c), (a) and (b)"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "TRIPS covers copyright and related rights (software, music, performances, books), geographical indications, industrial designs, trademarks and plant varieties. GPS is a technology, not a category of IP.",
+   "pid": null
+  },
+  {
+   "n": 168,
+   "label": "Jun 2015 · Paper III",
+   "q": "NAFTA came into force from January 1994 embracing",
+   "o": [
+    "The USA, Canada, Cuba, Trinidad and Tobago",
+    "The USA, Canada, Mexico",
+    "Cuba, Mexico, USA, Havana",
+    "Trinidad, The USA, Mexico"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "NAFTA (1 January 1994) was a free trade area of the USA, Canada and Mexico. Now (FY 2025-26): it was replaced by the USMCA (CUSMA/T-MEC) with the same three members from 1 July 2020.",
+   "pid": null
+  },
+  {
+   "n": 169,
+   "label": "Jun 2015 · Paper III",
+   "q": "A common market is one where:",
+   "o": [
+    "all the trading nations agree commonly to levy a common and uniform tariff rate for all goods.",
+    "all the trading nations agree commonly to rationalise tariff and non-tariff barriers mutually to promote intra-region trade.",
+    "there is a customs union along with free intra-union movement of factors of production.",
+    "there is an economic union along with free intra-union movement of residents."
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Stages of integration: free trade area → customs union (common external tariff) → common market (customs union plus free movement of labour and capital) → economic union (plus common economic policies).",
+   "pid": null
+  },
+  {
+   "n": 170,
+   "label": "Jun 2015 · Paper III",
+   "q": "The Maastricht Treaty of February 1992 renamed the European Community (EC) as:",
+   "o": [
+    "the European Union (EU)",
+    "the European Economic Union (EEU)",
+    "the European Monetary Union (EMU)",
+    "the European Economic Community (EEC)"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "The Maastricht Treaty (signed February 1992, in force November 1993) created the European Union and laid the path to the euro. Strictly it renamed the EEC as the \"European Community\" inside the new EU, but the expected answer is the EU.",
+   "pid": null
+  },
+  {
+   "n": 171,
+   "label": "Jun 2015 · Paper III",
+   "q": "In which of the following cases does the Assessing Officer have the discretion to assess the income of the previous year in the previous year itself or in the subsequent assessment year?",
+   "o": [
+    "Shipping business of non-residents",
+    "Association of Persons (AOP) or Body of Individuals (BOI) formed for a particular event or purpose",
+    "Assessment of persons likely to transfer property to avoid tax",
+    "Discontinued business"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "For a discontinued business (Section 176), the Act says the income \"may\" be assessed in the same year, so the AO has a choice. For non-resident shipping (s.172), AOP/BOI formed for an event (s.174A) and persons likely to transfer property (s.175), assessment in the same year is required.",
+   "pid": null
+  },
+  {
+   "n": 172,
+   "label": "Jun 2015 · Paper III",
+   "q": "Rental income received by a foreign individual, from another foreign individual, in respect of property situated in Delhi is taxable in the hands of:",
+   "o": [
+    "Resident and Ordinarily Resident (ROR) only",
+    "Resident and Ordinarily Resident (ROR) and Not Ordinarily Resident (NOR) only",
+    "Non-Resident (NR) only",
+    "Ordinarily Resident (OR), Not Ordinarily Resident (NOR) and Non-Resident (NR)"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "Rent from property in India accrues or arises in India, and income accruing in India is taxable for every residential status (ROR, RNOR and NR). Who pays and where they live does not matter.",
+   "pid": null
+  },
+  {
+   "n": 173,
+   "label": "Jun 2015 · Paper III",
+   "q": "Which of the following income is not chargeable under the head ‘Profits and gains of business or profession’?",
+   "o": [
+    "Profits and gains of business carried on by an assessee during the previous year.",
+    "Income derived by a trade, professional or similar association from specific services performed for its members.",
+    "Income from the activity of owning or owning and maintaining race horses.",
+    "Salary received by a partner of a firm from the same firm."
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "Section 28 specifically taxes business profits, income of trade/professional associations from specific services to members (s.28(iii)) and a partner’s salary, interest, bonus or commission from the firm (s.28(v)). Race-horse activity is not listed in s.28; the key treats it as the odd one out (it has special loss rules under s.74A).",
+   "pid": null
+  },
+  {
+   "n": 174,
+   "label": "Jun 2015 · Paper III",
+   "q": "Mr. A earned a capital gain of Rs. 100 lakhs on 31-2-2014 from the sale of a long term capital asset (land) within the limits of Jaipur corporation. If he invests Rs. 60 lakhs out of Rs. 100 lakhs in Rural Electrification Corporation bonds approved under Sec. 54EC on 20-2-2014, what is the amount of exemption he can claim under Sec. 54EC of the Income Tax Act for AY 2014-15?",
+   "o": [
+    "60 lakhs",
+    "50 lakhs",
+    "100 lakhs",
+    "30 lakhs"
+   ],
+   "a": 1,
+   "u": "X",
+   "e": "The question is defective: the sale date (31-2-2014) does not exist and the bonds were bought before the transfer, while Section 54EC requires investment within 6 months after the transfer. The printed key marks no option as correct, so it is excluded. Now (FY 2025-26): 54EC applies only to long-term land or building, with a maximum investment of Rs. 50 lakh and a 5-year lock-in.",
+   "pid": null
+  },
+  {
+   "n": 175,
+   "label": "Jun 2015 · Paper III",
+   "q": "Under which of the following situations can the Appellate Tribunal rectify the mistake in the order passed by it under Sec. 254(2) of the Income Tax Act?\n(a) If a subsequent decision of the Supreme Court/High Court is available on the subject after the Appellate Tribunal’s order\n(b) If an assessee applies for rectification of the Tribunal’s order by raising fresh grounds before the Tribunal\n(c) If the omission or mistake is on the part of the Appellate Tribunal\n(d) If the order is passed by the Appellate Tribunal under an erroneous impression of fact or law",
+   "o": [
+    "(a), (b) and (c)",
+    "(b), (c) and (d)",
+    "(a), (c) and (d)",
+    "only (c) and (d)"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "Section 254(2) allows rectification of a mistake apparent from the record. Courts have held that a later Supreme Court/jurisdictional High Court ruling, the Tribunal’s own omission and an order based on a wrong impression of fact or law all qualify. Raising fresh grounds would be a review on merits, which is not allowed. Now (FY 2025-26): a rectification application must be made within 6 months from the end of the month in which the order was passed.",
+   "pid": null
+  }
+ ]
+}

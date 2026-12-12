@@ -1,0 +1,871 @@
+UNIT p2u2 — 174 PYQs. Formats: {"ORDER":6,"MATCH":26,"DIRECT":84,"MULTI-STATEMENT":8,"NUMERIC":38,"A-R":11,"TWO-STATEMENT":1}
+
+[ORDER] (Dec 2025) Arrange the followings in the correct sequence in which they are computed for determining Net Cash from operating activities as per AS-3 (Revised) : / A. Operating profit before Working Capital Changes / B. Cash flow before extra ordinary items / C. Cash generated from operations / D. Net Profit before taxation and extra ordinary items / Choose the correct answer from the options given below :
+   OPTIONS: 1) A, B, C, D  2) D, B, A, C  3) C, D, B, A  4) D, A, C, B
+   ANSWER: (4) D, A, C, B
+   WHY: Indirect method (AS-3/Ind AS 7): Net profit before tax & extraordinary items (D) → adjust non-cash items → Operating profit before working capital changes (A) → adjust working capital → Cash generated from operations (C) → less tax → Cash flow before extraordi
+
+[ORDER] (Jun 2025) Identify the correct order in which the assets of the firm shall be applied in case of dissolution of a partnership firm. / A. Paying to each partner rateably what is due to him from the firm for advances as distinguished from capital / B. Paying the residues if any to partners in the proportion in which they were entitled to share profit / C. Paying the debts of the firm to third parties / D. Paying to each partner rateably what is due to him on account of capital / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, C, D, B  2) C, A, B, D  3) C, A, D, B  4) A, B, C, D
+   ANSWER: (3) C, A, D, B
+   WHY: Section 48 of the Partnership Act: pay third-party debts first → partners' advances (loans) → partners' capitals → residue in profit-sharing ratio. C, A, D, B.
+
+[ORDER] (Jun 2024) Arrange the following steps of Activity Based Costing (ABC) in proper sequence - / A. Staff Training and Review Follow up / B. Identify Main Activities / C. Process specification / D. Identify Non-value adding Activity and cost pools / E. Selection of Activity Cost Drivers and Tracing of Costs / Choose the correct answer from the options given below:
+   OPTIONS: 1) C, B, D, E, A  2) B, C, D, E, A  3) D, B, C, A, E  4) E, D, B, C, A
+   ANSWER: (1) C, B, D, E, A
+   WHY: Steps of ABC implementation (as per key): process specification → identify main activities → identify non-value-adding activities & cost pools → select cost drivers and trace costs → staff training & review.
+
+[ORDER] (Jun 2023) Arrange the steps of process costing from beginning and ending with the work in process inventory / (a) Summarize total costs to account for work-in-process inventory / (b) Compute output in terms of equivalent unit / (c) Compute cost per equivalent unit / (d) Summarize the flow of physical units (of output) / (e) Assign total cost to units completed and to units in ending work in process / Choose the correct answer from the options given below:
+   OPTIONS: 1) d, b, a, c, e  2) b, c, d, a, e  3) c, b, a, d, e  4) e, d, a, b, c
+   ANSWER: (1) d, b, a, c, e
+   WHY: Process costing 5-step method: summarise physical units → compute equivalent units → summarise total costs → compute cost per equivalent unit → assign costs to completed units and ending WIP.
+
+[ORDER] (Dec 2024) Arrange the practical steps involved in the preparation of a process account where there is work in progress. / A. Prepare process account / B. Prepare statement of evaluation / C. Prepare statement of cost per equivalent unit / D. Prepare statement of equivalent production / E. Determine and analyze the number of physical units in the form of inputs (transferred from the previous process) and output / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D, E  2) E, D, C, B, A  3) C, D, E, A, B  4) B, C, D, A, E
+   ANSWER: (2) E, D, C, B, A
+   WHY: Process costing with WIP: analyse physical units → statement of equivalent production → cost per equivalent unit → statement of evaluation → process account. E, D, C, B, A.
+
+[ORDER] (Jun 2019) Following are the steps in activity-based cost allocation: / (a) Identification of the main activities / (b) Collection of cost pools / (c) Determination of the activity cost drivers / (d) Calculation of activity driver rate / (e) Charging the cost of activities to products Select the correct sequence:
+   OPTIONS: 1) (a), (b), (c), (e), (d)  2) (a), (b), (e), (d), (c)  3) (a), (b), (c), (d), (e)  4) (a), (d), (c), (b), (e)
+   ANSWER: (3) (a), (b), (c), (d), (e)
+   WHY: ABC: identify activities, pool their costs, pick the driver for each pool, compute rate = pool cost / driver volume, then charge products by their use of drivers.
+
+[MATCH] (Dec 2025) Match List - I with List - II. / List - I / A. Ind AS 7 / B. Ind AS 24 / C. Ind AS 36 / D. Ind AS 110 / List - II / I. Impairment of Assets / II. Related Party Disclosures / III. Consolidated Financial Statement / IV. Statement of Cash Flows / Choose the correct answer from the options given below :
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-IV, B-II, C-I, D-III  3) A-III, B-IV, C-I, D-II  4) A-IV, B-III, C-II, D-I
+   ANSWER: (2) A-IV, B-II, C-I, D-III
+   WHY: Ind AS 7 = Statement of Cash Flows; Ind AS 24 = Related Party Disclosures; Ind AS 36 = Impairment of Assets; Ind AS 110 = Consolidated Financial Statements.
+
+[MATCH] (Dec 2025) Match List - I with List - II. / List - I / A. Making provision for bad and doubtful debts and for discount on debtors / B. Expenses should be recognised in the period in which associated revenue is recognised / C. Assets are not shown at their current realisable value / D. Internally generated goodwill is not recorded in the books of account / List - II / I. Cost Concept / II. Going Concern / III. Matching Concept / IV. Conservatism / Choose the correct answer from the options given below :
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-IV, B-III, C-II, D-I  3) A-IV, B-II, C-III, D-I  4) A-II, B-I, C-IV, D-III
+   ANSWER: (2) A-IV, B-III, C-II, D-I
+   WHY: Provision for doubtful debts → conservatism (IV); expenses matched with revenue → matching (III); assets not shown at realisable value → going concern (II); internally generated goodwill not recorded → cost concept (I).
+
+[MATCH] (Dec 2025) Match List - I with List - II. / List - I (Human Resource Valuation Approaches) / A. Historical Cost Approach / B. Opportunity Cost approach / C. Standard Cost Approach / D. Present Value of Future Earning Model / List - II (Propounders) / I. Brummet, Flamholtz and Pyle / II. Hekimian and Jones / III. David Watson / IV. Lav and Schwartz / Choose the correct answer from the options given below :
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-II, B-I, C-IV, D-III  3) A-III, B-IV, C-I, D-II  4) A-IV, B-III, C-I, D-II
+   ANSWER: (1) A-I, B-II, C-III, D-IV
+   WHY: HRA models: Historical cost → Brummet, Flamholtz & Pyle; Opportunity cost → Hekimian & Jones; Standard cost → David Watson; Present value of future earnings → Lev & Schwartz.
+
+[MATCH] (Jun 2025) Match the List–I with / List–II: / List–I / A. Ind AS 2 / B. Ind AS 16 / C. Ind AS 103 / D. Ind AS 113 / List–II / I. Property, Plant and Equipment / II. Fair Value Measurement / III. Inventories / IV. Business Combinations / Choose the correct answer from the options given below:
+   OPTIONS: 1) A–I, B–II, C–III, D–IV  2) A–IV, B–III, C–II, D–I  3) A–III, B–I, C–IV, D–II  4) A–III, B–I, C–II, D–IV
+   ANSWER: (3) A–III, B–I, C–IV, D–II
+   WHY: Ind AS 2 = Inventories; Ind AS 16 = Property, Plant & Equipment; Ind AS 103 = Business Combinations; Ind AS 113 = Fair Value Measurement.
+
+[MATCH] (Jun 2024) Match the List-I with / List-II / LIST I (Ind AS) / A. Ind AS-12 / B. Ind AS-17 / C. Ind AS-19 / D. Ind AS-23 / LIST II (Related) / I. Leases / II. Borrowing Costs / III. Employee Benefits / IV. Income Taxes / Choose the correct answer from the options given below:
+   OPTIONS: 1) A- IV, B- I, C- III, D-II  2) A- III, B-II, C-IV, D-I  3) A- I, B-IV, C- III, D-II  4) A- IV, B-III, C- I, D-II
+   ANSWER: (1) A- IV, B- I, C- III, D-II
+   WHY: Ind AS 12 = Income Taxes; Ind AS 17 = Leases (now replaced by Ind AS 116 from April 2019); Ind AS 19 = Employee Benefits; Ind AS 23 = Borrowing Costs.
+
+[MATCH] (Jun 2024) Match the List-I with / List-II / LIST I (Valuation of Human Resources approach) / A. Historical Cost approach / B. Replacement Cost approach / C. Opportunity Cost approach / D. Standard Cost approach / LIST II (Developed by) / I. Rensis Likert and Eric G Flamhollz / II. Hekimian and Jones / III. David Watson / IV. Brummet Flamhottz and Pyle / Choose the correct answer from the options given below
+   OPTIONS: 1) A- I, B- II, C- III, D-IV  2) A- III, B- IV, C- I, D-II  3) A- I, B-IV, C- II, D-III  4) A- IV, B- I, C- II, D-III
+   ANSWER: (4) A- IV, B- I, C- II, D-III
+   WHY: HRA approaches: historical cost → Brummet, Flamholtz & Pyle; replacement cost → Likert & Flamholtz; opportunity cost → Hekimian & Jones; standard cost → David Watson.
+
+[MATCH] (Dec 2023) Match list I with / List II: / List I (Activity Based Cost Centers) / a. Unit-level activity center / b. Batch level activity center / c. Product level activity center / d. Facility level activity center / List II (Costs incurred and accounted for) / i. Patent, trademark and copyright fees / ii. Direct material and labour costs / iii. Plant depreciation and maintenance expenses / iv. Material handling costs / Choose the correct answer from the option given below:
+   OPTIONS: 1) a-ii b-iv, c-i, d-iii  2) a-ii, b-iv, c-iii, d-i  3) a-i, b-iii, c-ii, d-iv  4) a-iii, b-i, c-iv, d-ii
+   ANSWER: (1) a-ii b-iv, c-i, d-iii
+   WHY: ABC hierarchy: unit level → direct material & labour (ii); batch level → material handling, set-ups (iv); product level → patents, trademarks, design (i); facility level → plant depreciation & maintenance (iii).
+
+[MATCH] (Jun 2023) Match list I and list II / List I (Accounting Concept) / A. Going Concern Concept / B. Consistency / C. Cost Concept / D. Materiality / List II (Purpose Applicability) / I. The same accounting method used by a firm from one period to another / II. Relate to the relative size or importance of an item or event. / III. An inappropriate assumption for firm undergoing bankruptcy / IV. The normal basis used to account for assets / Choose the correct answer from the option given below:
+   OPTIONS: 1) A-II, B-III, C-IV, D-I  2) A-I, B-II, C-III, D-IV  3) A-I, B-II, C-IV, D-III  4) A-III, B-I, C-IV, D-II
+   ANSWER: (4) A-III, B-I, C-IV, D-II
+   WHY: Going concern → not appropriate for a firm facing bankruptcy (III); consistency → same methods each period (I); cost concept → normal basis to record assets (IV); materiality → relative size/importance (II).
+
+[MATCH] (Dec 2019) Match List I with / List II / List I / (a) Qualified Report / (b) Examine valuation and Disclosure / (c) Access to records of company and its subsidiaries / (d) Mis-statement in prospectus in company issue of capital / List II / (i) Auditor Duty / (ii) Auditor Liabilities / (iii) Auditor Report / (iv) Auditor Right / Choose the correct option from those given below:
+   OPTIONS: 1) (a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)  2) (a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)  3) (a)-(iii), (b)-(i), (c)-(ii), (d)-(iv)  4) (a)-(iv), (b)-(ii), (c)-(iii), (d)-(i)
+   ANSWER: (2) (a)-(iii), (b)-(i), (c)-(iv), (d)-(ii)
+   WHY: Qualified report → auditor's report (iii); examine valuation & disclosure → auditor's duty (i); access to records of company and subsidiaries → auditor's right (iv); misstatement in prospectus → auditor's liability (ii).
+
+[MATCH] (Dec 2024) Match the LIST-I with / LIST-II / LIST-I (Accounting Concept & Convention) / A. Conservatism / B. Dual Aspect / C. Separate Business entity / D. Consistency / LIST-II (Meaning) / I. Use of same accounting policies by a firm from period to period / II. Enterprise is treated as separate from owner and other persons associated with it / III. Every transaction has a two-fold effect / IV. Anticipate no profit, but provide for all possible losses / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-IV, B-III, C-II, D-I  2) A-I, B-II, C-III, D-IV  3) A-II, B-III, C-I, D-IV  4) A-III, B-IV, C-I, D-II
+   ANSWER: (1) A-IV, B-III, C-II, D-I
+   WHY: Conservatism = anticipate no profit, provide for all losses (IV); dual aspect = every transaction has two-fold effect (III); business entity = business separate from owner (II); consistency = same policies period to period (I).
+
+[MATCH] (Dec 2024) Match the LIST-I with / LIST-II / LIST-I (Direct Material cost variance) / A. Direct material cost variance / B. Direct material price variance / C. Direct material usage variance / D. Direct material mix variance / LIST-II (Formula) / I. Standard price × (Revised standard quantity-Actual Quantity) / II. Standard price × (Standard Quantity for actual output quantity-Actual Quantity) / III. Actual Quantity × (Standard Price-Actual Price) / IV. Standard cost for actual output-actual cost / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-IV, B-III, C-I, D-II  3) A-IV, B-III, C-II, D-I  4) A-III, B-IV, C-II, D-I
+   ANSWER: (3) A-IV, B-III, C-II, D-I
+   WHY: Material cost variance = SC for actual output − AC (IV); price variance = AQ × (SP − AP) (III); usage variance = SP × (SQ − AQ) (II); mix variance = SP × (RSQ − AQ) (I).
+
+[MATCH] (Jun 2026) Match the LIST-I with / LIST-II / LIST-I / A. Amalgamation / B. Absorption / C. External Reconstruction / D. Internal reconstruction / LIST-II / I. Involves the reorganization of financial structure of the company without liquidating the company. / II. Means formation of a new company to take over an existing company. / III. Means taking over of one or more existing company or companies by another existing company. / IV. Means where two or more existing companies are combined to form a new company. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-IV, B-III, C-II, D-I  2) A-I, B-II, C-III, D-IV  3) A-III, B-IV, C-II, D-I  4) A-II, B-I, C-IV, D-III
+   ANSWER: (1) A-IV, B-III, C-II, D-I
+   WHY: Amalgamation (in the nature of merger, AS-14 sense) = two or more existing companies combine to form a new company (IV). Absorption = an existing company takes over another existing company (III). External reconstruction = a new company formed to take over an 
+
+[MATCH] (Dec 2015 · Paper II) Match the items in Column-1 with the items in Column-2: Column-1: / (a) Materiality Concept | / (b) Going Concern Concept | / (c) Historical Cost Concept | / (d) Consistency Concept Column-2: / (i) The same accounting method used by a firm from one period to another | / (ii) An inappropriate assumption of a firm being bankrupt | / (iii) A normal basis used for accounting assets | / (iv) Relates to the importance of an item or event
+   OPTIONS: 1) a–iv, b–ii, c–iii, d–i  2) a–i, b–ii, c–iii, d–iv  3) a–ii, b–iii, c–iv, d–i  4) a–iv, b–ii, c–i, d–iii
+   ANSWER: (1) a–iv, b–ii, c–iii, d–i
+   WHY: Materiality = how important an item is (iv). Going concern = we do not assume the firm will go bankrupt (ii). Historical cost = assets are normally recorded at cost (iii). Consistency = the same method is used year after year (i).
+
+[MATCH] (Dec 2015 · Paper III) Match the items of List-I with those of the / List-II and indicate the correct code: / List-I: / (a) Debtors Turnover Ratio | / (b) Proprietary Ratio | / (c) Operating Ratio | / (d) Acid Test Ratio / List-II: / (i) Solvency Ratio | / (ii) Liquidity Ratio | / (iii) Activity Ratio | / (iv) Profitability Ratio
+   OPTIONS: 1) a–ii, b–iv, c–iii, d–i  2) a–iii, b–ii, c–i, d–iv  3) a–iii, b–i, c–iv, d–ii  4) a–iv, b–iii, c–ii, d–i
+   ANSWER: (3) a–iii, b–i, c–iv, d–ii
+   WHY: Debtors turnover measures how efficiently assets are used, so it is an activity ratio. Proprietary ratio (owners' funds / total assets) is a solvency ratio. Operating ratio ((COGS + operating expenses) / sales) is a profitability ratio. Acid test ratio is a li
+
+[MATCH] (Dec 2015 · Paper III) Match the items of List-I with / List-II: / List-I: / (a) Intangible Assets | / (b) Impairment of Assets | / (c) Interim Financial Reporting | / (d) Interests in Joint Ventures / List-II: / (i) Ind AS 31 | / (ii) Ind AS 34 | / (iii) Ind AS 36 | / (iv) Ind AS 38
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iv, b–iii, c–ii, d–i  3) a–iv, b–i, c–ii, d–iii  4) a–iv, b–ii, c–i, d–iii
+   ANSWER: (2) a–iv, b–iii, c–ii, d–i
+   WHY: Ind AS 38 = Intangible Assets, Ind AS 36 = Impairment of Assets, Ind AS 34 = Interim Financial Reporting, and Ind AS 31 (in the 2011 draft set) = Interests in Joint Ventures. Now (FY 2025-26): Ind AS 31 does not exist in the notified set; joint arrangements fa
+
+[MATCH] (Dec 2018) Match List I with List II. / List I: / (a) AS-1 | / (b) AS-3 | / (c) AS-10 | / (d) AS-19 / List II: / (i) Accounting for fixed assets | / (ii) Disclosure of accounting policies | / (iii) Leases | / (iv) Cash flow statements
+   OPTIONS: 1) a–iii, b–i, c–iv, d–ii  2) a–iii, b–iv, c–ii, d–i  3) a–i, b–ii, c–iii, d–iv  4) a–ii, b–iv, c–i, d–iii
+   ANSWER: (4) a–ii, b–iv, c–i, d–iii
+   WHY: AS-1 covers disclosure of accounting policies, AS-3 cash flow statements, AS-10 fixed assets and AS-19 leases. Now (FY 2025-26): AS-10 has been titled "Property, Plant and Equipment" since 2016, and companies on Ind AS use Ind AS 116 for leases.
+
+[MATCH] (Jan 2017 · Paper II) Match List-I with List-II. / List I: / (a) Acid Test Ratio | / (b) Debt Service Coverage Ratio | / (c) Debt Equity Ratio | / (d) Stock Turnover Ratio / List II: / (i) Profitability analysis | / (ii) Activity analysis | / (iii) Liquidity analysis | / (iv) Long-term solvency analysis
+   OPTIONS: 1) a–ii, b–i, c–iii, d–iv  2) a–ii, b–iii, c–iv, d–i  3) a–iii, b–iv, c–i, d–ii  4) a–iii, b–i, c–iv, d–ii
+   ANSWER: (4) a–iii, b–i, c–iv, d–ii
+   WHY: Acid test = liquidity; debt-equity = long-term solvency; stock turnover = activity. That leaves DSCR with profitability (it uses earnings available for debt service). Only code (4) gives a–iii, c–iv, d–ii.
+
+[MATCH] (Jan 2017 · Paper III) Match List-I with List-II. / List I: / (a) Principle of Separate Entity | / (b) Principle of Conservatism | / (c) Principle of Money Measurement | / (d) Historical cost concept / List II: / (i) Valuing plant and machinery at cost less depreciation | / (ii) Recording punctuality and honesty of employees of an organization | / (iii) Capital contributed by proprietor is shown as liability in Balance Sheet | / (iv) Valuing inventories at cost or market price whichever is less
+   OPTIONS: 1) a–iii, b–ii, c–i, d–iv  2) a–iii, b–iv, c–ii, d–i  3) a–iv, b–iii, c–i, d–ii  4) a–iii, b–i, c–ii, d–iv
+   ANSWER: (2) a–iii, b–iv, c–ii, d–i
+   WHY: Separate entity – owner's capital is a liability of the business; conservatism – stock at lower of cost or market; money measurement – qualities like honesty cannot be recorded; historical cost – assets at cost less depreciation.
+
+[MATCH] (Jan 2017 · Paper III) Match / List-I (social reporting models) with List-II. / List I: / (a) Value added Model | / (b) Bauer-Fenn Model | / (c) ABT Model | / (d) ESTES Model / List II: / (i) Based on process audit, evaluating corporate social performance | / (ii) Takes into account the social benefits and costs | / (iii) Reflects the impact of a business on its employees, the local community and the public at large | / (iv) Value added by production of socially desirable outputs minus socially undesirable effects
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iv, b–i, c–iii, d–ii  3) a–iv, b–iii, c–ii, d–i  4) a–iv, b–i, c–ii, d–iii
+   ANSWER: (2) a–iv, b–i, c–iii, d–ii
+   WHY: Value-added model nets desirable minus undesirable outputs; Bauer–Fenn uses a social process audit; Abt Associates' model reports impact on employees, community and public; Estes' model is a social benefit–cost statement.
+
+[MATCH] (Jan 2017 · Paper III) Match / List-I (developers) with / List-II (methods of measuring human assets). / List I: / (a) Hekimian and Jones | / (b) Hermanson | / (c) R. Likert | / (d) Flamholtz / List II: / (i) Stochastic Rewards Valuation Model | / (ii) Competitive Bidding Method | / (iii) Adjusted Discounted Future Wages Model | / (iv) Behavioural Variables Model
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–ii, b–iii, c–iv, d–i  3) a–iv, b–iii, c–i, d–ii  4) a–iii, b–iv, c–ii, d–i
+   ANSWER: (2) a–ii, b–iii, c–iv, d–i
+   WHY: HR accounting models: Hekimian & Jones – competitive bidding (opportunity cost); Hermanson – adjusted discounted future wages; Likert – behavioural variables; Flamholtz – stochastic rewards valuation.
+
+[MATCH] (Jul 2016 · Paper II) Match the items in Column I with Column II and indicate the correct code: Column I: / (a) Debt-Equity Ratio | / (b) Proprietary Ratio | / (c) Interest Coverage Ratio | / (d) Capital Gearing Ratio Column II: / (i) Net profit before interest and tax ÷ Interest on long-term loans | / (ii) (Equity share capital + Reserves) ÷ (Preference share capital + Interest-bearing finance) | / (iii) Long-term debts ÷ Shareholders' funds | / (iv) Shareholders' funds ÷ Total assets
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iii, b–iv, c–i, d–ii  3) a–iii, b–iv, c–ii, d–i  4) a–ii, b–iii, c–iv, d–i
+   ANSWER: (2) a–iii, b–iv, c–i, d–ii
+   WHY: Debt-equity = long-term debt ÷ shareholders' funds (iii); proprietary ratio = shareholders' funds ÷ total assets (iv); interest coverage = EBIT ÷ interest (i); capital gearing compares equity funds with fixed-cost funds (ii).
+
+[MATCH] (Jul 2016 · Paper III) Match the items of List I with / List II and choose the correct code: / List I: / (a) Provision for taxation | / (b) Live-stock | / (c) Sundry debtors | / (d) Interest accrued on unsecured loans / List II: / (i) Current assets | / (ii) Unsecured loans | / (iii) Fixed assets | / (iv) Provisions
+   OPTIONS: 1) a–iv, b–iii, c–i, d–ii  2) a–iv, b–iii, c–ii, d–i  3) a–iii, b–iv, c–ii, d–i  4) a–ii, b–i, c–iii, d–iv
+   ANSWER: (1) a–iv, b–iii, c–i, d–ii
+   WHY: Provision for taxation is shown under provisions; livestock (as on a farm) is a fixed asset; debtors are current assets; interest accrued on unsecured loans is grouped with those unsecured loans (old Schedule VI).
+
+[MATCH] (Jun 2014 · Paper II) The Debt-Equity Ratio of a company is 2 : 1. In this relation, match the following: / List I: / (a) Issue of equity shares | / (b) Cash received from debtors | / (c) Redemption of debentures | / (d) Purchased goods on credit / List II: 1. No change in the ratio | 2. Reduce the ratio | 3. No change in the ratio | 4. Reduce the ratio
+   OPTIONS: 1) a–1, b–2, c–3, d–4  2) a–2, b–3, c–4, d–1  3) a–1, b–3, c–4, d–2  4) a–2, b–4, c–1, d–3
+   ANSWER: (2) a–2, b–3, c–4, d–1
+   WHY: Issuing equity raises equity, so the ratio falls (a–2). Collecting debtors only swaps one current asset for another (b–3, no change). Redeeming debentures cuts long-term debt, so the ratio falls (c–4). Credit purchases raise creditors (current liabilities), wh
+
+[MATCH] (Jun 2014 · Paper III) Match the following: / List I (Explanation): / (a) Using the earlier version of the master file and the update transactions to recreate the current master file if it becomes damaged | / (b) Copying the whole or a portion of the database to some backup medium, typically magnetic tape | / (c) Storing current and historical data extracted from various operational systems and consolidated for management reporting and analysis | / (d) Maintaining the chronology of events that occur either to the database definition or the database itself / List II (Term): (1) Audit trail controls | (2) Dumping | (3) Grandfather, Father, Son | (4) Data warehouse for accounting
+   OPTIONS: 1) a–3, b–2, c–4, d–1  2) a–3, b–1, c–2, d–4  3) a–1, b–3, c–2, d–4  4) a–4, b–3, c–2, d–1
+   ANSWER: (1) a–3, b–2, c–4, d–1
+   WHY: Recreating a file from previous generations plus transactions is the grandfather-father-son backup (a–3); copying the database to tape is dumping (b–2); consolidated historical data for analysis is a data warehouse (c–4); a chronological record of events is an
+
+[MATCH] (Jun 2019) Match List-I with / List-II: / List I: / (a) Ind AS-16 | / (b) Ind AS-38 | / (c) Ind AS-17 | / (d) Ind AS-12 / List II: / (i) Income tax | / (ii) Leasing | / (iii) Intangible assets | / (iv) Property, plant and equipment
+   OPTIONS: 1) a–iv, b–iii, c–i, d–ii  2) a–iv, b–iii, c–ii, d–i  3) a–iii, b–ii, c–iv, d–i  4) a–iv, b–ii, c–i, d–iii
+   ANSWER: (2) a–iv, b–iii, c–ii, d–i
+   WHY: Ind AS 16 – PPE; Ind AS 38 – intangible assets; Ind AS 17 – leases; Ind AS 12 – income taxes. Now (FY 2025-26): Ind AS 17 was replaced by Ind AS 116 'Leases' from 1 April 2019.
+
+[MATCH] (Nov 2017 · Paper III) Match accounting standards (List-I) with subjects (List-II): / List I: / (a) AS-6 | / (b) AS-3 | / (c) AS-10 | / (d) AS-21 / List II: / (i) Accounting for Consolidated Financial Statements | / (ii) Accounting for Fixed Assets | / (iii) Depreciation Accounting | / (iv) Cash Flow Statement
+   OPTIONS: 1) a–ii, b–iv, c–iii, d–i  2) a–iii, b–iv, c–ii, d–i  3) a–iv, b–iii, c–i, d–ii  4) a–i, b–ii, c–iii, d–iv
+   ANSWER: (2) a–iii, b–iv, c–ii, d–i
+   WHY: AS-6 Depreciation, AS-3 Cash Flow Statements, AS-10 Fixed Assets, AS-21 Consolidated Financial Statements. Now (FY 2025-26): AS-6 has been withdrawn and merged into revised AS-10 'Property, Plant and Equipment' (2016).
+
+[NUMERIC] (Dec 2025) A, B and C were partners in a firm sharing profits and losses in the ratio of 4 : 3 : 2. A died on September 15, 2025. At that time, the capitals of B and C after all the adjustments were ₹ 3,56,000 and ₹ 2,44,000 respectively. B and C decided to adjust their capitals according to their new profit sharing ratio by opening current accounts. The new capital of B is :
+   OPTIONS: 1) ₹ 1,33,333  2) ₹ 2,00,000  3) ₹ 2,40,000  4) ₹ 3,60,000
+   ANSWER: (4) ₹ 3,60,000
+   WHY: After A's death, B : C = 3 : 2. Combined capital = 3,56,000 + 2,44,000 = 6,00,000. B's new capital = 6,00,000 × 3/5 = ₹3,60,000 (B brings ₹4,000 via current account).
+
+[NUMERIC] (Jun 2025) Which of the following Ind AS specifically deals with consolidated financial statements?
+   OPTIONS: 1) Ind AS 29  2) Ind AS 101  3) Ind AS 110  4) Ind AS 41
+   ANSWER: (3) Ind AS 110
+   WHY: Ind AS 110 = Consolidated Financial Statements. Ind AS 29 = hyperinflation, Ind AS 101 = first-time adoption, Ind AS 41 = agriculture.
+
+[NUMERIC] (Jun 2025) A Ltd. makes plastic buckets. Selling price per bucket is ₹210 and variable cost per bucket is ₹60. Fixed cost of making buckets is ₹1,50,000 for the year. The number of buckets to be sold to get a profit of ₹90,000 is:
+   OPTIONS: 1) 714 buckets  2) 428 buckets  3) 1000 buckets  4) 1600 buckets
+   ANSWER: (4) 1600 buckets
+   WHY: Contribution per bucket = 210 − 60 = 150. Required units = (Fixed cost + Desired profit)/Contribution = (1,50,000 + 90,000)/150 = 1600 buckets.
+
+[NUMERIC] (Jun 2025) What is the amount of net cash from operating activities of A Ltd. if it has net profit before tax ₹5,90,000; Depreciation on Property, Plant and Equipment ₹4,30,000; Decrease in Current Assets ₹30,000; Decrease in Current Liabilities ₹85,000; and Tax Paid ₹80,000.
+   OPTIONS: 1) ₹9,65,000  2) ₹8,85,000  3) ₹10,75,000  4) ₹9,95,000
+   ANSWER: (2) ₹8,85,000
+   WHY: Net profit before tax 5,90,000 + depreciation 4,30,000 + decrease in current assets 30,000 − decrease in current liabilities 85,000 = 9,65,000 cash generated; less tax 80,000 = ₹8,85,000.
+
+[NUMERIC] (Jun 2024) If selling price per unit is 56.00. Variable cost per unit is 32.00 and total fixed cost is 60,000, what is the number of units that used to be sold in order to achieve a profit of 84,000?
+   OPTIONS: 1) 6000 units  2) 8400 units  3) 5000 units  4) 6500 units
+   ANSWER: (1) 6000 units
+   WHY: Contribution per unit = 56 − 32 = 24. Units = (Fixed cost + Profit)/Contribution = (60,000 + 84,000)/24 = 6,000 units.
+
+[NUMERIC] (Jun 2024) A company forfeits 100 shares of Rs. 10 each on which Rs. 300 had been received. 60 shares are reissued at Rs. 9 per share. Which one of the following amounts is to be transferred to Capital Reserve Account?
+   OPTIONS: 1) Rs. 200  2) Rs. 180  3) Rs. 120  4) Rs. 60
+   ANSWER: (3) Rs. 120
+   WHY: Amount forfeited per share = ₹3. On 60 reissued shares: forfeiture = 180; discount on reissue = 60 × (10 − 9) = 60. Capital reserve = 180 − 60 = ₹120.
+
+[NUMERIC] (Dec 2023) Luxmi industries issued 1000 shares of Rs. 100 at a premium of Rs 10 per share, payable Rs 20 on application, Rs. 35 on allotment (including premium) and the balance on the first and final call. Mr. X who held 200 shares has paid only the application money and these shares were subsequently forfeited by the company. In this regard, by which amount share forfeiture account will be credited?
+   OPTIONS: 1) Rs. 4000  2) Rs. 2000  3) Rs. 3000  4) Rs. 200
+   ANSWER: (1) Rs. 4000
+   WHY: Mr X paid only application money: 200 shares × ₹20 = ₹4,000. Share forfeiture account is credited with the amount actually received (excluding unpaid premium).
+
+[NUMERIC] (Jun 2023) From the following information you are required to compute Return on Total Capital employed. Net Profit Rs. 100,000 Provision for tax Rs. 100,000 Income from Investment Rs. 10,000 Fixed Assets Rs. 450,000 Current Assets Rs. 1,50,000 Interest on debentures Rs. 10,000 Reserves Rs. 100,000
+   OPTIONS: 1) 30%  2) 50%  3) 60%  4) 40%
+   ANSWER: (4) 40%
+   WHY: Operating profit (before interest & tax, excluding investment income) = 1,00,000 + 1,00,000 tax + 10,000 interest − 10,000 investment income = 2,00,000. As per the official key the capital employed works out to ₹5,00,000 → ROCE = 40%.
+
+[NUMERIC] (Jun 2023) A and B are equal partners, when partnership is dissolved, their capital are Rs. 40,000 and Rs. 50,000 respectively. After all assets are sold and liabilities paid, there is a cash balance of Rs. 80,000. What is the amount of profit or loss on realization?
+   OPTIONS: 1) 10,000 (Profit)  2) 20,000 (Profit)  3) 30,000 (Profit)  4) 10,000 (Loss)
+   ANSWER: (4) 10,000 (Loss)
+   WHY: Capitals total 90,000 but only 80,000 cash is available after realising assets and paying liabilities → loss on realisation = ₹10,000 (shared equally).
+
+[NUMERIC] (Dec 2024) Current assets are Rs 4,00,000, inventories are Rs 2,00,000, and working capital is Rs 2,40,000. Calculate the Current Ratio.
+   OPTIONS: 1) 2:1  2) 2.5:1  3) 1.5:1  4) 1:2
+   ANSWER: (2) 2.5:1
+   WHY: Working capital = CA − CL → CL = 4,00,000 − 2,40,000 = 1,60,000. Current ratio = 4,00,000/1,60,000 = 2.5 : 1.
+
+[NUMERIC] (Dec 2024) Determine the P/V ratio from the following particulars: Total Fixed Cost = Rs 12,000 Actual Sales = Rs 48,000 Margin of Safety = Rs 8,000
+   OPTIONS: 1) 20%  2) 25%  3) 30%  4) 40%
+   ANSWER: (3) 30%
+   WHY: Break-even sales = Actual sales − MoS = 48,000 − 8,000 = 40,000. P/V ratio = Fixed cost/BEP sales = 12,000/40,000 = 30%.
+
+[NUMERIC] (Jun 2026) From the following particulars of Sharma manufactures, calculate Material usage variance? Quantity of materials purchased =3,000 units Value of materials purchased=Rs.9,000 Standard quantity of materials required per tonnes of output=30 units Standard rate of materials=Rs.3.50 per unit. Opening stock of materials=0 units Closing stock of materials=500 units Output during the period=80 tonnes.
+   OPTIONS: 1) Rs.350 Adverse  2) Rs.300 Adverse  3) Rs.350 Favourable  4) Rs.250 Favourable
+   ANSWER: (1) Rs.350 Adverse
+   WHY: Actual quantity used = 3,000 purchased - 500 closing stock = 2,500 units. Standard quantity for actual output = 80 x 30 = 2,400 units. MUV = SR x (SQ - AQ) = 3.50 x (2,400 - 2,500) = Rs.350 Adverse (more material used than standard).
+
+[NUMERIC] (Jun 2026) ABC Limited has earned a contribution of Rs.2,00,000 and net profit of Rs.1,50,000 on sales of Rs.8,00,000.Calculate its Margin of safety.
+   OPTIONS: 1) Rs.6,00,000  2) Rs.8,00,000  3) Rs.10,00,000  4) Rs.4,00,000
+   ANSWER: (1) Rs.6,00,000
+   WHY: P/V ratio = Contribution/Sales = 2,00,000/8,00,000 = 25%. Margin of safety = Profit / P/V ratio = 1,50,000 / 0.25 = Rs.6,00,000. Check: fixed cost = 50,000, BEP = 50,000/0.25 = 2,00,000, MOS = 8,00,000 - 2,00,000 = 6,00,000.
+
+[NUMERIC] (Jun 2026) From the following information, calculate inventory turnover ratio: Revenue from operations (sales)=Rs.4,00,000 Opening inventory =Rs.50,000 Closing inventory =Rs.1,10,000 Gross profit ratio= 20% on sales
+   OPTIONS: 1) 4 times  2) 5 times  3) 6 times  4) 8 times
+   ANSWER: (1) 4 times
+   WHY: Cost of goods sold = Sales - GP = 4,00,000 - 20% of 4,00,000 = 3,20,000. Average inventory = (50,000 + 1,10,000)/2 = 80,000. Inventory turnover = 3,20,000/80,000 = 4 times.
+
+[NUMERIC] (Sep 2026 RE) Product Z has a standard material quantity of 100 kg for actual output. Actual material used is 120 kg. Standard price is ₹15 per kg. The direct material quantity (usage) variance is:
+   OPTIONS: 1) ₹300 (Favourable)  2) ₹300 (Unfavourable)  3) ₹1,800 (Favourable)  4) ₹1,800 (Unfavourable)
+   ANSWER: (2) ₹300 (Unfavourable)
+   WHY: Material usage variance = Standard price × (Standard quantity − Actual quantity) = 15 × (100 − 120) = 15 × (−20) = −₹300. Using more material than the standard is bad, so ₹300 Unfavourable (Adverse).
+
+[NUMERIC] (Sep 2026 RE) A, B and C were partners sharing profits in the ratio of 5 : 4 : 3. C retired and his share was taken up by A and B in the ratio of 3 : 2. Find out the new ratio :
+   OPTIONS: 1) 5 : 4  2) 17 : 13  3) 20 : 13  4) 17 : 12
+   ANSWER: (2) 17 : 13
+   WHY: Old shares (LCM 60): A = 5/12 = 25/60, B = 4/12 = 20/60, C = 3/12 = 15/60. C's 15/60 split 3:2 → A gets 9/60, B gets 6/60. New: A = 25 + 9 = 34/60, B = 20 + 6 = 26/60. Ratio 34 : 26 = 17 : 13.
+
+[NUMERIC] (Dec 2014 · Paper II) Current Ratio 2.5, Liquid Ratio 1.5 and Working Capital Rs. 60,000. What is Current Assets?
+   OPTIONS: 1) Rs. 60,000  2) Rs. 80,000  3) Rs. 1,00,000  4) Rs. 1,20,000
+   ANSWER: (3) Rs. 1,00,000
+   WHY: Working capital = CA − CL = 2.5CL − CL = 1.5CL = 60,000, so CL = 40,000. CA = 2.5 × 40,000 = Rs. 1,00,000. The liquid ratio is extra data you don't need.
+
+[NUMERIC] (Dec 2014 · Paper II) Accounting information given by a company: Total assets turnover: 3 times Net profit margin: 10% Total assets: Rs. 1,00,000 The net profit is
+   OPTIONS: 1) Rs. 10,000  2) Rs. 15,000  3) Rs. 25,000  4) Rs. 30,000
+   ANSWER: (4) Rs. 30,000
+   WHY: Sales = 3 × 1,00,000 = Rs. 3,00,000. Net profit = 10% of sales = Rs. 30,000. The trap is taking 10% of total assets (Rs. 10,000).
+
+[NUMERIC] (Dec 2015 · Paper II) 'X' Ltd. has a liquid ratio of 2 : 1. If its stock is Rs. 40,000 and its current liabilities are of Rs. 1 Lac, its current ratio will be:
+   OPTIONS: 1) 1.4 times  2) 2.4 times  3) 1.2 times  4) 3.4 times
+   ANSWER: (2) 2.4 times
+   WHY: Liquid assets = 2 × 1,00,000 = 2,00,000. Current assets = liquid assets + stock = 2,00,000 + 40,000 = 2,40,000. Current ratio = 2,40,000 / 1,00,000 = 2.4 times.
+
+[NUMERIC] (Dec 2018) X Ltd. forfeited 40 shares of ₹10 each on which ₹4 per share were paid. If the forfeited shares are reissued as ₹8 per share paid up, what is the minimum price the company must charge?
+   OPTIONS: 1) ₹2 per share  2) ₹4 per share  3) ₹10 per share  4) ₹8 per share
+   ANSWER: (2) ₹4 per share
+   WHY: The discount on reissue cannot be more than the amount forfeited, which is ₹4 per share. For shares reissued as ₹8 paid up, the minimum price is 8 − 4 = ₹4 per share.
+
+[NUMERIC] (Dec 2018) A company proposes to introduce a new product in the market. The company wants to maintain P/V ratio at 25%. If variable cost of the product is ₹300, what will be the selling price?
+   OPTIONS: 1) ₹400  2) ₹100  3) ₹200  4) ₹300
+   ANSWER: (1) ₹400
+   WHY: With a P/V ratio of 25%, variable cost is 75% of the selling price. SP = 300 / 0.75 = ₹400 (contribution 100 / 400 = 25%).
+
+[NUMERIC] (Dec 2018) A and B are partners in a firm sharing profits in the ratio of 3 : 2. They admit X as a partner for 1/3 share in profits of the firm. The new profit sharing ratio of A, B and X is
+   OPTIONS: 1) 3 : 2 : 2  2) 3 : 2 : 1  3) 6 : 4 : 5  4) 3 : 2 : 3
+   ANSWER: (3) 6 : 4 : 5
+   WHY: The remaining share is 1 − 1/3 = 2/3, split 3:2. A gets 2/3 × 3/5 = 6/15, B gets 2/3 × 2/5 = 4/15 and X gets 1/3 = 5/15. The ratio is 6 : 4 : 5.
+
+[NUMERIC] (Jan 2017 · Paper II) Under the yield method of valuation of equity share capital, if for an equity share of ₹50 the normal rate of return is 10% and expected rate of return is 5%, then the value of an equity share will be:
+   OPTIONS: 1) ₹25  2) ₹40  3) ₹50  4) ₹100
+   ANSWER: (1) ₹25
+   WHY: Value = (expected rate ÷ normal rate) × paid-up value = (5 ÷ 10) × 50 = ₹25.
+
+[NUMERIC] (Jan 2017 · Paper III) Preparation of consolidated Balance Sheet of a holding company and its subsidiary is done as per:
+   OPTIONS: 1) AS 11  2) AS 21  3) AS 22  4) AS 23
+   ANSWER: (2) AS 21
+   WHY: AS 21 deals with consolidated financial statements. AS 11 = foreign exchange rates, AS 22 = taxes on income, AS 23 = associates. Now: Ind AS companies follow Ind AS 110; AS 21 still applies to others.
+
+[NUMERIC] (Jul 2016 · Paper II) Ram and Shyam are partners in a firm with capital of ₹4,80,000 and ₹3,10,000 respectively. They admitted Ganesh as a partner with 1/4th share of profit. Ganesh brings ₹3,00,000 as his capital. Ganesh's share of goodwill will be:
+   OPTIONS: 1) ₹1,10,000  2) ₹27,500  3) ₹17,500  4) ₹70,000
+   ANSWER: (2) ₹27,500
+   WHY: Hidden goodwill method: implied capital of firm = 3,00,000 × 4 = 12,00,000. Actual capital = 4,80,000 + 3,10,000 + 3,00,000 = 10,90,000. Firm's goodwill = 1,10,000; Ganesh's 1/4 share = ₹27,500. Trap: ₹1,10,000 is the whole firm's goodwill.
+
+[NUMERIC] (Jul 2016 · Paper III) A, B and C are partners in a firm sharing profits and losses in the ratio of 4 : 3 : 2. They agreed to take D into partnership and gave him 1/8 share. What will be their new profit sharing ratio?
+   OPTIONS: 1) 4 : 3 : 2 : 1  2) 28 : 21 : 14 : 9  3) 28 : 21 : 14 : 8  4) 4 : 1 : 2 : 1
+   ANSWER: (2) 28 : 21 : 14 : 9
+   WHY: Remaining share = 1 − 1/8 = 7/8, shared 4:3:2. A = 4/9 × 7/8 = 28/72, B = 21/72, C = 14/72, D = 1/8 = 9/72. New ratio 28 : 21 : 14 : 9.
+
+[NUMERIC] (Jul 2016 · Paper III) From the following information, find out the number of units that must be sold by the firm to earn a profit of ₹80,000 per year. Sales price: ₹25 per unit Variable manufacturing cost: ₹12 per unit Variable selling cost: ₹3 per unit Fixed factory overheads: ₹5,00,000 Fixed selling costs: ₹3,00,000
+   OPTIONS: 1) 60,000 units  2) 88,000 units  3) 98,000 units  4) 1,00,000 units
+   ANSWER: (2) 88,000 units
+   WHY: Contribution per unit = 25 − (12 + 3) = ₹10. Total fixed cost = 8,00,000. Units = (Fixed cost + desired profit) ÷ contribution = 8,80,000 ÷ 10 = 88,000 units.
+
+[NUMERIC] (Jul 2018) X and Y sharing profits in the ratio of 7 : 3, admit Z for 3/7 share in the new firm in which he takes 2/7 from X and 1/7 from Y. The new ratio of X, Y and Z will be:
+   OPTIONS: 1) 7 : 3 : 3  2) 4 : 2 : 3  3) 14 : 6 : 15  4) 29 : 11 : 30
+   ANSWER: (4) 29 : 11 : 30
+   WHY: X = 7/10 - 2/7 = 49/70 - 20/70 = 29/70; Y = 3/10 - 1/7 = 21/70 - 10/70 = 11/70; Z = 3/7 = 30/70. New ratio = 29 : 11 : 30.
+
+[NUMERIC] (Jun 2014 · Paper II) A, a partner in a firm, is drawing Rs. 500 regularly on the 16th of every month. He will have to pay interest at the given rate in a year on Rs. 6,000 for the total period of
+   OPTIONS: 1) 5 months  2) 6 months  3) 7 months  4) 12 months
+   ANSWER: (2) 6 months
+   WHY: Twelve drawings of Rs. 500 = Rs. 6,000, each made in the middle of a month. The first stays outstanding 11.5 months and the last 0.5 month, so the average period = (11.5 + 0.5) / 2 = 6 months. Interest is charged on Rs. 6,000 for 6 months.
+
+[NUMERIC] (Jun 2014 · Paper III) Profit volume ratio of an enterprise is 40%. To offset a 10% decrease in selling price, how much must sales be increased?
+   OPTIONS: 1) 10%  2) 20%  3) 25%  4) 40%
+   ANSWER: (2) 20%
+   WHY: Take price Rs. 100: variable cost 60, contribution 40 (P/V 40%). New price 90, contribution 30, new P/V = 30/90 = 1/3. Sales needed to keep contribution 40 = 40 ÷ 1/3 = Rs. 120, i.e. sales value must rise by 20% (units must rise by 33⅓%).
+
+[NUMERIC] (Jun 2015 · Paper II) When opening stock is Rs. 50,000, closing stock is Rs. 60,000 and the cost of goods sold is Rs. 2,20,000, the stock turnover ratio is:
+   OPTIONS: 1) 2 times  2) 3 times  3) 4 times  4) 5 times
+   ANSWER: (3) 4 times
+   WHY: Average stock = (50,000 + 60,000) / 2 = 55,000. Stock turnover = COGS / average stock = 2,20,000 / 55,000 = 4 times.
+
+[NUMERIC] (Jun 2015 · Paper II) If stock turnover ratio = 6 times, average stock = Rs. 8,000 and selling price = 25% above cost, what is the amount of gross profit?
+   OPTIONS: 1) Rs. 2,000  2) Rs. 4,000  3) Rs. 10,000  4) Rs. 12,000
+   ANSWER: (4) Rs. 12,000
+   WHY: Cost of goods sold = 6 × 8,000 = 48,000. Gross profit = 25% of cost = 0.25 × 48,000 = 12,000 (sales = 60,000). Trap: taking 25% of sales instead of cost.
+
+[NUMERIC] (Jun 2015 · Paper III) Given: Margin of Safety Rs. 80,000; Profit Rs. 20,000; Sales Rs. 3,00,000. What is the amount of Fixed Cost?
+   OPTIONS: 1) Rs. 1,00,000  2) Rs. 75,000  3) Rs. 55,000  4) Rs. 20,000
+   ANSWER: (3) Rs. 55,000
+   WHY: P/V ratio = Profit / Margin of safety = 20,000 / 80,000 = 25%. Contribution = 25% × 3,00,000 = 75,000. Fixed cost = Contribution − Profit = 75,000 − 20,000 = 55,000.
+
+[NUMERIC] (Jun 2019) Product A requires 10 kg of material at the rate of Rs. 5 per kg. The actual consumption of material for the manufacturing of product A comes to 12 kg at the rate of Rs. 6 per kg. Direct material cost variance is:
+   OPTIONS: 1) Rs. 22 (favourable)  2) Rs. 22 (unfavourable)  3) Rs. 12 (favourable)  4) Rs. 12 (unfavourable)
+   ANSWER: (2) Rs. 22 (unfavourable)
+   WHY: MCV = Standard cost − Actual cost = (10 × 5) − (12 × 6) = 50 − 72 = −22, i.e. Rs. 22 adverse (unfavourable).
+
+[NUMERIC] (Jun 2019) Redeemable preference shares of Rs. 2,00,000 are to be redeemed at par, for which fresh equity shares of Rs. 80,000 are issued at a discount of 10%. What amount should be transferred to Capital Redemption Reserve Account?
+   OPTIONS: 1) Rs. 2,00,000  2) Rs. 1,20,000  3) Rs. 1,28,000  4) Rs. 72,000
+   ANSWER: (3) Rs. 1,28,000
+   WHY: Only the actual proceeds of the fresh issue count: 80,000 − 10% = 72,000. CRR = Nominal value redeemed − proceeds of fresh issue = 2,00,000 − 72,000 = Rs. 1,28,000 (to come out of divisible profits). Now (FY 2025-26): s.53 of the Companies Act, 2013 bars issui
+
+[NUMERIC] (Nov 2017 · Paper II) The balance of property at cost has been Rs. 20,000 and Rs. 17,000 in 2015 and 2016, respectively. The profit on the sale of property of Rs. 2,000 is credited to Capital Reserve Account. New property costing Rs. 5,000 was bought in 2016. Determine the sale proceeds from property.
+   OPTIONS: 1) Rs. 3,000  2) Rs. 7,000  3) Rs. 10,000  4) Rs. 15,000
+   ANSWER: (3) Rs. 10,000
+   WHY: Cost of property sold = Opening 20,000 + Purchases 5,000 − Closing 17,000 = 8,000. Sale proceeds = 8,000 + profit 2,000 = Rs. 10,000.
+
+[NUMERIC] (Nov 2017 · Paper II) Goodwill of a firm of X and Y is valued at Rs. 30,000. It is appearing in the books at Rs. 12,000. Z is admitted for 1/4 share. What amount he is supposed to bring for goodwill?
+   OPTIONS: 1) Rs. 3,000  2) Rs. 4,500  3) Rs. 7,500  4) Rs. 10,500
+   ANSWER: (3) Rs. 7,500
+   WHY: The incoming partner pays for his share of the firm's full goodwill value: 30,000 × 1/4 = Rs. 7,500. The book figure (12,000) is a trap; it is written off among old partners, not used for Z's premium.
+
+[NUMERIC] (Nov 2017 · Paper II) A Ltd. issued a prospectus inviting applications for 2,000 shares. Applications were received for 3,000 shares and pro-rata allotment was made on the applications of 2,400 shares. If A has been allotted 40 shares, how many shares he must have applied for?
+   OPTIONS: 1) 40  2) 44  3) 48  4) 52
+   ANSWER: (3) 48
+   WHY: Pro-rata ratio = 2,000 allotted ÷ 2,400 applied = 5/6. Shares applied by A = 40 × 6/5 = 48. (600 applications were rejected outright and do not enter the ratio.)
+
+[A-R] (Dec 2025) Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R). / Assertion (A) : Minority interest is that part of the net assets of a subsidiary attributable to interest which is held by outsiders. / Reason (R) : Minority interest should be presented in the consolidated balance sheet as a part of equity of the parent’s shareholders. / In the light of the above statements, choose the most appropriate answer from the options given below :
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A)  2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)  3) (A) is correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (3) (A) is correct but (R) is not correct
+   WHY: A is correct definition of minority (non-controlling) interest. R is wrong: NCI is shown within equity but SEPARATELY from the equity of the parent's shareholders (Ind AS 110).
+
+[A-R] (Jun 2023) Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason R. / Assertion ‘A’: When a partner retires, all the assets and liabilities are revalued according to current value. / Reason ‘R’: The balance sheet should show the correct values of assets and liabilities. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both A and R are correct and R is the correct explanation of A  2) Both A and R are correct but R is not the correct explanation of A  3) A is correct but R is not correct  4) A is not correct but R is correct
+   ANSWER: (2) Both A and R are correct but R is not the correct explanation of A
+   WHY: Both true: assets/liabilities are revalued at retirement so that gains/losses up to that date are shared in the old ratio; and the balance sheet should show correct values. Key: R is not the explanation of A.
+
+[A-R] (Dec 2019) Given below are two statements – one is labelled as Assertion A and the other is labelled as Reason R. / Assertion A: Indian Accounting Standards contain some ‘curve outs’ and for convergence with IFRS with some changes applied in India. / Reasons R: Financial statements prepared in India with Indian Accounting Standard will not be IFRS compliment. / In the light of the above stated two statements, choose the correct option from the choices given below:
+   OPTIONS: 1) Both A and R are true and R is the correct explanation of A  2) Both A and R are true but R is not the correct explanation of A  3) A is true, but R is false  4) A is false, but R is true
+   ANSWER: (2) Both A and R are true but R is not the correct explanation of A
+   WHY: Both are true: Ind AS are converged with IFRS with carve-outs, so financial statements under Ind AS are not fully IFRS-compliant. Key: R is not taken as explanation of A.
+
+[A-R] (Dec 2014 · Paper III) Assertion (A): The financial statements prepared on historical cost basis result into an erosion of capital in the long run. / Reason (R): Maintaining the books of accounts as per Current Purchasing Power Technique only may contain the inflationary pressure.
+   OPTIONS: 1) Both (A) and (R) are true and (R) is the correct explanation of (A).  2) Both (A) and (R) are true, but (R) is not the correct explanation of (A).  3) (A) is true, but (R) is false.  4) (A) is false, but (R) is true.
+   ANSWER: (2) Both (A) and (R) are true, but (R) is not the correct explanation of (A).
+   WHY: In inflation, historical-cost accounts overstate profit (for example, depreciation on old costs is too low), so distributing those profits erodes real capital. CPP accounting is a remedy for that. But R states a remedy, not the cause of A, so both are true wit
+
+[A-R] (Dec 2015 · Paper III) For the following two statements of Assertion (A) and Reasoning (R), indicate the correct code: / Assertion (A): Cash Flow Statement as per the financial statements as well is incapable in revealing the overall financial position of a firm. Reasoning (R): Cash is an important constituent of the working capital based on the recorded facts only.
+   OPTIONS: 1) (A) and (R) both are correct and (R) is an explanation of (A).  2) (A) is correct but (R) is not correct.  3) (A) is not correct but (R) is correct  4) (A) and (R) both are incorrect
+   ANSWER: (1) (A) and (R) both are correct and (R) is an explanation of (A).
+   WHY: A cash flow statement covers only cash, which is just one part of working capital, and it is built from recorded historical data. So on its own it cannot show the firm's overall financial position. The printed key treats (R) as the reason for (A).
+
+[A-R] (Dec 2015 · Paper III) Assertion (A): Human Resource Accounting is the measurement of the cost and value of people to the organization. Reasoning (R): Human Resource Accounting involves measuring costs incurred by the organizations to recruit, select, hire, train and develop employees and judge their economic value to the organization.
+   OPTIONS: 1) Assertion (A) and Reasoning (R) are correct and (R) is the right explanation of (A)  2) Assertion (A) and Reasoning (R) are correct and (R) is not the right explanation of (A)  3) Assertion (A) is correct but Reasoning (R) is incorrect  4) Both Assertion (A) and Reasoning (R) are incorrect
+   ANSWER: (1) Assertion (A) and Reasoning (R) are correct and (R) is the right explanation of (A)
+   WHY: (A) is the standard definition of HRA. (R) explains how this is done: by measuring the costs of acquiring and developing people and their economic value to the firm. So (R) explains (A).
+
+[A-R] (Dec 2018) Assertion (A): Among all methods of charging depreciation on fixed assets, diminishing balance method is the best method. / Reason (R): Diminishing balance method of charging depreciation has been permitted under the Income Tax Act, 1961 for claiming deduction for depreciation.
+   OPTIONS: 1) (A) is correct but (R) is incorrect  2) Both (A) and (R) are correct but (R) is not the right explanation of (A)  3) Both (A) and (R) are correct and (R) is the right explanation of (A)  4) (A) is incorrect but (R) is correct
+   ANSWER: (4) (A) is incorrect but (R) is correct
+   WHY: No method is "best" for every asset; the choice depends on the asset's usage pattern (AS-10), so A is wrong. Income tax allows depreciation on the WDV (diminishing balance) of blocks of assets, so R is correct.
+
+[A-R] (Jan 2017 · Paper II) Assertion (A): From the marginal costing approach point of view, the marginal cost is compared with the purchase price. / Reason (R): If the marginal cost is less than the purchase price it should be purchased rather than manufactured.
+   OPTIONS: 1) (A) and (R) both are correct  2) (A) is correct, but (R) is not correct  3) (A) is not correct, but (R) is correct  4) (A) and (R) both are incorrect
+   ANSWER: (2) (A) is correct, but (R) is not correct
+   WHY: In a make-or-buy decision, marginal (variable) cost of making is compared with the buying price, so A is right. If marginal cost is lower than the purchase price, the firm should make, not buy, so R is wrong.
+
+[A-R] (Jul 2018) Assertion (A): Personal transactions of the owners of the business are not recorded in the books. Reasoning (R): According to the business entity concept, each business enterprise is considered as an accounting unit separate from owners.
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A).  2) Both (A) and (R) are correct but (R) is not the correct explanation of (A).  3) (A) is correct but (R) is not correct.  4) (A) is wrong but (R) is correct.
+   ANSWER: (1) Both (A) and (R) are correct and (R) is the correct explanation of (A).
+   WHY: The business entity concept treats the business as separate from its owner. That is exactly why the owner's personal transactions are kept out of the business books, so R explains A.
+
+[A-R] (Jul 2018) Assertion (A): A high operating ratio indicates a favourable position. Reasoning (R): A high operating ratio leaves a high margin to meet non operating expenses.
+   OPTIONS: 1) (A) and (R) both are correct and (R) correctly explains (A).  2) Both (A) and (R) are correct but (R) does not explain (A).  3) Both (A) and (R) are incorrect.  4) (A) is correct but (R) is incorrect.
+   ANSWER: (3) Both (A) and (R) are incorrect.
+   WHY: Operating ratio = (COGS + operating expenses) / net sales. A high ratio means costs eat up most of sales, leaving a small margin for non-operating expenses, so it is unfavourable. Both A and R are wrong.
+
+[A-R] (Nov 2017 · Paper II) Assertion (A): Debt-equity ratio indicates the long term solvency of a company. Reasoning (R): It measures the ability of the company to pay off its long term liabilities.
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct reason for (A).  2) Both (A) and (R) are correct but (R) does not explain (A) correctly.  3) (A) is correct but (R) is wrong.  4) (A) is wrong but (R) is correct.
+   ANSWER: (1) Both (A) and (R) are correct and (R) is the correct reason for (A).
+   WHY: Debt-equity is a long-term solvency ratio precisely because it shows how far long-term debt is covered by owners' funds, i.e. the company's ability to meet long-term obligations. So (R) explains (A).
+
+[TWO-STATEMENT] (Dec 2018) Choose the correct code for the statements being correct or incorrect. / Statement I: Punctuality and team spirit among employees of an organisation have great contribution in enhancing profits of the business but they do not appear as an asset in the balance sheet. / Statement II: Financial statements do not reflect the correct financial position of a business.
+   OPTIONS: 1) Both statements I and II are incorrect  2) Both statements I and II are correct  3) Statement I is correct, but II is incorrect  4) Statement II is correct, but I is incorrect
+   ANSWER: (2) Both statements I and II are correct
+   WHY: Accounts record only what can be measured in money, so human qualities like team spirit are left out (Statement I). This, along with historical cost and estimates, is a known limitation: financial statements do not show the true position of a business (Stateme
+
+[MULTI-STATEMENT] (Dec 2025) Which of the following statements are incorrect ? / A. Management audit is not compulsory under any law. / B. Vouching is concerned only with items of balance sheet. / C. Section 148 of the Companies Act, 2013 has made Cost Audit mandatory for some limited companies / D. The object of vouching is to satisfy the auditor as to existence, ownership, possession, completeness, valuation and disclosure of items mentioned in the Balance Sheet. / E. Independent financial audit has been made compulsory for many entities established under respective Acts. / Choose the correct answer from the options given below :
+   OPTIONS: 1) B, C and E Only  2) A, B and C Only  3) B and D Only  4) A, C and E Only
+   ANSWER: (3) B and D Only
+   WHY: Incorrect statements: B — vouching covers transactions of the P&L account too, not only the balance sheet; D — that is the object of VERIFICATION, not vouching. A, C, E are correct.
+
+[MULTI-STATEMENT] (Jun 2025) Which of the following statements are incorrect for amalgamation in the nature of merger? / A. All the assets and liabilities of the transferor company are taken over by transferee company. / B. Shareholders holding not less than 95% of the face value of the equity shares of the transferor company become equity shareholders of the transferee company. / C. Payment of purchase consideration may be made in cash per share. / D. Journal entries for recording the merger are passed by pooling of interest method. / E. The business of the transferor company is not intended to be carried on by the transferee company. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, and C Only  2) B, C and D Only  3) A and D Only  4) B, C and E Only
+   ANSWER: (4) B, C and E Only
+   WHY: Merger (AS-14) conditions: all assets/liabilities taken over, ≥ 90% shareholders become shareholders, consideration in equity shares (cash only for fractions), pooling of interests method, business continued. So B (95% is wrong), C and E are incorrect.
+
+[MULTI-STATEMENT] (Jun 2024) Which of the following are true in case of Internal Reconstruction? / A. The existing company is liquidated / B. No new company is formed / C. There is certain reduction of capital and sometime liabilities are also reduced / D. The new company issues fresh capital / E. It is done as per section 66 of the Companies Act, 2013 / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, D & E only  2) A, C & E only  3) B, C & E only  4) B, C & D only
+   ANSWER: (3) B, C & E only
+   WHY: Internal reconstruction: company is NOT liquidated, no new company formed, capital (and sometimes liabilities) reduced under s.66 of the Companies Act 2013. A and D describe external reconstruction.
+
+[MULTI-STATEMENT] (Dec 2024) Which of the following statements are correct? / A. Call-in-advance is the amount paid by the shareholders in excess of the amount due from them. / B. When the number of shares applied is more than the number of shares offered to the public for subscription, the issue is termed as under-subscription. / C. Section 49 of the Companies Act prohibits the issue of shares other than sweat equity shares at a discount. / D. Unless or until the forfeited shares are re-issued, the balance on the shares forfeited account will be deducted from the paid-up capital. / E. The securities premium is an amount in excess of the nominal value of the face value of the securities. / Choose the correct answer from
+   OPTIONS: 1) A and E Only  2) B, C and D Only  3) A, B and C Only  4) A, D and E Only
+   ANSWER: (1) A and E Only
+   WHY: A and E are correct. B describes OVER-subscription; Sec 53 (not 49) prohibits issue at a discount (except sweat equity); forfeited-share balance is ADDED to paid-up capital until reissue (not deducted).
+
+[MULTI-STATEMENT] (Jun 2026) Which of the following statements are NOT true? / A. The main objective of vouching is to examine the accounting entries recorded in the books of account with reference to documentary evidence in support thereof. / B. Vouching is also known as backbone of auditing. / C. Verification of assets implies ‘proving the truth’ or ‘confirmation’ of assets as on date of balance sheet. / D. Intangible assets are those assets, which have physical existence. / E. One of the objective of vouching is to make assurance as to assets are free from any charge or mortgage. / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) D and E Only  2) C, D and E Only  3) A, D and E Only.  4) A, B and C Only
+   ANSWER: (1) D and E Only
+   WHY: A, B and C are true: vouching checks entries with documentary evidence and is called the backbone of auditing; verification confirms existence and value of assets on balance sheet date. D is false because intangible assets have NO physical existence. E is fals
+
+[MULTI-STATEMENT] (Jun 2026) Which of the following statements are correct? / A. Dividend on equity shares is paid before payment of dividend on preference share. / B. Dividend on preference shares is paid after payment of dividend on equity share. / C. When a public company desire to raise capital by issuing its shares to the public ,it has to issue a prospectus. / D. After the application money ( in the case of issue of equity share) and allotment money, the subsequent instalments are called calls. / E. If the face value of the shares is Rs.10 and they are issued at Rs.15, then the issue of shares is at premium of Rs.5. / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) C, D and E Only  2) B, D and E Only  3) A, B and D Only  4) A, B and C Only
+   ANSWER: (1) C, D and E Only
+   WHY: Preference shares get dividend BEFORE equity shares, so A and B are false. A public company issuing shares to the public must issue a prospectus (C); instalments after application and allotment are calls (D); Rs.10 share issued at Rs.15 = Rs.5 premium (E).
+
+[MULTI-STATEMENT] (Jan 2017 · Paper II) Which combination of rules is true while preparing a schedule of changes in working capital? / A. An increase in current assets increases working capital. / B. An increase in current assets decreases working capital. / C. An increase in current liabilities decreases working capital. / D. An increase in current liabilities increases working capital.
+   OPTIONS: 1) A and D  2) A and C  3) B and C  4) C and D
+   ANSWER: (2) A and C
+   WHY: Working capital = current assets – current liabilities. So a rise in current assets raises it and a rise in current liabilities lowers it.
+
+[MULTI-STATEMENT] (Jun 2014 · Paper II) Which one is not a feature of budgetary control?
+   OPTIONS: 1) A tool for management control.  2) An instrument of delegation and authority.  3) An instrument for evaluating the overall performance.  4) A statement of budget and forecasts.
+   ANSWER: (4) A statement of budget and forecasts.
+   WHY: Budgetary control is a system: set budgets, compare actuals, find variances and act. A mere statement of budgets and forecasts is just a budget, not control. A, B and C describe what the control system does.
+
+[DIRECT] (Dec 2025) Which of the following types of audit report is issued when the auditor concludes that the financial statements are prepared, in all material respects, in accordance with the applicable financial reporting framework ?
+   OPTIONS: 1) Audit report with an ‘emphasis of matter’ paragraph  2) Qualified report  3) Disclaimer of opinion report  4) Unmodified opinion report
+   ANSWER: (4) Unmodified opinion report
+   WHY: An unmodified (clean) opinion (SA 700) is issued when financial statements are prepared, in all material respects, as per the applicable framework. Qualified, adverse and disclaimer are modified opinions (SA 705).
+
+[DIRECT] (Dec 2025) Which of the following statements is incorrect for Amalgamation in the nature of merger ?
+   OPTIONS: 1) All assets and liabilities of the transferor company taken over by the transferee company  2) Shareholders of the transferor company need not become equity shareholders of the transferee company  3) Payment of purchase consideration is made in cash only for fractional shares, if any.  4) The business of Transferor Company is intended to be carried on, after amalgamation, by the transferee company
+   ANSWER: (2) Shareholders of the transferor company need not become equity shareholders of the transferee company
+   WHY: In amalgamation in the nature of merger (AS-14), holders of at least 90% of the transferor's equity MUST become equity shareholders of the transferee. Option 2 contradicts this.
+
+[DIRECT] (Jun 2025) Which of the following are the applications of the conservatism principle of accounting? / A. Valuation of stock in trade at the lower of cost or market value / B. Debiting drawings account and crediting purchases account when goods are withdrawn by the proprietor / C. Making provision for bad and doubtful debts / D. Making provision for discount on creditors / E. Creation of investment fluctuation fund / Choose the correct answer from the options given below:
+   OPTIONS: 1) A and C Only  2) A, B and D Only  3) B, C and E Only  4) A, C and E Only
+   ANSWER: (4) A, C and E Only
+   WHY: Conservatism: "anticipate no profit, provide for all possible losses" — stock at lower of cost or market, provision for doubtful debts, investment fluctuation fund. NOT making provision for discount on creditors (an anticipated gain).
+
+[DIRECT] (Jun 2025) The working of current Purchasing Power Accounting requires classification of balance sheet items into Monetary Items and Non-Monetary Items. Which of the following is a Non-Monetary Item as per current Purchasing Power Accounting?
+   OPTIONS: 1) Cash  2) Debentures  3) Debtors  4) Inventories
+   ANSWER: (4) Inventories
+   WHY: In CPP accounting, monetary items (cash, debtors, creditors, debentures) are fixed in money terms. Inventories, fixed assets are non-monetary and are restated with the price index.
+
+[DIRECT] (Jun 2025) Which of the following types of audit report are termed together as modified reports as per standards on Auditing (SA) 705? / A. Qualified Report / B. Audit Report with an ‘Emphasis of Matter’ paragraph / C. Disclaimer of opinion Report / D. Adverse Report / Choose the correct answer from the options given below:
+   OPTIONS: 1) A and B Only  2) A, B and C Only  3) B and C Only  4) A, C and D Only
+   ANSWER: (4) A, C and D Only
+   WHY: SA 705 modified opinions: Qualified, Adverse and Disclaimer of opinion. "Emphasis of matter" paragraph (SA 706) does not modify the opinion.
+
+[DIRECT] (Jun 2025) Which of the following statement is incorrect for Management Audit?
+   OPTIONS: 1) Management audit is a statutory requirement.  2) Management audit is a comprehensive and critical review of all aspects of management process.  3) Management audit covers wide area of management activities and may be for more than one financial year.  4) The shareholders or board of directors may appoint the management auditor.
+   ANSWER: (1) Management audit is a statutory requirement.
+   WHY: Management audit is voluntary — not a statutory requirement. It is a comprehensive review of management performance and can cover several years.
+
+[DIRECT] (Jun 2024) Which one of the following is known as backbone of auditing?
+   OPTIONS: 1) Verification of assets  2) Internal check  3) Vouching  4) Internal audit
+   ANSWER: (3) Vouching
+   WHY: Vouching (checking transactions with documentary evidence) is called the backbone/essence of auditing.
+
+[DIRECT] (Jun 2024) Which of the following are cases of Funds Flow? / A. Payment of trade creditors by sale of Land / B. Cash collection from debtors / C. Purchase of Furniture by issue of bills payable / D. Payment of long term loan by cash / E. Payment of bills payable by cash / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, D & E only  2) B, C & D only  3) A, C & D only  4) B & E only
+   ANSWER: (3) A, C & D only
+   WHY: A funds flow (change in working capital) occurs only when a transaction involves one current and one non-current item: A (land ↔ creditors), C (furniture ↔ bills payable), D (long-term loan ↔ cash). B and E involve two current items — no flow.
+
+[DIRECT] (Jun 2024) The current ratio of a company is 2:1 Which one the following suggestions would improve the current ratio?
+   OPTIONS: 1) Purchase of stock for cash  2) Cash collection from debtors  3) Pay a current liability  4) Purchase of fixed assets
+   ANSWER: (3) Pay a current liability
+   WHY: When CR > 1, paying off a current liability with cash reduces both CA and CL by the same amount and increases the ratio (e.g., 200/100 → 150/50 = 3). Options 1 and 2 leave CA unchanged; option 4 lowers CR.
+
+[DIRECT] (Dec 2023) In which ratio, will the remaining partners compensate the retiring partner for a share of goodwill?
+   OPTIONS: 1) Profit-sharing ratio  2) Sacrificing ratio  3) Gaining ratio  4) Capital ratio
+   ANSWER: (3) Gaining ratio
+   WHY: On retirement/death, continuing partners compensate the retiring partner for goodwill in their GAINING ratio (new share − old share). On admission, the sacrificing ratio is used.
+
+[DIRECT] (Dec 2023) Which one of the following accounting concepts and conventions consider it reasonable to use the historical cost to record long-lived assets?
+   OPTIONS: 1) The entity concept  2) Going concern convention  3) Materiality convention  4) The periodicity convention
+   ANSWER: (2) Going concern convention
+   WHY: Going concern assumes the business will continue indefinitely, so long-lived assets are recorded at historical cost (less depreciation) rather than realisable value.
+
+[DIRECT] (Dec 2023) Which of the following frameworks is considered as the Open International Standard for Digital Business Reporting?
+   OPTIONS: 1) CSR reporting  2) TBL reporting  3) XBRL reporting  4) PPP reporting
+   ANSWER: (3) XBRL reporting
+   WHY: XBRL (eXtensible Business Reporting Language) is the open international standard for digital business reporting, mandated by MCA for filing financial statements.
+
+[DIRECT] (Dec 2023) By reducing the sales price from Rs. 80 per unit to Rs. 78 per unit, the sales manager has succeeded in selling 1000 units more of a product. Which of the following decisive conclusions can be drawn from this? / a. Sales price variance is unfavourable / b. Sales volume variance is favourable / c. Total sales variance is unfavourable / d. Sales activity variance is Rs. 80000 (favourable) / e. Sales price variance is Rs. 2000 (unfavourable) / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C Only  2) C, D and E Only  3) A, B and D Only  4) B, D and E Only
+   ANSWER: (3) A, B and D Only
+   WHY: Reducing price lowers revenue per unit → sales price variance unfavourable (A); 1000 more units → sales volume variance favourable (B); sales activity (volume) variance at standard price = 1000 × ₹80 = ₹80,000 favourable (D).
+
+[DIRECT] (Dec 2023) Which of the following are considered as the limitations of Cost-Volume-Profit analysis? / a. Constant selling price regardless of sales volume / b. Firm efficiency and productivity are constant and the costs are linear / c. Margin of safety is constant at varied levels of sales / d. Sales mix and the inventory levels are constant / e. Profit is constant at varied levels of sales price / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C only  2) B, C and D only  3) C, D and E only  4) A, B and D only
+   ANSWER: (4) A, B and D only
+   WHY: CVP assumptions/limitations: constant selling price, linear costs with constant efficiency, constant sales mix and inventory levels. Margin of safety and profit obviously change with sales.
+
+[DIRECT] (Jun 2023) From the operational point of view, which are the part of Environmental Audit? / (a) Environment Management System Audit / (b) Social Audit / (c) Compliance Audit / (d) Site Property Audit / (e) Energy Audit / Choose the correct answer from the options given below:
+   OPTIONS: 1) c, d and e only  2) a, c and d only  3) b, c and d only  4) a, d and e only
+   ANSWER: (2) a, c and d only
+   WHY: Operational types of environmental audit: EMS audit, compliance audit, site/property (due-diligence) audit, waste & energy audits (key: a, c, d).
+
+[DIRECT] (Jun 2023) Which of the following is not the limitation of activity-based costing?
+   OPTIONS: 1) It involves various support activities in the process of making products.  2) It does not provide relevant information for decision making.  3) All costs cannot be identified easily with a particular activity  4) Set up cost as well as costs of running and updating the ABC system are very high.
+   ANSWER: (1) It involves various support activities in the process of making products.
+   WHY: ABC limitations: costly to set up and update, not all costs can be traced to activities, and it may not give relevant info for all decisions. "Involving support activities" is a feature, not a limitation.
+
+[DIRECT] (Dec 2019) Which of the following is NOT a method for calculating or ascertaining the amount of purchase consideration?
+   OPTIONS: 1) Net Payment Method  2) Net Assets Method  3) Gross Receipts Method  4) Share Exchange Method
+   ANSWER: (3) Gross Receipts Method
+   WHY: Purchase consideration methods (amalgamation): lump-sum, net payment method, net assets method, share exchange (intrinsic value) method. "Gross receipts method" does not exist.
+
+[DIRECT] (Dec 2019) Which of the following statements is NOT correct regarding the duties of an auditor?
+   OPTIONS: 1) Physical verification of fixed assets is primarily the responsibility of the auditor  2) Ownership of fixed assets should be verified by examining the title deed by the auditor  3) Auditor should ascertain that the assets are in the possession of the client  4) The auditor should satisfy himself that the assets have been valued in the financial statements according to the accounting principles
+   ANSWER: (1) Physical verification of fixed assets is primarily the responsibility of the auditor
+   WHY: Physical verification of fixed assets is primarily the responsibility of MANAGEMENT; the auditor only verifies title, possession, valuation and disclosure.
+
+[DIRECT] (Dec 2019) Which of the following is NOT part of the process of management audit?
+   OPTIONS: 1) Identification of responsibility center  2) Review of performance of each responsibility center  3) Review of organizational structure  4) Investigating the depreciation method and its application on fixed assets in the company
+   ANSWER: (4) Investigating the depreciation method and its application on fixed assets in the company
+   WHY: Management audit reviews organisational structure, responsibility centres and their performance. Checking depreciation methods is part of financial (statutory) audit.
+
+[DIRECT] (Dec 2019) Which of the following are the methods of determining cost behaviour? / (a) High and low point method / (b) Least square regression method / (c) Accounting or analytical approach / (d) Non-parametric method Choose your answer from the following options:
+   OPTIONS: 1) (a), (b) and (d)  2) (a), (c) and (d)  3) (b), (c) and (d)  4) (a), (b) and (c)
+   ANSWER: (4) (a), (b) and (c)
+   WHY: Methods to separate fixed & variable cost behaviour: high-low point, least-squares regression, scatter graph, and accounting/analytical (engineering) approach.
+
+[DIRECT] (Dec 2024) Which one of the following consists of comparing entries in the books of account with documentary evidence in support thereof?
+   OPTIONS: 1) Internal check  2) Internal control  3) Vouching  4) Verification
+   ANSWER: (3) Vouching
+   WHY: Vouching = checking entries in the books with documentary evidence (vouchers) to prove authenticity — the "backbone of auditing".
+
+[DIRECT] (Dec 2024) Which of the following statements are true regarding the admission of a new partner? / A. According to section 25 of the Indian Partnership Act, 1932, a person can be admitted as a partner. / B. New Profit-sharing ratio is the ratio in which all partners, including new partners, will share future profits and losses of the firm. / C. New Profit Share = Profit Share Sacrificed - Old Profit Share / D. Sacrificing Ratio = Old Profit Share - New Profit Share / E. The Profit or loss which arises from Revaluation Account will be transferred to the partner's capital account. / Choose the correct answer:
+   OPTIONS: 1) B, D, E Only  2) A, B, C Only  3) B, C, D Only  4) C, D, E Only
+   ANSWER: (1) B, D, E Only
+   WHY: B, D and E are correct. Section 31 (not 25) covers introduction of a partner; and new share = old share − sacrifice (for old partners), so C is wrong.
+
+[DIRECT] (Dec 2024) Prepaid Insurance is which type of account?
+   OPTIONS: 1) Real Account  2) Personal Account  3) Nominal Account  4) Real and Nominal Both
+   ANSWER: (2) Personal Account
+   WHY: Prepaid insurance is a representative personal account (it represents the insurer who owes the service). Outstanding and prepaid expenses/income are representative personal accounts.
+
+[DIRECT] (Jun 2026) Which of the following accounting concept state that, capital of business is treated liability of the business ?
+   OPTIONS: 1) Cost concept  2) Matching concept  3) Accounting period concept  4) Business entity concept
+   ANSWER: (4) Business entity concept
+   WHY: Business entity concept treats the business as separate from its owner, so the capital the owner brings in is shown as a liability of the business to the owner. Cost, matching and period concepts deal with valuation, expense-revenue matching and time periods.
+
+[DIRECT] (Jun 2026) A,B and C are partners sharing profits in the ratio of 3:2:1.A retires and his shares is taken up by B & C in the ratio of 3:2.Calculate the new profit sharing ratio of B & C.
+   OPTIONS: 1) new profit sharing ratio of B & C =19:11  2) new profit sharing ratio of B & C =11:11  3) new profit sharing ratio of B & C =11:19  4) new profit sharing ratio of B & C =19:19
+   ANSWER: (1) new profit sharing ratio of B & C =19:11
+   WHY: A's share = 3/6 = 1/2, taken by B and C in 3:2. B gains 3/5 x 1/2 = 3/10; C gains 2/10. B new = 2/6 + 3/10 = 10/30 + 9/30 = 19/30; C new = 1/6 + 2/10 = 5/30 + 6/30 = 11/30. New ratio 19:11.
+
+[DIRECT] (Jun 2026) From the following, calculate the amount transferred to Capital reserve account. 400 shares of Rs.10 each on which Rs.8 per shares has been called and Rs.6 per share has been paid were forfeited by ABC Limited. Out of these 300 shares are reissued for Rs.7 each as fully paid.
+   OPTIONS: 1) Rs.900  2) Rs.600  3) Rs.400  4) Zero
+   ANSWER: (1) Rs.900
+   WHY: On forfeiture, amount already paid (Rs.6/share) goes to Share Forfeiture A/c. For the 300 reissued shares: forfeited amount = 300 x 6 = Rs.1,800. Reissued at Rs.7 as fully paid (Rs.10), so discount = 300 x 3 = Rs.900 is debited to forfeiture. Balance 1,800 - 9
+
+[DIRECT] (Jun 2026) Which of the following is NOT a method of calculating purchase consideration for amalgamation?
+   OPTIONS: 1) Net payment method  2) Net assets method  3) Lumpsum method  4) Net realisable value method
+   ANSWER: (4) Net realisable value method
+   WHY: Purchase consideration for amalgamation is computed by the lump-sum method, net assets method, net payment method or shares exchange (intrinsic value) method. 'Net realisable value method' is an inventory valuation idea, not a purchase consideration method.
+
+[DIRECT] (Sep 2026 RE) Which of the following is called backbone of auditing?
+   OPTIONS: 1) Routine checking  2) Internal check  3) Verification  4) Vouching
+   ANSWER: (4) Vouching
+   WHY: Vouching — checking each entry in the books against documentary evidence (bills, receipts, vouchers) — is called the backbone (essence) of auditing, because the auditor's assurance rests on the authenticity of the underlying transactions.
+
+[DIRECT] (Sep 2026 RE) Which one of the following is not correct with reference to standard costing?
+   OPTIONS: 1) Standard costing is a system where pre-determined costs are used for control of entire organisation  2) Standard may be expressed in quantitative and monetary measures  3) Only adverse variances are investigated intensively  4) Standard is determined for each element of cost
+   ANSWER: (3) Only adverse variances are investigated intensively
+   WHY: Standard costing works on management by exception: all significant variances — favourable as well as adverse — are investigated, because a big favourable variance may signal wrong standards or poor quality. So statement 3 is not correct; the others are true fe
+
+[DIRECT] (Dec 2014 · Paper II) X, Y, Z are sharing profits in the ratio of 6 : 5 : 3. A is admitted into partnership for 1/8th share. The sacrificing ratio of X, Y and Z is
+   OPTIONS: 1) Equal  2) 6 : 5 : 3  3) 5/14, 4/14, 5/14  4) 4 : 5 : 5
+   ANSWER: (2) 6 : 5 : 3
+   WHY: When nothing is said about how the new partner gets his share, the old partners are taken to give it up in their old profit ratio. So the sacrificing ratio equals the old ratio, 6 : 5 : 3.
+
+[DIRECT] (Dec 2014 · Paper II) "Make sufficient provisions for future losses, but do not anticipate future profits." This statement is in accordance to the concept of:
+   OPTIONS: 1) Matching  2) Objectivity  3) Conservatism  4) Materiality
+   ANSWER: (3) Conservatism
+   WHY: This is the prudence or conservatism concept: record all likely losses but no profits until they are earned.
+
+[DIRECT] (Dec 2014 · Paper II) When a firm is dissolved, profit or loss on realisation is shared by the partners
+   OPTIONS: 1) Equal  2) In the ratio of their capital balances  3) In the profit sharing ratio  4) In the ratio laid down in Garner Vs. Murray
+   ANSWER: (3) In the profit sharing ratio
+   WHY: Profit or loss on realisation is an ordinary gain or loss of the firm, so it is shared in the profit-sharing ratio. Garner v. Murray deals only with how solvent partners bear an insolvent partner's capital deficiency.
+
+[DIRECT] (Dec 2014 · Paper III) A flexible budget requires careful study and classification of expenses into
+   OPTIONS: 1) Product expenses and period expenses  2) Past and current expenses  3) Administrative, selling and factory expenses  4) Fixed, semi-variable and variable expenses
+   ANSWER: (4) Fixed, semi-variable and variable expenses
+   WHY: A flexible budget shows costs at different activity levels, so costs must be split by behaviour into fixed, semi-variable and variable. Only then can they be flexed to the actual output.
+
+[DIRECT] (Dec 2014 · Paper III) Responsibility accounting aims at collecting and reporting costing information
+   OPTIONS: 1) Department-wise  2) Cost centre-wise  3) Function-wise  4) Product-wise
+   ANSWER: (2) Cost centre-wise
+   WHY: Responsibility accounting collects and reports costs by responsibility centre (cost, profit or investment centre). Each manager then answers for the costs they control.
+
+[DIRECT] (Dec 2014 · Paper III) Return on Investment (RoI) is computed as
+   OPTIONS: 1) Net Profit Ratio × Capital Turnover Ratio  2) Operating Net Profit Ratio × Shareholders Fund  3) Net Profit / Sales  4) Cost of Sales / Capital Employed
+   ANSWER: (1) Net Profit Ratio × Capital Turnover Ratio
+   WHY: This is the DuPont breakdown: ROI = (Profit/Sales) × (Sales/Capital employed), which is the net profit ratio × the capital turnover ratio.
+
+[DIRECT] (Dec 2014 · Paper III) Margin of Safety is calculated by using
+   OPTIONS: 1) Profit / P/V Ratio  2) Fixed Cost / Contribution  3) Break Even Sales / Sales  4) Profit / Sales
+   ANSWER: (1) Profit / P/V Ratio
+   WHY: Margin of safety = Actual sales − BEP sales = Profit ÷ P/V ratio. Fixed cost ÷ P/V ratio gives BEP sales instead.
+
+[DIRECT] (Dec 2014 · Paper III) Pre-acquisition profit in subsidiary company is considered as
+   OPTIONS: 1) Revenue profit  2) Capital profit  3) Goodwill  4) Minority interest
+   ANSWER: (2) Capital profit
+   WHY: Profits a subsidiary earned before the holding company bought its shares are already built into the price paid. So the holding company's share of them is capital profit, adjusted against the cost of control (goodwill or capital reserve).
+
+[DIRECT] (Dec 2015 · Paper II) Interest on loan taken for the purchase of fixed assets is a:
+   OPTIONS: 1) Revenue Expenditure  2) Capital Expenditure  3) Deferred Revenue Expenditure  4) Capital Loss
+   ANSWER: (2) Capital Expenditure
+   WHY: Interest on a loan used to buy a fixed asset, for the period before the asset is ready for use, is capitalised as part of the asset's cost (AS 16 / Ind AS 23). That makes it capital expenditure. Interest after the asset is put to use is a revenue expense.
+
+[DIRECT] (Dec 2015 · Paper II) Dual Aspect Concept results in the following accounting equation:
+   OPTIONS: 1) Revenue = Expenses  2) Capital + Profits = Assets + Expenses  3) Capital + Liabilities = Assets  4) Capital + Drawings = Owner's Equity
+   ANSWER: (3) Capital + Liabilities = Assets
+   WHY: Every transaction has two equal sides (debit and credit). As a result, total assets always equal what the business owes to owners and outsiders: Assets = Capital + Liabilities.
+
+[DIRECT] (Dec 2015 · Paper II) 'Comparison of the financial statements of the current year with the performance of previous years of the same firm', is known as:
+   OPTIONS: 1) Trend Analysis  2) Horizontal Analysis  3) Intra-firm comparison  4) All of the above
+   ANSWER: (4) All of the above
+   WHY: Comparing one firm's figures across several years is called horizontal analysis. When done with index numbers over many years it is trend analysis, and since it compares the same firm it is also an intra-firm comparison. So all three names fit.
+
+[DIRECT] (Dec 2015 · Paper III) When a business is purchased, any amount paid in excess of the total of assets, minus the liabilities taken, is called:
+   OPTIONS: 1) Share Premium  2) Goodwill  3) Capital Employed  4) Working Capital
+   ANSWER: (2) Goodwill
+   WHY: Purchase consideration minus net assets taken over (assets − liabilities) = goodwill. If the price is less than net assets, the difference is capital reserve.
+
+[DIRECT] (Dec 2015 · Paper III) Indicate the correct code as regards the sources of funds for a Funds Flow Statement from the following: / (a) Increase in working capital / (b) Decrease in working capital / (c) Writing off the intangible/fictitious assets / (d) Issuing equity shares for acquisition of a building for office / (e) Charging depreciation on fixed assets
+   OPTIONS: 1) (a), (c), (d)  2) (b), (c), (e)  3) (a), (d), (e)  4) (b), (c), (d)
+   ANSWER: (2) (b), (c), (e)
+   WHY: A decrease in working capital releases funds, so it is a source. Writing off fictitious assets and charging depreciation are non-fund charges that are added back to profit when computing funds from operations. Issuing shares for a building is a non-fund transa
+
+[DIRECT] (Dec 2015 · Paper III) Which of the following statements are correct? / (a) Analysis and interpretation of financial statements, is a function of accounting. / (b) Profit and Loss account is prepared for ascertaining financial position of a firm. / (c) Goodwill is a wasting asset. / (d) Balance Sheet is prepared for ascertaining financial position of a firm.
+   OPTIONS: 1) (a) and (b)  2) (a) and (c)  3) (a) and (d)  4) (b) and (c)
+   ANSWER: (3) (a) and (d)
+   WHY: Analysis and interpretation is one of the functions of accounting (a), and the balance sheet shows financial position (d). The P&L account shows operating results (profit or loss), not financial position. Goodwill is an intangible asset, not a wasting asset li
+
+[DIRECT] (Dec 2018) Which one of the following statements is not true?
+   OPTIONS: 1) Cost of sales is a better numerator than sales while calculating stock turnover  2) Conversion of debentures into preference shares will decrease debt-equity ratio  3) Higher operating ratio indicates higher profits  4) Long-term liabilities due for payment within a year should be treated as current liabilities
+   ANSWER: (3) Higher operating ratio indicates higher profits
+   WHY: Operating ratio = (COGS + operating expenses) / sales. The higher it is, the less of each rupee of sales is left as operating profit, so a higher ratio means lower profitability. The other three statements are true.
+
+[DIRECT] (Dec 2018) Which one of the following statements is not true?
+   OPTIONS: 1) Profits earned from non-operating activities is added to net profit while calculating profits from operations  2) Major source of working capital in the long run is profits from operations  3) Depreciation is a source of funds  4) Any transaction that increases working capital is a source of funds
+   ANSWER: (3) Depreciation is a source of funds
+   WHY: Depreciation is a non-cash book entry. It is added back to profit only because it was deducted without any outflow; it does not bring in funds by itself. Note: option (1) is also untrue, because non-operating profits are deducted (not added) to find funds from
+
+[DIRECT] (Jan 2017 · Paper II) Consolidated financial statements are prepared on the principle:
+   OPTIONS: 1) In form the companies are one entity, in substance they are separate  2) In form companies are separate, in substance they are one  3) In form and substance the companies are one entity  4) In form and substance the companies are separate
+   ANSWER: (3) In form and substance the companies are one entity
+   WHY: Consolidation presents the parent and its subsidiaries as a single economic entity. Legally (in form) each company is separate, but in economic substance the group works as one. Note: the standard principle is "separate in form, one in substance", which is opt
+
+[DIRECT] (Jan 2017 · Paper II) Which one of the following statements is true about standard labour time?
+   OPTIONS: 1) Standard labour time indicates the time in hours needed for a specific process  2) It is standardized on the basis of past experience  3) In fixing standard time due allowance should not be given to fatigue and tool setting  4) The Production Manager does not provide any input in setting the labour time standards
+   ANSWER: (1) Standard labour time indicates the time in hours needed for a specific process
+   WHY: Standard time is the hours a specific job/process should take. It is set by time-and-motion study (not just past experience), includes allowances for fatigue and tool setting, and production managers do give input.
+
+[DIRECT] (Jan 2017 · Paper III) Which of the following is not true?
+   OPTIONS: 1) When all the forfeited shares are not reissued, the forfeited shares account will show a credit balance equal to gain on forfeiture of shares not yet reissued  2) Loss on reissue of shares cannot be more than gain on forfeiture of those shares  3) At the time of forfeiture of shares, securities premium is debited along with share capital when premium has not been received  4) When forfeited shares are issued at premium, the premium amount is credited to Capital Reserve Account
+   ANSWER: (4) When forfeited shares are issued at premium, the premium amount is credited to Capital Reserve Account
+   WHY: Premium received on reissue of forfeited shares goes to Securities Premium Account. Only the net gain on forfeited shares that are reissued is moved to Capital Reserve.
+
+[DIRECT] (Jan 2017 · Paper III) Amount due to an outgoing partner is shown in the balance sheet as his:
+   OPTIONS: 1) Liability  2) Asset  3) Capital  4) Loan
+   ANSWER: (4) Loan
+   WHY: If a retiring partner is not paid at once, his balance is moved from capital to his Loan Account and shown as a loan (a liability) until it is repaid. The key wants the specific term "loan".
+
+[DIRECT] (Jan 2017 · Paper III) Which of the following activities should be shown separately in the cash flow statement prepared as per AS 3? / a. Borrowing activities / b. Operating activities / c. Financing activities / d. Investing activities / e. Miscellaneous activities
+   OPTIONS: 1) a, b, c  2) a, c, e  3) b, c, d  4) a, b, e
+   ANSWER: (3) b, c, d
+   WHY: AS 3 (and Ind AS 7) group cash flows into operating, investing and financing activities. Borrowings fall under financing.
+
+[DIRECT] (Jul 2016 · Paper II) Which of the following is a deferred revenue expenditure?
+   OPTIONS: 1) Legal expenses incurred on the purchase of land.  2) Expenses on a mega advertisement campaign while launching a new product.  3) Expenses incurred on installation of a new machine.  4) Wages paid for construction of an additional room in the building.
+   ANSWER: (2) Expenses on a mega advertisement campaign while launching a new product.
+   WHY: A huge launch advertisement campaign is revenue in nature but gives benefit over several years, so it was traditionally written off over those years (deferred revenue expenditure). The other three are added to the cost of the asset, i.e. capital expenditure.
+
+[DIRECT] (Jul 2016 · Paper II) The amount of depreciation charged to Profit and Loss Account varies every year under:
+   OPTIONS: 1) Fixed instalment method  2) Annuity method  3) Diminishing balance method  4) Insurance policy method
+   ANSWER: (3) Diminishing balance method
+   WHY: Under the diminishing (written down) balance method a fixed rate is applied to the falling book value, so the charge reduces every year. Straight-line, annuity and insurance policy methods charge a fixed amount each year.
+
+[DIRECT] (Jul 2016 · Paper III) Which of the following is not a cash inflow?
+   OPTIONS: 1) Decrease in creditors  2) Decrease in debtors  3) Issue of shares  4) Sale of a fixed asset
+   ANSWER: (1) Decrease in creditors
+   WHY: A fall in creditors means the firm paid its suppliers, so cash went out. Collecting from debtors, issuing shares and selling an asset all bring cash in.
+
+[DIRECT] (Jul 2016 · Paper III) Which of the following approaches is adopted for the valuation of human resources according to the economic concept?
+   OPTIONS: 1) Replacement cost approach  2) Opportunity cost approach  3) Historical cost approach  4) None of the above
+   ANSWER: (2) Opportunity cost approach
+   WHY: Historical and replacement cost methods value people by what was or would be spent on them (cost concept). Economic-value methods look at the value people create; Hekimian and Jones's opportunity cost approach (competitive bidding among departments) is classed
+
+[DIRECT] (Jul 2016 · Paper III) Accounting Standard-6 is meant for:
+   OPTIONS: 1) Accounting for Fixed Assets  2) Accounting treatment for goodwill  3) Depreciation Accounting  4) Disclosure of Accounting policies
+   ANSWER: (3) Depreciation Accounting
+   WHY: AS 6 was 'Depreciation Accounting'. AS 1 is disclosure of accounting policies and AS 10 is fixed assets. Now (FY 2025-26): AS 6 was withdrawn in 2016 and depreciation is now covered by revised AS 10 'Property, Plant and Equipment' (Ind AS 16 for Ind AS compani
+
+[DIRECT] (Jul 2018) Which one of the following is not an example of 'financing activities' with reference to cash flow statement?
+   OPTIONS: 1) Repayment of bank loan  2) Interest on debentures/Dividend paid  3) Cash proceeds from public deposits  4) Sale of fixed assets
+   ANSWER: (4) Sale of fixed assets
+   WHY: Financing activities change the size of owners' capital and borrowings (loans, debentures, deposits, interest and dividend paid by a non-financial company). Sale of fixed assets is an investing activity.
+
+[DIRECT] (Jul 2018) Which one of the following statements is true about estimated costs and standard costs?
+   OPTIONS: 1) Standard costs are based on scientific analysis and engineering studies while estimated costs are based on historical basis.  2) Standard cost emphasis is on "what cost will be" while estimated cost emphasis is on "what cost should be".  3) Standard costs are more frequently revised compared to estimated cost.  4) Estimated costs are more stable than standard costs.
+   ANSWER: (1) Standard costs are based on scientific analysis and engineering studies while estimated costs are based on historical basis.
+   WHY: Standard costs are predetermined 'what cost should be' figures set by scientific and engineering study, while estimated costs are 'what cost will be' guesses based on past data. Estimates are revised often, while standards stay fixed for a period. Note: the bo
+
+[DIRECT] (Jul 2018) Which one of the following statements is not true?
+   OPTIONS: 1) An expenditure intended to benefit current year is revenue expenditure.  2) Amount paid for acquiring goodwill is capital expenditure.  3) Wages paid for installation of a new machine is usually debited to wages account.  4) Revenue expenditure is not intended to benefit future period.
+   ANSWER: (3) Wages paid for installation of a new machine is usually debited to wages account.
+   WHY: Revenue expenditure benefits only the current period, and buying goodwill is capital expenditure. Note: the book's printed key says (4); the correct answer is (3) because wages spent installing a new machine are capitalised (debited to Machinery account), not 
+
+[DIRECT] (Jul 2018) X Ltd. forfeited 20 shares of Rs. 10 each, Rs. 8 called up, on which John had paid application and allotment money of Rs. 5 per share. Of these, 15 shares were reissued to Parker as fully paid up for Rs. 6 per share. What is the balance in the Share Forfeiture Account after the relevant amount has been transferred to Capital Reserve Account?
+   OPTIONS: 1) NIL  2) Rs. 5  3) Rs. 25  4) Rs. 100
+   ANSWER: (3) Rs. 25
+   WHY: Forfeiture A/c gets 20 x 5 = Rs. 100. On reissue of 15 shares at Rs. 6 (paid-up 10), discount = 15 x 4 = Rs. 60. Forfeited amount on these 15 = 75; 75 - 60 = Rs. 15 goes to Capital Reserve. Balance left = 5 unissued shares x 5 = Rs. 25.
+
+[DIRECT] (Jun 2014 · Paper II) Subsequent expenditures that extend the useful life, improve the quality of output, or reduce operating costs of an existing asset beyond their originally estimated levels are
+   OPTIONS: 1) Capital expenditures  2) Revenue expenditures  3) Deferred revenue expenditures  4) None of the above
+   ANSWER: (1) Capital expenditures
+   WHY: Spending that increases the future economic benefit of an asset beyond its original standard (longer life, better output, lower running cost) is capitalised. Ordinary repairs that only maintain the asset are revenue expenditure.
+
+[DIRECT] (Jun 2014 · Paper II) Marginal-costing technique is useful for
+   OPTIONS: 1) Make or buy decisions  2) Profit planning  3) Shut-down decisions  4) All of the above
+   ANSWER: (4) All of the above
+   WHY: Marginal costing separates fixed and variable costs and focuses on contribution, which is the basis for make-or-buy, shut-down and profit-planning (CVP) decisions. So all three are correct.
+
+[DIRECT] (Jun 2014 · Paper III) What is the underlying concept that supports the immediate recognition of an estimated loss?
+   OPTIONS: 1) Substance over form  2) Consistency  3) Matching  4) Prudence
+   ANSWER: (4) Prudence
+   WHY: Prudence (conservatism): anticipate no profit but provide for all known or probable losses. So an expected loss is recognised immediately, while an expected gain waits until it is realised.
+
+[DIRECT] (Jun 2014 · Paper III) Which is not a limitation of budgetary control?
+   OPTIONS: 1) Budgets are based on forecasts which may not be true.  2) Installation and operation of a system of budgetary control is costly.  3) Budget is a tool of management and not a substitute for management.  4) Budgets do not pinpoint the lack of efficiency or the presence of it.
+   ANSWER: (4) Budgets do not pinpoint the lack of efficiency or the presence of it.
+   WHY: Comparing actuals with budget reveals variances, so budgets DO pinpoint efficiency or inefficiency — that is a merit, so D is not a limitation. Uncertain forecasts, cost of the system and the fact that a budget cannot replace management are real limitations.
+
+[DIRECT] (Jun 2014 · Paper III) Responsibility accounting aims to
+   OPTIONS: 1) ensure that a manager is punished if things go wrong.  2) ensure that costs become the responsibility of a specific manager.  3) allocate costs to all areas of a business.  4) reduce the costs that a department incurs.
+   ANSWER: (2) ensure that costs become the responsibility of a specific manager.
+   WHY: Responsibility accounting assigns each controllable cost (or revenue/investment) to the manager of a responsibility centre, so performance can be measured against what that person controls. Its aim is accountability, not punishment.
+
+[DIRECT] (Jun 2014 · Paper III) Which of the following items would be specifically included in the statement of cash flows constructed in compliance with AS-3?
+   OPTIONS: 1) Conversion of debt to equity  2) Acquiring an asset through lease  3) Operating and non-operating cash flow information  4) Purchasing a building by giving a mortgage to the seller
+   ANSWER: (3) Operating and non-operating cash flow information
+   WHY: AS-3 reports only actual cash flows, classified into operating, investing and financing activities. Debt-to-equity conversion, assets acquired on lease and assets bought against a mortgage are non-cash transactions and are excluded (disclosed separately).
+
+[DIRECT] (Jun 2014 · Paper III) Fixing the value of an employee depending upon his productivity, promotability, transferability and retainability is the core of the
+   OPTIONS: 1) Certainty equivalent model  2) Stochastic Reward Valuation model  3) Human asset multiplier model  4) Present value of future earnings model
+   ANSWER: (2) Stochastic Reward Valuation model
+   WHY: Flamholtz's Stochastic Rewards Valuation model values an employee by the services he will render in the different roles (service states) he may occupy, using probabilities of promotion, transfer and exit.
+
+[DIRECT] (Jun 2015 · Paper II) The basic difference between a static budget and flexible budget is that
+   OPTIONS: 1) A flexible budget considers only variable costs but a static budget considers all costs.  2) Flexible budgets allow management latitude in meeting goals, whereas static budget is based on fixed standards.  3) A flexible budget is applicable for a single department only but a static budget for entire production facility.  4) A flexible budget can be prepared for any production level within a relevant range but a static budget is based on one specific level of production.
+   ANSWER: (4) A flexible budget can be prepared for any production level within a relevant range but a static budget is based on one specific level of production.
+   WHY: A static (fixed) budget is drawn up for one planned activity level; a flexible budget re-states costs for whatever activity level is actually achieved within the relevant range. Both include fixed and variable costs, so (1) is a trap.
+
+[DIRECT] (Jun 2015 · Paper II) In what order are the following assets shown in the balance sheet of a company? / (i) Trade receivables / (ii) Cash / (iii) Furniture and fittings / (iv) Investment in shares and debentures
+   OPTIONS: 1) (ii), (i), (iv), (iii)  2) (i), (ii), (iii), (iv)  3) (iii), (iv), (i), (ii)  4) (iv), (iii), (ii), (i)
+   ANSWER: (3) (iii), (iv), (i), (ii)
+   WHY: Schedule III lists non-current assets first (property, plant & equipment such as furniture, then non-current investments) and then current assets (trade receivables, then cash and cash equivalents). So: furniture, investments, receivables, cash.
+
+[DIRECT] (Jun 2015 · Paper II) Which of the following is not an accounting software package?
+   OPTIONS: 1) Quick Books  2) Sage One  3) Sage M  4) Sage 50
+   ANSWER: (3) Sage M
+   WHY: QuickBooks (Intuit), Sage One and Sage 50 are real accounting packages. "Sage M" is not a Sage accounting product, so it is the odd one out.
+
+[DIRECT] (Jun 2015 · Paper III) Labour Rate of Pay Variance can be calculated by which one of the following equations?
+   OPTIONS: 1) Budgeted Labour Costs − Actual Labour Costs  2) (Standard Hours − Actual Hours) × Actual Wage Rate  3) (Standard Wage Rate − Actual Wage Rate) × Actual Hours Worked  4) (Standard Wage Rate − Actual Wage Rate) × Standard Hours Worked
+   ANSWER: (3) (Standard Wage Rate − Actual Wage Rate) × Actual Hours Worked
+   WHY: Labour rate variance = (SR − AR) × actual hours paid. Rate variances use actual quantity; efficiency variances use standard rate × (SH − AH).
+
+[DIRECT] (Jun 2015 · Paper III) Preparation of consolidated statement of accounts as per AS-21 is
+   OPTIONS: 1) Optional  2) Mandatory for Private Ltd. Companies  3) Mandatory for Listed Companies  4) Mandatory for all Companies
+   ANSWER: (3) Mandatory for Listed Companies
+   WHY: AS-21 itself did not force anyone to consolidate, but SEBI’s listing agreement made consolidated statements compulsory for listed companies, which was the key at the time. Now (FY 2025-26): Section 129(3) of the Companies Act, 2013 requires every company with 
+
+[DIRECT] (Jun 2015 · Paper III) Which one of the following is not true of cash budget?
+   OPTIONS: 1) The shortage or excess of cash would appear in a particular period.  2) All inflows would arise before outflows for those periods.  3) Only revenue nature cash flows are shown.  4) Proceeds from issue of share capital is shown as an inflow.
+   ANSWER: (3) Only revenue nature cash flows are shown.
+   WHY: A cash budget includes ALL cash receipts and payments, both revenue (sales, wages) and capital (share issue, purchase of machinery), so "only revenue flows" is untrue. It is meant to reveal the surplus or shortage of each period.
+
+[DIRECT] (Jun 2015 · Paper III) Study the following transactions: / (a) Raising of short term loans / (b) Goods purchased for cash / (c) Payment of bonus in the form of shares / (d) Issue of shares in lieu of raw materials Flow of funds is:
+   OPTIONS: 1) (a), (b), (c) and (d)  2) (b), (c) and (d)  3) (c) and (d)  4) Only (d)
+   ANSWER: (4) Only (d)
+   WHY: A flow of funds (working capital) happens only when a transaction links a current item with a non-current item. (a) and (b) are current–current; (c) bonus shares are non-current–non-current. (d) share capital (non-current) for raw materials (current) increases
+
+[DIRECT] (Jun 2015 · Paper III) X Ltd. goes into liquidation and a new company Z Ltd. purchases the business of X Ltd. It is a case of
+   OPTIONS: 1) Amalgamation  2) Absorption  3) Internal reconstruction  4) External reconstruction
+   ANSWER: (4) External reconstruction
+   WHY: External reconstruction: one company is wound up and a NEW company is formed to take over its business, usually under the same management. Absorption is takeover by an EXISTING company; amalgamation joins two or more companies.
+
+[DIRECT] (Jun 2015 · Paper III) When the cost incurred on recruiting, training and developing the employees is considered for determining the value of employees, it is called
+   OPTIONS: 1) The replacement cost approach  2) The historical cost approach  3) The opportunity cost approach  4) None of the above
+   ANSWER: (2) The historical cost approach
+   WHY: In human resource accounting, the historical cost approach (Brummet, Flamholtz and Pyle) capitalises the actual costs of recruiting, hiring, training and developing staff and amortises them. Replacement cost uses the cost of replacing staff today.
+
+[DIRECT] (Jun 2019) Which of the following types of goodwill is considered to be the best?
+   OPTIONS: 1) Dog goodwill  2) Cat goodwill  3) Rat goodwill  4) Cow goodwill
+   ANSWER: (2) Cat goodwill
+   WHY: In the animal classification of goodwill, 'cat' goodwill comes from customers attached to the place/premises, so it stays with the business when it is sold. 'Dog' goodwill follows the person (owner) and 'rat' goodwill has no loyalty, so cat goodwill is the mos
+
+[DIRECT] (Jun 2019) A statement of changes in financial position typically would NOT disclose the effect of:
+   OPTIONS: 1) Share capital issued to acquire productive facilities  2) Dividends on shares declared  3) Cash dividend declared but not yet paid  4) Purchase and retirement of treasury stock
+   ANSWER: (1) Share capital issued to acquire productive facilities
+   WHY: On the working-capital concept, issuing shares directly in exchange for fixed assets involves no inflow or outflow of working capital, so a traditional funds flow statement does not show it. Declared dividends and buying back shares do use funds.
+
+[DIRECT] (Jun 2019) Which of the following are the rights of a statutory auditor? / (a) To receive remuneration / (b) To attend Board of Directors' meetings / (c) To attend the General Meeting / (d) To visit the branch office / Choose the correct answer:
+   OPTIONS: 1) (a) and (b)  2) (a), (b) and (d)  3) (a), (c) and (d)  4) (a), (b), (c) and (d)
+   ANSWER: (3) (a), (c) and (d)
+   WHY: Under the Companies Act, 2013 the auditor has rights to remuneration, to attend general meetings (s.146) and to access branch offices and records (s.143(8)). There is no right to attend Board meetings.
+
+[DIRECT] (Nov 2017 · Paper II) Which one of the following receipts is of revenue nature?
+   OPTIONS: 1) Amount realised from the sale of investments  2) Dividend received on investment  3) Amount borrowed from a bank  4) Compensation received from municipal corporation for the acquisition of land for the construction of road.
+   ANSWER: (2) Dividend received on investment
+   WHY: Dividend is a recurring income earned on investments, so it is a revenue receipt. Sale of investments, borrowings and compensation for land are capital receipts.
+
+[DIRECT] (Nov 2017 · Paper III) Which one of the following is not correct?
+   OPTIONS: 1) Margin of Safety = Profit / P/V Ratio  2) P/V Ratio = (Change in Contribution / Change in sales) × 100  3) Break-even point in units = Fixed cost / Contribution per unit  4) Required sales to earn desired profits = Desired profit / P/V ratio
+   ANSWER: (4) Required sales to earn desired profits = Desired profit / P/V ratio
+   WHY: Required sales = (Fixed cost + Desired profit) ÷ P/V ratio. Leaving out fixed cost makes option 4 wrong; the others are standard formulas (P/V = change in profit or contribution ÷ change in sales).
+
+[DIRECT] (Nov 2017 · Paper III) Schedule III Part II of the Companies Act, 2013 deals with which one of the following?
+   OPTIONS: 1) Format of Balance Sheet  2) Format of Profit and Loss Account  3) Format of Trading Account  4) Format of Cash Flow
+   ANSWER: (2) Format of Profit and Loss Account
+   WHY: Schedule III Part I gives the Balance Sheet format and Part II the Statement of Profit and Loss. There is no separate trading account format, and the cash flow statement follows AS 3 / Ind AS 7.
+
+[DIRECT] (Nov 2017 · Paper III) Which one of the following statements is not true?
+   OPTIONS: 1) When there is one liquidation and one formation it is known as external reconstruction  2) Goodwill or Capital reserve arises only when the amalgamation is in the nature of merger  3) Under the pooling of interest method, the transferee company incorporates the assets and liabilities of the transferor company at book value  4) The vendor company transfers preliminary expenses (at the time of absorption) to equity shareholders' account
+   ANSWER: (2) Goodwill or Capital reserve arises only when the amalgamation is in the nature of merger
+   WHY: Goodwill or capital reserve arises in amalgamation in the nature of purchase (purchase method). In a merger, pooling of interests is used at book values, so no goodwill arises.
+
+[DIRECT] (Nov 2017 · Paper III) Which of the following are the benefits of responsibility accounting? / (a) It facilitates the centralisation of decision taking. / (b) It provides a system of closer control. / (c) It measures the performance of individuals in an objective manner. / (d) It develops a sense of cost consciousness among managers and their subordinates.
+   OPTIONS: 1) (a), (b) and (c)  2) (b), (c) and (d)  3) (a), (b) and (d)  4) (a), (c) and (d)
+   ANSWER: (2) (b), (c) and (d)
+   WHY: Responsibility accounting assigns costs and revenues to responsibility centres, so it supports decentralisation (not centralisation), closer control, objective performance measurement and cost consciousness.
+
+[DIRECT] (Nov 2017 · Paper III) Which one of the following methods of Inflation Accounting has been proposed by Sandilands Committee of U.K.?
+   OPTIONS: 1) General Price Level Method  2) Specific Price Level Method  3) Current Cost Accounting Method  4) Generally Accepted Accounting Principles
+   ANSWER: (3) Current Cost Accounting Method
+   WHY: The Sandilands Committee (1975) rejected the general price level (CPP) method and recommended Current Cost Accounting, which uses the current (replacement) values of specific assets.

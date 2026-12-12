@@ -1,0 +1,100 @@
+1|1|Business environment is complex, dynamic (constantly changing), multi-faceted, uncertain and relative. It is never static.
+2|1|Micro (task) environment = suppliers, customers, competitors, intermediaries, publics and the firm itself. Technology is part of the macro environment.
+3|1|PESTLE = Political, Economic, Social, Technological, Legal, Environmental.
+4|1|Greenfield FDI builds new facilities from the ground up. Brownfield = buying/leasing existing facilities; M&A = acquiring an existing company.
+5|1|NAFTA (1994) = USA, Canada, Mexico. It was replaced by USMCA in July 2020. Brazil is in MERCOSUR.
+6|1|WTO objectives: set rules for trade, settle trade disputes, provide a negotiating forum, monitor trade policies. Border disputes are not its job.
+7|1|Mercantilism (16th–18th C.) → Comparative advantage (Ricardo, 1817) → Heckscher–Ohlin (1919/1933) → Product Life Cycle theory (Vernon, 1966). A, B, D, C.
+8|1|ASEAN 1967 → SAARC 1985 → EU 1993 → NAFTA 1994. D, C, B, A.
+9|1|Current account = transactions in goods & services (and transfers) (II); capital account = capital inflows/outflows (I); balance of trade = exports & imports of goods only (III); balancing item = errors & omissions (IV).
+10|1|Specific tariff = fixed amount per unit (II); ad valorem = % of value (I); compound = mix of both (IV); variable tariff = duty adjusted to bring import price to domestic support price (III).
+11|2|Conservatism: "anticipate no profit, provide for all possible losses" — stock at lower of cost or market, provision for doubtful debts, investment fluctuation fund. NOT making provision for discount on creditors (an anticipated gain).
+12|2|Section 48 of the Partnership Act: pay third-party debts first → partners' advances (loans) → partners' capitals → residue in profit-sharing ratio. C, A, D, B.
+13|2|Merger (AS-14) conditions: all assets/liabilities taken over, ≥ 90% shareholders become shareholders, consideration in equity shares (cash only for fractions), pooling of interests method, business continued. So B (95% is wrong), C and E are incorrect.
+14|2|Ind AS 110 = Consolidated Financial Statements. Ind AS 29 = hyperinflation, Ind AS 101 = first-time adoption, Ind AS 41 = agriculture.
+15|2|Contribution per bucket = 210 − 60 = 150. Required units = (Fixed cost + Desired profit)/Contribution = (1,50,000 + 90,000)/150 = 1600 buckets.
+16|2|Net profit before tax 5,90,000 + depreciation 4,30,000 + decrease in current assets 30,000 − decrease in current liabilities 85,000 = 9,65,000 cash generated; less tax 80,000 = ₹8,85,000.
+17|2|In CPP accounting, monetary items (cash, debtors, creditors, debentures) are fixed in money terms. Inventories, fixed assets are non-monetary and are restated with the price index.
+18|2|Ind AS 2 = Inventories; Ind AS 16 = Property, Plant & Equipment; Ind AS 103 = Business Combinations; Ind AS 113 = Fair Value Measurement.
+19|2|SA 705 modified opinions: Qualified, Adverse and Disclaimer of opinion. "Emphasis of matter" paragraph (SA 706) does not modify the opinion.
+20|2|Management audit is voluntary — not a statutory requirement. It is a comprehensive review of management performance and can cover several years.
+21|3|% change in demand for A = cross elasticity × % change in price of B = −0.8 × 20% = −16% (negative → complements).
+22|3|% change in price = −40%. % change in quantity = 1.5 × 40% = +60%. New quantity = 30 × 1.6 = 48 units.
+23|3|Oligopoly = few sellers, interdependent decisions, competing products (homogeneous or differentiated).
+24|3|MR = AR × (e − 1)/e. If e = 1, MR = 0; if e > 1, MR > 0.
+25|3|Production function Q = f(a, b, c … n) (IV); AP = TP/units of variable factor (III); MP = TPₙ − TPₙ₋₁ (II); constant returns to scale relates to K(K, L) i.e., scaling all inputs by K scales output by K (I).
+26|3|TU = MU₁ + MU₂ + … + MUₙ (I); MU = TUₙ − TUₙ₋₁ (II); AFC = TFC/Q (IV); MC = ΔTC/ΔQ (III).
+27|3|Great Depression (1929) → Dot-com bubble burst (2000) → Global Financial Crisis (2008) → Covid pandemic (2020). B, A, D, C.
+28|3|Demand depends on own price, consumer income, tastes & preferences, prices of related goods, population size, expectations etc. All four.
+29|3|Microeconomics: product pricing, consumer behaviour, factor pricing (rent, wages), theory of the firm. Interest rate level and national income are macro (as per key).
+30|3|Macroeconomics: national income, BoP, aggregate savings & investment, employment, inflation. Location of industry and behaviour of firms are micro.
+31|4|Operating cycle = RM holding 60 − creditors 15 + WIP 15 + FG 30 + debtors 30 = 120 days.
+32|4|NI approach: Interest = 10% × 20 lakh = 2,00,000. Earnings for equity = 3,00,000; value of equity = 3,00,000/0.16 = 18,75,000. V = 18,75,000 + 20,00,000 = 38,75,000. Ko = EBIT/V = 5,00,000/38,75,000 ≈ 12.9%.
+33|4|Kp (irredeemable) = Dividend/Net proceeds = 10/95 = 10.53%.
+34|4|Contribution = 10,000 × (500 − 200) = 30,00,000. EBIT = 30,00,000 − 25,00,000 = 5,00,000. DOL = 30,00,000/5,00,000 = 6 times.
+35|4|DCF techniques consider time value of money: NPV, IRR, Profitability Index, Discounted Payback. Payback and ARR are non-DCF (traditional).
+36|7|IFCI 1948 → IDBI 1964 → NABARD 1982 → SIDBI 1990. A, B, C, D.
+37|X|
+38|4|Multinational capital budgeting: determine net investment outlay → estimate net cash flows → identify the discount rate → apply the evaluation technique. B, A, D, C.
+39|4|PV = CF/(1 + r)ᵗ (II); FV = CF × (1 + r)ᵗ (I); FV of annuity = R × FVIFA (IV); PV of annuity = R × PVIFA (III).
+40|7|Nostro ("our account with you") = Indian bank's account abroad, e.g., Swiss franc A/c in Switzerland (II). Vostro ("your account with us") = foreign bank's account with an Indian bank (I). Bid = dealer's buying rate (III); Offer/Ask = dealer's selling rate (IV).
+41|5|For two numbers, G² = A × H → H = G²/A = 24²/30 = 576/30 = 19.2.
+42|5|SD is independent of change of origin but NOT of scale (B). SD of first n natural numbers = √[(n² − 1)/12] (C). For moderately skewed distributions, MD ≈ 0.8 SD (not SD = 0.8 MD).
+43|5|Karl Pearson = (Mean − Mode)/SD (IV); Bowley = (Q3 + Q1 − 2Md)/(Q3 − Q1) (III); Kelly = (P90 + P10 − 2Md)/(P90 − P10) (II); moment coefficient β₁ = μ₃²/μ₂³ (I, as given).
+44|5|Regression coefficient properties: same sign as r (A); if one > 1 the other must be < 1 (D); independent of origin but not of scale (E). r is the GEOMETRIC mean of bxy and byx (not harmonic).
+45|5|Poisson: P(1) = λe^−λ, P(2) = λ²e^−λ/2. λe^−λ = 4 × λ²e^−λ/2 → 1 = 2λ → λ = 1/2. Variance = mean = λ = 1/2.
+46|5|Research design process: select approach → measurement technique → sample design → data collection technique → data analysis method. B, A, D, C, E.
+47|5|Management–research question hierarchy (Cooper & Schindler): management question → research question → investigative questions → MEASUREMENT questions (those actually asked of respondents).
+48|5|Sampling design: define target population → determine sampling frame → select technique → determine sample size → execute. D, C, B, A.
+49|5|For paired (dependent) samples the paired t-test is used. Mann–Whitney is non-parametric for independent samples; chi-square is for categorical data.
+50|5|Prefatory → executive summary (I); introductory → problem definition (III); main body → research design, findings (IV); supplementary → glossary, appendices (II).
+51|6|Criterion-related validity statistically correlates test scores with a criterion such as job performance (predictive/concurrent). Content validity = test samples the job content; construct validity = measures a trait.
+52|6|Succession planning = continuously identifying, assessing and developing internal talent to fill key leadership positions.
+53|6|Critical Incident Method (Flanagan): the supervisor records unusually good or bad incidents of work behaviour and reviews them with the employee periodically.
+54|6|Guidelines for effective matrix structures: define project objectives, clarify roles/authority, base influence on knowledge not rank, and balance power of functional and project managers. A describes core competence, not a matrix guideline.
+55|6|Job enlargement = more tasks at the same level (horizontal, III); job description = duties & responsibilities (II); job specification = human requirements (I); job enrichment = more responsibility, growth, recognition (vertical, IV — Herzberg).
+56|7|SBI was formed on 1 July 1955 by nationalising the Imperial Bank of India under the SBI Act 1955 (Gorwala Committee recommendation).
+57|7|A term loan becomes an NPA when interest/instalment remains overdue for more than 90 days.
+58|7|Commercial Paper (introduced 1990) = unsecured, short-term (7 days–1 year) promissory note issued at a discount by highly rated corporates, PDs and AIFIs. CDs are issued by banks; T-bills by Government.
+59|7|NSE milestones: S&P CNX Nifty launched (1996) → index futures (June 2000) → index options (June 2001) → securities lending & borrowing (2008) → Mutual Fund Service System (2009). E, C, A, B, D.
+60|7|SEBI (Investor Protection and Education Fund) Regulations were issued in 2009.
+61|8|Symbols, heroes, rituals and values are the layers of culture (Hofstede's "onion" model).
+62|8|Theodore Levitt coined "marketing myopia" (HBR, 1960) — defining a business by its product instead of customer needs (e.g., railroads).
+63|8|Levitt and Drucker held that the essence of marketing is customer orientation — creating and keeping customers.
+64|6|Maslow (bottom → top): Physiological → Safety → Social → Esteem → Self-actualisation. D, B, A, C, E.
+65|8|Rogers' adoption process: Awareness → Interest → Evaluation → Trial → Adoption. Trick: "AIETA".
+66|8|Demand-based pricing: surge pricing, premium/prestige pricing and "what the traffic can bear". Discount pricing and parity (going-rate) pricing are promotional/competition-based.
+67|8|NPD (as per key): idea generation → identifying prospective customers → concept development & testing → feasibility (business) analysis → product development.
+68|8|Geographical pricing: FOB origin, zone pricing, uniform delivered (postage-stamp) pricing, basing-point pricing, freight absorption. Loss-leader pricing is promotional pricing.
+69|8|Perception = selecting, organising, interpreting information (IV); Learning = change in behaviour from experience (III); Belief = descriptive thought (I); Attitude = consistent favourable/unfavourable evaluation (II).
+70|8|Introduction → innovators; Growth → early adopters; Maturity → middle (early & late) majority; Decline → laggards.
+71|9|Patent term in India = 20 years from the date of filing (Sec 53, Patents Act 1970, as amended in 2005 in line with TRIPS).
+72|9|Active concealment of a fact by one having knowledge of it is FRAUD (Sec 17, Contract Act). Innocent misstatement = misrepresentation (Sec 18).
+73|9|A cartel (agreement among competitors at the same level, e.g., price fixing) is a horizontal agreement — Sec 3(3), Competition Act. Tie-in, resale price maintenance and exclusive distribution are vertical agreements (Sec 3(4)).
+74|9|LLP incorporation: obtain DSC → reserve the name (RUN-LLP) → prepare documents → file incorporation (FiLLiP) with DIN, PAN, TAN → file LLP agreement (Form 3) within 30 days. C, A, B, D, E.
+75|9|A petition for winding up an LLP by the Tribunal can be filed by the LLP, any partner, any creditor, the Registrar, or any person authorised by the Central Government (LLP Winding Up Rules).
+76|9|Voluntary liquidation of an LLP (IBC route): declaration of solvency by designated partners → designated partners' meeting → partners' resolution → appoint insolvency professional as liquidator → file resolutions with RoC and IBBI. A, D, B, C, E (as per key).
+77|9|Transmission (on death, insolvency, by law): no transfer instrument needed, no consideration, shares remain subject to original liabilities, and no stamp duty is payable. So A, B, C, D.
+78|9|Companies Act 2013: s.2(85) Small company; s.455 Dormant company; s.378A Producer company; s.2(6) Associate company.
+79|9|Rights of an unpaid seller against the goods (Sale of Goods Act): lien (s.47), stoppage in transit (s.50), resale (s.54). Suit for price/damages is a right against the buyer personally.
+80|9|The drawer's liability (s.30 NI Act): to compensate the holder if the instrument is dishonoured by the drawee/acceptor, provided notice of dishonour is given.
+81|10|From AY 2025-26, salaried employees under the new regime (115BAC) get a standard deduction of ₹75,000 or salary, whichever is lower (old regime remains ₹50,000).
+82|10|80D = medical insurance premium; 80U = individual with disability; 80E = interest on education loan; 80CCH = contribution to Agniveer Corpus Fund (Agnipath).
+83|10|Partial integration applies when (a) non-agricultural income exceeds the basic exemption limit AND (b) net agricultural income exceeds ₹5,000 — both conditions.
+84|10|Sec 10(32): exemption of up to ₹1,500 per minor child whose income is clubbed with the parent's under Sec 64(1A).
+85|10|Unilateral relief u/s 91: assessee is RESIDENT, income accrued OUTSIDE India, and tax has been paid in that country (with which India has no DTAA).
+86|10|Arm's length price (s.92F(ii)) = price in a transaction between unrelated persons in uncontrolled conditions — the benchmark for transfer pricing.
+87|10|Advance tax instalments (non-44AD): 15% by 15 June, 45% by 15 Sept, 75% by 15 Dec, 100% by 15 March.
+88|10|Tax avoidance is a legal arrangement using loopholes to reduce tax (A, C). Mala fide intent and evasion after liability arises describe tax EVASION.
+89|10|An Indian company is a domestic company (A); a foreign company = not domestic (B); an Indian company is ALWAYS resident (so C is wrong); a foreign company CAN be resident if its POEM is in India (D wrong); a resident company is taxed on global income (E).
+90|10|194J = professional/technical fees; 194-I = rent; 194B = lottery/crossword winnings; 193 = interest on securities.
+91|6|Case passage: the first step to address career-progression dissatisfaction is a skill-gap analysis with individual career development plans.
+92|6|Case passage: retention improves through increments and career-growth opportunities, not by making exit harder.
+93|6|Case passage: management is convinced by showing the financial impact (ROI) of HR initiatives on business growth.
+94|6|Case passage: to predict turnover with HR analytics, analyse attrition trends and exit-interview feedback.
+95|6|Case passage: intensive employee/leadership development programmes build future leaders internally.
+96|4|Case passage: besides funds, venture capitalists bring expertise, mentoring and networks — the main advantage (at the cost of some ownership).
+97|4|Case passage: green bonds are a niche product, so the main concern is limited investor demand.
+98|4|The primary function of financial markets is to facilitate buying and selling of financial instruments — mobilising savings and price discovery.
+99|4|Case passage: in volatile equity markets, diversifying sources (mix of debt and equity) reduces financing risk.
+100|4|Bond interest (coupon/yield) is mainly determined by the credit rating of the bond — lower rating, higher interest.

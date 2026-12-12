@@ -1,0 +1,501 @@
+UNIT p1u7 — 100 PYQs. Formats: {"NUMERIC":88,"DIRECT":7,"MATCH":5}
+
+[MATCH] (Sep 2026) If M and N, respectively, represent the average number of Runs scored by the top two batters in terms of total number of Runs, excluding the number of matches where they scored zero (0) Runs, then M - N = __________.
+   OPTIONS: 1) 11  2) 7  3) 5  4) 13
+   ANSWER: (4) 13
+   WHY: Top two batters by total runs are A (988) and E (780). Exclude zero-run matches: A played 20 − 1 = 19 counted matches, so M = 988/19 = 52; E has no zero-run match, so N = 780/20 = 39. M − N = 52 − 39 = 13.
+
+[MATCH] (Sep 2026) What will be the average of the total number of Runs scored by Batter C, excluding the number of matches where she scored zero Runs and the one where she scored highest number of Runs ?
+   OPTIONS: 1) 21  2) 22  3) 19  4) 17
+   ANSWER: (1) 21
+   WHY: Batter C: total 409, highest 52, zero-run matches 2. Remove the highest-score match: 409 − 52 = 357 runs. Matches left = 20 − 2 (zeros) − 1 (highest) = 17. Average = 357/17 = 21.
+
+[MATCH] (Sep 2026) The difference between the two highest total number of Runs scored by batters is __________ less than the difference between the two lowest total number of Runs scored by batters (in all the 20 matches taken together)
+   OPTIONS: 1) 24  2) 36  3) 28  4) 32
+   ANSWER: (2) 36
+   WHY: Two highest totals: A 988 and E 780; difference = 208. Two lowest totals: C 409 and D 653; difference = 244. 244 − 208 = 36, so the first difference is 36 less.
+
+[MATCH] (Sep 2026) If P, Q, R, S and T, respectively, represent the number of matches where each of the five Batters (A–E) scored from 1 to 49 Runs, then which of the following order is correct ?
+   OPTIONS: 1) P < Q < S < T < R  2) T < Q < P < R < S  3) S < Q < P < T < R  4) Q < P < T < S < R
+   ANSWER: (4) Q < P < T < S < R
+   WHY: Matches with 1–49 runs = 20 − (100+) − (50–99) − (zero). P (A) = 20 − 5 − 3 − 1 = 11; Q (B) = 20 − 1 − 8 − 2 = 9; R (C) = 20 − 0 − 1 − 2 = 17; S (D) = 20 − 0 − 4 − 1 = 15; T (E) = 20 − 0 − 7 − 0 = 13. Order: Q (9) < P (11) < T (13) < S (15) < R (17).
+
+[MATCH] (Sep 2026) Excluding the one match with the highest number of Runs in any one of the 20 matches and the number of matches with 50–99 Runs, what will be the average of the total number of Runs scored by Batter B in various matches, assuming that she scored a total of 402 Runs in 8 matches in the range from 50 to 99 Runs ?
+   OPTIONS: 1) 20  2) 18  3) 22  4) 16
+   ANSWER: (1) 20
+   WHY: Batter B: total 752. Remove highest match (130) and the 8 matches of 50–99 runs (402): 752 − 130 − 402 = 220 runs. Matches left = 20 − 1 − 8 = 11. Average = 220/11 = 20.
+
+[NUMERIC] (Dec 2023) Profit in 2020 is ____________ % more than in 2018:
+   OPTIONS: 1) 56.76  2) 44.98  3) 45.83  4) 59. 82
+   ANSWER: (3) 45.83
+   WHY: Profit = Expenditure × Profit%. 2018: 192 × 15% = 28.8. 2020: 210 × 20% = 42. Increase = (42 − 28.8)/28.8 × 100 = 13.2/28.8 × 100 = 45.83%.
+
+[NUMERIC] (Dec 2023) In 2022, if the expenditure of company was 15% more as compared to 2019, then the income of the company in 2022 was (in ₹ millions):
+   OPTIONS: 1) 250.976  2) 248.976  3) 250.936  4) 230.936
+   ANSWER: (1) 250.976
+   WHY: Expenditure 2022 = 248 × 1.15 = 285.2. Loss of 12% means Income = 88% of Expenditure = 285.2 × 0.88 = 250.976.
+
+[NUMERIC] (Dec 2023) If the loss incurred by the company in 2019 was ₹33.2 million more than the profit of the company in 2018, then the loss percent incurred by the company in 2019 was:
+   OPTIONS: 1) 17%  2) 22%  3) 25%  4) 23%
+   ANSWER: (3) 25%
+   WHY: Profit 2018 = 28.8, so Loss 2019 = 28.8 + 33.2 = 62. Loss% = Loss/Expenditure = 62/248 × 100 = 25%.
+
+[NUMERIC] (Dec 2023) In 2021, if the profit percent (%) of the company was higher by 60% of the profit percent (%) in 2018, then the percent increase (approximately) in the expenditure of the company in 2021 as compared to the previous year would be :
+   OPTIONS: 1) 46%  2) 45%  3) 41%  4) 38%
+   ANSWER: (4) 38%
+   WHY: Profit% 2021 = 15% + 60% of 15% = 15 + 9 = 24%. Expenditure 2021 = Income/1.24 = 359.6/1.24 = 290. Increase over 2020 (210) = 80/210 × 100 ≈ 38%.
+
+[NUMERIC] (Dec 2023) What is the average of the income of the company in 2018 and 2020 (in ₹ millions)?
+   OPTIONS: 1) 220.8  2) 236.4  3) 252.2  4) 246.6
+   ANSWER: (2) 236.4
+   WHY: Income 2018 = 192 × 1.15 = 220.8; Income 2020 = 210 × 1.20 = 252. Average = (220.8 + 252)/2 = 236.4.
+
+[NUMERIC] (Jun 2025) What is the average number of boys who passed in the 10+2 examination in the year 2024 from all the six schools (A–F) together?
+   OPTIONS: 1) 376  2) 377  3) 378  4) 379
+   ANSWER: (4) 379
+   WHY: Boys = Total × (100 − girls%). 2024: A 550×56% = 308, B 640×60% = 384, C 560×55% = 308, D 800×52% = 416, E 840×45% = 378, F 750×64% = 480. Sum = 2274; average = 2274/6 = 379.
+
+[NUMERIC] (Jun 2025) What is the ratio of the number of boys who passed from School A in 2023 to the number of girls who passed from School E in the year 2023?
+   OPTIONS: 1) 4: 3  2) 5: 4  3) 5: 6  4) 6: 7
+   ANSWER: (3) 5: 6
+   WHY: Boys in A (2023) = 500 × 54% = 270. Girls in E (2023) = 600 × 54% = 324. Ratio 270 : 324 = 5 : 6.
+
+[NUMERIC] (Jun 2025) For School F, the number of boys who passed in the year 2024 is approximately ______ % more than that in 2023.
+   OPTIONS: 1) 42.5  2) 47.7  3) 52.8  4) 57.5
+   ANSWER: (2) 47.7
+   WHY: School F boys: 2023 = 650 × 50% = 325; 2024 = 750 × 64% = 480. Increase = 155/325 × 100 ≈ 47.7%.
+
+[NUMERIC] (Jun 2025) The average number of girls who passed in the year 2024 from all the six schools is ______ % of the number of students who passed from School A in the year 2023.
+   OPTIONS: 1) 61.1  2) 62.2  3) 63.3  4) 64.4
+   ANSWER: (2) 62.2
+   WHY: Girls 2024: A 242, B 256, C 252, D 384, E 462, F 270 → total 1866, average 311. Students in A (2023) = 500. 311/500 × 100 = 62.2%.
+
+[NUMERIC] (Dec 2025) In which year, the number of students have doubled with reference to the previous year in a particular program?
+   OPTIONS: 1) 2022  2) 2023  3) 2024  4) 2025
+   ANSWER: (2) 2023
+   WHY: Look for a value that is 2× the previous year. B.A.: 225 (2022) → 450 (2023) — exactly double. So 2023.
+
+[NUMERIC] (Dec 2025) In how many year(s) does the 50% of total number of admitted students in a year is less than the number of students admitted in B.A. program that year?
+   OPTIONS: 1) 1  2) 2  3) 3  4) 4
+   ANSWER: (4) 4
+   WHY: Totals: 2021 = 345, 2022 = 442, 2023 = 708, 2024 = 753, 2025 = 822. Half-totals: 172.5, 221, 354, 376.5, 411. B.A. (150, 225, 450, 470, 500) exceeds half in 2022, 2023, 2024, 2025 → 4 years.
+
+[NUMERIC] (Dec 2025) In which year, the ratio of admitted students to its previous year admitted students, is the highest?
+   OPTIONS: 1) 2022  2) 2023  3) 2024  4) 2025
+   ANSWER: (2) 2023
+   WHY: Total ratio to previous year: 2022 = 442/345 ≈ 1.28; 2023 = 708/442 ≈ 1.60; 2024 = 753/708 ≈ 1.06; 2025 = 822/753 ≈ 1.09. Highest in 2023.
+
+[NUMERIC] (Dec 2025) In which year, the ratio of admitted students in / B. / A. program to those in all the programs, is the lowest?
+   OPTIONS: 1) 2021  2) 2022  3) 2023  4) 2024
+   ANSWER: (1) 2021
+   WHY: B.A. share of total: 2021 = 150/345 ≈ 43%; 2022 ≈ 51%; 2023 ≈ 64%; 2024 ≈ 62%; 2025 ≈ 61%. Lowest in 2021.
+
+[NUMERIC] (Jun 2026) What is the approximate percentage increase in the total number of sanitizers sold by companies A, B and D together in 2024 compared to that in 2023 by the same three companies?
+   OPTIONS: 1) 8.43%  2) 9.41%  3) 7.57%  4) 6.33%
+   ANSWER: (2) 9.41%
+   WHY: A+B+D in 2023 = 4600 + 7000 + 5400 = 17000; in 2024 = 4800 + 7600 + 6200 = 18600. Increase = 1600. % increase = 1600/17000 × 100 ≈ 9.41%.
+
+[NUMERIC] (Jun 2026) If the average selling price of a Sanitizer sold by company C in 2024 is 50 and 60% of their sales are through ₹ digital sales channels, then what is the total revenue through physical sales channels?
+   OPTIONS: 1) 1.56 lakh ₹  2) 1.72 lakh ₹  3) 2.08 lakh ₹  4) 1.23 lakh ₹
+   ANSWER: (1) 1.56 lakh ₹
+   WHY: Company C sold 7800 units in 2024. Revenue = 7800 × ₹50 = ₹3,90,000. Digital = 60%, so physical = 40%: 0.40 × 3,90,000 = ₹1,56,000 = ₹1.56 lakh.
+
+[NUMERIC] (Jun 2026) What is the ratio of the average number of sanitizers sold by companies A and C together in 2023 to the average number of sanitizers sold by D and E together in 2024?
+   OPTIONS: 1) 6:7  2) 2:3  3) 1:2  4) 3:4
+   ANSWER: (1) 6:7
+   WHY: Average of A and C in 2023 = (4600 + 6200)/2 = 5400. Average of D and E in 2024 = (6200 + 6400)/2 = 6300. Ratio = 5400 : 6300 = 54 : 63 = 6 : 7.
+
+[NUMERIC] (Jun 2026) Percentage growth in the sales of sanitizers from 2023 to 2024 is more than 13% for exactly _____ companies.
+   OPTIONS: 1) 2  2) 1  3) 4  4) 3
+   ANSWER: (4) 3
+   WHY: Growth 2023→2024: A = 200/4600 ≈ 4.35%; B = 600/7000 ≈ 8.57%; C = 1600/6200 ≈ 25.81%; D = 800/5400 ≈ 14.81%; E = 800/5600 ≈ 14.29%. More than 13% for C, D and E → exactly 3 companies.
+
+[NUMERIC] (Jun 2026) If the total revenue of company B in 2024 is ₹ 2.09×10 6 and the price of one unit increased by 10% from 2023, then what was the price per unit in 2023?
+   OPTIONS: 1) 275 ₹  2) 225 ₹  3) 250 ₹  4) 300 ₹
+   ANSWER: (3) 250 ₹
+   WHY: B sold 7600 units in 2024, so 2024 price = 20,90,000/7600 = ₹275. This is 10% more than 2023, so 2023 price = 275/1.10 = ₹250. Check: 250 + 10% = 275.
+
+[NUMERIC] (2026) What is the respective ratio of the number of Tourists who visited Jaipur by Car to the number of Tourists who visited Goa by Bus?
+   OPTIONS: 1) 35 : 32  2) 37 : 32  3) 36 : 31  4) 32 : 27
+   ANSWER: (3) 36 : 31
+   WHY: Jaipur by Car = 360, Goa by Bus = 310. 360 : 310 = 36 : 31.
+
+[NUMERIC] (2026) What is the difference between the total number of Tourists who travelled by Air and the total number of Tourists who travelled by Bus across all six cities?
+   OPTIONS: 1) 82  2) 84  3) 78  4) 80
+   ANSWER: (1) 82
+   WHY: Air total = 348+364+296+296+366+348 = 2018. Bus total = 344+356+326+284+310+316 = 1936. Difference = 2018 − 1936 = 82.
+
+[NUMERIC] (2026) What is the average number of Tourists who travelled by Bike to different cities?
+   OPTIONS: 1) 320  2) 290  3) 340  4) 268
+   ANSWER: (3) 340
+   WHY: Bike total = 382+374+388+340+298+284 = 2066; average = 2066/6 ≈ 344.3. The nearest option is 340. Note: none of the options is exact; 340 is the closest and is the printed key (3).
+
+[NUMERIC] (2026) Number of Tourists who visited different cities using all the five modes of transport is more than 1600 for exactly ____ cities:
+   OPTIONS: 1) 3  2) 4  3) 5  4) 6
+   ANSWER: (2) 4
+   WHY: City totals: Shimla 1834, Jaipur 1786, Delhi 1684, Agra 1554, Goa 1590, Manali 1610. Above 1600: Shimla, Jaipur, Delhi, Manali = 4 cities (Goa at 1590 just misses).
+
+[NUMERIC] (2026) Total number of Tourists who visited Shimla by using all the five modes of transport is approximately ____ % more than those who visited Manali by using all the five modes of transport.
+   OPTIONS: 1) 11.67%  2) 14.34%  3) 12.87%  4) 13.91%
+   ANSWER: (4) 13.91%
+   WHY: Shimla = 1834, Manali = 1610. % more = (1834 − 1610)/1610 × 100 = 224/1610 × 100 ≈ 13.91%. Divide by Manali (the base), not Shimla.
+
+[NUMERIC] (2026) Number of Laptops sold by store D in February and May together is approximately what % more than that by store B in January and March together?
+   OPTIONS: 1) 3.24%  2) 1.98%  3) 2.18%  4) 2.78%
+   ANSWER: (4) 2.78%
+   WHY: D (Feb + May) = 360 + 306 = 666. B (Jan + Mar) = 312 + 336 = 648. % more = 18/648 × 100 ≈ 2.78%.
+
+[NUMERIC] (2026) What is the average number of Laptops sold by store C in February, March and April together?
+   OPTIONS: 1) 390  2) 450  3) 480  4) 410
+   ANSWER: (2) 450
+   WHY: C: 556 + 470 + 324 = 1350; 1350/3 = 450.
+
+[NUMERIC] (2026) By store A, the number of Laptops sold in May is approximately what % of that in March?
+   OPTIONS: 1) 94.39%  2) 84.77%  3) 92.73%  4) 88.52%
+   ANSWER: (3) 92.73%
+   WHY: A: May 408, March 440. 408/440 × 100 ≈ 92.73%.
+
+[NUMERIC] (2026) The number of Laptops sold in all the five months combined is more than 2000 for exactly how many stores?
+   OPTIONS: 1) 2  2) 3  3) 4  4) 5
+   ANSWER: (1) 2
+   WHY: Totals: A 2000, B 1900, C 2180, D 1980, E 2170. Only C and E are MORE than 2000; A is exactly 2000, so it does not count. Answer: 2.
+
+[NUMERIC] (2026) If the total number of males without low income in College E is 2295, then find the total student enrollment in College E:
+   OPTIONS: 1) 4000  2) 5000  3) 4500  4) 5500
+   ANSWER: (3) 4500
+   WHY: Without low income in E = 85% of T; males = 3/5 of that. T × 0.85 × 0.6 = 0.51T = 2295, so T = 4500.
+
+[NUMERIC] (2026) What is the total number of male students without low income in College C, if the total number of students in that college is 5000?
+   OPTIONS: 1) 1520  2) 3800  3) 1620  4) 1630
+   ANSWER: (1) 1520
+   WHY: Without low income = 76% of 5000 = 3800. Males = 2/5 × 3800 = 1520. (3800 is the trap — that is all non-low-income students.)
+
+[NUMERIC] (Dec 2024) If the population of state C is 90 lakh, then what is the population of males above the poverty line in that state?
+   OPTIONS: 1) 42.6 lakh  2) 35.9 lakh  3) 37.8 lakh  4) 34.5 lakh
+   ANSWER: (3) 37.8 lakh
+   WHY: APL in C = 78% of 90 = 70.2 lakh. Males = 7/13 × 70.2 = 37.8 lakh.
+
+[NUMERIC] (Dec 2024) If the ratio of total population of state C and D is 7:4, then what is the ratio of the population of males below the poverty line in state C to the population of females above the poverty line in state D?
+   OPTIONS: 1) 1:2  2) 2:1  3) 2:7  4) 7:2
+   ANSWER: (1) 1:2
+   WHY: C = 7x, D = 4x. Males BPL in C = 6/11 × (0.22 × 7x) = 0.84x. Females APL in D = 7/12 × (0.72 × 4x) = 1.68x. Males BPL (C) : Females APL (D) = 0.84 : 1.68 = 1 : 2. Note: the book's printed key says (2) 2:1; by calculation the answer is (1) 1:2 — 2:1 is the reve
+
+[NUMERIC] (Dec 2024) If the population of males above the poverty line in state D is 27 lakh, then what is the total population of state D?
+   OPTIONS: 1) 60 lakh  2) 70 lakh  3) 80 lakh  4) 90 lakh
+   ANSWER: (4) 90 lakh
+   WHY: Males are 5/12 of APL, so APL = 27 × 12/5 = 64.8 lakh. APL is 72% of the state, so total = 64.8/0.72 = 90 lakh.
+
+[NUMERIC] (Dec 2024) If the total population of state A is 70 lakh, then what is the difference between the population of males below the poverty line and the population of females above the poverty line in that state?
+   OPTIONS: 1) 18.2 lakh  2) 16.4 lakh  3) 20.6 lakh  4) 19.8 lakh
+   ANSWER: (1) 18.2 lakh
+   WHY: BPL = 16% of 70 = 11.2 lakh; males = 5/8 × 11.2 = 7 lakh. APL = 58.8 lakh; females = 3/7 × 58.8 = 25.2 lakh. Difference = 25.2 − 7 = 18.2 lakh.
+
+[NUMERIC] (Dec 2024) What is the ratio of the population of females below the poverty line to the population of males above the poverty line in state F?
+   OPTIONS: 1) 2:5  2) 5:2  3) 2:3  4) 3:2
+   ANSWER: (1) 2:5
+   WHY: Take population P. Females BPL = 3/5 × 0.20P = 0.12P. Males APL = 3/8 × 0.80P = 0.30P. Females BPL : Males APL = 0.12 : 0.30 = 2 : 5. Note: the book's printed key says (2) 5:2; by calculation the answer is (1) 2:5 — 5:2 is the reverse ratio.
+
+[NUMERIC] (2024 · Shift 2) The market share of companies in 2023 is same as in 2020. In 2024, the ice-cream sale increases by 10% but the market share of Amul falls to 23%. What is the percentage change in the turnover of Amul from 2023 to 2024?
+   OPTIONS: 1) 9.64% increase  2) 9.64% decrease  3) 17.86% increase  4) 17.86% decrease
+   ANSWER: (2) 9.64% decrease
+   WHY: Amul 2023 = 28% × 9500 = 2660 cr. 2024 sale = 10450 cr; Amul = 23% × 10450 = 2403.5 cr. Change = −256.5/2660 ≈ −9.64% (a decrease). 17.86% is the trap: it only compares the shares 28% → 23%.
+
+[NUMERIC] (2024 · Shift 2) What is the average annual rate of increase in the Ice-Cream sale in 2023 in comparison to the year 2018?
+   OPTIONS: 1) 5.33%  2) 26.67%  3) 6.67%  4) 10%
+   ANSWER: (1) 5.33%
+   WHY: Total rise = (9500 − 7500)/7500 = 26.67% over 5 years (2018→2023). Simple average = 26.67/5 ≈ 5.33% per year.
+
+[NUMERIC] (2024 · Shift 2) If the percentage market share of companies remains the same in 2021 as that in 2020, then what is the increase/decrease in the turnover of Amul from 2020 to 2021?
+   OPTIONS: 1) 175 crore increase  2) 140 crore decrease  3) 175 crore decrease  4) 140 crore increase
+   ANSWER: (2) 140 crore decrease
+   WHY: Amul = 28% each year. Sales fell 8500 → 8000 (−500), so Amul changes by 28% × (−500) = −140 crore, a decrease.
+
+[NUMERIC] (2024 · Shift 2) If the sale of Wadilal increases by 38% from 2020 to 2023, and the percent sale of other companies accordingly stands reduced then what would be the market share of Wadilal in 2023?
+   OPTIONS: 1) 17.5%  2) 18%  3) 16.94%  4) 16.05%
+   ANSWER: (4) 16.05%
+   WHY: Wadilal 2020 = 13% × 8500 = 1105 cr. 2023 = 1105 × 1.38 = 1524.9 cr. Share = 1524.9/9500 ≈ 16.05%.
+
+[NUMERIC] (2024 · Shift 2) What is the difference between the sales of Amul and Warna in 2020? (in crore)
+   OPTIONS: 1) 1804  2) 2380  3) 1870  4) 1760
+   ANSWER: (3) 1870
+   WHY: (28% − 6%) × 8500 = 22% × 8500 = 1870 crore.
+
+[NUMERIC] (Jun 2023 · Shift 2) What is the difference between the number of employees who prefer travelling by Metro from companies D and E together and the number of employees who prefer travelling by bus from companies A, D and E?
+   OPTIONS: 1) 1142  2) 1162  3) 1122  4) 1194
+   ANSWER: (2) 1162
+   WHY: First get totals: own-vehicle % = 100 − metro − bus. A 8% → 184/0.08 = 2300; D 14% → 1300; E 12.5% → 1760. Metro D+E = 910 + 1276 = 2186. Bus A+D+E = 552 + 208 + 264 = 1024. Difference = 1162.
+
+[NUMERIC] (Jun 2023 · Shift 2) What is the total number of employees who prefer travelling by Metro from A, B and C?
+   OPTIONS: 1) 3908  2) 3710  3) 3308  4) 4028
+   ANSWER: (1) 3908
+   WHY: Totals: A 184/0.08 = 2300, B 78/0.05 = 1560, C 384/0.15 = 2560. Metro = 68% × 2300 + 60% × 1560 + 55% × 2560 = 1564 + 936 + 1408 = 3908.
+
+[NUMERIC] (Jun 2023 · Shift 2) What is the ratio of number of employees who prefer travelling by Bus from company C to that of D?
+   OPTIONS: 1) 48 : 19  2) 48 : 23  3) 48 : 13  4) 48 : 11
+   ANSWER: (3) 48 : 13
+   WHY: C bus = 30% × 2560 = 768; D bus = 16% × 1300 = 208. 768 : 208 = 48 : 13 (divide by 16).
+
+[NUMERIC] (Jun 2023 · Shift 2) What is the average number of employees in A, B and D?
+   OPTIONS: 1) 1850  2) 1750  3) 1620  4) 1720
+   ANSWER: (4) 1720
+   WHY: Totals: A 2300, B 1560, D 1300 (own-vehicle number ÷ own-vehicle %). Average = 5160/3 = 1720.
+
+[NUMERIC] (2021–2023) What is the ratio of the total number of children from village V4 to the number of children attending school from the same village?
+   OPTIONS: 1) 22:21  2) 29:28  3) 29:21  4) 31:23
+   ANSWER: (3) 29:21
+   WHY: V4 children = 18% × 5800 = 1044; attending = 21% × 3600 = 756. 1044 : 756 = 29 : 21 (divide by 36).
+
+[NUMERIC] (2021–2023) What is the total number of children who do not attend school from the village V2 and V3 together?
+   OPTIONS: 1) 528  2) 508  3) 518  4) 628
+   ANSWER: (3) 518
+   WHY: V2: 1392 − 1008 = 384. V3: 638 − 504 = 134. Total = 518.
+
+[NUMERIC] (2021–2023) What is the average number of children who do not attend school from village V2, V3 and V5 together?
+   OPTIONS: 1) 512  2) 508  3) 540  4) 532
+   ANSWER: (2) 508
+   WHY: Not attending: V2 384, V3 134, V5 1798 − 792 = 1006. Average = 1524/3 = 508.
+
+[NUMERIC] (2021–2023) The total number of children from the village V4 and V5 together is approximately ________ % more than the total number of children who do not attend school from the same two villages.
+   OPTIONS: 1) 118  2) 124  3) 122  4) 120
+   ANSWER: (4) 120
+   WHY: Children V4+V5 = 1044 + 1798 = 2842. Attending = 756 + 792 = 1548, so not attending = 1294. % more = (2842 − 1294)/1294 × 100 ≈ 119.6% ≈ 120.
+
+[NUMERIC] (2021–2023) The number of children attending school from village V1 is approximately ___________ % of the total number of children from that village.
+   OPTIONS: 1) 58  2) 60  3) 53  4) 54
+   ANSWER: (1) 58
+   WHY: V1 children = 16% × 5800 = 928; attending = 15% × 3600 = 540. 540/928 × 100 ≈ 58%.
+
+[NUMERIC] (2021–2023) In total, how many staff members (both men and women) are employed in Professional grades in the corporation?
+   OPTIONS: 1) 540  2) 450  3) 360  4) 270
+   ANSWER: (1) 540
+   WHY: Professional women = 30+15+15+20+10 = 90; men = 5 × 90 = 450. Total = 540. (450 is the trap — men only.)
+
+[NUMERIC] (2021–2023) How many of the total staff in Professional and Managerial grades are men?
+   OPTIONS: 1) 1210  2) 1180  3) 1160  4) 1140
+   ANSWER: (2) 1180
+   WHY: Managerial staff = 1300 − 540 = 760; managerial women = 25+1+4 = 30, so managerial men = 730. Men in all = 450 + 730 = 1180.
+
+[NUMERIC] (2021–2023) How many men are in Managerial Grades?
+   OPTIONS: 1) 640  2) 680  3) 730  4) 660
+   ANSWER: (3) 730
+   WHY: Managerial total = 1300 − 540 = 760; minus 30 women = 730 men.
+
+[NUMERIC] (2021–2023) How many people does the corporation employ?
+   OPTIONS: 1) 16250  2) 14950  3) 13650  4) 12650
+   ANSWER: (1) 16250
+   WHY: 8% of workforce = 1300, so workforce = 1300/0.08 = 16250.
+
+[NUMERIC] (2021–2023) What percentage of women in Professional Grades is in Legal and HR combined?
+   OPTIONS: 1) 50%  2) 45%  3) 33%  4) 30%
+   ANSWER: (1) 50%
+   WHY: Legal + HR = 30 + 15 = 45 out of 90 professional women = 50%.
+
+[NUMERIC] (2021–2023) The number of employees who got promoted from the HR department is approximately ____% of the number of employees working in the department.
+   OPTIONS: 1) 36.18  2) 30.56  3) 47.22  4) 28.16
+   ANSWER: (2) 30.56
+   WHY: HR promoted = 11% × 600 = 66; HR employees = 12% × 1800 = 216. 66/216 × 100 ≈ 30.56%.
+
+[NUMERIC] (2021–2023) The total number of employees who got promoted from all the departments together is approximately ___% of the total number of employees working in all the departments together.
+   OPTIONS: 1) 56  2) 21  3) 45  4) 33
+   ANSWER: (4) 33
+   WHY: 600/1800 × 100 = 33.3% ≈ 33.
+
+[NUMERIC] (2021–2023) The total number of female employees working in the production and marketing departments together is?
+   OPTIONS: 1) 234  2) 406  3) 291  4) 486
+   ANSWER: (3) 291
+   WHY: Production: 630 total − 510 male = 120 female. Marketing: 324 − 153 = 171 female. Total = 291.
+
+[NUMERIC] (2021–2023) If half of the number of employees who got promoted from the IT department were males, then the approximate percentage of males who got promoted from the IT department was __?
+   OPTIONS: 1) 61%  2) 29%  3) 54%  4) 38%
+   ANSWER: (4) 38%
+   WHY: IT promoted = 26% × 600 = 156; males promoted = 78. IT males = 20% × 1020 = 204. 78/204 × 100 ≈ 38%.
+
+[NUMERIC] (2021–2023) How many females work in the accounts department?
+   OPTIONS: 1) 309  2) 296  3) 283  4) 312
+   ANSWER: (1) 309
+   WHY: Accounts = 20% × 1800 = 360; males = 5% × 1020 = 51. Females = 360 − 51 = 309.
+
+[NUMERIC] (2021–2023) What is the percentage of vacant seats?
+   OPTIONS: 1) 17.66  2) 15.66  3) 14.22  4) 16.67
+   ANSWER: (4) 16.67
+   WHY: Seats = 3000. Admitted = 400 + 350 + 850 + 900 = 2500. Vacant = 500 → 500/3000 × 100 = 16.67%.
+
+[NUMERIC] (2021–2023) What is the ratio of students admitted to science stream and engineering stream?
+   OPTIONS: 1) 9 : 4  2) 7 : 4  3) 11 : 5  4) 9 : 5
+   ANSWER: (1) 9 : 4
+   WHY: Science 900 : Engineering 400 = 9 : 4.
+
+[NUMERIC] (2021–2023) What is the percentage of students admitted to medical stream among the total number of admissions of the college?
+   OPTIONS: 1) 13%  2) 15%  3) 14%  4) 16%
+   ANSWER: (3) 14%
+   WHY: Medical = 350 of 2500 admissions = 14%. (Use admissions, not seats.)
+
+[NUMERIC] (2021–2023) Cost of production of item I by company F is what percent (%) of the cost of production of item II by company D?
+   OPTIONS: 1) 16%  2) 66.67%  3) 33.33%  4) 20%
+   ANSWER: (4) 20%
+   WHY: F = 5% × 25 = 1.25 cr; Item I = 1/5 × 1.25 = 0.25 cr. D = 8% × 25 = 2 cr; Item II = 5/8 × 2 = 1.25 cr. 0.25/1.25 × 100 = 20%. Note: the book's printed key says (1) 16%; by calculation the answer is (4) 20%.
+
+[NUMERIC] (2021–2023) What is the total profit earned by company G for items I and II together?
+   OPTIONS: 1) 78 lakhs  2) 1.62 crores  3) 7.8 crores  4) 16.2 lakhs
+   ANSWER: (1) 78 lakhs
+   WHY: G = 12% × 25 = 3 cr, split 1 : 2 → Item I 1 cr, Item II 2 cr. Profit = 30% × 1 + 24% × 2 = 0.30 + 0.48 = 0.78 cr = 78 lakh.
+
+[NUMERIC] (2021–2023) What is the ratio of the cost of production of item I by company A to the cost of production of item I by company D?
+   OPTIONS: 1) 3:5  2) 2:1  3) 3:1  4) 2:3
+   ANSWER: (2) 2:1
+   WHY: A = 3.75 cr; Item I = 2/5 × 3.75 = 1.5 cr. D = 2 cr; Item I = 3/8 × 2 = 0.75 cr. 1.5 : 0.75 = 2 : 1.
+
+[NUMERIC] (2021–2023) What is the total cost of production of item II by companies B and C together?
+   OPTIONS: 1) 2.2 crores  2) 2.6 crores  3) 3.2 crores  4) 3.6 crores
+   ANSWER: (1) 2.2 crores
+   WHY: B = 2.75 cr; Item II = 2/5 × 2.75 = 1.1 cr. C = 5.5 cr; Item II = 1/5 × 5.5 = 1.1 cr. Total = 2.2 cr.
+
+[NUMERIC] (2021–2023) What is the approximate percentage (%) of boys in the school?
+   OPTIONS: 1) 42%  2) 28%  3) 34%  4) 50%
+   ANSWER: (1) 42%
+   WHY: Boys = 3000 − 1750 = 1250; 1250/3000 × 100 ≈ 41.67% ≈ 42%.
+
+[NUMERIC] (2021–2023) How many boys are enrolled in Singing and Handicraft taken together?
+   OPTIONS: 1) 485  2) 505  3) 420  4) 585
+   ANSWER: (2) 505
+   WHY: Students: Singing 630 + Handicraft 750 = 1380. Girls: 490 + 385 = 875. Boys = 1380 − 875 = 505.
+
+[NUMERIC] (2021–2023) What is the total number of girls enrolled in Swimming and Drawing taken together?
+   OPTIONS: 1) 505  2) 515  3) 525  4) 535
+   ANSWER: (3) 525
+   WHY: (14% + 16%) × 1750 = 30% × 1750 = 525.
+
+[NUMERIC] (2021–2023) The number of girls enrolled in Dancing forms what percent (%) of the total number of students in the school? (Round-off to two digits)
+   OPTIONS: 1) 9.32%  2) 11.67%  3) 10.67%  4) 14.67%
+   ANSWER: (2) 11.67%
+   WHY: Girls in Dancing = 20% × 1750 = 350; 350/3000 × 100 ≈ 11.67%.
+
+[NUMERIC] (2021–2023) What is the ratio of the number of girls enrolled in Swimming to the number of boys enrolled in Swimming?
+   OPTIONS: 1) 59 : 49  2) 23 : 29  3) 33 : 43  4) 49 : 47
+   ANSWER: (4) 49 : 47
+   WHY: Swimming = 16% × 3000 = 480; girls = 14% × 1750 = 245; boys = 235. 245 : 235 = 49 : 47.
+
+[NUMERIC] (2021–2023) What is the ratio of average of oil imports from Iraq to that from Venezuela for all the years together?
+   OPTIONS: 1) 14 : 29  2) 29 : 14  3) 39 : 23  4) 23 : 39
+   ANSWER: (2) 29 : 14
+   WHY: Iraq total = 87 (avg 17.4); Venezuela total = 42 (avg 8.4). 17.4 : 8.4 = 174 : 84 = 29 : 14. (Same years, so the ratio of totals 87 : 42 gives the same answer.)
+
+[NUMERIC] (2021–2023) In which of the following years the percentage increase/decrease in oil import from Nigeria over its previous year is the maximum?
+   OPTIONS: 1) 2016  2) 2018  3) 2017  4) 2019
+   ANSWER: (3) 2017
+   WHY: Nigeria: 2016 −9.5%, 2017 +25.7% (10.5→13.2), 2018 +20.5%, 2019 −10.7%. Largest change = 2017.
+
+[NUMERIC] (2021–2023) What is the approximate percentage of oil import from Iran in the year 2017 with respect to the total oil import from Iran in all the years together?
+   OPTIONS: 1) 20%  2) 23%  3) 21%  4) 25%
+   ANSWER: (3) 21%
+   WHY: Iran total = 20.5+21.8+21.2+18.5+17.5 = 99.5. 21.2/99.5 × 100 ≈ 21.3% ≈ 21%.
+
+[NUMERIC] (2021–2023) What is the approximate average of percentage increase or decrease in oil import from Iran over its previous year for the given period?
+   OPTIONS: 1) 4%  2) 5%  3) 15%  4) 21%
+   ANSWER: (1) 4%
+   WHY: Yearly changes for Iran: +6.3%, −2.8%, −12.7%, −5.4%. Average = −14.6/4 ≈ −3.6%, i.e. about a 4% average decrease.
+
+[NUMERIC] (2021–2023) If P and Q are the average oil import from all the countries in the year 2019 and 2017 respectively, then P-Q is approximately equal to:
+   OPTIONS: 1) 3.43 million tonnes  2) 3.34 million tonnes  3) 2.43 million tonnes  4) 2.34 million tonnes
+   ANSWER: (1) 3.43 million tonnes
+   WHY: 2019 total = 116.3 → P ≈ 19.38. 2017 total = 95.7 → Q = 15.95. P − Q = 20.6/6 ≈ 3.43 million tonnes.
+
+[NUMERIC] (2021–2023) If the expenditure of company B in the year 2013 was ₹17 lakhs, then what was its income in that year?
+   OPTIONS: 1) 22.95 lakhs  2) 23.15 lakhs  3) 24.50 lakhs  4) 25.65 lakhs
+   ANSWER: (1) 22.95 lakhs
+   WHY: Income = 17 × 1.35 = 22.95 lakh.
+
+[NUMERIC] (2021–2023) If the income of company A in the year 2017 is ₹26 lakhs, then what is the expenditure of company A in that year?
+   OPTIONS: 1) 33.8 lakhs  2) 22.5 lakhs  3) 21.6 lakhs  4) 20.0 lakhs
+   ANSWER: (4) 20.0 lakhs
+   WHY: Income = Expenditure × 1.30, so Expenditure = 26/1.3 = 20 lakh. (33.8 is the trap of multiplying instead of dividing.)
+
+[NUMERIC] (2021–2023) In which year is the ratio of income to expenditure of company A the maximum?
+   OPTIONS: 1) 2013  2) 2017  3) 2015  4) 2018
+   ANSWER: (3) 2015
+   WHY: Income/Expenditure = 1 + profit%. It is highest when profit % is highest: A earns 40% in 2015 (ratio 1.40).
+
+[NUMERIC] (2021–2023) If the expenditure of company A in the year 2013 and company B in the year 2018 are the same, and the income of company B in the year 2018 is ₹77 lakhs, then what is the income of company A in the year 2013?
+   OPTIONS: 1) 55 lakhs  2) 66 lakhs  3) 56 lakhs  4) 64 lakhs
+   ANSWER: (2) 66 lakhs
+   WHY: B 2018: E = 77/1.40 = 55 lakh. A 2013 income = 55 × 1.20 = 66 lakh. (55 is the expenditure, not the answer.)
+
+[NUMERIC] (2021–2023) What is the average percentage profit earned by company B during the period 2013 to 2018?
+   OPTIONS: 1) 35%  2) 42%  3) 37.5%  4) 39.17%
+   ANSWER: (3) 37.5%
+   WHY: (35 + 30 + 50 + 40 + 30 + 40)/6 = 225/6 = 37.5%.
+
+[NUMERIC] (2021–2023) If the income of company ABC in 2013 and that in 2015 were equal and the amount invested (Expenditure) in 2013 was Rs. 8,00,000, what was the amount invested (Expenditure) in 2015?
+   OPTIONS: 1) 7,50,000  2) 9,00,000  3) 10,50,000  4) 12,00,000
+   ANSWER: (1) 7,50,000
+   WHY: Income 2013 = 8,00,000 × 1.50 = 12,00,000. In 2015 the same income at 60% profit: E = 12,00,000/1.60 = 7,50,000. Higher profit % needs less investment for the same income.
+
+[NUMERIC] (2021–2023) If the amount of profit earned by company XYZ in 2012 was Rs. 9 lakh, what was the total investment (Expenditure)?
+   OPTIONS: 1) 12,00,000  2) 15,00,000  3) 16,00,000  4) 18,00,000
+   ANSWER: (2) 15,00,000
+   WHY: XYZ 2012 profit = 60% of expenditure. E = 9,00,000/0.60 = 15,00,000.
+
+[NUMERIC] (2021–2023) If each of the companies ABC and XYZ invested Rs. 20 lakh in 2014, what was the average profit earned by the two companies?
+   OPTIONS: 1) Rs. 8 lakh  2) Rs. 10 lakh  3) Rs. 9 lakh  4) Rs. 12 lakh
+   ANSWER: (3) Rs. 9 lakh
+   WHY: 2014: ABC 40% of 20 = 8 lakh; XYZ 50% of 20 = 10 lakh. Average = 9 lakh.
+
+[NUMERIC] (2021–2023) If the amounts invested by the two companies in 2015 were equal, what was the ratio of the total income of company ABC to that of company XYZ in 2015?
+   OPTIONS: 1) 5 : 6  2) 6 : 5  3) 15 : 16  4) 16 : 15
+   ANSWER: (4) 16 : 15
+   WHY: Same investment E: ABC income = 1.60E, XYZ income = 1.50E. Ratio = 16 : 15.
+
+[NUMERIC] (2021–2023) In the year 2015, the % of candidates who passed in State X and Y taken together was nearly:
+   OPTIONS: 1) 10%  2) 25%  3) 50%  4) 66%
+   ANSWER: (2) 25%
+   WHY: 2015: passed 215 + 228 = 443 out of 930 + 900 = 1830 appeared. 443/1830 ≈ 24.2% ≈ 25%.
+
+[NUMERIC] (2021–2023) In State X, the overall pass % during the period 2010 - 2015 was nearly:
+   OPTIONS: 1) 5%  2) 40%  3) 20%  4) 50%
+   ANSWER: (3) 20%
+   WHY: State X: passed 1120, appeared 5210. 1120/5210 ≈ 21.5%, nearest option 20%.
+
+[NUMERIC] (2021–2023) What is the percentage (%) of students from States other than X and Y in the class?
+   OPTIONS: 1) 10%  2) 20%  3) 30%  4) 50%
+   ANSWER: (4) 50%
+   WHY: Others = 1000 − (200 + 300) = 500, i.e. 50% of the class.
+
+[NUMERIC] (2021–2023) Suppose that 40% of the students in the class are female students. The number of female students from State X is 50 while the number of female students from State Y is 180. What is the number of female students from other states in the class?
+   OPTIONS: 1) 170  2) 150  3) 130  4) 100
+   ANSWER: (1) 170
+   WHY: Females = 40% × 1000 = 400. Others = 400 − (50 + 180) = 170.
+
+[DIRECT] (Jun 2025) Number of boys who passed in the examination is more than 300 in the year 2023 as well as in 2024 in only ______ schools.
+   OPTIONS: 1) two  2) three  3) four  4) five
+   ANSWER: (1) two
+   WHY: Boys 2023: A 270, B 348, C 286, D 288, E 276, F 325. Boys 2024: A 308, B 384, C 308, D 416, E 378, F 480. Above 300 in BOTH years: only B and F → two schools.
+
+[DIRECT] (Dec 2025) Which program has the second highest percentage increase from 2021 to 2025 in the number of admitted students?
+   OPTIONS: 1) B.A.  2) B.Sc.  3) B.B.A.  4) B.Com.
+   ANSWER: (2) B.Sc.
+   WHY: Increase 2021→2025: B.A. 150→500 = 233%; B.Sc. 25→80 = 220%; B.Com 45→132 = 193%; BBA and BCA fell. Highest B.A., second highest B.Sc.
+
+[DIRECT] (2026) Which college has the least absolute number of female students with low income, assuming that every college has the same total number of students?
+   OPTIONS: 1) B  2) C  3) D  4) E
+   ANSWER: (4) E
+   WHY: Take 1000 students each. Females with low income: B 250 × 5/9 ≈ 139; C 240 × 2/3 = 160; D 190 × 2/5 = 76; E 150 × 2/5 = 60. Least = E.
+
+[DIRECT] (2026) Which college has the least absolute number of male students with low income, assuming that every college has an equal number of total students?
+   OPTIONS: 1) B  2) C  3) D  4) E
+   ANSWER: (2) C
+   WHY: Take 1000 students each. Males with low income: B 250 × 4/9 ≈ 111; C 240 × 1/3 = 80; D 190 × 3/5 = 114; E 150 × 3/5 = 90. Least = C.
+
+[DIRECT] (2026) Which college has the least percentage of students without low income?
+   OPTIONS: 1) A  2) B  3) C  4) D
+   ANSWER: (1) A
+   WHY: Without low income = 100% − low-income %: A 65%, B 75%, C 76%, D 81%. The college with the HIGHEST low-income share (A, 35%) has the least — 65%.
+
+[DIRECT] (2021–2023) In which stream the number of admitted students is highest?
+   OPTIONS: 1) Medical  2) Science  3) Arts  4) Engineering
+   ANSWER: (2) Science
+   WHY: Stream totals: Science 900, Arts 850, Engineering 400, Medical 350. Highest = Science.
+
+[DIRECT] (2021–2023) What is the average number of Arts students admitted to each college?
+   OPTIONS: 1) ~214  2) ~212  3) ~215  4) ~217
+   ANSWER: (2) ~212
+   WHY: Arts = 100 + 100 + 300 + 350 = 850; 850/4 = 212.5, taken as ~212 in the key.

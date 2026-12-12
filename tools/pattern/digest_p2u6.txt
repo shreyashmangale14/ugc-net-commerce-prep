@@ -1,0 +1,1506 @@
+UNIT p2u6 — 301 PYQs. Formats: {"ORDER":20,"DIRECT":179,"A-R":31,"MATCH":57,"MULTI-STATEMENT":3,"NUMERIC":6,"TWO-STATEMENT":5}
+
+[ORDER] (Dec 2025) Arrange the following steps of Selection Process in correct order : / A. Selection Tests / B. Reference and Background Analysis / C. Preliminary Interview / D. Employment Interview / E. Job Offer / Choose the correct answer from the options given below :
+   OPTIONS: 1) A, B, C, D, E  2) C, A, B, D, E  3) C, A, D, B, E  4) A, C, B, D, E
+   ANSWER: (3) C, A, D, B, E
+   WHY: Selection process: preliminary interview → selection tests → employment interview → reference & background check → (medical) → job offer. C, A, D, B, E.
+
+[ORDER] (Dec 2025) Arrange the following steps of Control Process in the correct order : / A. Measurement of Actual Performance / B. Establishment of Standards / C. Corrective action where required / D. Comparison of actual performance with the standards / Choose the correct answer from the options given below :
+   OPTIONS: 1) B, A, C, D  2) B, A, D, C  3) A, B, C, D  4) A, B, D, C
+   ANSWER: (2) B, A, D, C
+   WHY: Control process: establish standards → measure actual performance → compare with standards → take corrective action. B, A, D, C.
+
+[ORDER] (Dec 2025) Arrange the following types of motivating needs as identified by Maslow in ascending order : / A. Physiological Needs / B. Social Needs / C. Self-actualization Needs / D. Safety Needs / E. Esteem Needs / Choose the correct answer from the options given below :
+   OPTIONS: 1) A, D, B, C, E  2) A, D, B, E, C  3) A, B, D, E, C  4) A, B, C, D, E
+   ANSWER: (2) A, D, B, E, C
+   WHY: Maslow's hierarchy (bottom to top): Physiological → Safety → Social (belonging) → Esteem → Self-actualisation. A, D, B, E, C.
+
+[ORDER] (Jun 2025) Arrange the following human needs as per Maslow's Hierarchy of needs. / A. Social Needs / B. Safety Needs / C. Esteem Needs / D. Physiological Needs / E. Self-actualisation Needs / Choose the correct answer from the options given below:
+   OPTIONS: 1) D, B, A, C, E  2) A, B, C, D, E  3) B, D, C, E, A  4) D, A, B, C, E
+   ANSWER: (1) D, B, A, C, E
+   WHY: Maslow (bottom → top): Physiological → Safety → Social → Esteem → Self-actualisation. D, B, A, C, E.
+
+[ORDER] (Jun 2024) Arrange the following content theories of work motivation in the increasing order of their development - / A. Herzberg-motivation and hygiene factors / B. Alderfer ERG Needs / C. Maslow-Hierarchy of Needs / D. Scientific Management / E. Human Relations / Choose the correct answer from the options given below:
+   OPTIONS: 1) D, C, E, A, B  2) D, E, C, A, B  3) B, C, A, D, E  4) D, E, A, C, B
+   ANSWER: (2) D, E, C, A, B
+   WHY: Chronology: Scientific management (Taylor, 1911) → Human relations (Hawthorne, 1924–32) → Maslow (1943) → Herzberg (1959) → Alderfer ERG (1969). D, E, C, A, B.
+
+[ORDER] (Dec 2023) Arrange the following group member's behaviour outcomes in a sequence as per the successive stages of group building process. / a. Eager, Anxious, gather data about similarities and differences among members and keep things simple / b. Upset and Depressed / c. Less dissatisfied and a feeling of belongings to the group / d. Confront the differences, feel angry or frustrated, lot of competition and hostilities. / e. Inter dependence in personal relations, tendency to get involved in and problem solving / Choose the correct answer from the option given below: Codes
+   OPTIONS: 1) A, D, C, E, B  2) A, B, C, D, E  3) E, C, D, B, A  4) B, C. E, A, D
+   ANSWER: (1) A, D, C, E, B
+   WHY: Tuckman: Forming (eager, anxious) → Storming (confront differences, anger) → Norming (less dissatisfied, belonging) → Performing (interdependence, problem solving) → Adjourning (upset, depressed). A, D, C, E, B.
+
+[ORDER] (Jun 2023) As suggested by Collins, arrange the following leadership levels in sequentially higher order. / a) The leader is a competent manager / b) The leader is an executive / c) The leader is a highly capable individual / d) The leader is an effective leader / e) The leader is a contributing team member. / Choose the correct answer from the options given below:
+   OPTIONS: 1) b, c, d, a, e  2) c, e, a, d, b  3) c, a, e, d, b  4) c, e, a, b, d
+   ANSWER: (2) c, e, a, d, b
+   WHY: Jim Collins' Level 5 hierarchy: Level 1 highly capable individual → 2 contributing team member → 3 competent manager → 4 effective leader → 5 executive. c, e, a, d, b.
+
+[ORDER] (Dec 2019) What is the typical sequence in which the following selection devices are used by the company? / (a) Reference checks / (b) Physical examination / (c) Application Blank / (d) Hire / (e) Conditional Offers (f) More interviews (g) Screening interviews (h) Tests Choose your answer from the following options:
+   OPTIONS: 1) c→ g→ h→ f→ a → e→ b→ d  2) d→ g→ f→ h→ a→ e→ b→ c  3) c→ h→ g→ a→ f→ e→ b→ d  4) d→ g→ h→ f→ a→ e→ b→ d
+   ANSWER: (1) c→ g→ h→ f→ a → e→ b→ d
+   WHY: Typical selection sequence (Dessler): application blank → screening interview → tests → more interviews → reference checks → conditional offer → physical examination → hire.
+
+[ORDER] (Dec 2024) Arrange the following stages of the conflict process in the proper sequence: / (A) Outcomes / (B) Potential opposition or incompatibility / (C) Behavior / (D) Cognition and personalization / (E) Intentions Select the correct answer using the codes given below.
+   OPTIONS: 1) D, B, E, C, A  2) B, D, E, C, A  3) A, B, E, D, C  4) D, C, B, E, A
+   ANSWER: (2) B, D, E, C, A
+   WHY: Robbins' conflict process: potential opposition/incompatibility → cognition & personalisation → intentions → behaviour → outcomes. B, D, E, C, A.
+
+[ORDER] (Dec 2024) Arrange the organizational aspect of employees' need hierarchy in increasing order. / A. Cohesive and supportive co-workers / B. Work place conditions / C. Work safety / D. Responsibilities / E. Job Challenge / Choose the correct answer from the options given below:
+   OPTIONS: 1) C, B, D, A, E  2) B, C, A, D, E  3) A, C, B, E, D  4) B, A, C, D, E
+   ANSWER: (2) B, C, A, D, E
+   WHY: Organisational version of Maslow: physiological → workplace conditions; safety → work safety; social → supportive co-workers; esteem → responsibilities; self-actualisation → job challenge. B, C, A, D, E.
+
+[ORDER] (Jun 2026) Arrange the four steps of behaviour modelling training in the organisation in ascending order : / A. Transfer of training / B. Social reinforcement / C. Role-playing / D. Modelling / Choose the correct answer from the options given below:
+   OPTIONS: 1) D, C, B, A  2) A, C, D, B  3) D, B, C, A  4) A, D, C, B
+   ANSWER: (1) D, C, B, A
+   WHY: Behaviour modelling training runs D, C, B, A. Modelling: trainees watch a model do the task the right way. Role-playing: they practise it. Social reinforcement: the trainer and group give feedback and praise. Transfer of training: they use the skill on the job
+
+[ORDER] (Jun 2026) Arrange the following stages of Group Development in ascending order - / A. Storming / B. Adjourning / C. Norming / D. Performing / E. Forming / Choose the correct answer from the options given below:
+   OPTIONS: 1) E, A, C, D, B  2) E, B, C, D, A  3) E, D, C, A, B  4) A, E, D, C, B
+   ANSWER: (1) E, A, C, D, B
+   WHY: Tuckman's stages run E, A, C, D, B. Forming: members get to know each other. Storming: conflicts come up. Norming: rules and cohesion develop. Performing: the group works on the task. Adjourning: the group breaks up once the work is done (added in 1977).
+
+[ORDER] (Dec 2018) Arrange the following stages of staffing in correct sequence. / (i) Performance appraisal / (ii) Recruitment / (iii) Transfers / (iv) Selection / (v) Induction and orientation
+   OPTIONS: 1) (iv), (ii), (v), (iii), (i)  2) (i), (ii), (iv), (v), (iii)  3) (ii), (iv), (v), (i), (iii)  4) (ii), (i), (iv), (v), (iii)
+   ANSWER: (3) (ii), (iv), (v), (i), (iii)
+   WHY: First you attract candidates (recruitment), then choose among them (selection), then settle them in (induction). Later you appraise their performance, and transfers or promotions follow from the appraisal.
+
+[ORDER] (Dec 2018) According to Donald Kirkpatrick, training programmes can be evaluated at four levels. Indicate the correct sequence. / (i) Result / (ii) Reaction / (iii) Learning / (iv) Behaviour
+   OPTIONS: 1) (iv), (iii), (ii), (i)  2) (i), (ii), (iii), (iv)  3) (ii), (iii), (iv), (i)  4) (iii), (iv), (i), (ii)
+   ANSWER: (3) (ii), (iii), (iv), (i)
+   WHY: Kirkpatrick's four levels are: 1 Reaction (did trainees like it), 2 Learning (did they gain knowledge or skill), 3 Behaviour (do they use it on the job) and 4 Results (business impact).
+
+[ORDER] (Jan 2017 · Paper III) Put the following steps of the strategic management process in correct sequence: / a. Scanning and evaluation of business environment / b. Formulating strategies / c. Implementation of corporate strategy / d. Deciding about the mission of the organisation / e. Setting corporate level objectives
+   OPTIONS: 1) a, b, c, d, e  2) d, a, b, c, e  3) d, a, e, c, b  4) d, a, e, b, c
+   ANSWER: (4) d, a, e, b, c
+   WHY: Mission first, then scan the environment, set objectives, form strategy and finally implement it: d → a → e → b → c.
+
+[ORDER] (Jan 2017 · Paper III) Find the correct sequence of the planning function: / a. Diagnosis of opportunity / b. Establishing objectives / c. Identifying and comparing alternatives / d. Formulating derivative plans / e. Choosing an alternative
+   OPTIONS: 1) a, c, b, e, d  2) b, e, a, c, d  3) a, b, c, e, d  4) a, b, c, d, e
+   ANSWER: (3) a, b, c, e, d
+   WHY: Koontz's planning steps: spot the opportunity, set objectives, find and evaluate alternatives, choose one, then make supporting (derivative) plans.
+
+[ORDER] (Jul 2016 · Paper III) Arrange the following steps of developing Behaviourally Anchored Rating Scales (BARS) in the right sequence: / (a) Develop performance dimensions / (b) Generate critical incidents / (c) Scale the incidents / (d) Reallocate the incidents / (e) Develop the final instrument
+   OPTIONS: 1) (a), (b), (c), (d), (e)  2) (b), (a), (d), (c), (e)  3) (a), (b), (d), (c), (e)  4) (a), (c), (b), (d), (e)
+   ANSWER: (2) (b), (a), (d), (c), (e)
+   WHY: Following Dessler: first collect critical incidents, group them into performance dimensions, have another group reallocate (retranslate) the incidents, then scale them, and finally build the instrument.
+
+[ORDER] (Jun 2014 · Paper III) An MBO programme usually involves the following steps: 1. Establishing unit's objectives 2. Establishing organisational goals 3. Negotiating or agreeing 4. Reviewing the performance 5. Creating action plans Indicate the correct sequence of the above steps.
+   OPTIONS: 1) 1, 2, 3, 4, 5  2) 2, 1, 3, 5, 4  3) 2, 3, 1, 4, 5  4) 5, 4, 3, 2, 1
+   ANSWER: (2) 2, 1, 3, 5, 4
+   WHY: MBO flows top-down then back up: set organisational goals (2), derive unit objectives (1), agree individual targets with subordinates (3), make action plans (5), and finally review performance (4).
+
+[ORDER] (Nov 2017 · Paper III) Put the following steps of discrete selection process in correct sequence: / (a) Preliminary interview / (b) Completion of application blank / (c) Background investigation / (d) Physical examination / (e) Employment tests (f) Comprehensive interview (g) Final employment decision
+   OPTIONS: 1) (b), (a), (c), (d), (e), (f), (g)  2) (b), (a), (e), (f), (c), (d), (g)  3) (a), (b), (e), (f), (c), (d), (g)  4) (a), (b), (d), (c), (e), (f), (g)
+   ANSWER: (3) (a), (b), (e), (f), (c), (d), (g)
+   WHY: A preliminary interview screens out obviously unsuitable candidates, who then fill the application blank, take tests and a comprehensive interview. References and background are checked, then the medical, and finally the hiring decision is made.
+
+[ORDER] (Nov 2017 · Paper III) Statement (I): Selection of wrong criteria during performance appraisal can result in serious dysfunctional consequences. Statement (II): Generally the evaluator becomes more critical about performance evaluation technique rather than which criteria need to be evaluated.
+   OPTIONS: 1) Both the statements are correct.  2) Both the statements are incorrect.  3) Statement-I is correct while statement-II is incorrect.  4) Statement-I is incorrect while statement-II is correct.
+   ANSWER: (1) Both the statements are correct.
+   WHY: Wrong criteria reward the wrong behaviour, causing dysfunctional results. In practice evaluators often worry more about the technique than about choosing the right criteria. Both are accepted.
+
+[MATCH] (Dec 2025) Match List - I with List - II. / List - I / A. Managerial Grid / B. Hawthorne Experiments / C. Trait Theory / D. ERG Theory / List - II / I. Charles Bird / II. Alderfer / III. Blake and Mouton / IV. Elton Mayo / Choose the correct answer from the options given below :
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-III, B-IV, C-I, D-II  3) A-I, B-III, C-II, D-IV  4) A-III, B-IV, C-II, D-I
+   ANSWER: (2) A-III, B-IV, C-I, D-II
+   WHY: Managerial Grid → Blake & Mouton; Hawthorne experiments → Elton Mayo; Trait theory → Charles Bird (1940); ERG → Clayton Alderfer.
+
+[MATCH] (Jun 2025) Match the LIST-I with / LIST-II: / List–I (Job Related Terms) / A. Job enlargement / B. Job descriptions / C. Job specifications / D. Job enrichment / List–II (Explanation) / I. A list of jobs 'human requirements', i.e. the requisite education, skills, personality etc. / II. A list of job duties, responsibilities, reporting relationships, working conditions and supervisory responsibilities. / III. Assigning workers additional same level activities. / IV. Redesigning jobs in a way that increases the opportunities for the workers to experience feelings of responsibility, achievement, growth and recognition. Options:
+   OPTIONS: 1) A–III, B–II, C–I, D–IV  2) A–IV, B–II, C–I, D–III  3) A–III, B–I, C–II, D–IV  4) A–IV, B–II, C–III, D–I
+   ANSWER: (1) A–III, B–II, C–I, D–IV
+   WHY: Job enlargement = more tasks at the same level (horizontal, III); job description = duties & responsibilities (II); job specification = human requirements (I); job enrichment = more responsibility, growth, recognition (vertical, IV — Herzberg).
+
+[MATCH] (Jun 2024) Match the List-I with / List-II / LIST I (Personality Traits) / A. Conscientiousness / B. Agreeableness / C. Extraversion / D. Openness to experience / LIST II (Descriptive Characteristics) / I. Outgoing / II. Caring / III. Creative / IV. Dependable / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-III, B-II, C-I, D-IV  2) A-IV, B-II, C-III, D-I  3) A-IV, B-II, C-I, D-III  4) A-I, B-II, C-III, D-IV
+   ANSWER: (3) A-IV, B-II, C-I, D-III
+   WHY: Big Five (OCEAN): Conscientiousness → dependable; Agreeableness → caring; Extraversion → outgoing; Openness → creative/curious.
+
+[MATCH] (Jun 2024) Match the List-I with / List-II / LIST I (Macro Level Organizational Stressors) / A. Administrative Policies and Strategies / B. Organizational Structure and Design / C. Organizational Processes / D. Working Conditions / LIST II (Examples) / I. Crowded work area / II. Merit Pay Plans / III. No opportunity for advancement / IV. Lack of participation in decisions / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-II, B-III, C-IV, D-I  2) A-III, B-II, C-IV, D-I  3) A-II, B-IV, C-III, D-I  4) A-IV, B-I, C-II, D-III
+   ANSWER: (1) A-II, B-III, C-IV, D-I
+   WHY: Macro-level organisational stressors (Luthans): administrative policies (e.g., merit pay plans) → II; structure (no opportunity for advancement) → III; processes (lack of participation) → IV; working conditions (crowded work area) → I.
+
+[MATCH] (Dec 2023) Match List I with the / List II: / List I (Management Thinkers) / a. Kurt Lewin / b. Fred E Fiedler / c. Henri Fayol / d. David / c. McClelland / List II (Approach Dimensions) / i. Position power, Task structure, Leader member relations / ii. Authority and Responsibility, Unity of command, Scalar chain / iii. Power, Affiliation, Achievement / iv. Unfreezing, Moving, Refreezing / Choose the correct answer from the option given below:
+   OPTIONS: 1) a-i, b-ii, c-iii, d-iv  2) a-iv, b-i, c-ii, d-iii  3) a-iv, b-iii, c-i, d-ii  4) a-ii, b-iv, c-iii, d-i
+   ANSWER: (2) a-iv, b-i, c-ii, d-iii
+   WHY: Kurt Lewin → unfreezing–moving–refreezing; Fiedler → position power, task structure, leader–member relations; Fayol → authority & responsibility, unity of command, scalar chain; McClelland → needs for power, affiliation, achievement.
+
+[MATCH] (Jun 2023) Match List I with List II. / List I (Motive of human behavior in organizations) A) Achievement B) Control C) Extension D) Dependency / List II (Characteristic) I) Concern for others II) Concern for self-development III) Concern for excellence IV) Concern for orderliness / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-III, B-IV, C-II, D-I  2) A-IV, B-III. C-II, D-I  3) A-II, B-IV, C-I, D-III  4) A-III, B-IV, C-I, D-II
+   ANSWER: (4) A-III, B-IV, C-I, D-II
+   WHY: Udai Pareek's motives: achievement → concern for excellence; control → orderliness; extension → concern for others; dependency → concern for self-development (needs help of others).
+
+[MATCH] (Dec 2019) Match the ‘category of Compensation’ with ‘Compensation Plan’. / List I (Category of Compensation) / (a) Pay for time not worked / (b) Services and perquisites / (c) Protection Programme / (d) Incentive Pay / (e) Deferred Pay / List II (Compensation plan) / (i) Savings Plan / (ii) Stock Option / (iii) Pension / (iv) Sick Leave / (v) Low cost Meals Choose your answer from the following options:
+   OPTIONS: 1) (a)-(iii), (b)-(iv), (c)-(ii), (d)-(i), (e)-(v)  2) (a)-(iv), (b)-(v), (c)-(iii), (d)-(ii), (e)-(i)  3) (a)-(iv), (b)-(v), (c)-(i), (d)-(ii), (e)-(iii)  4) (a)-(iii), (b)-(v), (c)-(i), (d)-(iv), (e)-(ii)
+   ANSWER: (2) (a)-(iv), (b)-(v), (c)-(iii), (d)-(ii), (e)-(i)
+   WHY: Pay for time not worked → sick leave; services & perquisites → low-cost meals; protection programmes → pension; incentive pay → stock options; deferred pay → savings plan.
+
+[MATCH] (Dec 2024) Match the LIST-I with / LIST-II: / LIST-I (Personality Type) / A. Social / B. Conventional / C. Investigative / D. Realistic / LIST-II (Congruent Occupation) / I. Mechanic / II. Mathematician / III. Corporate Manager / IV. Teacher / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-IV, B-III, C-II, D-I  2) A-III, B-IV, C-II, D-I  3) A-IV, B-II, C-III, D-I  4) A-II, B-IV, C-I, D-III
+   ANSWER: (1) A-IV, B-III, C-II, D-I
+   WHY: Holland's RIASEC: Social → teacher; Conventional → corporate manager/accountant; Investigative → mathematician/scientist; Realistic → mechanic.
+
+[MATCH] (Dec 2024) Match the LIST-I with / LIST-II / LIST-I (Conflict Handling intentions) / A. Competing / B. Collaborating / C. Accommodating / D. Compromising / LIST-II (Description) / I. A situation in which each party in a conflict desires to satisfy fully the concerns of all parties. / II. The willingness of one party in a conflict to place the negotiating partners interest above their own. / III. A situation in which each party to a conflict is willing to give up something to resolve the conflict. / IV. A desire to satisfy one’s interests regardless of the impact on the other party to the conflict. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-IV, C-II, D-III  2) A-IV, B-I, C-II, D-III  3) A-IV, B-I, C-III, D-II  4) A-IV, B-II, C-I, D-III
+   ANSWER: (3) A-IV, B-I, C-III, D-II
+   WHY: Official key: A-IV, B-I, C-III, D-II. Note: in Robbins' textbook, accommodating = placing the other's interest above one's own and compromising = each gives up something; the official key pairs them the other way round. Competing (IV) and collaborating (I) are
+
+[MATCH] (Jun 2026) Match the LIST-I with / LIST-II / LIST-I / A. Theory of Bureaucracy / B. Core Competency / C. Scientific Management / D. Hawthorne Experiment / LIST-II / I. Elton Mayo / II. C.K. Prahalad and Gary Hamel / III. Max Weber / IV. Frederick W. Taylor / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-III, B-II, C-IV, D-I  2) A-III, B-I, C-IV, D-II  3) A-I, B-II, C-III, D-IV  4) A-IV, B-III, C-II, D-I
+   ANSWER: (1) A-III, B-II, C-IV, D-I
+   WHY: A-III: Max Weber gave the theory of bureaucracy (rules, hierarchy, impersonality). B-II: Prahalad and Hamel (1990) gave the idea of core competence. C-IV: F.W. Taylor is the father of Scientific Management. D-I: Elton Mayo led the Hawthorne experiments, which 
+
+[MATCH] (Dec 2014 · Paper II) Match / List-I (Work) with / List-II (Author): / List I: / (a) Getting Effective Leadership in the Industrial Organization | / (b) The Nature of Leadership, Organization and Management | / (c) Industrial Management | / (d) Personnel Management / List II: / (i) Dale Yoder | / (ii) Alford and Beatty | / (iii) Douglas McGregor | / (iv) Chester / I. Barnard
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iii, b–iv, c–ii, d–i  3) a–iii, b–iv, c–i, d–ii  4) a–iv, b–iii, c–ii, d–i
+   ANSWER: (2) a–iii, b–iv, c–ii, d–i
+   WHY: McGregor wrote 'Getting Effective Leadership in the Industrial Organization' (a–iii). Barnard wrote on the nature of leadership and organisation (b–iv). Alford and Beatty wrote on industrial management (c–ii), and Dale Yoder is the classic author on personnel 
+
+[MATCH] (Dec 2014 · Paper II) Match / List-I (Trade union) with / List-II (Political affiliation): / List I: / (a) AITUC | / (b) BMS | / (c) INTUC | / (d) CITU / List II: / (i) Indian National Congress | / (ii) Socialists | / (iii) Rashtriya Swayamsevak Sangh | / (iv) Communist Party of India
+   OPTIONS: 1) a–iv, b–iii, c–ii, d–i  2) a–iv, b–i, c–ii, d–iii  3) a–iv, b–iii, c–i, d–ii  4) a–iv, b–i, c–iii, d–ii
+   ANSWER: (3) a–iv, b–iii, c–i, d–ii
+   WHY: AITUC is linked to the CPI (a–iv), BMS to the RSS (b–iii) and INTUC to the Congress (c–i). That leaves CITU with 'socialists' (d–ii). Strictly, CITU belongs to the CPI(M), and HMS is the socialist union, but option C is the only consistent code.
+
+[MATCH] (Dec 2014 · Paper III) Match / List-I (Purpose) with / List-II (Taylor's functional foreman): / List I: / (a) To check the quality of work | / (b) To see that work is completed in time | / (c) To check absenteeism of workers | / (d) To issue instructions regarding methods of work / List II: / (i) Speed boss | / (ii) Inspector | / (iii) Instruction card clerk | / (iv) Shop disciplinarian
+   OPTIONS: 1) a–iii, b–ii, c–i, d–iv  2) a–ii, b–i, c–iv, d–iii  3) a–ii, b–i, c–iii, d–iv  4) a–iv, b–iii, c–i, d–ii
+   ANSWER: (2) a–ii, b–i, c–iv, d–iii
+   WHY: Under Taylor's functional foremanship, the inspector checks quality (a–ii) and the speed boss keeps work on time (b–i). The shop disciplinarian deals with absence and discipline (c–iv), and the instruction card clerk issues method instructions (d–iii).
+
+[MATCH] (Dec 2014 · Paper III) Match List-I with / List-II: / List I: / (a) Commentry-Fourchambault | / (b) Midvale Steel Works | / (c) Chorlton Twist Company | / (d) Crédit Mobilier / List II: / (i) F.W. Taylor | / (ii) Claude Henri Saint-Simon | / (iii) Henri Fayol | / (iv) Robert Owen
+   OPTIONS: 1) a–iii, b–ii, c–iv, d–i  2) a–i, b–ii, c–iii, d–iv  3) a–iii, b–i, c–ii, d–iv  4) a–iii, b–i, c–iv, d–ii
+   ANSWER: (4) a–iii, b–i, c–iv, d–ii
+   WHY: Fayol ran the Commentry-Fourchambault mining company (a–iii), and Taylor did his experiments at Midvale Steel (b–i). Robert Owen managed the Chorlton Twist Company mills (c–iv). Crédit Mobilier was a Saint-Simonian bank (d–ii).
+
+[MATCH] (Dec 2014 · Paper III) Match List-I with / List-II: / List I: / (a) Grievances | / (b) Impact of technology | / (c) Adjustment to technology | / (d) Morale improvement / List II: / (i) Profit sharing | / (ii) Effective planning | / (iii) Index of low morale | / (iv) Changes in occupation
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iv, b–iii, c–ii, d–i  3) a–iii, b–ii, c–iv, d–i  4) a–iii, b–iv, c–ii, d–i
+   ANSWER: (4) a–iii, b–iv, c–ii, d–i
+   WHY: Frequent grievances signal low morale (a–iii), and new technology changes the occupation structure (b–iv). Adjusting to technology needs effective planning (c–ii), and profit sharing is a way to improve morale (d–i).
+
+[MATCH] (Dec 2015 · Paper II) Match the following: (Book): / (a) Functions of the Executive | / (b) On the Economy of Machinery and Manufactures | / (c) The Effective Executive | / (d) General and Industrial Administration (Author): / (i) Charles Babbage | / (ii) Henri Fayol | / (iii) Chester Barnard | / (iv) Peter Drucker
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iii, b–i, c–iv, d–ii  3) a–iv, b–iii, c–i, d–ii  4) a–iii, b–iv, c–i, d–ii
+   ANSWER: (2) a–iii, b–i, c–iv, d–ii
+   WHY: The Functions of the Executive (1938) is by Chester Barnard. On the Economy of Machinery and Manufactures (1832) is by Charles Babbage. The Effective Executive (1967) is by Peter Drucker. General and Industrial Administration is by Henri Fayol.
+
+[MATCH] (Dec 2015 · Paper II) Match the methods of performance appraisal given in List-I with the explanations given in the / List-II: / List-I: / (a) Behaviourally Anchored Rating Scale (BARS) | / (b) Management By Objectives (MBO) | / (c) Critical incident method | / (d) Behaviour observation scale / List-II: / (i) Evaluator keeps a log of critical incidents to evaluate performance | / (ii) Evaluator indicates on a scale how often the appraisee was actually observed engaging in the specific behaviours already identified | / (iii) Evaluator rates on the scale described in the form of critical incidents | / (iv) Systematic and organized approach that allows management to focus on achievable goals
+   OPTIONS: 1) a–ii, b–iv, c–i, d–iii  2) a–i, b–iv, c–ii, d–iii  3) a–iii, b–iv, c–i, d–ii  4) a–ii, b–i, c–iv, d–iii
+   ANSWER: (3) a–iii, b–iv, c–i, d–ii
+   WHY: BARS uses scale points described as critical incidents (iii). MBO focuses on agreed, achievable goals (iv). The critical incident method keeps a log of key events (i). BOS records how often the specific behaviours were observed (ii).
+
+[MATCH] (Dec 2015 · Paper II) Match the items of List-I with the items of / List-II: / List-I: / (a) Giri Approach | / (b) Industrial Sociology Approach | / (c) Gandhian Approach | / (d) Human Relations Approach / List-II: / (i) The utility of non-violence as the means of conflict resolution | / (ii) Organizations are made up of people and the success of management lies in its dealing with these people | / (iii) Voluntary negotiations between employers and employees are a means of settling disputes | / (iv) Investigating the underlying trends and patterns in the cause and effect of industrial disputes
+   OPTIONS: 1) a–ii, b–iii, c–i, d–iv  2) a–iii, b–iv, c–i, d–ii  3) a–i, b–iii, c–ii, d–iv  4) a–i, b–ii, c–iv, d–iii
+   ANSWER: (2) a–iii, b–iv, c–i, d–ii
+   WHY: V.V. Giri favoured voluntary collective bargaining over compulsory adjudication (iii). The sociological approach studies the social causes and patterns behind disputes (iv). Gandhi stressed non-violence and trusteeship (i). The human relations school says succ
+
+[MATCH] (Dec 2015 · Paper III) Match the items of List-I with / List-II according to 'The Harvard Framework' developed for HRM: / List-I: / (a) Stakeholder's interest | / (b) Situational factor | / (c) HRM policy choice | / (d) HR outcome | / (e) Long-term consequence / List-II: / (i) Work systems | / (ii) Cost-effectiveness | / (iii) Individual well-being | / (iv) Government | / (v) Business strategy
+   OPTIONS: 1) a–iv, b–i, c–ii, d–iii, e–v  2) a–v, b–iv, c–ii, d–i, e–iii  3) a–iv, b–v, c–i, d–ii, e–iii  4) a–i, b–v, c–ii, d–iii, e–iv
+   ANSWER: (3) a–iv, b–v, c–i, d–ii, e–iii
+   WHY: In the Harvard (Beer et al.) map: government is a stakeholder (iv), business strategy is a situational factor (v), and work systems are a policy choice (i). Cost-effectiveness is one of the 4 Cs of HR outcomes (ii), and individual well-being is a long-term con
+
+[MATCH] (Dec 2015 · Paper III) Match the items of List-I with the items of / List-II: / List-I (Job Analysis): / (a) Task | / (b) Element | / (c) Duty | / (d) Position | / (e) Job | (f) Occupation / List-II (Examples): / (i) Payroll processing | / (ii) Compensation policy administrator | / (iii) Compensation design manager | / (iv) Compensation specialist | / (v) Preparing forms | (vi) Signing pay-cheques
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv, e–v, f–vi  2) a–v, b–vi, c–i, d–ii, e–iii, f–iv  3) a–vi, b–v, c–iv, d–ii, e–iii, f–i  4) a–vi, b–i, c–ii, d–iii, e–iv, f–v
+   ANSWER: (2) a–v, b–vi, c–i, d–ii, e–iii, f–iv
+   WHY: From the smallest unit to the largest: an element is the smallest act (signing pay-cheques), a task is preparing forms, and a duty is payroll processing. A position is one person's post (compensation policy administrator), a job is the group of similar positio
+
+[MATCH] (Dec 2015 · Paper III) Match the items of List-I with the items of / List-II and select the correct code: / List-I: / (a) Pension scheme | / (b) Personal security | / (c) Financial assistance | / (d) Allowance / List-II: / (i) Health Care for family | / (ii) Severance Pay | / (iii) Provident Fund | / (iv) Transport Allowance
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iii, b–i, c–ii, d–iv  3) a–iii, b–ii, c–i, d–iv  4) a–i, b–iv, c–ii, d–iii
+   ANSWER: (2) a–iii, b–i, c–ii, d–iv
+   WHY: In the printed key: provident fund is a pension or retirement scheme (iii), family health care gives personal security (i), severance pay is financial assistance on job loss (ii), and transport allowance is an allowance (iv).
+
+[MATCH] (Dec 2018) Match List I with / List II (elements of job analysis). / List I: / (a) Job context | / (b) Job-related tangibles and intangibles | / (c) Work activities | / (d) Work performance / List II: / (i) Procedures used | / (ii) Work schedule | / (iii) Work standards | / (iv) Services rendered
+   OPTIONS: 1) a–ii, b–iv, c–i, d–iii  2) a–iv, b–iii, c–i, d–ii  3) a–iii, b–iv, c–ii, d–i  4) a–i, b–iv, c–ii, d–iii
+   ANSWER: (1) a–ii, b–iv, c–i, d–iii
+   WHY: Job context covers conditions such as the work schedule. Job-related tangibles and intangibles are the products made or services rendered. Work activities describe the procedures used. Work performance is judged against work standards.
+
+[MATCH] (Dec 2018) Match List I with / List II (employee compensation). / List I: / (a) Claims | / (b) Fringe benefits | / (c) Perquisites / List II: / (i) Company car, club membership, paid holidays, furnished house | / (ii) Telephone/mobile allowance, internet allowance, medical allowance | / (iii) Canteen, uniform, accident relief
+   OPTIONS: 1) a–iii, b–ii, c–i  2) a–ii, b–iii, c–i  3) a–ii, b–i, c–iii  4) a–i, b–ii, c–iii
+   ANSWER: (2) a–ii, b–iii, c–i
+   WHY: Claims are reimbursements of expenses, such as phone, internet and medical allowances. Fringe benefits are facilities for all staff, such as a canteen, uniforms and accident relief. Perquisites are status benefits, usually for managers: a company car, club mem
+
+[MATCH] (Dec 2018) Match List I with List II. / List I (Propounder): / (a) Dr. William Ouchi | / (b) Douglas McGregor | / (c) Frederick Herzberg | / (d) A.H. Maslow / List II (Theory of motivation): / (i) X theory | / (ii) Need hierarchy theory | / (iii) Z theory | / (iv) Hygiene theory
+   OPTIONS: 1) a–iii, b–i, c–iv, d–ii  2) a–iv, b–i, c–iii, d–ii  3) a–ii, b–iii, c–iv, d–i  4) a–ii, b–i, c–iii, d–iv
+   ANSWER: (1) a–iii, b–i, c–iv, d–ii
+   WHY: Ouchi gave Theory Z, McGregor gave Theory X and Y, Herzberg gave the two-factor (hygiene–motivator) theory, and Maslow gave the need hierarchy. (The book misprints Herzberg as "Frederick McGregor".)
+
+[MATCH] (Dec 2018) Match List I with List II. / List I (Type of interview): / (a) Structured | / (b) Unstructured | / (c) Mixed | / (d) Behavioural / List II (Usual application): / (i) A realistic approach that yields comparable answers plus in-depth insights | / (ii) Useful to understand applicants' reasoning and analytical abilities under modest stress | / (iii) Useful for valid results, especially when dealing with large number of applicants | / (iv) Useful when the interviewer tries to probe personal details of the candidate to analyse why they are not fit for the job
+   OPTIONS: 1) a–iii, b–i, c–ii, d–iv  2) a–i, b–iv, c–ii, d–iii  3) a–iii, b–iv, c–i, d–ii  4) a–iv, b–ii, c–i, d–iii
+   ANSWER: (3) a–iii, b–iv, c–i, d–ii
+   WHY: Structured interviews ask everyone the same questions, so they suit large numbers and give valid comparisons. Unstructured interviews let the interviewer probe personal details. Mixed interviews combine comparable answers with depth. Behavioural or situational
+
+[MATCH] (Dec 2018) Match List I with / List II (HRM vs personnel management, Storey). / List I: / (a) Behaviour referent | / (b) Focus of attention for interventions | / (c) Conflict handling | / (d) Job categories and grades / List II: / (i) Wide-ranging cultural, structural and personnel strategies | / (ii) Manage climate and culture | / (iii) Few | / (iv) Values/mission
+   OPTIONS: 1) a–i, b–ii, c–iv, d–iii  2) a–iii, b–i, c–ii, d–iv  3) a–iv, b–i, c–ii, d–iii  4) a–iv, b–ii, c–i, d–iii
+   ANSWER: (3) a–iv, b–i, c–ii, d–iii
+   WHY: In Storey's HRM model, behaviour is guided by values and mission rather than rules. Interventions are wide-ranging cultural, structural and personnel strategies. Conflict is handled by managing climate and culture. There are few job categories and grades.
+
+[MATCH] (Jan 2017 · Paper II) Match / List-I (wage theory) with / List-II (propounder). / List I: / (a) Wage Fund Theory | / (b) Subsistence Theory | / (c) Residual Claimant Theory | / (d) Bargaining Theory of Wages / List II: / (i) John Davidson | / (ii) David Ricardo | / (iii) Adam Smith | / (iv) Francis Walker
+   OPTIONS: 1) a–ii, b–iv, c–i, d–iii  2) a–iii, b–ii, c–iv, d–i  3) a–iv, b–i, c–iii, d–ii  4) a–ii, b–iii, c–iv, d–i
+   ANSWER: (2) a–iii, b–ii, c–iv, d–i
+   WHY: Wage fund – Adam Smith (later J.S. Mill); subsistence (iron law) – Ricardo; residual claimant – Walker; bargaining theory – John Davidson.
+
+[MATCH] (Jan 2017 · Paper III) Match List-I with / List-II relating to corporate ethics. / List I: / (a) Utilitarian theory | / (b) Code | / (c) Whistle blowing | / (d) Pluralistic society / List II: / (i) Behaviour guiding statements | / (ii) Making public known about unethical company practices | / (iii) Society with varied interest groups | / (iv) Evaluation of plans with its consequences
+   OPTIONS: 1) a–i, b–iii, c–iv, d–ii  2) a–ii, b–iii, c–iv, d–i  3) a–iii, b–i, c–ii, d–iv  4) a–iv, b–i, c–ii, d–iii
+   ANSWER: (4) a–iv, b–i, c–ii, d–iii
+   WHY: Utilitarianism judges actions by their consequences; a code of ethics is a set of behaviour-guiding statements; whistle-blowing exposes wrongdoing; a pluralistic society has many interest groups.
+
+[MATCH] (Jan 2017 · Paper III) Match List-I with / List-II relating to Human Resource Planning activities. / List I: / (a) Forecasting | / (b) Inventorying | / (c) Anticipating manpower problems | / (d) Planning programs / List II: / (i) Optimal employment | / (ii) Development activities | / (iii) Mathematical projections of industrial trends | / (iv) Projecting present resources into future
+   OPTIONS: 1) a–ii, b–i, c–iv, d–iii  2) a–i, b–iv, c–iii, d–ii  3) a–iv, b–ii, c–i, d–iii  4) a–iii, b–i, c–iv, d–ii
+   ANSWER: (4) a–iii, b–i, c–iv, d–ii
+   WHY: Forecasting uses mathematical projections; inventorying checks present staff for optimal use; anticipating problems projects current resources into the future; planning programmes covers development activities.
+
+[MATCH] (Jan 2017 · Paper III) Match List-I with / List-II relating to social security measures in India. / List I: / (a) Social Assistance | / (b) Social Insurance | / (c) Commercial Insurance | / (d) Workmen's Compensation / List II: / (i) Payable to workers in accidents and injuries during employment | / (ii) Covers individual risks primarily | / (iii) Maternity benefits | / (iv) Provident Funds
+   OPTIONS: 1) a–iii, b–iv, c–ii, d–i  2) a–iv, b–iii, c–ii, d–i  3) a–iv, b–iii, c–i, d–ii  4) a–ii, b–i, c–iii, d–iv
+   ANSWER: (1) a–iii, b–iv, c–ii, d–i
+   WHY: Maternity benefit is social assistance; provident fund is contributory social insurance; commercial insurance covers individual risks; workmen's compensation pays for injuries at work. Now: these laws are being merged into the Code on Social Security, 2020.
+
+[MATCH] (Jan 2017 · Paper III) Match common rating errors in performance appraisal with their descriptions. / List I: / (a) Leniency | / (b) Halo error | / (c) Spillover effect | / (d) Rater effect / List II: / (i) Subjective assessment | / (ii) One aspect of an individual's performance influences his entire performance rating | / (iii) Past performance appraisal ratings unjustifiably influencing current ratings | / (iv) Favoritism and stereotyping
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–ii, b–iii, c–iv, d–i  3) a–iii, b–iv, c–ii, d–i  4) a–iv, b–iii, c–ii, d–i
+   ANSWER: (1) a–i, b–ii, c–iii, d–iv
+   WHY: Halo = one trait colours the whole rating; spillover = past ratings carry over; rater effect = favouritism or stereotyping; leniency = soft, subjective rating.
+
+[MATCH] (Jan 2017 · Paper III) Match List-I with List-II with regard to operative functions of HRM. / List I: / (a) Procurement | / (b) Development | / (c) Integration | / (d) Maintenance / List II: / (i) Performance appraisal | / (ii) Discipline | / (iii) Induction | / (iv) Personnel research
+   OPTIONS: 1) a–ii, b–i, c–iv, d–iii  2) a–i, b–iv, c–iii, d–ii  3) a–iii, b–i, c–ii, d–iv  4) a–ii, b–iii, c–i, d–iv
+   ANSWER: (3) a–iii, b–i, c–ii, d–iv
+   WHY: Induction is the last step of procurement; appraisal belongs to development; discipline and grievance handling to integration; the key places personnel research under maintenance.
+
+[MATCH] (Jul 2016 · Paper II) Match / List I and / List II and indicate the correct code: / List I: / (a) Equity theory | / (b) Vroom's theory | / (c) Porter and Lawler model | / (d) Herzberg's theory / List II: / (i) Motivation depends on ratios of inputs and outcomes of self and others. | / (ii) People are motivated to achieve a goal to the extent that they expect certain actions will help them reach it. | / (iii) There exists a complex relationship among motivation, performance and satisfaction. | / (iv) A challenging job with opportunities for achievement, recognition, responsibility and growth will motivate employees.
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–ii, b–i, c–iii, d–iv  3) a–iii, b–ii, c–i, d–iv  4) a–i, b–iii, c–ii, d–iv
+   ANSWER: (1) a–i, b–ii, c–iii, d–iv
+   WHY: Equity theory (Adams) compares input-outcome ratios with others; Vroom's expectancy theory is about expecting effort to lead to the goal; Porter-Lawler links effort, performance, rewards and satisfaction; Herzberg's motivators are achievement, recognition, res
+
+[MATCH] (Jul 2016 · Paper II) Match the items of List I with / List II and select the correct code: / List I: / (a) Golden parachutes | / (b) Gain sharing | / (c) Stock option | / (d) Annual bonus / List II: / (i) The right to purchase a stated number of shares of company stock at today's price at some time in the future. | / (ii) An incentive plan that engages employees in a common effort to achieve productivity objectives and share the gains. | / (iii) Payments companies make in connection with a change in ownership or control of a company. | / (iv) Plans designed to motivate short-term performance of managers, tied to company profitability.
+   OPTIONS: 1) a–iii, b–i, c–ii, d–iv  2) a–i, b–ii, c–iii, d–iv  3) a–ii, b–iii, c–i, d–iv  4) a–iii, b–ii, c–i, d–iv
+   ANSWER: (4) a–iii, b–ii, c–i, d–iv
+   WHY: Golden parachutes are payments to executives on a change of control (iii); gain sharing shares productivity gains (ii); a stock option is the right to buy shares later at today's price (i); annual bonus rewards short-term performance (iv).
+
+[MATCH] (Jul 2016 · Paper III) Match the items of List I with / List II and indicate the correct code: / List I: / (a) Job specification | / (b) Job description | / (c) Job analysis / List II: / (i) The procedure for determining the duties and skill requirements of a job and the kind of person who should be hired for it. | / (ii) A list of human requirements. | / (iii) A list of a job's duties, responsibilities, reporting relationships, working conditions and supervisory responsibilities.
+   OPTIONS: 1) a–i, b–ii, c–iii  2) a–ii, b–iii, c–i  3) a–iii, b–ii, c–i  4) a–ii, b–i, c–iii
+   ANSWER: (2) a–ii, b–iii, c–i
+   WHY: Job specification lists the human qualities needed (ii); job description lists the duties and conditions of the job (iii); job analysis is the overall process that produces both (i).
+
+[MATCH] (Jul 2018) Match the items of List-II with List-I. / List I: / (a) Sales Executive | / (b) Branch Manager | / (c) Foreman | / (d) Production Manager / List II: / (i) Top-middle Management | / (ii) Middle Management | / (iii) Lower Management | / (iv) Operating Force
+   OPTIONS: 1) a–iv, b–ii, c–iii, d–i  2) a–ii, b–iii, c–iv, d–i  3) a–iii, b–iv, c–ii, d–i  4) a–i, b–ii, c–iii, d–iv
+   ANSWER: (1) a–iv, b–ii, c–iii, d–i
+   WHY: A sales executive works in the operating force (iv), a branch manager is middle management (ii), a foreman/supervisor is lower management (iii), and a production (functional) manager sits at top-middle level (i).
+
+[MATCH] (Jul 2018) Match the items of List-II with List-I. / List I (Critical Control Standards): / (a) Physical standards | / (b) Cost standards | / (c) Revenue standards | / (d) Program standards / List II (Critical Points): / (i) Material cost per unit | / (ii) Labour hours per unit of output | / (iii) Timing of production | / (iv) Average sales per customer
+   OPTIONS: 1) a–ii, b–i, c–iv, d–iii  2) a–ii, b–i, c–iii, d–iv  3) a–i, b–ii, c–iv, d–iii  4) a–iv, b–i, c–iii, d–ii
+   ANSWER: (1) a–ii, b–i, c–iv, d–iii
+   WHY: Physical standards are non-money measures such as labour hours per unit (ii); cost standards are money costs like material cost per unit (i); revenue standards attach money to sales, e.g. average sales per customer (iv); program standards relate to schedules a
+
+[MATCH] (Jul 2018) Match the items of List-II with the items of / List-I pertaining to the ranking methods used in performance management systems. / List I (Ranking methods): / (a) Simple ranking | / (b) Alternation ranking | / (c) Paired comparison | / (d) Forced distribution / List II (Methodology): / (i) Based on overall performance | / (ii) Ends up with predetermined number of people in each group | / (iii) Based on particular trait only for quantity/quality of work | / (iv) Based on a trait or a set of trait and avoids central tendency
+   OPTIONS: 1) a–ii, b–iii, c–iv, d–i  2) a–i, b–iv, c–iii, d–ii  3) a–iv, b–ii, c–i, d–iii  4) a–iii, b–i, c–ii, d–iv
+   ANSWER: (3) a–iv, b–ii, c–i, d–iii
+   WHY: Simple ranking orders employees on overall performance (i), and forced distribution puts a set number of people into each group (ii). Note: on these two anchors option (2) fits best; the printed key says (3), which gives forced distribution (iii), so treat the
+
+[MATCH] (Jul 2018) Match the items of List-II with the items of / List-I relating to Personnel Management (PM) and Human Resource Management (HRM). / List I: / (a) Focus of PM | / (b) Focus of HRM | / (c) Philosophy of PM | / (d) Philosophy of HRM / List II: / (i) Development attitude by making people contribute their best | / (ii) Exercising it as a functional area of management | / (iii) Exercising it as humane management | / (iv) Profit maximization by controlling people
+   OPTIONS: 1) a–ii, b–iii, c–iv, d–i  2) a–iii, b–ii, c–i, d–iv  3) a–iv, b–i, c–ii, d–iii  4) a–i, b–iii, c–iv, d–ii
+   ANSWER: (1) a–ii, b–iii, c–iv, d–i
+   WHY: PM is run as one functional area (ii) with a control-for-profit philosophy (iv). HRM is run as humane management of people (iii) with a developmental philosophy that helps people give their best (i).
+
+[MATCH] (Jul 2018) Match the items of List-II with the items of / List-I relating to training. / List I: / (a) Andragogy | / (b) Pedagogy | / (c) Terminal behaviour | / (d) Training impediments / List II: / (i) Strategies or styles of instructions | / (ii) Ultimate knowledge level with which trainee leaves the training sessions | / (iii) Lack of commitment of management and scarcity of resources in training | / (iv) Art and science of training the adults
+   OPTIONS: 1) a–i, b–iv, c–iii, d–ii  2) a–ii, b–iii, c–i, d–iv  3) a–iv, b–i, c–ii, d–iii  4) a–iii, b–ii, c–iv, d–i
+   ANSWER: (3) a–iv, b–i, c–ii, d–iii
+   WHY: Andragogy is the art and science of teaching adults (iv); pedagogy concerns instructional strategies/styles (i); terminal behaviour is what the trainee knows at the end (ii); impediments are barriers like weak management support and few resources (iii).
+
+[MATCH] (Jul 2018) Match the items of List-II with the items of / List-I relating to industrial relations. / List I: / (a) Healthy labour-management relations | / (b) Industrial Peace Law | / (c) Industrial Democracy | / (d) National Commission on Labour, 1969 / List II: / (i) Industrial Disputes Act | / (ii) Guiding principles for a grievance procedure | / (iii) Workers' participation in management | / (iv) Voluntary arbitration and responsible trade union
+   OPTIONS: 1) a–iv, b–i, c–iii, d–ii  2) a–ii, b–iii, c–iv, d–i  3) a–iii, b–i, c–iv, d–ii  4) a–ii, b–iv, c–i, d–iii
+   ANSWER: (1) a–iv, b–i, c–iii, d–ii
+   WHY: Healthy relations rest on strong, responsible unions and voluntary arbitration (iv); the Industrial Disputes Act, 1947 is the industrial peace law (i); industrial democracy means workers' participation (iii); the First National Commission on Labour (1969) set 
+
+[MATCH] (Jun 2014 · Paper II) Match the names of the authors given below with the motivational theories they are associated with. / List I: 1. Herzberg | 2. McGregor | 3. Alderfer | 4. David McClelland / List II: / a. ERG theory | / b. Three-need theory | / c. Theory X and Theory Y | / d. Two-factor theory
+   OPTIONS: 1) 1–a, 2–b, 3–c, 4–d  2) 1–d, 2–c, 3–b, 4–a  3) 1–b, 2–a, 3–d, 4–c  4) 1–d, 2–c, 3–a, 4–b
+   ANSWER: (4) 1–d, 2–c, 3–a, 4–b
+   WHY: Herzberg – two-factor (hygiene–motivator) theory; McGregor – Theory X and Y; Alderfer – ERG; McClelland – three needs (achievement, affiliation, power).
+
+[MATCH] (Jun 2014 · Paper III) Match the following: / List I: / (a) Fayol | / (b) Taylor | / (c) Weber | / (d) Mooney and Reiley / List II: (1) Economy and Society | (2) General and Industrial Administration | (3) Principles of Organization | (4) Shop Management
+   OPTIONS: 1) a–3, b–4, c–1, d–2  2) a–2, b–4, c–1, d–3  3) a–1, b–3, c–2, d–4  4) a–4, b–3, c–2, d–1
+   ANSWER: (2) a–2, b–4, c–1, d–3
+   WHY: Fayol – General and Industrial Administration; Taylor – Shop Management; Weber – Economy and Society; Mooney and Reiley – (Onward Industry / The) Principles of Organization.
+
+[MATCH] (Jun 2014 · Paper III) Match the items of List-I with those of / List-II: / List I: (1) Career goals | (2) Career path | (3) Career counselling | (4) Mentoring / List II: / (a) The process wherein an executive serves as a guide | / (b) The future positions one strives to reach as part of a career | / (c) The sequential pattern of jobs that form a career | / (d) Guiding people on their possible career path
+   OPTIONS: 1) 1–b, 2–c, 3–d, 4–a  2) 1–a, 2–b, 3–c, 4–d  3) 1–d, 2–c, 3–b, 4–a  4) 1–c, 2–b, 3–a, 4–d
+   ANSWER: (1) 1–b, 2–c, 3–d, 4–a
+   WHY: Career goals = future positions one aims for (b); career path = sequence of jobs (c); career counselling = guiding people on possible paths (d); mentoring = a senior executive acting as guide (a).
+
+[MATCH] (Jun 2015 · Paper II) Match the items of List-I with / List-II: / List I: / (a) “He who can manage, can manage anything.” | / (b) “Due to these experiments, a factory does not remain a factory, it is converted into a laboratory.” | / (c) “Management succeeds or fails as human relations in business are intelligently or unintelligently handled.” | / (d) “A place for everything, and everything in its place.” / List II: / (i) Henry Fayol | / (ii) William / B. Cornell | / (iii) F.W. Taylor | / (iv) Lawrence / A. Appley
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–i, b–ii, c–iv, d–iii  3) a–iv, b–iii, c–ii, d–i  4) a–iii, b–ii, c–i, d–iv
+   ANSWER: (3) a–iv, b–iii, c–ii, d–i
+   WHY: a–iv: Appley stressed that management skill is universal. b–iii: Taylor’s scientific experiments turned the shop floor into a laboratory. c–ii: Cornell linked management success to human relations. d–i: "a place for everything" is Fayol’s principle of order.
+
+[MATCH] (Jun 2015 · Paper II) Match the items of List-I with / List-II: / List I: / (a) Management of Tomorrow | / (b) Motivation and Personality | / (c) The Motivation to Work | / (d) Personality and Organisation / List II: / (i) Chris Argyris | / (ii) Frederick Herzberg | / (iii) L.F. Urwick | / (iv) A.H. Maslow
+   OPTIONS: 1) a–i, b–iv, c–ii, d–iii  2) a–iii, b–iv, c–i, d–ii  3) a–iv, b–iii, c–ii, d–i  4) a–iii, b–iv, c–ii, d–i
+   ANSWER: (4) a–iii, b–iv, c–ii, d–i
+   WHY: Urwick – Management of Tomorrow; Maslow – Motivation and Personality (need hierarchy); Herzberg – The Motivation to Work (two-factor theory); Argyris – Personality and Organisation (immaturity–maturity).
+
+[MATCH] (Jun 2015 · Paper II) Matching essential managers and essential positions is a step in the process of
+   OPTIONS: 1) Career Cycle  2) Succession Planning  3) Career Planning  4) Career Stages
+   ANSWER: (2) Succession Planning
+   WHY: Succession planning identifies key (essential) positions and prepares suitable managers to fill them when they fall vacant. Matching people to these critical posts is its core step.
+
+[MATCH] (Jun 2015 · Paper III) Match the items of List-I with / List-II: / List I: / (a) Crédit Mobilier | / (b) Charlton Twist Company | / (c) Difference Engine | / (d) Commentry-Fourchambault / List II: / (i) Charles Babbage | / (ii) Henri Fayol | / (iii) Claude Henri Saint-Simon | / (iv) Robert Owen
+   OPTIONS: 1) a–iii, b–iv, c–i, d–ii  2) a–iii, b–i, c–iv, d–ii  3) a–i, b–iii, c–iv, d–ii  4) a–ii, b–i, c–iv, d–iii
+   ANSWER: (1) a–iii, b–iv, c–i, d–ii
+   WHY: Crédit Mobilier, the French investment bank, grew out of Saint-Simon’s ideas (a–iii). The twist (cotton) mill is linked to Robert Owen, the early mill reformer (b–iv). Babbage designed the Difference Engine (c–i). Fayol managed the Commentry-Fourchambault mini
+
+[MATCH] (Jun 2015 · Paper III) Match the items of / List-I (Conventional HRM) with the items of / List-II (Strategic HRM): / List I: / (a) Staff specialists | / (b) Slow and reactive | / (c) Capital and products | / (d) Cost centre / List II: / (i) Fast and proactive | / (ii) People and knowledge | / (iii) Line managers | / (iv) Investment centre
+   OPTIONS: 1) a–ii, b–i, c–iii, d–iv  2) a–ii, b–iii, c–i, d–iv  3) a–iii, b–ii, c–i, d–iv  4) a–i, b–ii, c–iii, d–iv
+   ANSWER: (2) a–ii, b–iii, c–i, d–iv
+   WHY: In strategic HRM, responsibility moves from staff specialists to line managers (a–iii), speed changes from slow/reactive to fast/proactive (b–i), the key resource shifts from capital and products to people and knowledge (c–ii), and HR is seen as an investment 
+
+[MATCH] (Jun 2015 · Paper III) Match the items of List-I with / List-II: / List I: / (a) INTUC | / (b) AITUC | / (c) CITU | / (d) BMS / List II: / (i) 1920 | / (ii) 1947 | / (iii) 1955 | / (iv) 1970
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–ii, b–i, c–iv, d–iii  3) a–ii, b–i, c–iii, d–iv  4) a–iii, b–i, c–iv, d–ii
+   ANSWER: (2) a–ii, b–i, c–iv, d–iii
+   WHY: AITUC is the oldest central union (1920); INTUC was formed in 1947; BMS in 1955; CITU in 1970 after splitting from AITUC.
+
+[MATCH] (Nov 2017 · Paper II) Match the items of / List-I (books) with / List-II (authors): / List I: / (a) The Fundamentals of Top Management | / (b) Middle Management | / (c) The Essence of Management | / (d) Principles and Practice of Management / List II: / (i) Peter F. Drucker | / (ii) R.C. Davis | / (iii) E.F.L. Brech | / (iv) Mary Cushing Niles
+   OPTIONS: 1) a–ii, b–iv, c–iii, d–i  2) a–ii, b–iv, c–i, d–iii  3) a–ii, b–iii, c–i, d–iv  4) a–iii, b–iv, c–i, d–ii
+   ANSWER: (2) a–ii, b–iv, c–i, d–iii
+   WHY: R.C. Davis wrote The Fundamentals of Top Management; Mary Cushing Niles wrote Middle Management; E.F.L. Brech wrote Principles and Practice of Management. That leaves Drucker for (c), giving option 2 as the best fit. Note: the official key awarded marks for al
+
+[MATCH] (Nov 2017 · Paper II) Match methods of performance appraisal (List-I) with / List-II: / List I: / (a) Paired comparison method | / (b) Forced choice description method | / (c) Critical incidents method | / (d) Field review method / List II: / (i) Reviewing employee records and holding interview on definite test questions | / (ii) Set of pair phrases or descriptive statements | / (iii) Differentiating between effective and non-effective performance on basis of achievements | / (iv) Relative ranking method
+   OPTIONS: 1) a–iv, b–ii, c–iii, d–i  2) a–ii, b–iii, c–iv, d–i  3) a–iii, b–i, c–iv, d–ii  4) a–ii, b–iv, c–i, d–iii
+   ANSWER: (1) a–iv, b–ii, c–iii, d–i
+   WHY: Paired comparison ranks each employee against every other (relative ranking); forced choice uses sets of paired statements; critical incidents record effective vs ineffective behaviour; field review has an HR specialist review records and interview supervisors
+
+[MATCH] (Nov 2017 · Paper III) Match the definitions (List-I) with authors (List-II): / List I: / (a) A committee consists of a group of people specifically designated to perform some administrative work | / (b) Staff service in organisation means the service or advice or council, as distinguished from the function of authority or command | / (c) Organisation is informal when the aggregate interpersonal relationships are without conscious joint purpose | / (d) An identifiable group of people contributing their efforts towards the attainment of goals is called organisation / List II: / (i) C.I. Barnard | / (ii) W.H. Newman | / (iii) McFarland | / (iv) James / D. Mooney
+   OPTIONS: 1) a–ii, b–iv, c–i, d–iii  2) a–iv, b–ii, c–iii, d–i  3) a–iv, b–iii, c–i, d–ii  4) a–i, b–ii, c–iv, d–iii
+   ANSWER: (1) a–ii, b–iv, c–i, d–iii
+   WHY: Newman defined committees; Mooney described staff as advice distinct from command; Barnard defined informal organisation as relationships without conscious joint purpose; McFarland defined organisation as an identifiable group working towards goals.
+
+[MATCH] (Nov 2017 · Paper III) Match HRM philosophy approaches (List-I) with / List-II: / List I: / (a) Rational System Approach | / (b) The Ahmedabad Experiments to improve productivity | / (c) Social System Approach | / (d) Functional organisation concept / List II: / (i) F.W. Taylor | / (ii) Max Weber's theory of bureaucracy | / (iii) A.K. Rice | / (iv) Hawthorne studies
+   OPTIONS: 1) a–ii, b–iv, c–iii, d–i  2) a–iii, b–ii, c–iv, d–i  3) a–iv, b–iii, c–i, d–ii  4) a–iii, b–i, c–ii, d–iv
+   ANSWER: (1) a–ii, b–iv, c–iii, d–i
+   WHY: Weber's bureaucracy is the rational system approach and functional organisation (functional foremanship) is Taylor's. Note: the Ahmedabad (Calico Mills) experiments were done by A.K. Rice and the social system approach is linked to the Hawthorne studies, i.e. 
+
+[MATCH] (Nov 2017 · Paper III) Match wage theories (List-I) with propounders (List-II): / List I: / (a) Subsistence Theory | / (b) Surplus Value Theory | / (c) Wage Fund Theory | / (d) Residual Claimant Theory / List II: / (i) Karl Marx | / (ii) Francis Walker | / (iii) David Ricardo | / (iv) Adam Smith
+   OPTIONS: 1) a–ii, b–iv, c–i, d–iii  2) a–iv, b–i, c–ii, d–iii  3) a–iii, b–i, c–iv, d–ii  4) a–iv, b–ii, c–iii, d–i
+   ANSWER: (3) a–iii, b–i, c–iv, d–ii
+   WHY: Subsistence (iron law) theory: Ricardo; surplus value: Marx; wage fund: Adam Smith (later developed by J.S. Mill); residual claimant: Francis Walker.
+
+[MATCH] (Nov 2017 · Paper III) Match HRD sub-systems (List-I) with their main concerns (List-II): / List I: / (a) Individual's career | / (b) Development of teams | / (c) Socialisation of organisation | / (d) Management of organization / List II: / (i) Competence | / (ii) Power | / (iii) Commitment & integration | / (iv) Values
+   OPTIONS: 1) a–ii, b–iv, c–i, d–iii  2) a–iv, b–ii, c–iii, d–i  3) a–iii, b–i, c–iv, d–ii  4) a–ii, b–iii, c–i, d–iv
+   ANSWER: (3) a–iii, b–i, c–iv, d–ii
+   WHY: Career systems build commitment and integration; team development builds competence; socialisation transmits values; managing the organisation is about power.
+
+[MATCH] (Nov 2017 · Paper III) Match wage theories (List-I) with basis of determining wage (List-II): / List I: / (a) Subsistence theory | / (b) Surplus value theory of wages | / (c) Wage Fund theory | / (d) Residual Claimant theory / List II: / (i) Capitalists first set aside predetermined surplus income and then decide the wages | / (ii) Growth of the population brings down to level of subsistence | / (iii) Balance claimed upon the output of industry | / (iv) Natural price for labour
+   OPTIONS: 1) a–iv, b–ii, c–i, d–iii  2) a–ii, b–iv, c–i, d–iii  3) a–iii, b–i, c–ii, d–iv  4) a–i, b–iii, c–iv, d–ii
+   ANSWER: (1) a–iv, b–ii, c–i, d–iii
+   WHY: Subsistence theory: wages tend to the 'natural price' of labour; surplus value (Marx): a reserve army of labour keeps wages at subsistence; wage fund: a predetermined fund set aside by capitalists; residual claimant: labour gets what is left after other factor
+
+[NUMERIC] (Jun 2026) The Sexual Harassment of Women at Workplace (Prevention, Prohibition and Redressal) Act came into force in
+   OPTIONS: 1) 2011  2) 2012  3) 2013  4) 2014
+   ANSWER: (3) 2013
+   WHY: The POSH Act was passed and notified in 2013 and came into force on 9 December 2013, together with its Rules. It requires every workplace with 10 or more employees to set up an Internal Committee. It builds on the Vishaka guidelines (1997).
+
+[NUMERIC] (Dec 2014 · Paper III) HRD as a total system includes the following major sub-systems: 1. Performance Appraisal 2. Career Planning 3. Role Analysis 4. ABC Analysis 5. Rewards Select the correct answer.
+   OPTIONS: 1) 1, 2, 3, 4  2) 1, 2, 3, 5  3) 2, 3, 4, 5  4) 1, 3, 4, 5
+   ANSWER: (2) 1, 2, 3, 5
+   WHY: Pareek and Rao's HRD system covers appraisal, career planning, role analysis, rewards, training and OD. ABC analysis is an inventory-control technique, not part of HRD.
+
+[NUMERIC] (Dec 2015 · Paper III) Ensuring the safety, health and welfare of the employee is the primary purpose of which one of the following Acts?
+   OPTIONS: 1) The Factories Act, 1948  2) The Payment of Wages Act, 1936  3) The Equal Remuneration Act, 1976  4) The Industrial Disputes Act, 1947
+   ANSWER: (1) The Factories Act, 1948
+   WHY: The Factories Act, 1948 deals mainly with the health, safety and welfare of factory workers. Now (FY 2025-26): it has been folded into the Occupational Safety, Health and Working Conditions Code, 2020, which took effect on 21 Nov 2025 along with the other labo
+
+[NUMERIC] (Jun 2014 · Paper II) Consider the following leadership styles: 1. Telling 2. Autocratic 3. Selling 4. Motivating 5. Participating 6. Delegating 7. Charismatic Select the four styles of leadership explained by Hersey and Blanchard.
+   OPTIONS: 1) 1, 2, 6 and 7  2) 2, 3, 4 and 5  3) 1, 3, 5 and 6  4) 4, 5, 6 and 7
+   ANSWER: (3) 1, 3, 5 and 6
+   WHY: The Hersey–Blanchard situational model has four styles matched to follower readiness: Telling (S1), Selling (S2), Participating (S3) and Delegating (S4).
+
+[NUMERIC] (Jun 2014 · Paper II) Under the Trade Unions Act, 1926, how many minimum number of members are required for a trade union to be registered?
+   OPTIONS: 1) 5  2) 7  3) 9  4) 11
+   ANSWER: (2) 7
+   WHY: Any seven or more members can apply for registration under Section 4. (Since 2001 they must also be at least 10% or 100 of the workers, whichever is less.) The Industrial Relations Code, 2020, which subsumes this Act, keeps the seven-member minimum.
+
+[NUMERIC] (Jun 2014 · Paper III) Which of the following statements are true about informal organisation? 1. It arises spontaneously. 2. It reflects individual and group goals. 3. It tends to be permanent and stable. 4. It tends to be small and manageable. 5. Its basic purpose is to improve human relations. 6. Its basic purpose is to achieve organisation's goals.
+   OPTIONS: 1) 1, 2, 3 and 5  2) 1, 2, 4 and 6  3) 1, 2, 4 and 5  4) 2, 3, 5 and 6
+   ANSWER: (3) 1, 2, 4 and 5
+   WHY: Informal groups form spontaneously from social ties, serve members' own goals, stay small and mainly satisfy social/human-relations needs. They are unstable (3 false) and achieving organisational goals is the purpose of the formal structure (6 false).
+
+[A-R] (Dec 2025) Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R). / Assertion (A) : An effective appraisal system can contribute to competitive advantage by improving employee job performance. / Reason (R) : One serious challenge facing the performance appraisal relates to assessment of self-managed teams. / In the light of the above statements, choose the most appropriate answer from the options given below :
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A)  2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)  3) (A) is correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)
+   WHY: Both statements are true: good appraisal improves performance and gives competitive advantage, and assessing self-managed teams is a real challenge. But R does not explain A.
+
+[A-R] (Dec 2023) Given below are two statements: one is labelled as Assertion 'A' and the other is labelled as Reason 'R'. / Assertion 'A': Persons with high self-esteem are less susceptible to influence, more confident of achieving goals and more effective in social networking. / Reason 'R': Self-esteem manifests in several behaviours. Persons with high self-esteem tend to report fewer negative emotions than persons with low self-esteem. / In the light of the above statements, choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Both 'A' and 'R' are true and 'R' is the correct explanation of 'A'.  2) Both 'A' and 'R' are true but 'R' is NOT the correct explanation of 'A'.  3) 'A' is true but 'R' is false.  4) 'A' is false but 'R' is true.
+   ANSWER: (1) Both 'A' and 'R' are true and 'R' is the correct explanation of 'A'.
+   WHY: High self-esteem people are confident, less influenceable and effective in networking because self-esteem shapes behaviour and they experience fewer negative emotions. R explains A.
+
+[A-R] (Dec 2014 · Paper II) Assertion (A): MBO is effective way of planning and organizing the work. / Reason (R): Employees participate in setting the objectives.
+   OPTIONS: 1) Both (A) and (R) are true.  2) Both (A) and (R) are false.  3) (A) is true, but (R) is false.  4) (A) is false, but (R) is correct.
+   ANSWER: (1) Both (A) and (R) are true.
+   WHY: Both are true. Under Management by Objectives (Drucker), superiors and subordinates set goals together, and that shared goal-setting is what makes MBO work as a planning tool.
+
+[A-R] (Dec 2014 · Paper III) Assertion (A): The span of management at the upper level is generally narrow while at the lower level span is wide. / Reason (R): The task allocated to subordinates at the lower level of management are more specific and precise and thus making supervision easy and simple.
+   OPTIONS: 1) (A) is correct, but (R) is wrong.  2) (A) is wrong, but (R) is correct.  3) Both (A) and (R) are correct.  4) Both (A) and (R) are wrong.
+   ANSWER: (3) Both (A) and (R) are correct.
+   WHY: Top managers handle complex, non-routine work, so their span is narrow. Supervisors oversee routine, well-defined tasks, so their span can be wide. Both statements are true, and R is the reason for A.
+
+[A-R] (Dec 2014 · Paper III) Assertion (A): The risk condition exists when decision makers have absolutely no idea of what the results of an implemented alternative would be. / Reason (R): When operating under complete uncertainty condition, decision makers usually find that sound decisions are a matter of chance.
+   OPTIONS: 1) Both (A) and (R) are correct.  2) Both (A) and (R) are wrong.  3) (A) is correct, but (R) is wrong.  4) (A) is wrong, but (R) is correct.
+   ANSWER: (4) (A) is wrong, but (R) is correct.
+   WHY: Under risk, the decision maker knows the possible outcomes and their probabilities. 'Absolutely no idea' describes uncertainty, so A is wrong. R correctly says that under full uncertainty a good outcome is largely chance.
+
+[A-R] (Dec 2014 · Paper III) Assertion (A): High morale and high productivity go hand-in-hand. / Reason (R): Workers do not have their own ways for relief from fatigue and monotony.
+   OPTIONS: 1) Both (A) and (R) are true.  2) (A) is true, but (R) is false.  3) (A) is false, but (R) is true.  4) Both (A) and (R) are false.
+   ANSWER: (4) Both (A) and (R) are false.
+   WHY: Research (for example, Likert) shows morale and productivity need not move together: a contented group can have low output, and pressure can raise output while morale falls. Workers do find their own relief from fatigue (rest pauses, chatting, informal groups)
+
+[A-R] (Dec 2014 · Paper III) Assertion (A): Functional conflict is a type of institutionalised conflict. / Reason (R): Politics is a kind of emergent conflict.
+   OPTIONS: 1) Both (A) and (R) are true.  2) (A) is true, but (R) is false.  3) (A) is false, but (R) is true.  4) Both (A) and (R) are false.
+   ANSWER: (1) Both (A) and (R) are true.
+   WHY: Functional (line-staff, departmental) conflict is built into the formal structure, so it is institutionalised. Organisational politics arises informally from personal and group interests, so it is emergent. Both are true.
+
+[A-R] (Dec 2014 · Paper III) Assertion (A): Job design relates to the manner in which tasks are put together to form complete job. / Reason (R): The matrix organisation is a project organisation plus a functional organisation.
+   OPTIONS: 1) Both (A) and (R) are true.  2) (A) is true, but (R) is false.  3) (A) is false, but (R) is true.  4) Both (A) and (R) are false.
+   ANSWER: (1) Both (A) and (R) are true.
+   WHY: Job design is how tasks are combined into a whole job, and a matrix structure lays project lines over functional departments. Both are true, though unrelated.
+
+[A-R] (Dec 2015 · Paper III) Assertion (A): 'Uncertainty Avoidance' is one of the dimensions of cultural differences, as identified by Geert Hofstede. Reasoning (R): 'Uncertainty Avoidance' is the extent to which people feel threatened by ambiguous situations. To avoid such situations, organisations provide greater career stability, make more formal rules and reject deviant behaviours.
+   OPTIONS: 1) (A) is wrong (R) is right  2) Both (A) and (R) are wrong  3) Both (A) and (R) are right and (R) is the correct explanation of (A)  4) Both (A) and (R) are right but (R) is not the correct explanation of (A)
+   ANSWER: (3) Both (A) and (R) are right and (R) is the correct explanation of (A)
+   WHY: Uncertainty avoidance is one of Hofstede's cultural dimensions (with power distance, individualism, masculinity and others). (R) correctly defines it and describes how high-UA organisations behave, so it explains (A).
+
+[A-R] (Dec 2018) Assertion (A): Technological change and skill requirements have been made a subject of investigation in an organization. / Reason (R): The neo-classical economic theory stated that technological changes require a broader variety of skills and higher average skills from the workers.
+   OPTIONS: 1) Both (A) and (R) are correct but (R) is not the right explanation of (A)  2) (A) is correct but (R) is incorrect  3) Both (A) and (R) are correct and (R) is the right explanation of (A)  4) Both (A) and (R) are incorrect
+   ANSWER: (3) Both (A) and (R) are correct and (R) is the right explanation of (A)
+   WHY: Neo-classical theory, the "upskilling" view, held that new technology demands broader and higher skills. Because of this, organisations study how technological change alters skill needs, so R explains A.
+
+[A-R] (Dec 2018) Assertion (A): Training aids in encouraging and achieving self-development and self-confidence. / Reason (R): It helps a person handle stress, tension, frustration and conflict.
+   OPTIONS: 1) Both (A) and (R) are correct but (R) is not the right explanation of (A)  2) Both (A) and (R) are incorrect  3) (A) is correct but (R) is incorrect  4) Both (A) and (R) are correct and (R) is the right explanation of (A)
+   ANSWER: (1) Both (A) and (R) are correct but (R) is not the right explanation of (A)
+   WHY: Both are listed benefits of training for the individual, but they are separate benefits. Coping with stress does not explain why training builds self-development and self-confidence, so R is not the explanation of A.
+
+[A-R] (Jan 2017 · Paper II) Assertion (A): Sympathetic listening in upward communication often leads to resentment in the communicator. / Reason (R): Sympathetic listening and encouraging remarks often lead the communicator to believe that his proposal will receive action not contemplated by the superior.
+   OPTIONS: 1) (A) is correct and (R) is the right explanation to it  2) (A) is correct, but (R) is not the right explanation to it  3) (A) is not correct while (R) is a correct statement  4) Both (A) and (R) are incorrect
+   ANSWER: (1) (A) is correct and (R) is the right explanation to it
+   WHY: When a boss listens warmly, the subordinate assumes the idea will be acted on; when nothing happens he feels let down and resentful. So R explains A.
+
+[A-R] (Jan 2017 · Paper II) Assertion (A): Herzberg believes that today's motivators are tomorrow's hygiene factors. / Reason (R): Some job conditions operate primarily to dissatisfy employees when they are absent, but their presence does not motivate them in a strong way.
+   OPTIONS: 1) (A) and (R) both are correct and (R) is the right explanation of (A)  2) (A) and (R) both are correct, but (R) is not the right explanation of (A)  3) (A) is not correct while (R) is correct  4) Both (A) and (R) are incorrect
+   ANSWER: (2) (A) and (R) both are correct, but (R) is not the right explanation of (A)
+   WHY: R correctly defines hygiene factors. A is also true: once a motivator becomes routine, people expect it and it acts like a hygiene factor. But R only defines hygiene factors; it does not explain why motivators shift over time.
+
+[A-R] (Jan 2017 · Paper III) Assertion (A): The organization is a closed system that operates within and interacts with the external environment. / Reason (R): The system approach to management includes the outputs from the external environment on the basis of interactions between management and employees.
+   OPTIONS: 1) (A) and (R) are correct and (R) is the correct reasoning of (A)  2) (A) and (R) are correct, but (R) is not the correct explanation of (A)  3) (A) is incorrect while (R) is a correct statement  4) Both (A) and (R) are incorrect
+   ANSWER: (4) Both (A) and (R) are incorrect
+   WHY: A system that interacts with its environment is an open system, so A contradicts itself. In systems theory the organisation takes inputs from the environment and sends outputs to it, so R is also wrong.
+
+[A-R] (Jan 2017 · Paper III) Assertion (A): Recruitment is positive while selection is negative in its application. Reasoning (R): Recruitment aims at increasing the job seekers while selection rejects a large number of unqualified applicants.
+   OPTIONS: 1) (A) is correct, but (R) is not correct  2) (A) and (R) both are correct, but (R) is not the right explanation of (A)  3) (A) and (R) both are correct and (R) is the right explanation of (A)  4) (A) and (R) both are incorrect
+   ANSWER: (3) (A) and (R) both are correct and (R) is the right explanation of (A)
+   WHY: Recruitment is called positive because it attracts as many applicants as possible; selection is called negative because it screens most of them out. R gives exactly this reason.
+
+[A-R] (Jan 2017 · Paper III) Assertion (A): Organizations are increasingly getting de-jobbed. Reasoning (R): Jobs are becoming more amorphous and more difficult to define.
+   OPTIONS: 1) (A) and (R) both are correct but (R) is not the right explanation of (A)  2) (A) and (R) both are not correct  3) (A) is correct, but (R) is incorrect  4) (A) is correct and (R) is right explanation of (A)
+   ANSWER: (4) (A) is correct and (R) is right explanation of (A)
+   WHY: De-jobbing means moving away from narrow, fixed job descriptions to flexible roles. It happens because work is becoming fluid and hard to define, so R explains A.
+
+[A-R] (Jul 2016 · Paper II) Assertion (A): 'Grapevine' tends to be more active during periods of change, excitement, anxiety and sagging economic conditions. / Reason (R): Employees use this communication to fill in important information gaps and clarify management decisions.
+   OPTIONS: 1) (A) is right and (R) is wrong.  2) (A) is wrong and (R) is right.  3) Both (A) and (R) are right and (R) explains (A).  4) Both (A) and (R) are right but (R) does not explain (A).
+   ANSWER: (3) Both (A) and (R) are right and (R) explains (A).
+   WHY: In times of change and anxiety, formal channels leave gaps, and people use the informal grapevine to fill them and make sense of decisions. That is exactly why the grapevine becomes more active, so (R) explains (A).
+
+[A-R] (Jul 2016 · Paper II) Examine the following statements and choose the correct code: / Assertion (A): Human Resource planning must always be seen within the strategy-making context. / Reason (R): Human Resource planning process removed from the realities of the business will be a waste of time.
+   OPTIONS: 1) Both (A) and (R) are correct.  2) Both (A) and (R) are wrong.  3) (A) is correct, but (R) is wrong.  4) (A) is not correct, but (R) is correct.
+   ANSWER: (1) Both (A) and (R) are correct.
+   WHY: HR planning must flow from business strategy, because a plan that ignores business realities is useless. Both statements are correct.
+
+[A-R] (Jul 2018) Assertion (A): Management is a set of principles relating to its functions. Reasoning (R): Management is essential to run all types of organizations.
+   OPTIONS: 1) (A) and (R) both are correct; and (R) is the right explanation of (A).  2) (A) and (R) both are correct; but (R) is not the right explanation of (A).  3) Both (A) and (R) are incorrect.  4) (A) is correct; but (R) is incorrect.
+   ANSWER: (1) (A) and (R) both are correct; and (R) is the right explanation of (A).
+   WHY: Management has a body of principles about planning, organising, directing and controlling, and these are universal, so management is needed in every kind of organisation. The key links the two as cause and explanation.
+
+[A-R] (Jul 2018) Assertion (A): Induction is an informal information sharing session on miscellaneous issues in an organization. Reasoning (R): The rationale of induction is to ensure effective integration of staff into or across the organization for their mutual benefit.
+   OPTIONS: 1) Assertion (A) and Reasoning (R) both are correct and (R) is correct explanation of (A).  2) Assertion (A) and Reasoning (R) both are correct but (R) is not the correct explanation of (A).  3) Assertion (A) is correct statement but Reasoning (R) is an incorrect statement.  4) Assertion (A) is an incorrect statement but Reasoning (R) is a correct statement.
+   ANSWER: (1) Assertion (A) and Reasoning (R) both are correct and (R) is correct explanation of (A).
+   WHY: R is right: induction is meant to integrate new staff into the organisation. Note: induction is usually described as a planned, formal programme rather than an informal session, so A is doubtful and (4) is arguably better; the printed key says (1).
+
+[A-R] (Jul 2018) Assertion (A): Compensation has two vital domains economic concept and psychological concept. Reasoning (R): Compensation basically represents an employment contract.
+   OPTIONS: 1) (A) is correct and (R) is right explanation of (A).  2) (A) is correct but (R) is not the right explanation of (A).  3) (A) is correct but (R) is incorrect.  4) (A) is incorrect but (R) is correct.
+   ANSWER: (1) (A) is correct and (R) is right explanation of (A).
+   WHY: Compensation is an economic exchange (pay for work) and also a psychological contract (expectations, fairness, recognition). Because it is an employment contract it carries both economic and psychological terms, so the key treats R as explaining A.
+
+[A-R] (Jul 2018) Assertion (A): In real terms, workers' participation in management has failed in India. Reasoning (R): There is lack of attitudinal change, multiplicity of unions and absence of a procedure to determine a sole bargaining agent in an organization.
+   OPTIONS: 1) (A) is correct and (R) is correct explanation of (A).  2) (A) is correct but (R) is not the correct explanation of (A).  3) (A) is correct but (R) is incorrect.  4) (A) is incorrect but (R) is correct.
+   ANSWER: (1) (A) is correct and (R) is correct explanation of (A).
+   WHY: Schemes like works committees and joint management councils have largely remained on paper in India. The usual reasons given are poor attitudes on both sides, many rival unions and no system to choose a sole bargaining agent, so R explains A.
+
+[A-R] (Jun 2014 · Paper II) Assertion (A): Classical organisations believed in the use of authority to achieve co-ordination. / Reason (R): Classical thinkers consider organisation as an open system.
+   OPTIONS: 1) (A) is correct, but (R) is incorrect.  2) Both (A) and (R) are correct.  3) (A) is incorrect, but (R) is correct.  4) Both (A) and (R) are incorrect.
+   ANSWER: (1) (A) is correct, but (R) is incorrect.
+   WHY: Classical theory relied on hierarchy, authority and unity of command to co-ordinate work, so A is right. It viewed the organisation as a closed system; the open-system view came later with systems theory, so R is wrong.
+
+[A-R] (Jun 2015 · Paper II) Assertion (A): Management is mainly associated with economic affairs. Reasoning (R): Big business houses are the result of effective financial management.
+   OPTIONS: 1) (A) is correct and (R) is the right explanation of (A).  2) Both (A) and (R) are correct but (R) is not the right explanation of (A).  3) (A) is incorrect but (R) is correct in isolation.  4) Both (A) and (R) are incorrect.
+   ANSWER: (3) (A) is incorrect but (R) is correct in isolation.
+   WHY: Management is universal: it applies to hospitals, government, clubs and families, not mainly to economic affairs, so (A) is wrong. Taken alone, (R) is acceptable since sound financial management helps large businesses grow.
+
+[A-R] (Jun 2015 · Paper III) Assertion (A): No business runs itself, even on momentum; every business needs repeated stimulus. Reasoning (R): The management is the dynamic, life-giving element in every business; without its leadership, the resources of production remain resources and never become production.
+   OPTIONS: 1) Assertion (A) and Reasoning (R) both are correct, and (R) is the correct explanation of (A).  2) Assertion (A) and Reasoning (R) both are correct, but (R) is not the correct explanation of (A).  3) Assertion (A) is correct, but Reasoning (R) is incorrect.  4) Reasoning (R) is correct, but Assertion (A) is incorrect.
+   ANSWER: (1) Assertion (A) and Reasoning (R) both are correct, and (R) is the correct explanation of (A).
+   WHY: Both ideas come from Drucker. A business needs constant stimulus because management is the active force that turns idle resources into output, so (R) explains (A).
+
+[A-R] (Jun 2015 · Paper III) Assertion (A): Job evaluation is essentially a job rating process, not unlike the rating of employees. Reasoning (R): Job evaluation is a practice which seeks to provide a degree of objectivity in measuring the comparative value of jobs within an organisation and among similar organisations.
+   OPTIONS: 1) Both Assertion (A) and Reasoning (R) are correct  2) Both Assertion (A) and Reasoning (R) are incorrect  3) Assertion (A) is correct, but Reasoning (R) is incorrect  4) Reasoning (R) is correct, but Assertion (A) is incorrect
+   ANSWER: (1) Both Assertion (A) and Reasoning (R) are correct
+   WHY: Job evaluation rates jobs (not the people doing them) in a way similar to how employees are rated, and its purpose is to compare the worth of jobs objectively to set fair pay. Both statements are correct.
+
+[A-R] (Jun 2019) Assertion (A): Brainstorming technique demands generation of a number of alternatives to a problem. / Reason (R): Participants generate as many alternatives as possible without evaluating them in brainstorming sessions.
+   OPTIONS: 1) Statement (A) is correct and (R) is the correct explanation of (A)  2) Both (A) and (R) are correct but (R) is not the right explanation of (A)  3) Statement (A) is correct but (R) is incorrect  4) Both (A) and (R) are correct
+   ANSWER: (1) Statement (A) is correct and (R) is the correct explanation of (A)
+   WHY: Brainstorming aims at a large number of ideas, and it gets them precisely because criticism and evaluation are postponed. So R explains A.
+
+[A-R] (Nov 2017 · Paper II) Assertion (A): Due to these experiments (Time, Motion and Fatigue Studies) a factory does not remain a factory, it is converted into a laboratory. Reasoning (R): Management succeeds or fails as human relations in business are intelligently or unintelligently handled.
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the right explanation of (A).  2) Both (A) and (R) are correct but (R) is not the right explanation of (A).  3) (A) is correct but (R) is not correct.  4) (R) is correct but (A) is not correct.
+   ANSWER: (2) Both (A) and (R) are correct but (R) is not the right explanation of (A).
+   WHY: (A) describes Taylor's scientific management, where the shop floor becomes a place of experiment. (R) is the human relations view (Mayo school). Both are valid ideas, but human relations does not explain the time-and-motion experiments.
+
+[A-R] (Nov 2017 · Paper II) Assertion (A): Development in HRM is a short-term educational process with temporary intervention. Reasoning (R): It is an educational process utilizing a systematic and organized procedure for development of operative employees performance in current jobs.
+   OPTIONS: 1) (A) is correct and (R) is correct explanation of (A).  2) (A) is correct, but (R) is not correct explanation of (A).  3) (A) is not correct, but (R) is correct.  4) (A) and (R) both are not correct.
+   ANSWER: (4) (A) and (R) both are not correct.
+   WHY: Development is long-term, future-oriented and mainly for managerial staff. (A) and (R) both describe training (short-term, for operatives, current job), so as statements about development both are wrong.
+
+[A-R] (Nov 2017 · Paper III) Assertion (A): Sound planning is one of the essential elements for the success of corporate entities. Reasoning (R): Planning is deciding in advance what is to be done. It involves the selection of objectives, policies, procedures and programmes from among alternatives.
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the right explanation of (A).  2) Both (A) and (R) are correct but (R) is not the right explanation of (A).  3) Both the statements (A) and (R) are incorrect.  4) (A) is correct but (R) is incorrect.
+   ANSWER: (1) Both (A) and (R) are correct and (R) is the right explanation of (A).
+   WHY: (R) is Koontz's definition of planning. Because planning chooses objectives and courses of action in advance, it is essential to corporate success, so (R) explains (A).
+
+[A-R] (Nov 2017 · Paper III) Assertion (A): The matter of succession planning is often deferred. Reasoning (R): The succession charts need utmost confidentiality.
+   OPTIONS: 1) (A) is correct and (R) is right reasoning of it.  2) (A) is correct but (R) is not the correct reasoning of it.  3) (A) is correct but (R) is not correct statement.  4) (A) is not correct while (R) is a correct statement.
+   ANSWER: (2) (A) is correct but (R) is not the correct reasoning of it.
+   WHY: Firms often put off succession planning because of the discomfort of discussing a leader's exit and day-to-day pressures. Succession charts are indeed kept confidential, but that is not why planning is deferred.
+
+[TWO-STATEMENT] (Dec 2018) Choose the correct code for the statements being correct or incorrect. / Statement I: An identifiable group of people contributing their efforts towards attainment of goals is called organization. / Statement II: In its broadest sense, organization refers to the relationship between the various factors present in a given endeavour.
+   OPTIONS: 1) Both statements I and II are incorrect  2) Both statements I and II are correct  3) Statement II is correct, but I is incorrect  4) Statement I is correct, but II is incorrect
+   ANSWER: (2) Both statements I and II are correct
+   WHY: Both are standard definitions. As an entity, an organization is a group of people working towards common goals. As a process or structure, it is the set of relationships among people, tasks and resources in an endeavour.
+
+[TWO-STATEMENT] (Dec 2018) Choose the correct code for the statements being correct or incorrect. / Statement I: Thousands of employees die every day in factories due to accidents. / Statement II: To make an accident-free plant adds to cost and decreases productivity.
+   OPTIONS: 1) Both statements I and II are correct  2) Both statements I and II are incorrect  3) Statement I is correct, but II is incorrect  4) Statement II is correct, but I is incorrect
+   ANSWER: (3) Statement I is correct, but II is incorrect
+   WHY: The key accepts Statement I as a description of the scale of industrial accidents worldwide. Statement II is a myth: safety measures cut lost time, compensation and turnover, so a safe plant usually raises productivity.
+
+[TWO-STATEMENT] (Jan 2017 · Paper II) Consider the following statements relating to planning: / Statement I: The operating personnel should not be associated with the preparation of the budget. / Statement II: A programme indicates the principal operations to be carried out to accomplish a work. Statement III: Under MBO technique, the Managers should be provided with a free hand to lay down the objectives.
+   OPTIONS: 1) Only Statement I is correct  2) Only Statement II is correct  3) Only Statement III is correct  4) Only Statements I and III are correct
+   ANSWER: (2) Only Statement II is correct
+   WHY: A programme lists the main steps to finish a job, so II is right. Operating staff should take part in budgeting (participative budgeting), and under MBO objectives are set jointly by superior and subordinate, not freely by one manager.
+
+[TWO-STATEMENT] (Jan 2017 · Paper II) Which of the following statements relating to Henri Fayol are correct? / Statement I: Authority and responsibility are related and the former arises from the latter. / Statement II: Esprit de corps is an extension of the principle of unity of command. Statement III: Unity of command means only one command at a time. Statement IV: There are fourteen basic principles identified by Henri Fayol.
+   OPTIONS: 1) Statements I, II and IV  2) Statements II and III  3) Statements I and IV  4) Statements II and IV
+   ANSWER: (4) Statements II and IV
+   WHY: Fayol gave 14 principles and called esprit de corps ("union is strength") an extension of unity of command. Responsibility flows from authority, not the other way round (I wrong), and unity of command means one boss for each employee, not one order at a time (
+
+[TWO-STATEMENT] (Jan 2017 · Paper III) Which of the following statements are NOT correct? / Statement I: Organizational culture means the general pattern of behaviour, belief and values that organization members have in individuality. / Statement II: As per the contingency theory of leadership, people become leaders only because of the demand of group members. Statement III: Group judgement can only be obtained through formal committees. Statement IV: An ombudsperson in the communication function is a person assigned to investigate employee concerns and provide a valuable upward communication link.
+   OPTIONS: 1) Statements I, II and IV  2) Statements I, III and IV  3) Statements I, II and III  4) Statements II, III and IV
+   ANSWER: (3) Statements I, II and III
+   WHY: Culture is shared by members, not held individually (I wrong); contingency theory says leadership depends on the situation, not only on group demand (II wrong); group judgement can also come from informal groups (III wrong). IV correctly describes an ombudsper
+
+[MULTI-STATEMENT] (Jun 2026) Which of the following statements are correct with regard to People Analytics? / A. It is the use of business analytics in human resource. / B. It generally makes use of statistical tools and artificial intelligence (AI) in human resource. / C. It is used in recruitment and selection only. / D. It is a form of organisational structure. / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) A and B only  2) B and C only  3) A and C only  4) A and D only
+   ANSWER: (1) A and B only
+   WHY: People (HR) analytics means using business analytics, with statistics, AI and data tools, on HR data to make decisions, so A and B are correct. C is wrong because it is used across the whole employee life cycle (attrition, performance, engagement, pay), not on
+
+[MULTI-STATEMENT] (Jun 2026) Which of the following statements are correct with regard to 4 Is of Transformational Leadership? / A. Idealized influence is related to providing vision, instilling pride, gaining respect and trust. / B. Inspirational motivation is related to communicating high expectations, using symbols to focus efforts and expressing important purposes in simple ways. / C. Intellectual stimulation is related to treating each employee individually, and coaching and advising them. / D. Individualised consideration is related to promoting intelligence, rationality and careful problem solving. / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) A and B only  2) A, B and C only  3) B, C and D only  4) B and D only
+   ANSWER: (1) A and B only
+   WHY: Bass's 4 Is: Idealized influence = vision, pride, respect and trust (A correct). Inspirational motivation = high expectations, symbols and simple statements of purpose (B correct). C and D are swapped: coaching each employee one by one is Individualised consid
+
+[MULTI-STATEMENT] (Sep 2026 RE) Which of the following statements are correct regarding Transformational Leadership ? / A. Transformational leaders motivate followers to do only what they originally intended / B. Transformational leaders set more challenging expectations and typically achieve higher performance / C. Transformational leadership focuses on changing the attitude and assumptions of employees towards building commitment for organizational mission / D. Transformational leaders encourage followers to look beyond their own self-interest for the good of the whole group / E. Transformational leadership tends to have less committed and satisfied followers / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C Only  2) B, C and D Only  3) C, D and E Only  4) A, D and E Only
+   ANSWER: (2) B, C and D Only
+   WHY: Transformational leaders (Burns, Bass) inspire followers to go beyond what they originally intended, set challenging expectations and get higher performance (B), change employees' attitudes and assumptions to build commitment to the mission (C) and make them l
+
+[DIRECT] (Dec 2025) Which one of the followings is not a type of organizational culture ?
+   OPTIONS: 1) Non-Entrepreneurial Culture  2) Power Culture  3) Role Culture  4) Task Culture
+   ANSWER: (1) Non-Entrepreneurial Culture
+   WHY: Charles Handy's organisational cultures: Power, Role, Task and Person culture. "Non-entrepreneurial culture" is not a recognised type.
+
+[DIRECT] (Dec 2025) Which of the followings are the types of decentralisation in an organisation ? / A. Profit Centres / B. Service Centres / C. Cost Centres / D. Investment Centres / Choose the correct answer from the options given below :
+   OPTIONS: 1) A, B and C Only  2) A, C and D Only  3) A, B and D Only  4) B, C and D Only
+   ANSWER: (2) A, C and D Only
+   WHY: Responsibility centres in decentralisation: cost centres, profit centres and investment centres (also revenue centres). "Service centre" is not a standard type.
+
+[DIRECT] (Dec 2025) Which one of the followings are not the Objectives of HRM ?
+   OPTIONS: 1) Societal Objectives  2) Organizational Objectives  3) Functional Objectives  4) Group Objectives
+   ANSWER: (4) Group Objectives
+   WHY: Objectives of HRM (Werther & Davis): societal, organisational, functional and personal. "Group objectives" is not one of them.
+
+[DIRECT] (Dec 2025) Which one of the followings is not a type of Organisation charts ?
+   OPTIONS: 1) Vertical Chart  2) Circular Chart  3) Diagonal Chart  4) Horizontal Chart
+   ANSWER: (3) Diagonal Chart
+   WHY: Organisation charts can be vertical (top-down), horizontal (left-right) and circular (concentric). "Diagonal chart" is not a type.
+
+[DIRECT] (Dec 2025) Which one of the followings is not a type of conflict ?
+   OPTIONS: 1) Task Conflict  2) Relationship Conflict  3) Process Conflict  4) Product Conflict
+   ANSWER: (4) Product Conflict
+   WHY: Robbins classifies conflict as task, relationship and process conflict. "Product conflict" is not a type.
+
+[DIRECT] (Jun 2025) A type of validity which demonstrates statistically a relationship between scores on a selection procedure and job performance is called:
+   OPTIONS: 1) Test validity  2) Criterion validity  3) Content validity  4) Construct validity
+   ANSWER: (2) Criterion validity
+   WHY: Criterion-related validity statistically correlates test scores with a criterion such as job performance (predictive/concurrent). Content validity = test samples the job content; construct validity = measures a trait.
+
+[DIRECT] (Jun 2025) The ongoing process of systematically identifying, assessing and developing organisational leadership to enhance performance is known as:
+   OPTIONS: 1) Strategy and Workforce planning  2) Predictive Workforce Monitoring  3) Succession Planning  4) Managerial Judgement
+   ANSWER: (3) Succession Planning
+   WHY: Succession planning = continuously identifying, assessing and developing internal talent to fill key leadership positions.
+
+[DIRECT] (Jun 2025) Keeping a record of uncommonly good or undesirable examples of an employee's work-related behaviour and reviewing it with the employee at pre-determined times is known as:
+   OPTIONS: 1) Behaviorally Anchored Rating Scale  2) Critical Incident Method  3) Paired Comparison Method  4) Mixed Standard Scales
+   ANSWER: (2) Critical Incident Method
+   WHY: Critical Incident Method (Flanagan): the supervisor records unusually good or bad incidents of work behaviour and reviews them with the employee periodically.
+
+[DIRECT] (Jun 2025) Matrix Structure can be made more effective by following which of the guidelines given below? / A. Collective learning, coordination and integration of skills for obtaining the streams of technology. / B. Define the objectives of the project or task. / C. Clarify the roles, authority and responsibilities of managers and team members. / D. Ensure that influence is based on knowledge, information, rather than on rank. / E. Balance the power of functional and project managers. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D Only  2) A, B, D and E Only  3) B, C, D and E Only  4) A, B, C, E Only
+   ANSWER: (3) B, C, D and E Only
+   WHY: Guidelines for effective matrix structures: define project objectives, clarify roles/authority, base influence on knowledge not rank, and balance power of functional and project managers. A describes core competence, not a matrix guideline.
+
+[DIRECT] (Jun 2025) . Priya needs to address employee dissatisfaction with career progression. What should be her first step?
+   OPTIONS: 1) Encouraging employee to find new jobs  2) Reducing training budgets  3) Conducting skill gap analysis and creating career development plan  4) Promoting only senior employee
+   ANSWER: (3) Conducting skill gap analysis and creating career development plan
+   WHY: Case passage: the first step to address career-progression dissatisfaction is a skill-gap analysis with individual career development plans.
+
+[DIRECT] (Jun 2025) . Which strategy would be most effective in retaining employees and reducing attrition rate?
+   OPTIONS: 1) Making the resignation process more difficult  2) Increasing workload  3) Offering voluntary retirement  4) Offering increments and career growth opportunities
+   ANSWER: (4) Offering increments and career growth opportunities
+   WHY: Case passage: retention improves through increments and career-growth opportunities, not by making exit harder.
+
+[DIRECT] (Jun 2025) . To convince senior management about HR investments, Priya should highlight:
+   OPTIONS: 1) The number of training program conducted  2) The positive feedback of customers  3) The financial impact of HR initiatives on business growth  4) The employees performance appraisal methods
+   ANSWER: (3) The financial impact of HR initiatives on business growth
+   WHY: Case passage: management is convinced by showing the financial impact (ROI) of HR initiatives on business growth.
+
+[DIRECT] (Jun 2025) . If Priya wants to use HR analytics to predict labour turnover, which data should she analyse?
+   OPTIONS: 1) Employees’ social media engagements  2) Attrition trends and exit interview feedback  3) The number of training programs  4) The number of leaves taken by employees
+   ANSWER: (2) Attrition trends and exit interview feedback
+   WHY: Case passage: to predict turnover with HR analytics, analyse attrition trends and exit-interview feedback.
+
+[DIRECT] (Jun 2025) . Which HR strategy can help to develop future leaders in the organisation?
+   OPTIONS: 1) Implementing intensive employee development program  2) Hiring only external candidates for leadership role  3) Implementing performance linked bonus  4) Promoting employees on seniority basis
+   ANSWER: (1) Implementing intensive employee development program
+   WHY: Case passage: intensive employee/leadership development programmes build future leaders internally.
+
+[DIRECT] (Jun 2024) Which of the following are the characteristics of a Leader? / A. Focuses on systems and structure / B. Eye on the horizon / C. Asks how and when / D. Does things right / E. Originates / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B & D Only  2) B & E Only  3) B, C & D Only  4) A, B, D & E Only
+   ANSWER: (2) B & E Only
+   WHY: Bennis' leader vs manager: a leader originates, has an eye on the horizon, asks what and why, does the right things. Managers focus on systems/structure, ask how and when, do things right.
+
+[DIRECT] (Jun 2024) Which one of the following non-functional rewards does NOT fall under job design category?
+   OPTIONS: 1) Compliment of work progress  2) Flexible hours  3) Participation in decisions  4) Flexible breaks
+   ANSWER: (1) Compliment of work progress
+   WHY: Job-design-based non-financial rewards: flexible hours, flexible breaks, participation in decisions, job enrichment. A compliment on work progress is an interpersonal/recognition reward.
+
+[DIRECT] (Jun 2024) Which one of the following is NOT good for bargainers while bargaining with employees?
+   OPTIONS: 1) Do not hurry  2) Build a reputation for being fair but not firm  3) Strive to keep some flexibility in your position  4) Respect the importance of face saving for the other party
+   ANSWER: (2) Build a reputation for being fair but not firm
+   WHY: Good bargaining practice: don't hurry, keep flexibility, respect face-saving, and build a reputation for being fair AND firm. "Fair but not firm" is poor advice.
+
+[DIRECT] (Jun 2024) Which one of the following sources of power of the supervisor is NOT true for the subordinates to comply?
+   OPTIONS: 1) Reward  2) Coercive  3) Expert  4) Means-ends-control
+   ANSWER: (3) Expert
+   WHY: Supervisor's power sources for compliance include reward, coercive and legitimate (position) power and means-end control; expert power is a personal source (as per key).
+
+[DIRECT] (Jun 2024) Which of the following antecedent conditions explain intergroup conflict? / A. Personal differences / B. Competition for resources / C. Role incompatibility / D. Task independence / E. Jurisdictional ambiguity / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B & C Only  2) A, B, D & E only  3) A, C & D Only  4) B, D & E Only
+   ANSWER: (4) B, D & E Only
+   WHY: Antecedents of intergroup conflict: competition for resources, task interdependence, jurisdictional ambiguity, status struggles. (Note: the official key reads "task independence" as interdependence.)
+
+[DIRECT] (Dec 2023) Effective mentoring requires trust and the level of trust reflects the mentor's:
+   OPTIONS: 1) Competence, consistency, communication abilities and control sharing readiness  2) Concerned, cooperativeness, communication abilities and coordination skills  3) Competence, consistency, complexity and communication abilities  4) Communication abilities, competence, concerned behaviour, control sharing readiness
+   ANSWER: (1) Competence, consistency, communication abilities and control sharing readiness
+   WHY: Trust in a mentor reflects competence, consistency, communication ability and readiness to share control.
+
+[DIRECT] (Dec 2023) Which one of the following consists of physical working conditions, work schedule, incentives and the number of people with whom the employee would normally interact?
+   OPTIONS: 1) Job profile  2) Job content  3) Job context  4) Job specification
+   ANSWER: (3) Job context
+   WHY: Job context = the environment of the job — physical working conditions, schedule, incentives, social interaction. Job content = tasks and duties.
+
+[DIRECT] (Dec 2023) Which one of the following beliefs and behaviours does not characterise 'collectivism'?
+   OPTIONS: 1) Relations are moral not contractual  2) Relations take precedence over tasks  3) Individual opinions are independent of collective opinions  4) Maintaining harmony is highly valued
+   ANSWER: (3) Individual opinions are independent of collective opinions
+   WHY: Collectivism: relations are moral, relationships precede tasks, harmony valued. Independent individual opinions describe individualism (Hofstede).
+
+[DIRECT] (Dec 2023) Honeywell Inc's move from a hierarchical management structure to a much flatter and team-based structure is a good description of which one of the following?
+   OPTIONS: 1) Centralisation  2) Decentralisation  3) Span of control  4) Work specialization
+   ANSWER: (2) Decentralisation
+   WHY: Moving from a tall hierarchy to a flat, team-based structure pushes decision-making down — decentralisation.
+
+[DIRECT] (Dec 2023) The sequential stages of moral development in business organisations are characterised by:
+   OPTIONS: 1) Conceptualised disposition, consistency and harmony, principled oriented  2) Consistency and harmony, conceptualised disposition, principled oriented  3) Principled oriented, conventional and preconventional  4) Preconventional, conventional, principled oriented
+   ANSWER: (4) Preconventional, conventional, principled oriented
+   WHY: Kohlberg's stages of moral development: pre-conventional → conventional → post-conventional (principled).
+
+[DIRECT] (Dec 2023) Which of the following are considered while avoiding conflict? / a. Conflict based on interpersonal relationships / b. All conflicts are not bad and can be taken positively / c. Conflict over content and goals of the work / d. Conflicts do not support a group's goal and improve its performance / e. Conflict over how work gets done / Choose the correct answer from the options given below:
+   OPTIONS: 1) a, b and c only  2) a, b and e only  3) a, c and e only  4) b, c and d only
+   ANSWER: (3) a, c and e only
+   WHY: Conflict avoidance is used for relationship conflicts and some content/process conflicts (as per key: a, c, e). The idea that conflict can be positive (b) is the interactionist view, not avoidance.
+
+[DIRECT] (Dec 2023) Which of the following managerial actions are followed to reduce resistance to change? / a. Education and communication are strong tools for resistance to change / b. Allows participation to those who oppose a change to participate in decision making / c. Negotiation may become vital when resistance comes from a powerful source / d. Employee counseling does not serve the purpose / e. Coercion can be used to get support easily / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and C Only  2) B, C and D Only  3) B, C and E Only  4) A, C and D Only
+   ANSWER: (1) A, B and C Only
+   WHY: Kotter & Schlesinger tactics: education & communication, participation, facilitation & support, negotiation, manipulation/co-optation, coercion. Counselling DOES help; coercion is a last resort with costs.
+
+[DIRECT] (Jun 2023) Which of the following are skills and capabilities related competencies? / a) Analysis / b) Intellectual curiosity / c) Organization / d) Problem solving / e) Ownership of assignments / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) a, c and d only  2) a, b and c only  3) b, c and d only  4) a, d and e only
+   ANSWER: (1) a, c and d only
+   WHY: Skills & capabilities competencies: analysis, organisation, problem solving. Intellectual curiosity and ownership are attitudes/values.
+
+[DIRECT] (Jun 2023) Who was of the opinion that labor was “the father of wealth” and it must be included in any estimate of national wealth?
+   OPTIONS: 1) William Far  2) William Petty  3) William C. Pyle  4) Flamholtz
+   ANSWER: (2) William Petty
+   WHY: Sir William Petty (1691) said labour is the "father of wealth" and should be included in national wealth — origin of Human Resource Accounting ideas.
+
+[DIRECT] (Jun 2023) In the process of perception, which one of the following is not an external factor influencing selection of stimuli?
+   OPTIONS: 1) Experience  2) Familiarity  3) Repetition  4) Novelty
+   ANSWER: (1) Experience
+   WHY: External factors in perceptual selection: intensity, size, contrast, repetition, motion, novelty & familiarity. Experience, motives and learning are INTERNAL factors.
+
+[DIRECT] (Jun 2023) Which one of the following values is NOT a part of OCTAPACE framework?
+   OPTIONS: 1) Openness  2) Extension  3) Proactivity  4) Autonomy
+   ANSWER: (2) Extension
+   WHY: OCTAPACE (Udai Pareek): Openness, Confrontation, Trust, Authenticity, Proactivity, Autonomy, Collaboration, Experimentation. "Extension" is not part of it.
+
+[DIRECT] (Jun 2023) Which of the interventions can be used to manage the anxiety created by mergers and acquisitions? / a) Speed-up of the integration process / b) Articulate a new vision, common goals and organizational symbols / c) Employee counselling and stress management training / d) Disengage efforts such as termination ceremonies / e) Social support from spouse, friends, supervisors and co-workers / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) A, B and C only  2) B, C and D only  3) A, C and E only  4) A, B and E only
+   ANSWER: (3) A, C and E only
+   WHY: To manage M&A anxiety: speed up integration, provide counselling and stress-management training, and social support (as per key).
+
+[DIRECT] (Jun 2023) Which one of the following normative ethical theories has “Net benefit from the decision” as consideration in ethical decision making?
+   OPTIONS: 1) Ethics of duty  2) Theory of justice  3) Stockholder ethics  4) Utilitarianism
+   ANSWER: (4) Utilitarianism
+   WHY: Utilitarianism (Bentham, Mill) judges actions by consequences — the greatest net benefit for the greatest number.
+
+[DIRECT] (Jun 2023) Which one of the following is the hiring related turnover cost when an employee quits an organization?
+   OPTIONS: 1) Advertising  2) Interviewing  3) Training  4) Recruiter fees
+   ANSWER: (3) Training
+   WHY: Turnover costs: separation costs (exit interview), replacement/hiring costs (advertising, interviewing, recruiter fees) and training costs. The key treats training as the hiring-related turnover cost.
+
+[DIRECT] (Dec 2019) The informal group’s communication system is called:
+   OPTIONS: 1) Group Dynamics  2) Grapevine  3) Exchange  4) Interaction
+   ANSWER: (2) Grapevine
+   WHY: The informal communication network in an organisation is called the grapevine.
+
+[DIRECT] (Dec 2019) Which of the following are part of Corporate Social Responsibility (CSR) to consumers? / (a) Reasonable chances and proper system for accomplishment and promotion / (b) To supply goods at reasonable prices even when there is seller’s market / (c) Improving the efficiency of the business operation / (d) To provide an opportunity for being heard and redress genuine grievances Choose your answer from the following options:
+   OPTIONS: 1) (a) and (b)  2) (b) and (d)  3) (b) and (c)  4) (a) and (c)
+   ANSWER: (2) (b) and (d)
+   WHY: CSR to consumers: supply goods at reasonable prices even in a seller's market, and provide a grievance redressal system. a relates to employees; c to owners.
+
+[DIRECT] (Dec 2019) Which is the following is NOT a factor contributing to MBO program failure?
+   OPTIONS: 1) Altering goals to meet changes in circumstances  2) Easy goals  3) Lack of management support  4) Setting of unrealistically difficult goals
+   ANSWER: (1) Altering goals to meet changes in circumstances
+   WHY: MBO fails due to easy goals, unrealistically difficult goals and lack of top-management support. Altering goals to meet changed circumstances is good practice, not a cause of failure.
+
+[DIRECT] (Dec 2019) The theories that explain the formation of ‘Informal Groups’ are to include which of the following? / (a) Propinquity Theory / (b) Similarity(or) Balance Theory / (c) Displacement Theory / (d) Need for achievement Theory / Choose the correct option from the following options:
+   OPTIONS: 1) (a) and (d) only  2) (a) and (b) only  3) (a), (b) and (c) only  4) (a), (b), (c) and (d)
+   ANSWER: (2) (a) and (b) only
+   WHY: Theories of informal group formation: propinquity (proximity), balance/similarity theory, exchange theory and activity–interaction–sentiment (Homans). Displacement and need-for-achievement are not group-formation theories.
+
+[DIRECT] (Dec 2019) Which of the following types of authorities are found in most organizations? / (a) Division Authority / (b) Line Authority / (c) Staff Authority / (d) Functional Authority / Choose the correct option from the following options:
+   OPTIONS: 1) (a) and (b) only  2) (b) and (c) only  3) (a), (b) and (c) only  4) (b), (c) and (d) only
+   ANSWER: (4) (b), (c) and (d) only
+   WHY: Most organisations have line authority, staff authority and functional authority.
+
+[DIRECT] (Dec 2019) Quality circle is a type of:
+   OPTIONS: 1) Problem-solving team  2) Cross-functional team  3) Self-directed team  4) Project team
+   ANSWER: (1) Problem-solving team
+   WHY: A quality circle is a problem-solving team of 8–10 employees from the same area meeting regularly to solve quality problems.
+
+[DIRECT] (Dec 2019) Functions of a first-level or front-line supervisor are to include which of the following? / (a) To determine individual job assignment / (b) To attend to grievances and resolve conflicts / (c) To provide technical knowledge and guidance to workers / (d) To supply strategic information relating to production to management / Choose the correct option from those given below:
+   OPTIONS: 1) (a) and (b) only  2) (a) and (c) only  3) (a), (b) and (c) only  4) All of them – (a), (b), (c), (d)
+   ANSWER: (4) All of them – (a), (b), (c), (d)
+   WHY: A first-line supervisor assigns jobs, handles grievances, gives technical guidance and feeds strategic production information to management — all four.
+
+[DIRECT] (Dec 2019) Which of the following terms means the tendency of a supervisor to rate a subordinate lower than his performance?
+   OPTIONS: 1) Horns effect  2) Halo effect  3) Central tendency  4) Pointing tendency
+   ANSWER: (1) Horns effect
+   WHY: Horns effect = rating someone lower overall because of one negative trait. Halo effect = rating higher because of one positive trait.
+
+[DIRECT] (Dec 2024) In which one of the following is the effectiveness of brainstorming as a group decision-making technique high?
+   OPTIONS: 1) Social Pressure  2) Task Orientation  3) Potential for Interpersonal Conflict  4) Money Costs
+   ANSWER: (2) Task Orientation
+   WHY: Brainstorming is highly task-oriented (focus on generating ideas). It has low money costs, limited interpersonal conflict, but some social pressure (Robbins' comparison of group techniques).
+
+[DIRECT] (Dec 2024) Which of the following are the disadvantages of the Graphic Rating Scale as an appraisal tool? / A. Standards may be unclear / B. Halo Effect / C. Time-consuming / D. Difficult to develop / E. Leniency / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, E Only  2) A, B, C Only  3) B, C, E Only  4) A, C, D, E Only
+   ANSWER: (1) A, B, E Only
+   WHY: Graphic rating scale problems: unclear standards, halo effect, central tendency, leniency/strictness, bias. It is easy to develop and not very time-consuming.
+
+[DIRECT] (Dec 2024) Which one of the following is not a behavioral symptom of stress?
+   OPTIONS: 1) Lower Job Satisfaction  2) Lower Job Performance  3) Higher Absenteeism  4) Higher Labour Turnover
+   ANSWER: (1) Lower Job Satisfaction
+   WHY: Robbins: behavioural symptoms of stress = changes in productivity, absenteeism, turnover, eating/smoking habits, sleep. Lower job satisfaction is a PSYCHOLOGICAL symptom.
+
+[DIRECT] (Dec 2024) Which of the following tools is used for projecting the supply of personnel?
+   OPTIONS: 1) Trend Analysis  2) Ratio Analysis  3) Markov Analysis  4) Managerial Judgment
+   ANSWER: (3) Markov Analysis
+   WHY: Markov analysis (transition probability matrix) forecasts internal SUPPLY of personnel. Trend analysis, ratio analysis and managerial judgment are used for DEMAND forecasting.
+
+[DIRECT] (Dec 2024) “To what degree will there be rules and regulations to direct employees and managers” is defined as:
+   OPTIONS: 1) Departmentalization  2) Centralization and decentralization  3) Formalization  4) Boundary Spanning
+   ANSWER: (3) Formalization
+   WHY: Formalisation = degree to which jobs are standardised and guided by rules and procedures (Robbins' 6 elements of structure).
+
+[DIRECT] (Dec 2024) According to Job Characteristics Model, the psychological state of an experienced meaningfulness of the work is due to the following core job dimensions - / A. Autonomy / B. Skill Variety / C. Task Identity / D. Feedback / E. Task Significance / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, D Only  2) B, C, E Only  3) A, C, E Only  4) A, B, D, E Only
+   ANSWER: (2) B, C, E Only
+   WHY: Hackman & Oldham JCM: experienced meaningfulness comes from skill variety, task identity and task significance. Autonomy → experienced responsibility; feedback → knowledge of results.
+
+[DIRECT] (Jun 2026) Which of the following is true regarding Two-Factor Theory of Motivation by Herzberg?
+   OPTIONS: 1) It has a hierarchy of needs.  2) The opposite of satisfaction is no satisfaction.  3) The opposite of dissatisfaction is satisfaction.  4) There is a single continuum between satisfaction and dissatisfaction.
+   ANSWER: (2) The opposite of satisfaction is no satisfaction.
+   WHY: Herzberg says satisfaction and dissatisfaction lie on two separate continua. Motivators move a person from no satisfaction to satisfaction, and hygiene factors move a person from dissatisfaction to no dissatisfaction. So the opposite of satisfaction is "no sat
+
+[DIRECT] (Jun 2026) Which of the following is NOT among the three pillars of fair discipline for employees at the workplace?
+   OPTIONS: 1) Rules and Regulations  2) Progressive Penalties  3) Appeals Process  4) Managing Stress
+   ANSWER: (4) Managing Stress
+   WHY: Dessler gives three pillars of fair discipline: clear rules and regulations, a system of progressive penalties (warning, then written warning, then suspension, then dismissal) and an appeals process. Managing stress is a health and well-being matter, not a pil
+
+[DIRECT] (Jun 2026) Which of the following is NOT among the principles given by Henri Fayol?
+   OPTIONS: 1) Unity of Command  2) Scalar Chain  3) Esprit de corps  4) Replacing rules of thumb with science
+   ANSWER: (4) Replacing rules of thumb with science
+   WHY: Unity of command, scalar chain and esprit de corps are three of Fayol's 14 principles of management. "Replacing rules of thumb with science" is Taylor's first principle of Scientific Management, so it is the odd one out.
+
+[DIRECT] (Jun 2026) Which of the following is NOT the step in Lewin’s three-step model of the change process?
+   OPTIONS: 1) Refreezing  2) Unfreezing  3) Movement  4) Equilibrium
+   ANSWER: (4) Equilibrium
+   WHY: Lewin's three-step model of change is Unfreezing, Movement (changing) and Refreezing. Equilibrium is not a step. In Lewin's force-field idea it is the starting balance between driving and restraining forces that unfreezing breaks.
+
+[DIRECT] (Dec 2014 · Paper II) The structure of an organisation in which there is separation of ownership and management is called
+   OPTIONS: 1) Sole proprietorship  2) Partnership  3) Company  4) Cooperative society
+   ANSWER: (3) Company
+   WHY: In a company the shareholders own it, but a board and professional managers run it, so ownership and management are separate. In a proprietorship or partnership the owners manage the business themselves.
+
+[DIRECT] (Dec 2014 · Paper II) Delegation of authority makes the size of the organization:
+   OPTIONS: 1) Smaller organization  2) Larger organization  3) Very big organization  4) It does not affect the size of the organization
+   ANSWER: (2) Larger organization
+   WHY: A manager can personally handle only so much. Delegation spreads authority to subordinates, which lets the organisation grow larger.
+
+[DIRECT] (Dec 2014 · Paper II) Managerial Grid suggests the following as the best leader behaviour:
+   OPTIONS: 1) High structure and high consideration  2) Low structure and low consideration  3) High concern both for production and people  4) Low concern both for production and people
+   ANSWER: (3) High concern both for production and people
+   WHY: Blake and Mouton's Managerial Grid rates the 9,9 'team management' style as best: high concern for both production and people. 'Structure and consideration' (A) is Ohio State terminology, so it's a trap.
+
+[DIRECT] (Dec 2014 · Paper II) The process of narrowing a large number of candidates to a smaller field is called
+   OPTIONS: 1) Rushing  2) Recruitment  3) Selection  4) Enrollment
+   ANSWER: (3) Selection
+   WHY: Recruitment builds a large pool of applicants (a positive process). Selection screens that pool down to the few who get offers, which is why it's called a negative process.
+
+[DIRECT] (Dec 2014 · Paper II) According to which theory, people are motivated to the extent to which they expect that their actions will help in achievement of goals?
+   OPTIONS: 1) Vroom's Vector Valence Theory  2) Need Theory  3) Z Theory  4) X Theory
+   ANSWER: (1) Vroom's Vector Valence Theory
+   WHY: Vroom's expectancy (VIE: valence–instrumentality–expectancy) theory says motivation = expectancy × instrumentality × valence. People work harder when they expect effort to lead to valued outcomes.
+
+[DIRECT] (Dec 2014 · Paper II) The main characteristics of Weber's bureaucracy are:
+   OPTIONS: 1) Specialization  2) Hierarchy of authority  3) System of rules  4) All of the above
+   ANSWER: (4) All of the above
+   WHY: Weber's ideal bureaucracy has division of labour or specialisation, a clear hierarchy of authority, formal rules and procedures, impersonality and selection on merit. So all three apply.
+
+[DIRECT] (Dec 2014 · Paper III) F.W. Taylor called "The Military type of Foreman" to
+   OPTIONS: 1) Unity of Command  2) Span of Control  3) Delegated Legislature  4) Department
+   ANSWER: (1) Unity of Command
+   WHY: Taylor described the traditional single-boss 'military' foreman system, where each worker takes orders from one foreman. That is unity of command, which his functional foremanship replaced with eight specialist bosses.
+
+[DIRECT] (Dec 2014 · Paper III) Relationship at work is the source of
+   OPTIONS: 1) Status anxiety  2) Managerial stress  3) Legitimate power  4) Expert power
+   ANSWER: (2) Managerial stress
+   WHY: Poor relationships with bosses, peers and subordinates are a major organisational source of stress for managers. Legitimate and expert power come from position and knowledge, not from relationships.
+
+[DIRECT] (Dec 2014 · Paper III) Formal conflict is a kind of
+   OPTIONS: 1) Goal Conflict  2) Organisational Conflict  3) Role Conflict  4) Emergent Conflict
+   ANSWER: (2) Organisational Conflict
+   WHY: Formal (institutionalised) conflict comes from the organisation's own structure, such as departments, hierarchy and line-staff relations. That makes it organisational conflict, the opposite of informal, emergent conflict.
+
+[DIRECT] (Dec 2014 · Paper III) One of the objectives of organisational change is
+   OPTIONS: 1) Increased motivation  2) Greater innovation  3) Solving inter-group problems  4) Changes in an organisation's level of adaptation to its environment
+   ANSWER: (4) Changes in an organisation's level of adaptation to its environment
+   WHY: Planned organisational change has two broad aims: improving the organisation's ability to adapt to its environment, and changing employee behaviour. Motivation, innovation and solving group problems are means or by-products.
+
+[DIRECT] (Dec 2014 · Paper III) Which of the following is not true about employee grievances?
+   OPTIONS: 1) Grievance is a sign of employee's discontent with job or its nature.  2) Grievance provides a downward channel of communication.  3) Grievance arises only when an employee feels that injustice has been done to him.  4) Grievance can be real or imaginary.
+   ANSWER: (2) Grievance provides a downward channel of communication.
+   WHY: A grievance flows from the employee up to management, so it is an upward channel of communication, not a downward one. The other statements are standard features of grievances.
+
+[DIRECT] (Dec 2014 · Paper III) Which of the following is not a component of Job Analysis?
+   OPTIONS: 1) Job Description  2) Role Analysis  3) Job Summary  4) Job Specification
+   ANSWER: (3) Job Summary
+   WHY: Job analysis produces the job description (what the job involves) and the job specification (what the person needs). A job summary is just one section inside the job description, not a separate output.
+
+[DIRECT] (Dec 2015 · Paper II) Who among the following is not related to the planning function given by Taylor?
+   OPTIONS: 1) Route clerk  2) Time and cost clerk  3) Inspector  4) Disciplinarian
+   ANSWER: (3) Inspector
+   WHY: In Taylor's functional foremanship, the planning department has the route clerk, instruction card clerk, time and cost clerk and disciplinarian. The inspector is one of the four doing (shop-floor) foremen, with the gang boss, speed boss and repair boss.
+
+[DIRECT] (Dec 2015 · Paper II) The classical organisation theory treats organisation as a/an:
+   OPTIONS: 1) Open system  2) Closed system  3) Technical system  4) Macro system
+   ANSWER: (2) Closed system
+   WHY: Classical theorists (Taylor, Fayol, Weber) focused on internal structure, rules and efficiency and largely ignored the outside environment. So they treated the organisation as a closed system. The open-system view came later with systems theory.
+
+[DIRECT] (Dec 2015 · Paper II) Which of the following is a systematic interactive forecasting method that relies on a panel of experts?
+   OPTIONS: 1) Pay-off matrix  2) Game theory  3) Queing theory  4) Delphi technique
+   ANSWER: (4) Delphi technique
+   WHY: In the Delphi technique, a panel of experts answers questionnaires anonymously over several rounds. They receive feedback after each round until their forecasts come together.
+
+[DIRECT] (Dec 2015 · Paper II) According to Hersey and Blanchard's situational approach to leadership, the 'participating style' of leadership has:
+   OPTIONS: 1) High task and low relationship orientation  2) High task and high relationship orientation  3) Low task and high relationship orientation  4) Low task and low relationship orientation
+   ANSWER: (3) Low task and high relationship orientation
+   WHY: Hersey-Blanchard styles: Telling = high task/low relationship; Selling = high/high; Participating = low task/high relationship; Delegating = low/low. Participating suits followers who are able but unsure or unwilling.
+
+[DIRECT] (Dec 2015 · Paper II) Which of the following is a key role of HR Manager as defined by Ulrich et al (2009)?
+   OPTIONS: 1) Personnel Administrator  2) Business Ally  3) Payroll Advisor  4) Organizational Geographer
+   ANSWER: (2) Business Ally
+   WHY: Dave Ulrich's HR competency work describes the HR professional as a business ally: someone who knows how the business makes money and connects HR work to business results. The other options are old administrative roles or made-up names.
+
+[DIRECT] (Dec 2015 · Paper II) Which of the following is the most serious problem that might arise due to excessive reliance on internal recruitment?
+   OPTIONS: 1) reduced job performance  2) high labour turnover  3) lack of motivation  4) internal resistance
+   ANSWER: (4) internal resistance
+   WHY: Filling posts only from inside leads to inbreeding. Existing staff resist new ideas and change, and rivalry among candidates causes friction. The printed key calls this internal resistance. Internal hiring usually improves motivation rather than lowering it.
+
+[DIRECT] (Dec 2015 · Paper II) The internal factors affecting the wage mix include: / (a) Relative worth of the job / (b) Area wage rates / (c) Employer's ability to pay / (d) Manpower market conditions
+   OPTIONS: 1) (a), (b) and (c)  2) (a) and (c)  3) (b), (c) and (d)  4) All of the above
+   ANSWER: (2) (a) and (c)
+   WHY: Internal factors come from inside the firm: the relative worth of the job (from job evaluation) and the employer's ability to pay. Area wage rates and labour-market conditions are external factors.
+
+[DIRECT] (Dec 2015 · Paper III) Which of the following approaches of team building is based on the belief that each person possesses positive and negative characteristics that must be owned up to and permitted expression?
+   OPTIONS: 1) Process approach  2) Gestalt approach  3) Role analysis approach  4) Parallel learning structure approach
+   ANSWER: (2) Gestalt approach
+   WHY: The Gestalt approach to team building, based on Gestalt therapy, holds that each person has both positive and negative traits. These must be accepted ("owned up to") and openly expressed so the person can grow and the team can work better.
+
+[DIRECT] (Dec 2015 · Paper III) Which of the following factors lead to group cohesiveness? / (a) agreement on group goals / (b) high intra-group competition / (c) frequent interaction of members / (d) personal attractiveness
+   OPTIONS: 1) (a) and (b)  2) (a), (b) and (c)  3) (a), (c) and (d)  4) (a), (b) and (d)
+   ANSWER: (3) (a), (c) and (d)
+   WHY: Shared goals, frequent contact and liking for one another all pull members together. Competition inside the group divides members; it is competition with outside groups that raises cohesiveness.
+
+[DIRECT] (Dec 2015 · Paper III) Which of the following is the internal conflict or anxiety that occurs when people receive information incompatible with their value systems, prior decisions and knowledge? / (a) Polarisation / (b) Cognitive dissonance / (c) Premature evaluation / (d) Projection
+   OPTIONS: 1) (a) and (b)  2) Only (b)  3) Only (d)  4) (a), (b), (c) and (d)
+   ANSWER: (2) Only (b)
+   WHY: Cognitive dissonance (Festinger) is the discomfort felt when new information clashes with one's beliefs, values or past decisions. Projection is attributing one's own traits to others, and polarisation is a group shifting to an extreme position.
+
+[DIRECT] (Dec 2015 · Paper III) Matrix organisation structure is essentially a violation of the principle of:
+   OPTIONS: 1) Unity of Command  2) Scalar Chain  3) Unity of Direction  4) Division of Labour
+   ANSWER: (1) Unity of Command
+   WHY: In a matrix structure, each member reports to two bosses: the functional head and the project manager. This directly breaks Fayol's unity of command, which says one subordinate should have one boss.
+
+[DIRECT] (Dec 2015 · Paper III) The committees which promote worker's participation in management are usually established only at the:
+   OPTIONS: 1) Corporate level  2) Plant level  3) Shop-floor level  4) All of the above
+   ANSWER: (4) All of the above
+   WHY: Participation bodies exist at several levels: shop councils and works committees at the shop floor, joint councils at plant level, and board-level representation at the corporate level. So they are not limited to one level.
+
+[DIRECT] (Dec 2015 · Paper III) Choose the correct code for the statements given below: Statement (I): T-group and sensitivity training are not the same. Statement (II): T-group participants belong to a diverse groups and may not be familiar with each other. Statement (III): T-group training sessions are well structured.
+   OPTIONS: 1) Statements (I) and (II) only are correct  2) Only (II) and (III) statements are correct  3) All the three statements are correct  4) Only statement (II) is correct
+   ANSWER: (1) Statements (I) and (II) only are correct
+   WHY: T-groups bring together strangers from varied backgrounds (II true). The sessions are deliberately unstructured, with no agenda, so (III) is false. The printed key also accepts (I). Note: many texts use "T-group" and "sensitivity training" as the same thing, s
+
+[DIRECT] (Dec 2015 · Paper III) A review is heavily influenced only by any one characteristic of the employee whose performance is being reviewed is known as:
+   OPTIONS: 1) Recency of Events Error  2) Central Tendency  3) Logical Error  4) Halo Effect
+   ANSWER: (4) Halo Effect
+   WHY: The halo effect happens when one trait (good or bad) colours the rater's view of all the others. Recency error is judging by the most recent events, and central tendency is rating everyone as average.
+
+[DIRECT] (Dec 2015 · Paper III) Which one of the following tests is not recommended for the top level positions?
+   OPTIONS: 1) Presentations  2) Role plays  3) Interviews  4) Leaderless group discussions
+   ANSWER: (2) Role plays
+   WHY: Presentations, in-depth interviews and leaderless group discussions are common in assessment centres for senior roles. Role plays are mainly used for lower and middle-level, customer-facing or supervisory jobs and are not usually recommended for top posts.
+
+[DIRECT] (Dec 2015 · Paper III) In which of the following types of collective bargaining, one party gains at the expense of the other?
+   OPTIONS: 1) Distributive bargaining  2) Integrative bargaining  3) Centralized bargaining  4) None of the above
+   ANSWER: (1) Distributive bargaining
+   WHY: Distributive bargaining is a win-lose, zero-sum split of a fixed "pie" (e.g. wages), so one side's gain is the other's loss. Integrative bargaining looks for win-win solutions.
+
+[DIRECT] (Dec 2015 · Paper III) Which one of the following dispute settlers cannot make a binding decision?
+   OPTIONS: 1) Arbitrator  2) Adjudicator  3) Conciliator  4) Industrial tribunal member
+   ANSWER: (3) Conciliator
+   WHY: A conciliation officer only helps the parties reach their own settlement and cannot impose a decision. Arbitrators give awards and labour courts and tribunals give adjudication awards, and these are binding.
+
+[DIRECT] (Dec 2018) "Everyone benefits when the focus is on common interest and promotion of harmony" is the underlying assumption of which one of the approaches to industrial relations?
+   OPTIONS: 1) Pluralistic approach  2) Human relation approach  3) Unitary approach  4) Marxist approach
+   ANSWER: (3) Unitary approach
+   WHY: The unitary approach sees the organisation as one team with common goals, where conflict is abnormal. The pluralist approach accepts competing interest groups. The Marxist approach sees inevitable class conflict.
+
+[DIRECT] (Dec 2018) Which one of the following is not an advantage of external recruitment?
+   OPTIONS: 1) Scope for resentment, jealousies and heartburn are avoided  2) Benefits of new skills, new talents and new experiences to organisations are available  3) Compliance with reservation policy becomes easy  4) Good performance is rewarded
+   ANSWER: (4) Good performance is rewarded
+   WHY: Rewarding good performance through promotion is an advantage of internal recruitment. External hiring brings fresh skills, makes reservation quotas easier to meet and avoids jealousy among insiders competing for the post.
+
+[DIRECT] (Dec 2018) For performance assessment of employees, "helping to meet legal requirements" is the application of which one of the following?
+   OPTIONS: 1) Administrative purpose  2) Organisational maintenance purpose  3) Documentation purpose  4) Developmental purpose
+   ANSWER: (3) Documentation purpose
+   WHY: In the usual list of appraisal uses, documentation means keeping records that support HR decisions and help the organisation meet legal requirements, for example to defend a termination. Administrative uses are pay, promotion and retention decisions.
+
+[DIRECT] (Dec 2018) Which one of the following items is not a part of job specification?
+   OPTIONS: 1) Judgement  2) Initiative  3) Location  4) Emotional characteristics
+   ANSWER: (2) Initiative
+   WHY: A job specification lists the personal qualities the job holder needs, such as judgement, initiative, emotional characteristics and skills. Location is a feature of the job, so it belongs in the job description. Note: on this logic the answer should be (3) Loc
+
+[DIRECT] (Dec 2018) Which one among the following is the oldest form of organization?
+   OPTIONS: 1) Project organization  2) Functional organization  3) Committee organization  4) Line organization
+   ANSWER: (4) Line organization
+   WHY: Line (military or scalar) organization, with authority running straight down from top to bottom, is the oldest and simplest form. Functional (Taylor), line-and-staff, committee and project structures came later.
+
+[DIRECT] (Dec 2018) Which one of the following initiatives is not the strategy for managing shortage of employees in an organisation?
+   OPTIONS: 1) Attempt to reduce turnover  2) Employee training  3) Hire temporary employees  4) Offer incentives to postpone retirement
+   ANSWER: (2) Employee training
+   WHY: Quick fixes for a staff shortage keep or add bodies: cut turnover, hire temporary staff, use overtime and delay retirements. The key treats training as a long-term development activity, not a shortage-management strategy.
+
+[DIRECT] (Dec 2018) Critical path indicates which one of the following?
+   OPTIONS: 1) Average time of completing a task  2) Shortest route of completing a task  3) Longest route of completing a task  4) Recorded time of completing a task
+   ANSWER: (3) Longest route of completing a task
+   WHY: In CPM/PERT the critical path is the longest path through the network. Its length is the minimum time needed to finish the project, and any delay on it delays the whole project.
+
+[DIRECT] (Dec 2018) In which one of the following forms of workers' participation in management is the role of the workers' council not just advisory, but the management is under a moral obligation to acknowledge, accept and implement the unanimous decision of the council?
+   OPTIONS: 1) Associative participation  2) Administrative participation  3) Consultative participation  4) Decisive participation
+   ANSWER: (1) Associative participation
+   WHY: In associative participation the council's unanimous decisions morally bind management, which goes beyond the advisory role of consultative participation. In administrative participation workers share in carrying out decisions, and in decisive participation de
+
+[DIRECT] (Jan 2017 · Paper II) Developed by the Special Projects Office of the U.S. Navy, this technique was first formally applied to the planning and control of the Polaris Weapon System in 1958 and worked well in expediting the completion of that programme. The technique is known as:
+   OPTIONS: 1) Gantt Chart  2) PERT  3) CRM  4) Milestone budgeting
+   ANSWER: (2) PERT
+   WHY: PERT (Programme Evaluation and Review Technique) was created for the US Navy's Polaris missile project in 1958; CPM came from DuPont at about the same time.
+
+[DIRECT] (Jan 2017 · Paper II) Which of the following is not the quality of human resources in any organization?
+   OPTIONS: 1) Their behaviour to stimuli is often inconsistent and unpredictable  2) They depreciate with passage of time in terms of skills  3) They are heterogeneous  4) Retaining qualified human resources is a challenge for managers
+   ANSWER: (2) They depreciate with passage of time in terms of skills
+   WHY: Unlike machines, people usually appreciate in value with time as they gain experience and skills. So depreciation is not a quality of human resources.
+
+[DIRECT] (Jan 2017 · Paper II) Human Resource Planning benefits to an organization are reflected in which combination of the following? / a. Balance between demand and supply of human resources. / b. Non-compulsion on management to assess critically and continuously the employees and personnel policies. / c. Duplication of efforts and conflicts are avoided. / d. Minimizing the future returns on investment in human resources.
+   OPTIONS: 1) a and b  2) a and c  3) a, b and c  4) a, c and d
+   ANSWER: (2) a and c
+   WHY: HRP matches demand and supply of people and coordinates efforts. It actually forces management to keep reviewing staff and policies (b is wrong) and aims to maximise, not minimise, returns on HR investment (d is wrong).
+
+[DIRECT] (Jan 2017 · Paper II) A statement containing items such as job title, location, summary, duties, materials used, working conditions etc. is called:
+   OPTIONS: 1) Job specification  2) Job evaluation  3) Job description  4) Job analysis
+   ANSWER: (3) Job description
+   WHY: Job description describes the job itself (title, duties, conditions). Job specification describes the person needed (qualifications, skills). Both come out of job analysis.
+
+[DIRECT] (Jan 2017 · Paper II) Which organizational analysis method is used to develop various efficiency indices relating to contribution of human capital in meeting organizational goals?
+   OPTIONS: 1) Objectives analysis  2) Resource utilization analysis  3) Task analysis  4) Organizational climate analysis
+   ANSWER: (2) Resource utilization analysis
+   WHY: Resource utilisation analysis (in training-needs assessment) measures how well human resources are used, through efficiency indices like labour cost per unit or output per employee.
+
+[DIRECT] (Jan 2017 · Paper III) Which council was established in India by the Government of India in 1966 to promote safety consciousness among workers in industries?
+   OPTIONS: 1) Factory Advise Council  2) National Safety Council  3) National Industrial Council  4) Safety Regulations Council
+   ANSWER: (2) National Safety Council
+   WHY: The National Safety Council was set up by the Ministry of Labour in March 1966; 4 March is observed as National Safety Day.
+
+[DIRECT] (Jan 2017 · Paper III) Which of the following statements are correct? / a. A well motivated individual tends to experience a low degree of morale. / b. A group characterized by a high state of morale may or may not have a high degree of motivation to perform. / c. Morale can always be built up by a combination of rewards and penalties. / d. Organizations, in general, devote more direct attention towards motivational aspects of people's behaviour than to aspects of morale.
+   OPTIONS: 1) a, b and d  2) c and d only  3) a, c and d  4) b and d only
+   ANSWER: (4) b and d only
+   WHY: High morale doesn't guarantee high motivation (b true), and firms usually focus on motivation more than morale (d true). A motivated person usually has good morale (a false), and morale cannot always be built by carrots and sticks (c false).
+
+[DIRECT] (Jan 2017 · Paper III) Which of the following statements relating to incentive payments is correct?
+   OPTIONS: 1) In Halsey incentive plan, bonus paid to a worker is equal to 50 percent of time saved divided by rate per hour  2) In Rowan incentive plan, bonus paid to employee is equal to the proportion of the time saved to the standard time  3) In Taylor's differential piece rate system, a worker whose output exceeds standard is paid 100 percent of piece rate and one whose output falls short is paid only 50 percent  4) The Rowan incentive plan is the base of all other incentive payment plans
+   ANSWER: (2) In Rowan incentive plan, bonus paid to employee is equal to the proportion of the time saved to the standard time
+   WHY: Rowan bonus = (time saved ÷ standard time) × time taken × rate, i.e. based on the proportion of time saved to standard time. Halsey bonus is 50% of time saved multiplied (not divided) by the rate; Taylor paid about 80% and 120% of the piece rate, not 50% and 1
+
+[DIRECT] (Jan 2017 · Paper III) Which industrial relations approach believes in state intervention via legislation and creation of industrial tribunals as supporting management's interest rather than ensuring a balance between competing groups?
+   OPTIONS: 1) Unitary approach  2) Pluralistic approach  3) Marxist approach  4) Judiciary approach
+   ANSWER: (3) Marxist approach
+   WHY: The Marxist view sees the state and its labour laws and tribunals as tools that protect capital, not neutral referees. Pluralists see them as balancing competing groups; unitarists see no real conflict at all.
+
+[DIRECT] (Jan 2017 · Paper III) What is the term for the system of communication and consultation, formal or informal, by which workers are kept informed about the affairs of the undertaking and through which they express their opinion and contribute to management decision-making?
+   OPTIONS: 1) Collective Bargaining  2) Empowerment  3) Workers' participation in management  4) Welfare state
+   ANSWER: (3) Workers' participation in management
+   WHY: Workers' participation in management covers information-sharing, consultation and joint decisions (works committees, joint councils, worker directors). Collective bargaining is negotiation over terms of employment.
+
+[DIRECT] (Jul 2016 · Paper II) Herbert Simon's concept of administrative man assumes that: / (a) He has a satisficing approach in decision making rather than the maximising approach. / (b) He can make decisions without determining all possible alternatives. / (c) He is completely rational in decision making.
+   OPTIONS: 1) (a) only  2) (b) only  3) Both (a) and (b)  4) (a), (b) and (c)
+   ANSWER: (3) Both (a) and (b)
+   WHY: Simon's administrative man works under bounded rationality: he settles for a 'good enough' (satisficing) choice and does not search all alternatives. Complete rationality belongs to the 'economic man', so (c) is wrong.
+
+[DIRECT] (Jul 2016 · Paper II) Which of the following statement(s) is/are correct about the scalar chain principle as given by Fayol? / (a) Each communication, going up or down, must flow through each position in the line of authority. / (b) Chain of communication cannot be broken under any circumstances.
+   OPTIONS: 1) Only (a) is correct.  2) Only (b) is correct.  3) Neither (a) nor (b) is correct.  4) Both (a) and (b) are correct.
+   ANSWER: (1) Only (a) is correct.
+   WHY: Scalar chain means communication normally passes through every level of the line of authority. But Fayol allowed a 'gang plank' (direct contact between same-level employees) in urgent cases, so the chain can be broken; (b) is wrong.
+
+[DIRECT] (Jul 2016 · Paper II) A mission statement should be: / (a) Self-explanatory / (b) Elaborate / (c) Distinctive / (d) Feasible
+   OPTIONS: 1) (a) only  2) (a) and (b)  3) (a), (b) and (c)  4) (a), (c) and (d)
+   ANSWER: (4) (a), (c) and (d)
+   WHY: A good mission statement is clear (self-explanatory), distinctive to the firm and feasible. It should be short and crisp, not elaborate, so (b) is the trap.
+
+[DIRECT] (Jul 2016 · Paper II) Which of the following is not a primary activity in Michael Porter's value chain?
+   OPTIONS: 1) Inbound logistics  2) Operations  3) Outbound logistics  4) Procurement
+   ANSWER: (4) Procurement
+   WHY: Porter's primary activities are inbound logistics, operations, outbound logistics, marketing & sales, and service. Procurement is a support activity, along with firm infrastructure, HRM and technology development.
+
+[DIRECT] (Jul 2016 · Paper II) Which of the following is not true in case of HRM?
+   OPTIONS: 1) Employees are seen as an investment to be nurtured as well as a cost to be controlled.  2) Conflicts are dealt with by team members within their teams.  3) Preference is for collective bargaining of pay and working conditions.  4) Emphasis is on competitive pay and conditions to stay ahead of competitors.
+   ANSWER: (3) Preference is for collective bargaining of pay and working conditions.
+   WHY: Collective bargaining of pay is a feature of traditional personnel management/industrial relations. HRM prefers individual contracts and performance-linked pay, sees people as an investment, and handles conflict within teams.
+
+[DIRECT] (Jul 2016 · Paper II) Which one of the following is an advantage of magazines as a source of recruitment?
+   OPTIONS: 1) Less expensive  2) Long lead time for advertisement placement  3) Reach a diverse audience  4) Many unmotivated applicants
+   ANSWER: (3) Reach a diverse audience
+   WHY: Magazine ads (especially specialised ones) reach a wide, diverse readership and look good. Long lead time and unsuitable applicants are disadvantages, and magazines are not cheap.
+
+[DIRECT] (Jul 2016 · Paper II) Which one of the following is not a function of the plant council?
+   OPTIONS: 1) Recommend and improve safety, health and welfare measures.  2) Determination of productivity schemes taking into consideration the local conditions.  3) Planning, implementation and review of monthly targets and schedules.  4) Review of working of shop level bodies.
+   ANSWER: (1) Recommend and improve safety, health and welfare measures.
+   WHY: Under the 1975 scheme of workers' participation, shop councils deal with shop-floor issues like safety, health and welfare. The plant council handles plant-level matters such as productivity schemes, monthly targets and reviewing the shop councils.
+
+[DIRECT] (Jul 2016 · Paper III) Which of the following is a deterioration of mental efficiency, reality testing and moral judgement that results from in-group pressure?
+   OPTIONS: 1) Harassment  2) Group think  3) Group burnout  4) Group control
+   ANSWER: (2) Group think
+   WHY: This is Irving Janis's definition of groupthink: pressure for agreement in a close group weakens critical thinking and moral judgement.
+
+[DIRECT] (Jul 2016 · Paper III) According to Fiedler's contingency model of leadership, favourableness of situation depends on which combination of the following? / (a) Leader-member relationship / (b) Member-member relationship / (c) Leader's position power / (d) Degree of task structure / (e) Degree of training
+   OPTIONS: 1) (a), (b) and (c)  2) (a), (c) and (d)  3) (c), (d) and (e)  4) (a), (b) and (e)
+   ANSWER: (2) (a), (c) and (d)
+   WHY: Fiedler's three situational factors are leader-member relations, task structure and the leader's position power. Member-member relations and training are not part of the model.
+
+[DIRECT] (Jul 2016 · Paper III) The apex body at the highest level of the unit/division, which oversees the functioning of quality circles, is called:
+   OPTIONS: 1) Facilitator  2) Coordinator  3) Steering committee  4) Supervisory committee
+   ANSWER: (3) Steering committee
+   WHY: In a quality circle structure the steering committee is the top body that sets policy and oversees the circles. The facilitator and coordinator help run the circles below it.
+
+[DIRECT] (Jul 2016 · Paper III) Which of the following is related to the practical means of determining a moral course of action?
+   OPTIONS: 1) Meta ethics  2) Virtue ethics  3) Normative ethics  4) Applied ethics
+   ANSWER: (3) Normative ethics
+   WHY: Normative ethics deals with the practical standards for deciding what is right or wrong, i.e. how one ought to act. Meta-ethics studies the meaning and nature of moral terms; applied ethics deals with specific issues.
+
+[DIRECT] (Jul 2016 · Paper III) A training technique in which trainees are first shown good management techniques in a film, are asked to play roles in a simulated situation, and are then given feedback and praise by their supervisor is known as:
+   OPTIONS: 1) Behaviour modelling  2) Role playing  3) In-house development center  4) Management game
+   ANSWER: (1) Behaviour modelling
+   WHY: Behaviour modelling follows the sequence: show a model of correct behaviour, let trainees practise it, then reinforce with feedback. Role playing alone lacks the modelling and reinforcement steps.
+
+[DIRECT] (Jul 2016 · Paper III) Which combination of the following statements is correct about the Code of Discipline in industry? / (a) It aims at preventing disputes by providing for outside agency or adjudication. / (b) It is a government-imposed involuntary principle of discipline. / (c) It restrains the parties from unilateral action.
+   OPTIONS: 1) (a), (b) and (c)  2) (b) and (c)  3) (a) only  4) (c) only
+   ANSWER: (4) (c) only
+   WHY: The Code of Discipline (1958) is a voluntary agreement between employers and workers. It asks parties to settle disputes by negotiation, conciliation and voluntary arbitration (avoiding litigation) and to take no unilateral action such as strikes or lockouts w
+
+[DIRECT] (Jul 2016 · Paper III) A conciliation proceeding is deemed to be pending until any combination of the following conditions is fulfilled: / (a) a settlement is arrived at and a memorandum of settlement is signed by the parties to the dispute. / (b) no settlement is arrived at, and the report of the conciliation officer is received by the appropriate government. / (c) a reference is made to a Court of Inquiry, Labour Court, Tribunal or National Tribunal during the pendency of conciliation proceedings.
+   OPTIONS: 1) Only (a) is correct.  2) Only (b) is correct.  3) (a) and (c) are correct.  4) (a), (b) and (c) are correct.
+   ANSWER: (4) (a), (b) and (c) are correct.
+   WHY: Under s.20 of the Industrial Disputes Act, conciliation ends when a settlement is signed, when the failure report reaches the government, or when the dispute is referred to an adjudicating body. All three apply.
+
+[DIRECT] (Jul 2016 · Paper III) Which of the following is the mental condition or attitude of individuals and groups which determines their willingness to cooperate?
+   OPTIONS: 1) Motivation  2) Morale  3) Excitement  4) Delight
+   ANSWER: (2) Morale
+   WHY: Morale is the attitude or spirit of individuals and groups that shapes their willingness to cooperate. Motivation is the inner drive of an individual to act.
+
+[DIRECT] (Jul 2016 · Paper III) Which of the following is not provided under the Factories Act, 1948?
+   OPTIONS: 1) The certificate of fitness is granted by a certifying surgeon on the application of any young person or a parent or a guardian.  2) An adolescent who has not been granted a certificate of fitness shall be deemed to be a child for the purpose of the Act.  3) The certificate of fitness granted or renewed remains valid for a period of six months from the date of issue.  4) Any fee payable for the certificate of fitness shall be paid by the occupier and not by the young person or his parent or guardian.
+   ANSWER: (3) The certificate of fitness granted or renewed remains valid for a period of six months from the date of issue.
+   WHY: Under s.69 of the Factories Act a certificate of fitness is valid for 12 months, not six. The other statements match the Act.
+
+[DIRECT] (Jul 2016 · Paper III) Within how much period from the close of the accounting year must bonus be paid, if there is no dispute about the payment of bonus?
+   OPTIONS: 1) Two months  2) Six months  3) Eight months  4) Ten months
+   ANSWER: (3) Eight months
+   WHY: Under s.19 of the Payment of Bonus Act, 1965, bonus must be paid within 8 months from the close of the accounting year (within one month of the award if there is a dispute).
+
+[DIRECT] (Jul 2016 · Paper III) Which of the following statements is correct about Wage Boards in India? / (a) A Wage Board is a tripartite body. / (b) Labour and management representatives on a Wage Board can be selected from industries other than the one which is investigated. / (c) Wage Boards are always statutory in nature. / (d) Wage Boards work on the principle of living wage.
+   OPTIONS: 1) (a) only  2) (b) and (c)  3) (c) and (d)  4) (a), (b), (c) and (d)
+   ANSWER: (1) (a) only
+   WHY: Wage boards are tripartite (employers, workers and independents). Most were non-statutory (only the journalists' board was statutory), members come from the industry concerned, and they aimed at a fair wage rather than a living wage.
+
+[DIRECT] (Jul 2016 · Paper III) Who gave the surplus value theory of wages?
+   OPTIONS: 1) David Ricardo  2) Karl Marx  3) Adam Smith  4) F. A. Walker
+   ANSWER: (2) Karl Marx
+   WHY: Karl Marx argued that labour creates more value than the subsistence wage it is paid, and the employer keeps this surplus value. Walker gave the residual claimant theory; Ricardo the subsistence theory.
+
+[DIRECT] (Jul 2016 · Paper III) Who gave the systems approach to industrial relations?
+   OPTIONS: 1) Beatrice Webb  2) John Dunlop  3) Eric Trist  4) Henry Fayol
+   ANSWER: (2) John Dunlop
+   WHY: John Dunlop (1958) described industrial relations as a system of actors (workers, management, government), contexts and an ideology that produces a web of rules.
+
+[DIRECT] (Jul 2018) Select the correct code of the statements being correct or incorrect. Statement (I): It is a significant feature of human that he plans. Statement (II): A plan is a trap to capture the future.
+   OPTIONS: 1) Statement (I) is correct but (II) is incorrect.  2) Statement (II) is correct but (I) is incorrect.  3) Both the statements (I) and (II) are correct.  4) Both the statements (I) and (II) are incorrect.
+   ANSWER: (3) Both the statements (I) and (II) are correct.
+   WHY: Planning (deciding in advance) is a distinctly human activity, and a plan is often described as a 'trap to capture the future' because it tries to shape future events. Both statements are accepted management sayings.
+
+[DIRECT] (Jul 2018) The popular statement, "if all you have is a hammer, everything looks like a nail", is given by:
+   OPTIONS: 1) A.H. Maslow (Hierarchy of Needs)  2) Henry Fayol (Industrial and General Administration)  3) F.W. Taylor (Scientific Management)  4) Fredrick Herzberg (Hygiene Theory)
+   ANSWER: (1) A.H. Maslow (Hierarchy of Needs)
+   WHY: This line, known as the 'law of the instrument' or 'Maslow's hammer', comes from Abraham Maslow (1966). It warns against over-relying on one familiar tool or approach.
+
+[DIRECT] (Jul 2018) Functional Leadership Theory is associated with:
+   OPTIONS: 1) Hackman and Walton and McGrath  2) Bernard and Ordway Tead  3) Koontz and O'Donnell  4) Alford and Beatty
+   ANSWER: (1) Hackman and Walton and McGrath
+   WHY: Functional leadership theory (Hackman & Walton, McGrath) says a leader's job is to see that whatever is needed for the group's needs gets done. It looks at leadership functions, not traits.
+
+[DIRECT] (Jul 2018) Which one of the following statements defines the correct meaning of the term "boundary spanning"?
+   OPTIONS: 1) It refers to an obligation of an individual, firm or institution to account for its activities and accept responsibility for them.  2) It refers to the process that helps the organization and its employees to link with their external environment through specific activities/functions.  3) It refers to the science of morals, principles and rules of conduct.  4) It refers to multiculturism management.
+   ANSWER: (2) It refers to the process that helps the organization and its employees to link with their external environment through specific activities/functions.
+   WHY: Boundary spanning means roles and activities (purchasing, PR, sales, liaison) that connect the organisation with its external environment. Option (1) is accountability and (3) is ethics.
+
+[DIRECT] (Jul 2018) The VRIO framework, used in HR function in today's era, refers to four criteria. Identify the correct code which stands as correct explanation to VRIO as proposed by Barney.
+   OPTIONS: 1) Valence - Recruiting - Industrial relations - Opportunities  2) Vision - Rewards - Improvements - Options  3) Value - Rarity - Imitability - Organization  4) Versatile - Resource - Information - Outsourcing
+   ANSWER: (3) Value - Rarity - Imitability - Organization
+   WHY: Barney's VRIO tests whether a resource (including human capital) is Valuable, Rare, costly to Imitate and supported by the Organisation. Only then does it give sustained competitive advantage.
+
+[DIRECT] (Jul 2018) Which of the following is not the primary objective of industrial relations and labour laws?
+   OPTIONS: 1) Maintaining social equity  2) Providing credit facilities to industries  3) International uniformity  4) Promoting economic growth
+   ANSWER: (3) International uniformity
+   WHY: Labour laws aim at social justice/equity, national economic growth and, through ILO conventions, a degree of international uniformity in labour standards. Note: providing credit to industries has nothing to do with labour law, so (2) is the more defensible ans
+
+[DIRECT] (Jul 2018) Select the correct code of the following statements being correct or incorrect. / I. Strategic HRM focuses on specific organizational intentions about what needs to be done while HR strategies focus on long-term issues only. / II. Strategic HRM focuses on macro concerns such as structure and culture while HR strategy focuses on specific issues assigned. / III. Human Resource strategy decisions are derived from strategic HRM.
+   OPTIONS: 1) Statements I and II are correct while III is incorrect.  2) Statements II and III are correct while I is incorrect.  3) Statements I and III are correct while II is incorrect.  4) All the statements are correct.
+   ANSWER: (4) All the statements are correct.
+   WHY: Strategic HRM is the broad, macro approach (structure, culture, fit with business strategy); specific HR strategies flow from it and deal with particular issues. The key accepts all three statements. Trap: statement I's 'long-term issues only' wording looks od
+
+[DIRECT] (Jul 2018) Which of the following code represents the full form of the term "BARS" in performance management systems?
+   OPTIONS: 1) Business Appraisal & Rating Systems.  2) Balanced Assessment Reviewing Scorecard.  3) Behaviourally Anchored Rating Scale.  4) Benchmarking Appraisal Reviewing Strategy.
+   ANSWER: (3) Behaviourally Anchored Rating Scale.
+   WHY: BARS = Behaviourally Anchored Rating Scale. It combines critical incidents with rating scales, so each scale point is tied to a specific example of behaviour.
+
+[DIRECT] (Jul 2018) Which of the following statements does not stand as a principle of compensation administration?
+   OPTIONS: 1) An enterprise should have a clear-cut plan to determine differential pay level in terms of divergent job requirements.  2) People and jobs should never be mingled.  3) The compensation system should be designed with subjectivity with respect to individual skill sets exercised from time to time.  4) There should be established wage grievance handling procedures.
+   ANSWER: (3) The compensation system should be designed with subjectivity with respect to individual skill sets exercised from time to time.
+   WHY: Sound compensation administration should be objective, based on job evaluation, with clear differentials and a grievance system. Designing pay 'with subjectivity' contradicts this.
+
+[DIRECT] (Jun 2014 · Paper II) Which of the following is not true about Matrix Organisation?
+   OPTIONS: 1) It is relatively permanent.  2) Its project managers' authority is distributed reasonably.  3) There is slow information processing.  4) Its project heads have to share resources with functional heads.
+   ANSWER: (3) There is slow information processing.
+   WHY: A matrix structure links project and functional lines, so information flows across many channels and is processed quickly — "slow information processing" is wrong. Unlike a pure project team, a matrix is relatively permanent, and project heads share resources 
+
+[DIRECT] (Jun 2014 · Paper II) Who has modified Maslow's hierarchical levels of needs and developed the ERG model?
+   OPTIONS: 1) Frederick Herzberg  2) David C. McClelland  3) Douglas McGregor  4) Clayton Alderfer
+   ANSWER: (4) Clayton Alderfer
+   WHY: Clayton Alderfer compressed Maslow's five levels into three — Existence, Relatedness and Growth (ERG) — and added frustration-regression.
+
+[DIRECT] (Jun 2014 · Paper II) Taylor's differential piece work plan provides that
+   OPTIONS: 1) All labourers should be assigned different amount of work.  2) All labourers should be put in different time-period.  3) Those who produce above standard should receive higher wages than those producing below standard.  4) Payment should be the same on a fixed standard.
+   ANSWER: (1) All labourers should be assigned different amount of work.
+   WHY: Taylor's differential piece-rate pays two rates: a higher piece rate to workers who reach the standard output and a lower rate to those who fall below it. This is exactly option C. Note: the correct answer is (C); the printed key says (A).
+
+[DIRECT] (Jun 2014 · Paper II) Which of the following training methods exposes the newly recruited employee to the various business functions, divisions and departments?
+   OPTIONS: 1) Orientation  2) Vestibule training  3) Transition analysis  4) Role playing
+   ANSWER: (1) Orientation
+   WHY: Orientation (induction) introduces a new recruit to the organisation — its departments, functions, people, rules and culture. Vestibule training teaches job skills on dummy equipment; role playing builds interpersonal skills.
+
+[DIRECT] (Jun 2014 · Paper II) Who was closely associated with industrial relations in India?
+   OPTIONS: 1) B. Kurien  2) Gadgil  3) V.V. Giri  4) Vinoba Bhave
+   ANSWER: (3) V.V. Giri
+   WHY: V.V. Giri, a trade-union leader and Labour Minister (later President), championed voluntary collective bargaining and bipartite settlement — the "Giri approach" to industrial relations.
+
+[DIRECT] (Jun 2014 · Paper II) The idea that a manager tends to be promoted to a level of his incompetence is referred to as
+   OPTIONS: 1) the advancement principle  2) the Paul principle  3) the Peter principle  4) the job design principle
+   ANSWER: (3) the Peter principle
+   WHY: Laurence J. Peter's Peter Principle: in a hierarchy, people keep getting promoted for doing well until they reach a job they cannot do well, where they stay.
+
+[DIRECT] (Jun 2014 · Paper III) Which of the following is not true about an employee-centred leader as identified by Michigan researchers?
+   OPTIONS: 1) Treats subordinates as human beings.  2) Shows concern for their well-being.  3) Focuses on work standards and close supervision.  4) Encourages and involves them in goal setting.
+   ANSWER: (3) Focuses on work standards and close supervision.
+   WHY: The Michigan studies contrasted employee-centred leaders (people-focused, supportive, participative) with production-centred leaders. Close supervision and stress on work standards describe the production-centred style.
+
+[DIRECT] (Jun 2014 · Paper III) According to Talcott Parsons, organisations can be classified primarily into four categories, based on functions. Which of the following is not an organisation in Parsons' scheme?
+   OPTIONS: 1) Political organisations  2) Integrative organisations  3) Pattern maintenance organisations  4) Commercial organisations
+   ANSWER: (4) Commercial organisations
+   WHY: Parsons' four types are: economic-production, political (goal-attainment), integrative and pattern-maintenance organisations. "Commercial organisations" is not a category in his scheme.
+
+[DIRECT] (Jun 2014 · Paper III) Indicate the quantitative methods of job evaluation.
+   OPTIONS: 1) Ranking method and job comparison method  2) Point rating method and factor comparison method  3) Grading method and job classification method  4) Factor comparison method and ranking method
+   ANSWER: (2) Point rating method and factor comparison method
+   WHY: Point rating and factor comparison break jobs into factors and assign points or money values, so they are quantitative. Ranking and grading/classification judge the whole job and are non-quantitative.
+
+[DIRECT] (Jun 2014 · Paper III) The process of receiving and welcoming an employee when he first joins a company and giving him the basic information he needs to settle down quickly and happily and start working is referred to as
+   OPTIONS: 1) Placement  2) Orientation  3) Job rotation  4) Counselling
+   ANSWER: (2) Orientation
+   WHY: Orientation (induction) welcomes the newcomer and gives basic information about the firm, people and rules. Placement is assigning the selected person to a specific job.
+
+[DIRECT] (Jun 2014 · Paper III) Which is not relevant to succession planning?
+   OPTIONS: 1) Analysis of the demand for managers  2) Review of existing executives  3) Planning individuals' career paths  4) Recruitment to meet immediate needs
+   ANSWER: (4) Recruitment to meet immediate needs
+   WHY: Succession planning is long-term: forecast managerial needs, assess current executives and develop people along career paths to fill future key posts. Hiring for an immediate vacancy is routine recruitment, not succession planning.
+
+[DIRECT] (Jun 2014 · Paper III) Where does recognition of an employee fall in Maslow's hierarchy of needs theory?
+   OPTIONS: 1) Self-actualisation  2) Security needs  3) Social needs  4) Esteem needs
+   ANSWER: (4) Esteem needs
+   WHY: Esteem needs cover self-respect and respect from others — recognition, status, appreciation. Social needs are about belonging and friendship.
+
+[DIRECT] (Jun 2014 · Paper III) Which of the following is not included in the model of the systems approach to human resource management?
+   OPTIONS: 1) Departmentation  2) Recruitment  3) Performance appraisal  4) Promotion
+   ANSWER: (1) Departmentation
+   WHY: The HRM systems model links HR subsystems such as recruitment, selection, training, appraisal, compensation and promotion. Departmentation (grouping activities into departments) is an organising function, not an HR subsystem.
+
+[DIRECT] (Jun 2014 · Paper III) Which one of the following is not an example of Herzberg's hygiene factors?
+   OPTIONS: 1) Advancement  2) Interpersonal relations  3) Job security  4) Work conditions
+   ANSWER: (1) Advancement
+   WHY: Advancement is a motivator (with achievement, recognition, responsibility, the work itself, growth). Interpersonal relations, job security and working conditions are hygiene (maintenance) factors.
+
+[DIRECT] (Jun 2014 · Paper III) Which of the following two forms of collective bargaining were identified by Chamberlain and Kuhn?
+   OPTIONS: 1) Integrative bargaining and distributive bargaining  2) Conjunctive bargaining and cooperative bargaining  3) Integrative bargaining and cooperative bargaining  4) Distributive bargaining and conjunctive bargaining
+   ANSWER: (2) Conjunctive bargaining and cooperative bargaining
+   WHY: Chamberlain and Kuhn described conjunctive bargaining (dividing a fixed pie to reach a working agreement) and cooperative bargaining (both sides working together for mutual gain). Distributive/integrative is the Walton and McKersie classification.
+
+[DIRECT] (Jun 2014 · Paper III) Who observed that a worker's behaviour and sentiments are closely related?
+   OPTIONS: 1) Peter Drucker  2) Elton Mayo  3) F.W. Taylor  4) Dale Yoder
+   ANSWER: (2) Elton Mayo
+   WHY: Elton Mayo's Hawthorne studies showed that workers' feelings, attitudes and group norms strongly shape their behaviour and output — the basis of the human relations movement.
+
+[DIRECT] (Jun 2014 · Paper III) What is not an operative function of HRM?
+   OPTIONS: 1) Procurement  2) Development  3) Organising  4) Integration
+   ANSWER: (3) Organising
+   WHY: Operative HRM functions are procurement, development, compensation, integration and maintenance. Planning, organising, directing and controlling are managerial functions.
+
+[DIRECT] (Jun 2015 · Paper II) Areas of establishing objectives under MBO are: / (i) Market standing / (ii) Innovation / (iii) Industrial relations / (iv) Public accountability / (v) Productivity (vi) Industrial policy
+   OPTIONS: 1) (iii), (iv), (v) and (vi)  2) (i), (ii), (iv) and (v)  3) (i), (ii), (v) and (vi)  4) (ii), (iii), (iv) and (v)
+   ANSWER: (2) (i), (ii), (iv) and (v)
+   WHY: Drucker’s key result areas include market standing, innovation, productivity, physical and financial resources, profitability, manager performance, worker performance and public responsibility. Industrial relations and industrial policy are not on his list.
+
+[DIRECT] (Jun 2015 · Paper II) Narayana Murthy Committee revised its recommendations on Corporate Governance on 29th October 2004, which diluted the following areas: / (i) Independence of directors / (ii) Whistle blower policy / (iii) Performance evaluation of non-executive directors / (iv) Mandatory training of non-executive directors
+   OPTIONS: 1) (i), (ii) and (iii) only  2) (i) and (iii) only  3) (i), (ii) and (iv) only  4) All (i), (ii), (iii) and (iv)
+   ANSWER: (4) All (i), (ii), (iii) and (iv)
+   WHY: After industry objections, the revised Murthy recommendations (which became the 2004 Clause 49) softened all four: the definition of independence, whistle-blower policy (made non-mandatory), evaluation of non-executive directors and their mandatory training. N
+
+[DIRECT] (Jun 2015 · Paper II) Which of the following is not a basic objective of HRM?
+   OPTIONS: 1) To attract HR into the organisation  2) To develop and motivate HR for better performance  3) To have the reward and punishment system for HR  4) To integrate and maintain HR in the organisation
+   ANSWER: (3) To have the reward and punishment system for HR
+   WHY: HRM’s basic objectives are to acquire, develop, motivate, integrate and maintain people. A reward-and-punishment system is only a tool used along the way, not a basic objective.
+
+[DIRECT] (Jun 2015 · Paper II) What is ‘gate hiring’?
+   OPTIONS: 1) To select people who approach on their own for employment in the organisation.  2) To select people who are recommended by the employees.  3) To select people from public employment exchanges.  4) To select people supplied by labour contractors.
+   ANSWER: (1) To select people who approach on their own for employment in the organisation.
+   WHY: Gate hiring is a direct recruitment method: job seekers come to the factory gate on their own and are picked as needed, common for unskilled labour. Referrals and labour contractors are different sources.
+
+[DIRECT] (Jun 2015 · Paper II) The barriers to effective performance appraisal are / (i) Psychological blocks of managers / (ii) Faulty assumptions of the parties concerned / (iii) Technical pitfalls / (iv) Faulty written communications
+   OPTIONS: 1) All are correct.  2) Only (ii) and (iii) are correct.  3) Only (i) and (ii) are correct.  4) Only (i), (ii) and (iii) are correct.
+   ANSWER: (4) Only (i), (ii) and (iii) are correct.
+   WHY: The usual list of appraisal barriers is faulty assumptions, psychological blocks (managers’ discomfort in judging others) and technical pitfalls (rating errors, poor criteria). Written communication is not counted as one of them.
+
+[DIRECT] (Jun 2015 · Paper II) Who has developed the ‘Systems Approach’ of industrial relations?
+   OPTIONS: 1) John Dunlop  2) Gary S. Becker  3) Michael J. Jucius  4) Edwin B. Flippo
+   ANSWER: (1) John Dunlop
+   WHY: John T. Dunlop’s "Industrial Relations Systems" (1958) sees IR as a system of three actors (managers, workers, government) working within a context and producing a web of rules.
+
+[DIRECT] (Jun 2015 · Paper III) Statement (I): Management is the art of knowing what you want to do and then seeing that it is done in the best and the cheapest way. Statement (II): Management is the process of planning and regulating the activities of an enterprise.
+   OPTIONS: 1) Statement (I) is correct, but (II) is incorrect  2) Statement (II) is correct, but (I) is incorrect  3) Both the statements (I) and (II) are incorrect  4) Both the statements (I) and (II) are correct
+   ANSWER: (4) Both the statements (I) and (II) are correct
+   WHY: Statement I is F.W. Taylor’s well-known definition of management. Statement II is also an accepted process definition (planning and controlling activities). Both are valid.
+
+[DIRECT] (Jun 2015 · Paper III) Find out the correct combination of statements with regard to business ethics: / (a) Business ethics is the behaviour that a business adheres to in its daily dealings. / (b) The ethics of a particular business can be diverse. / (c) Business ethics has normative and descriptive dimensions.
+   OPTIONS: 1) Only (a) and (b)  2) Only (a) and (c)  3) Only (b) and (c)  4) All (a), (b) and (c)
+   ANSWER: (4) All (a), (b) and (c)
+   WHY: All three are true: ethics shows in daily conduct, it differs across firms and situations, and it can be studied normatively (what should be done) and descriptively (what firms actually do).
+
+[DIRECT] (Jun 2015 · Paper III) Which one of the following is not correct about business ethics?
+   OPTIONS: 1) Business ethics reflects the philosophy of business.  2) Business ethics is a form of applied ethics.  3) Business ethics are governed by the Government Policies.  4) Ethics are the standards which govern decisions on daily basis.
+   ANSWER: (3) Business ethics are governed by the Government Policies.
+   WHY: Ethics are voluntary moral standards of right and wrong; laws and government policies are external rules. Business ethics often goes beyond what the law requires, so it is not "governed by government policies".
+
+[DIRECT] (Jun 2015 · Paper III) Which one of the following is a traditional method for selection of personnel?
+   OPTIONS: 1) Interview  2) Selection Test  3) Phrenology  4) Aptitude Test
+   ANSWER: (3) Phrenology
+   WHY: Phrenology, judging character and ability from the shape of the skull, is an old, unscientific selection method (like astrology or handwriting). Interviews and tests are modern, systematic tools.
+
+[DIRECT] (Jun 2015 · Paper III) The method of training in crafts, trades and technical areas is known as
+   OPTIONS: 1) Vestibule training  2) Coaching  3) Mentoring  4) Apprenticeship
+   ANSWER: (4) Apprenticeship
+   WHY: Apprenticeship combines classroom and on-the-job learning under a master worker over a long period and is the standard route for crafts and trades (e.g. electricians, machinists). Vestibule training is short training on similar equipment in a separate area.
+
+[DIRECT] (Jun 2015 · Paper III) Behaviourally Anchored Rating Scale is a technique used for:
+   OPTIONS: 1) Selection  2) Succession Planning  3) Performance appraisal  4) Recruitment
+   ANSWER: (3) Performance appraisal
+   WHY: BARS is a performance appraisal method that links each point on a rating scale to specific examples of good or poor job behaviour (critical incidents), which cuts down rater bias.
+
+[DIRECT] (Jun 2015 · Paper III) Which one of the following is not a mechanism of managing stress?
+   OPTIONS: 1) Rust out  2) Cognitive therapy  3) Job enrichment  4) Networking
+   ANSWER: (1) Rust out
+   WHY: Rust-out is itself a form of stress caused by too little challenge (boredom, under-use of skills). Cognitive therapy, job enrichment and social networking are ways to cope with stress.
+
+[DIRECT] (Jun 2015 · Paper III) Which one of the following is not a major punishment?
+   OPTIONS: 1) Withholding of increments  2) Demotion  3) Transfer  4) Suspension
+   ANSWER: (3) Transfer
+   WHY: Transfer is a normal administrative move and not a penalty in itself. Withholding increments, demotion (reduction in rank) and suspension are disciplinary punishments that cut pay or status.
+
+[DIRECT] (Jun 2015 · Paper III) Identify the correct combinations (Skill – Training and development method – Target trainees): / (a) Knowledge – Deliberation / Lecture – Managerial / (b) Multi-skills – Vestibule training – Operative / (c) Decision-making skills – Management game – Managerial / (d) Behavioural skills – Sensitivity training – Supervisory
+   OPTIONS: 1) (a), (b) and (c)  2) (a), (c) and (d)  3) (b), (c) and (d)  4) (a), (b) and (d)
+   ANSWER: (2) (a), (c) and (d)
+   WHY: Lectures build knowledge, management games build decision-making skills, and sensitivity (T-group) training builds behavioural skills. Vestibule training teaches operatives one specific job on duplicate equipment; multi-skilling comes from job rotation, so (b)
+
+[DIRECT] (Jun 2015 · Paper III) Which among the following are not part of the staffing process? / (a) Human resource planning / (b) Recruitment / (c) Selection / (d) Induction and orientation / (e) Training and development (f) Performance appraisal (g) Transfers (h) Separations
+   OPTIONS: 1) (e), (f), (g) and (h)  2) (g) and (h)  3) (f) and (h)  4) None of the above
+   ANSWER: (4) None of the above
+   WHY: In the broad view, staffing covers the whole flow of people: planning, recruitment, selection, induction, training, appraisal, internal mobility (transfers, promotions) and separation. So every item is part of it.
+
+[DIRECT] (Jun 2019) The attitude based on beliefs, opinion, knowledge or information about a particular event which the employee possesses is:
+   OPTIONS: 1) Behavioral attitude  2) Positive attitude  3) Cognitive attitude  4) Affective attitude
+   ANSWER: (3) Cognitive attitude
+   WHY: Attitude has three components: cognitive (beliefs, knowledge, opinions), affective (feelings/emotions) and behavioural (intention to act). Beliefs and information make up the cognitive component.
+
+[DIRECT] (Jun 2019) Following are the elements of an organizational culture: / (a) Customer orientation and employee policies / (b) Quality orientation, directing and motivating styles / (c) Decision-making, products and services and responsibilities to society / (d) Reaction to competitors and gratitude towards nation / (e) Role ambiguities, trade union and policies Select the correct option:
+   OPTIONS: 1) (a), (b), (d) and (e)  2) (a), (c), (d) and (e)  3) (b), (c), (d) and (e)  4) (a), (b), (c) and (d)
+   ANSWER: (4) (a), (b), (c) and (d)
+   WHY: Organisational culture shows up in shared ways of dealing with customers, employees, quality, leadership style, decisions, society and competitors, i.e. (a) to (d). Role ambiguity and trade unions are structural/industrial-relations issues, not culture element
+
+[DIRECT] (Jun 2019) 'The social environment of the job affects people and is also affected by them, and not by management alone' is the main proposition of:
+   OPTIONS: 1) Contingency theory of organization  2) System theory of organization  3) Classical theory of organization  4) Neo-classical theory of organization
+   ANSWER: (4) Neo-classical theory of organization
+   WHY: The neo-classical (human relations) school, growing out of the Hawthorne studies, stressed that informal groups and the social setting of work shape behaviour, not just formal management design.
+
+[DIRECT] (Jun 2019) 'Motivation (force or level of effort) is not equal to satisfaction and performance' is propounded by:
+   OPTIONS: 1) Porter-Lawler model  2) Vroom's expectancy theory  3) X and Y theory  4) Adam's equity theory
+   ANSWER: (1) Porter-Lawler model
+   WHY: Porter and Lawler extended Vroom's model and argued that effort does not automatically give performance (ability and role perception intervene), and that performance leads to satisfaction rather than the other way round.
+
+[DIRECT] (Jun 2019) An organization structure that shows a unique combination of strategy, structure and management process is known as:
+   OPTIONS: 1) Free-form organization  2) Virtual organization  3) Network organization  4) Horizontal organization
+   ANSWER: (3) Network organization
+   WHY: As per the key, the network organization is described as a distinct combination of strategy, structure and management processes: a central firm coordinating a web of independent partners (suppliers, distributors) rather than doing everything in-house.
+
+[DIRECT] (Jun 2019) Promoting team spirit, harmony and unity within the organization is the principle of:
+   OPTIONS: 1) Order  2) Scalar chain  3) Esprit de corps  4) Equity
+   ANSWER: (3) Esprit de corps
+   WHY: Fayol's 'esprit de corps' means 'union is strength': management should build team spirit and harmony.
+
+[DIRECT] (Jun 2019) Statement (I): Though closely related, job evaluation and performance appraisal are not the same. Statement (II): The purpose of job evaluation is to fix the remuneration and other relevant benefits.
+   OPTIONS: 1) Both Statements (I) and (II) are correct  2) Both Statements (I) and (II) are incorrect  3) Statement (I) is correct but (II) is incorrect  4) Statement (II) is correct but (I) is incorrect
+   ANSWER: (1) Both Statements (I) and (II) are correct
+   WHY: Job evaluation rates the job (its relative worth) to build a fair pay structure; performance appraisal rates the person doing the job. Both statements are true.
+
+[DIRECT] (Nov 2017 · Paper II) Statement (I): Management is not just a creature of the economy; it is a creator as well. Statement (II): He who can manage, can manage anything.
+   OPTIONS: 1) Statement (I) is correct but (II) is incorrect.  2) Statement (II) is correct but (I) is incorrect.  3) Both the statements (I) and (II) are incorrect.  4) Both the statements (I) and (II) are correct.
+   ANSWER: (4) Both the statements (I) and (II) are correct.
+   WHY: (I) is Drucker's view that management shapes economic conditions rather than just responding to them. (II) expresses the universality of management principles. Both are accepted views.
+
+[DIRECT] (Nov 2017 · Paper II) Who among the following is not associated with theories of motivation?
+   OPTIONS: 1) A.H. Maslow  2) Cris Argyris  3) Frederick Herzberg  4) Peter F. Drucker
+   ANSWER: (4) Peter F. Drucker
+   WHY: Maslow (need hierarchy), Herzberg (two-factor) and Argyris (immaturity-maturity) gave motivation theories. Drucker is known for MBO and general management thought, not a motivation theory.
+
+[DIRECT] (Nov 2017 · Paper II) As per the Herzberg's Hygiene Theory of motivation, which among the following is not a motivational factor?
+   OPTIONS: 1) Recognition  2) Working Conditions  3) Responsibility  4) Achievements
+   ANSWER: (2) Working Conditions
+   WHY: Working conditions are a hygiene (maintenance) factor: their absence causes dissatisfaction but their presence does not motivate. Recognition, responsibility and achievement are motivators.
+
+[DIRECT] (Nov 2017 · Paper II) Which one of the following is not true?
+   OPTIONS: 1) Material resources are subject to laws of mechanics and they cannot have an output greater than the input.  2) Human resources are capable of exponential growth and development.  3) Human resources cannot yield an output that may be far greater than what the value of their input warrants.  4) In current scenario, gradually, the emphasis has shifted from muscle power to use of mind power.
+   ANSWER: (3) Human resources cannot yield an output that may be far greater than what the value of their input warrants.
+   WHY: The unique feature of human resources is that, unlike machines, they can produce output far greater than their input through creativity and growth. Statement 3 denies this, so it is false.
+
+[DIRECT] (Nov 2017 · Paper II) The pluralistic approach of industrial conflict is based on which one of the following basic assumption / premise?
+   OPTIONS: 1) That conflict occurs when the tendency of industrial society is to treat worker as an isolated individual and deprive him of all control over his environment  2) That an enterprise contain people with coalition of different interests  3) That industrial conflict is a part of the broader social conflict between classes  4) That no consensus is possible, in case of conflicts, because people are with different socio-cultural backgrounds.
+   ANSWER: (2) That an enterprise contain people with coalition of different interests
+   WHY: The pluralist view sees the organisation as a coalition of groups with different but legitimate interests, so conflict is natural and can be managed through bargaining. Option 3 is the Marxist view.
+
+[DIRECT] (Nov 2017 · Paper II) The Job Description Index (JDI) Technique is used for measuring which one of the following?
+   OPTIONS: 1) Job attitudes  2) Job descriptions/definitions  3) Job analysis records  4) Job skill requirements
+   ANSWER: (1) Job attitudes
+   WHY: The JDI (properly the Job Descriptive Index, Smith, Kendall and Hulin) is a questionnaire measuring job satisfaction, i.e. attitudes towards work, pay, promotion, supervision and co-workers. The word 'description' is the trap.
+
+[DIRECT] (Nov 2017 · Paper III) Which among the following is not a physical barrier of communication?
+   OPTIONS: 1) Poor vocabulary  2) Noise  3) Improper time  4) Overload information
+   ANSWER: (1) Poor vocabulary
+   WHY: Poor vocabulary is a semantic (language) barrier. Noise, wrong timing and information overload are treated as physical/environmental barriers.
+
+[DIRECT] (Nov 2017 · Paper III) Statement-I: Management control seeks to compel events to conform to plans. Statement-II: Controlling is determining what is motivational to the employees of the organization.
+   OPTIONS: 1) Statement-I is correct but II is incorrect  2) Statement-II is correct but I is incorrect  3) Both the statements I and II are correct  4) Both the statements I and II are incorrect
+   ANSWER: (1) Statement-I is correct but II is incorrect
+   WHY: Control measures performance against plans and corrects deviations, i.e. it makes events conform to plans. Finding out what motivates employees is part of directing, not controlling.
+
+[DIRECT] (Nov 2017 · Paper III) Which one of the following is not a method of deciding acceptable level of reliability or consistency of measurement in selection methods?
+   OPTIONS: 1) Regiocentric approach  2) Split half method  3) Test related method  4) Expectancy diagrams
+   ANSWER: (1) Regiocentric approach
+   WHY: Regiocentric is an international staffing orientation (EPRG model), not a reliability test. Split-half and test-retest methods check the consistency of selection tests.
+
+[DIRECT] (Nov 2017 · Paper III) Bethel, Maine of USA was the pioneer of which one of the following Laboratory training methods of employee training?
+   OPTIONS: 1) Transactional Analysis  2) Business Games  3) Critical Incident Technique  4) T-group
+   ANSWER: (4) T-group
+   WHY: T-groups (sensitivity training) began at the National Training Laboratories in Bethel, Maine in 1947, building on Kurt Lewin's work.
+
+[DIRECT] (Nov 2017 · Paper III) Which of the following statements relating to appraisal methods are not correct? Statement (I): The MBO program is built on the assumption that individuals always need not be responsible and self-directed and thus need to be motivated to work towards objectives. Statement (II): Forced distribution method was developed by Karl Marx. Statement (III): Peer evaluation and self-appraisal need to be done on well-defined parameters in check-list method. Statement (IV): Forced choice method consists of seven main factors on three point rating scale.
+   OPTIONS: 1) Statements (I) and (II)  2) Statements (III) and (IV)  3) Statements (I), (II) and (III)  4) Statements (I), (II), (III) and (IV)
+   ANSWER: (4) Statements (I), (II), (III) and (IV)
+   WHY: MBO assumes people are responsible and self-directed (Theory Y); Marx had nothing to do with forced distribution; check-lists are filled by the rater, not as peer/self appraisal; forced choice uses sets of paired statements, not a seven-factor three-point scal
+
+[DIRECT] (Nov 2017 · Paper III) Which of the statements are not correct? Statement (I): Social assistance is financed by tripartite or bipartite contributions. Statement (II): Social insurance ignores the income and means of liable relation. Statement (III): Social assistance makes the beneficiary a first charge on the liable relations. Statement (IV): Social assistance aims at to provide maximum subsistence to those who can not make it on their own.
+   OPTIONS: 1) (I) and (II)  2) (II) and (III)  3) (I) and (IV)  4) (III) and (IV)
+   ANSWER: (3) (I) and (IV)
+   WHY: Social assistance is financed wholly by the state (contributory financing is social insurance), and it gives a minimum, not maximum, subsistence. So (I) and (IV) are wrong; (II) and (III) are true.

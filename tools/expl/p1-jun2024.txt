@@ -1,0 +1,50 @@
+1|X|
+2|X|
+3|X|
+4|X|
+5|X|
+6|1|Memory span = the number of items (digits) a person can recall correctly in order after one presentation (Miller: 7 ± 2). Chunking is grouping items to increase this span.
+7|8|Prezi is a zooming, non-linear presentation tool — ideal for interactive timelines and multimedia storytelling. Illustrator is for vector graphics, Flipgrid for video discussions, Google Forms for surveys.
+8|1|A portfolio is a purposeful collection of a student's work over time showing growth, self-reflection and achievement — a tool of authentic/formative assessment.
+9|1|SWAYAM PRABHA DTH channels: Ch-03 Prabodh = Social & Behavioural Sciences; Ch-04 Saaraswat = Education & Home Science; Ch-05 Prabandhan = Information, Communication & Management Studies; Ch-06 Vidhik = Law & Legal Studies.
+10|1|Decision making = evaluating alternatives and choosing (iv). Confirmation bias = seeking information that supports our ideas (iii). Belief perseverance = holding a belief despite contrary evidence (i). Overconfidence bias = more confidence than warranted (ii).
+11|2|Inductive approach: observation → pattern → THEORY (theory is the outcome). Deductive approach starts from theory → hypothesis → testing (theory is the input).
+12|2|With random sampling, cross-sectional designs have strong EXTERNAL validity (results generalise). But they have weak INTERNAL validity, because data at one point in time cannot establish cause–effect (time order).
+13|2|The Introduction of a research article presents the background, theoretical framework, review and rationale — i.e., why the study was done. Results give findings; Discussion interprets them.
+14|2|The t-test compares two means and also tests the significance of a correlation coefficient and of a regression coefficient. For more than two groups we use ANOVA (F-test), so b is wrong.
+15|2|Probability sampling = every unit has a known, non-zero chance: simple random, stratified, systematic, cluster. Snowball and convenience sampling are non-probability methods.
+16|4|Discourse = the actual words (written/spoken) and images used to tell a story — the "how" of telling. In narrative theory, story = what happens (events), discourse = how it is presented.
+17|4|The communication situation is the general context in which communication happens — the setting, participants and purpose taken together.
+18|4|Mass communication needs a technological medium, a large heterogeneous audience, professional communicators and an organisational structure (media house). "Electronic observation" is not an element.
+19|4|Rhetorical structures (Sonja Foss) include clusters, form, genre and narrative. Paralanguage (tone, pitch) is a non-verbal element, not a rhetorical structure.
+20|4|Dell Hymes' SPEAKING model: Setting/Scene = physical situation (iv); Participants = persons involved (i); Key = manner/tone (ii); Instrumentalities = channels (iii).
+21|5|Total work = 12 × 9 × 25 = 2700 person-hours. New rate = 15 × 6 = 90 person-hours/day. Days = 2700/90 = 30.
+22|5|Try each option in the blanks in order. Only "a a b a a b" makes the series fall into a regular repeating block pattern; the others break the symmetry.
+23|5|Successive discounts: price paid = 0.7 × 0.7 × 0.7 = 0.343 of MP. Single equivalent discount = 1 − 0.343 = 65.7%.
+24|5|STORK → VQRON follows +3, −3, +3, −3, +3 (S→V, T→Q, O→R, R→O, K→N). TIRED → T+3=W, I−3=F, R+3=U, E−3=B, D+3=G = WFUBG.
+25|5|Return speed = 50 + 50% = 75 km/h. For equal distances, average speed = 2xy/(x + y) = 2 × 50 × 75/125 = 60 km/h.
+26|6|Fallacy of composition: assuming that what is true of the parts (molecules in random motion) must be true of the whole (Qutub Minar).
+27|6|"Some birds are not mammals" (O) is true → its contradictory "All birds are mammals" (A) must be false. Others remain doubtful.
+28|6|b "Some birds are not mammals" and d "Some non-mammals are not non-birds" are equivalent — d is the contraposition of the O-proposition (valid for O). The others are not equivalent.
+29|6|Valid syllogism rules: the middle term must be distributed at least once (c); a term distributed in the conclusion must be distributed in the premises (e). Two negative premises give no conclusion; the predicate of the conclusion is the MAJOR term; two universal premises cannot give a particular conclusion (existential fallacy).
+30|6|Asadharana (too narrow / uncommon) hetu: "thinkability" exists only in the subject (paksha) itself and cannot be found in any other example, so it fails to prove anything. Sadharana is too wide.
+31|8|First generation (1940–56) computers used vacuum tubes; 2nd = transistors; 3rd = ICs; 4th = microprocessors (VLSI); 5th = AI/ULSI.
+32|8|A blog (weblog) is a chronological (reverse-chronological) list of posts, usually by one author on a subject. Option 1 is a wiki, 3 is a podcast, 4 is RSS feed.
+33|8|CPU is the "brain"; Pentium is an Intel CPU; processor speed is measured in Hertz (GHz); RAM is volatile; ROM holds the boot-up program (BIOS). Order: b, d, e, c, a.
+34|8|127 = 1111111₂ = 1333₄ = 177₈ = 7F₁₆, and 0.125 = 1/8 = 0.001₂ = 0.02₄ = 0.1₈ = 0.2₁₆. All four equalities are true.
+35|8|Trojan horse = hidden/unexpected covert effect (iv); Worm = self-replicates through networks (i); Logic bomb = triggers on a condition (ii); Rootkit = hooks OS calls to hide malware (iii).
+36|9|The CBD was opened for signature at the Earth Summit (UN Conference on Environment and Development), Rio de Janeiro, June 1992; it came into force on 29 Dec 1993.
+37|9|GCM is expanded both as General Circulation Model and Global Climate Model — numerical models of atmosphere/ocean used in IPCC climate projections.
+38|9|Dissolved Oxygen is vital for aquatic life in surface water bodies — rivers, lakes and ponds. It is not an essential parameter for tap or underground water.
+39|9|A breeder reactor produces MORE fissile material than it consumes, by converting fertile U-238 into fissile Pu-239 (or Th-232 → U-233). Option 4 reverses fertile/fissile.
+40|9|Oligotrophic = very low nutrients, clear water, high DO. Mesotrophic = moderate; Eutrophic = nutrient-rich (algal blooms); Dystrophic = humic/acidic, brown water.
+41|10|In the Third Five-Year Plan, UGC set up examination reform/research units in some universities to improve evaluation.
+42|10|NEP 2020 aims to turn HEIs into large multidisciplinary universities and clusters — "knowledge hubs" — and end the fragmentation of higher education.
+43|10|Dr. B.R. Ambedkar was associated with Siddharth College (Mumbai, 1946, People's Education Society), Milind College (Aurangabad, 1950) and Khalsa College, Mumbai (as per the official key).
+44|10|Ancient multidisciplinary seats of learning: Takshashila, Nalanda, Vallabhi and Vikramshila. BHU was founded in 1916 (modern).
+45|10|NEP 2020 recommends integrating humanities and arts with STEM — Science, Technology, Engineering and Mathematics — for holistic, multidisciplinary education.
+46|3|Passage-based: the text compares A.K. Ramanujan with thinkers like Sigmund Freud.
+47|3|Passage-based: the passage uses a weaving metaphor — he "wove" theories, folktales, poems and books while teaching in America.
+48|3|Passage-based: he tried to bring Tamil, Kannada, Bengali and other mother tongues into the limelight of Indological studies, beyond Sanskrit.
+49|3|Passage-based: the passage says Ramanujan's emphasis was on charting a path through Indological studies.
+50|3|Passage-based: the "Founding Fathers" he joined in Chicago included Edward C. Dimock and others.

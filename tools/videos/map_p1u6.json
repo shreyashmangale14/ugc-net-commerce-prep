@@ -1,0 +1,49 @@
+{
+ "unit": "p1u6",
+ "video": "mJ4dGDpoQt0",
+ "title": "Logical Reasoning Updated Marathon | UGC NET Paper-1 Unit-6 Dec 2025 #ugcnet #ugcnetpaper1",
+ "teacher": "Inculcate Learning",
+ "duration": 16437,
+ "map": {
+  "p1u6:0": {
+   "t": 680,
+   "note": "starts: proposition parts, quantifier, AEIO forms"
+  },
+  "p1u6:1": {
+   "t": 2358,
+   "note": "starts: immediate inference, conversion, obversion, contraposition"
+  },
+  "p1u6:2": {
+   "t": 852,
+   "note": "starts: mediate inference, categorical syllogism, terms"
+  },
+  "p1u6:3": {
+   "t": 4292,
+   "note": "starts: informal fallacies, ambiguity, relevance"
+  },
+  "p1u6:4": {
+   "t": 7196,
+   "note": "starts: epistemology, pramanas accepted by schools"
+  },
+  "p1u6:5": {
+   "t": 6410,
+   "note": "starts: connotation and denotation explained"
+  },
+  "p1u6:6": {
+   "t": 300,
+   "note": "starts: argument meaning, premise, conclusion"
+  },
+  "p1u6:7": {
+   "t": 378,
+   "note": "starts: deductive vs inductive, validity, soundness"
+  },
+  "p1u6:8": {
+   "t": 10380,
+   "note": "starts: PYQ on logically equivalent statements"
+  },
+  "p1u6:9": {
+   "t": 7920,
+   "note": "starts: anumana, vyapti, hetu, sadhya, paksha"
+  }
+ }
+}

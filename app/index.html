@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#4f46e5">
+<title>NET Commerce Prep</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=43">
+<link rel="stylesheet" href="css/glass.css?v=43">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+    <a class="brand" href="#home">
+      <span class="brand-logo">N</span>
+      <span><b>NET Commerce</b><small>Paper 1 + Paper 2 Prep</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#home" data-r="home"><i data-ic="home"></i>Dashboard</a>
+      <a href="#guide" data-r="guide"><i data-ic="compass"></i>How to qualify</a>
+      <a href="#trends" data-r="trends"><i data-ic="chart"></i>Trends &amp; weightage</a>
+      <div class="nav-label">Study</div>
+      <a href="#paper-1" data-r="paper1"><i data-ic="book"></i>Paper 1 · General</a>
+      <a href="#paper-2" data-r="paper2"><i data-ic="briefcase"></i>Paper 2 · Commerce</a>
+      <a href="#flash" data-r="flash"><i data-ic="layers"></i>Flashcards<span class="badge-n" id="dueBadge" hidden></span></a>
+      <a href="#revise" data-r="revise"><i data-ic="zap"></i>Quick revision</a>
+      <div class="nav-label">Practice</div>
+      <a href="#practice" data-r="practice"><i data-ic="target"></i>PYQ practice</a>
+      <a href="#mocks" data-r="mocks"><i data-ic="timer"></i>Mock tests &amp; papers</a>
+      <a href="#saved" data-r="saved"><i data-ic="bookmark"></i>Bookmarks &amp; mistakes</a>
+      <div class="nav-label">Plan</div>
+      <a href="#plan" data-r="plan"><i data-ic="calendar"></i>10-day crash plan</a>
+      <a href="#settings" data-r="settings"><i data-ic="sliders"></i>Settings</a>
+    </nav>
+    <div class="side-foot">
+      <div class="lvl-card" id="lvlCard"></div>
+      <button class="btn ghost sm" id="themeBtn" type="button">Dark mode</button>
+    </div>
+  </aside>
+  <div class="main">
+    <header class="topbar">
+      <button class="icon-btn" id="menuBtn" type="button" aria-label="Open menu"><i data-ic="menu"></i></button>
+      <button class="search-btn" id="searchBtn" type="button" aria-label="Search notes and questions (Ctrl+K)"><i data-ic="search"></i><span>Search topics, sections, PYQs…</span><kbd>Ctrl K</kbd></button>
+      <div class="top-right">
+        <div class="chip fire" id="streak" title="Daily study streak"></div>
+        <div class="chip xp" id="xpChip" title="Experience points"></div>
+        <button class="icon-btn hide-m" id="helpBtn" type="button" aria-label="Keyboard shortcuts"><i data-ic="keyboard"></i></button>
+        <button class="icon-btn" id="themeTop" type="button" aria-label="Toggle dark mode"></button>
+      </div>
+    </header>
+    <main id="view" class="view" tabindex="-1"></main>
+  </div>
+</div>
+<nav class="tabbar" id="tabbar" aria-label="Quick navigation">
+  <a href="#home" data-t="home"><i data-ic="home"></i>Home</a>
+  <a href="#learn" data-t="learn"><i data-ic="book"></i>Learn</a>
+  <a href="#practice" data-t="practice"><i data-ic="target"></i>Practice</a>
+  <a href="#mocks" data-t="mocks"><i data-ic="timer"></i>Mocks</a>
+  <button type="button" id="moreBtn" data-t="more"><i data-ic="grid"></i>More</button>
+</nav>
+<div class="read-prog" id="readProg"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data/p1_notes.js"></script>
+<script src="data/p1_notes_b.js"></script>
+<script src="data/p2_notes_a.js"></script>
+<script src="data/p2_notes_b.js"></script>
+<script src="data/pyq.js"></script>
+<script src="data/extra_core.js"></script>
+<script src="data/audio_p1a.js"></script>
+<script src="data/x_p1u1.js"></script>
+<script src="data/x_p1u2.js"></script>
+<script src="data/x_p1u3.js"></script>
+<script src="data/x_p1u4.js"></script>
+<script src="data/x_p1u5.js"></script>
+<script src="data/x_p1u6.js"></script>
+<script src="data/x_p1u7.js"></script>
+<script src="data/x_p1u8.js"></script>
+<script src="data/x_p1u9.js"></script>
+<script src="data/x_p1u10.js"></script>
+<script src="data/x_p2u1.js"></script>
+<script src="data/x_p2u2.js"></script>
+<script src="data/x_p2u3.js"></script>
+<script src="data/x_p2u4.js"></script>
+<script src="data/x_p2u5.js"></script>
+<script src="data/x_p2u6.js"></script>
+<script src="data/x_p2u7.js"></script>
+<script src="data/x_p2u8.js"></script>
+<script src="data/x_p2u9.js"></script>
+<script src="data/x_p2u10.js"></script>
+<script src="data/x2_p2u1.js"></script>
+<script src="data/x2_p2u2.js"></script>
+<script src="data/x2_p2u3.js"></script>
+<script src="data/x2_p2u4.js"></script>
+<script src="data/x2_p2u5.js"></script>
+
+<script src="data/x2_p2u6.js"></script>
+<script src="data/x2_p2u7.js"></script>
+<script src="data/x2_p2u8.js"></script>
+<script src="data/x2_p2u9.js"></script>
+<script src="data/x2_p2u10.js"></script>
+<script src="data/x3_patterns.js"></script>
+<script src="data/x4a_p2u3.js"></script>
+<script src="data/x4b_p2u3.js"></script>
+<script src="data/sec_map.js"></script>
+<script src="data/videos.js"></script>
+<script src="js/audio.js?v=43"></script>
+<script src="js/app.js?v=43"></script>
+</body>
+</html>

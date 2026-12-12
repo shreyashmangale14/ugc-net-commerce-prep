@@ -1,0 +1,2455 @@
+{
+ "paper": 1,
+ "source": "pyq10.pdf (Paper 1 unit-wise PYQ book), Unit III Reading Comprehension & Unit IV Communication",
+ "passages": {
+  "p1_u3u4-p1": "<p>Historical consciousness is not a passive reception of past facts, but an active engagement with collective memory that shapes national identity. In many post-colonial societies, the state-sponsored historical narrative often prioritizes a unified, monolithic past to foster social cohesion and legitimize political authority. However, this top-down approach frequently marginalizes the pluralistic histories of minority communities, indigenous groups, and subaltern classes. Critical historians argue that a democratic nation must embrace a multi-perspectival history. This does not mean promoting historical relativism where any subjective claim is accepted as historical truth; rather, it demands rigorous adherence to empirical evidence, archival verification, and the open questioning of dominant hegemonies. Collective memory is fluid and contested; it changes as contemporary values evolve. When a state attempts to freeze this memory into a rigid national canon, it runs the risk of turns history into propaganda. A mature democracy is characterized by its ability to debate its historical faults openly, acknowledging that the past is a complex web of triumphs and systemic injustices.</p>",
+  "p1_u3u4-p2": "<p>The intersection of digital technologies and traditional literary analysis has birthed the vibrant field of Digital Humanities (DH). At its core, DH challenges the conventional paradigm of \"close reading\"—the meticulous, word-by-word analysis of a single text popularized by the New Criticism movement. Instead, it introduces \"distant reading,\" a term coined by Franco Moretti. Distant reading leverages computational power to analyze massive text corpora, containing thousands of novels, poems, or plays simultaneously. By using algorithms for text-mining, semantic analysis, and frequency mapping, researchers can track the evolution of linguistic structures, thematic tropes, and structural patterns across centuries. Traditionalists, however, view this algorithmic shift with skepticism, claiming that data-driven metrics sanitize literature, stripping it of its aesthetic nuances, emotional resonance, and socio-political context. They argue that a computer can count the frequency of the word \"melancholy\" in Victorian novels, but it cannot understand the existential dread that the word represents. Proponents of DH counter that distant reading does not replace close reading; rather, it democratizes textual access and reveals systemic literary shifts that remain completely invisible to the individual scholar reading in isolation.</p>",
+  "p1_u3u4-p3": "<p>Educational designers are constantly navigating the tension between constructivist learning theories and the limits of human cognitive architecture. Radical constructivism posits that learners construct knowledge best when left to explore complex environments with minimal guidance. However, cognitive psychologists argue that this approach ignores the strict limitations of working memory. According to Cognitive Load Theory (CLT), working memory is extremely limited in capacity, capable of holding only about 7 ± 2 discrete elements (or chunks) of information at any given time, as formulated by George Miller. When novice learners are placed in unstructured, highly complex learning scenarios, their working memory becomes overloaded with \"extraneous cognitive load\"—the mental effort spent navigating the chaotic environment rather than processing the actual learning material. Consequently, very little cognitive capacity remains for \"germane cognitive load,\" which is the productive mental effort required to construct stable cognitive schemas in long-term memory. Long-term memory, unlike working memory, is virtually infinite in capacity and stores these structured schemas. To prevent cognitive overload, instructional designers must utilize \"scaffolding\"—structured, temporary supports (such as worked examples, direct instruction, and step-by-step guidance) that are gradually faded out as the learner acquires expertise.</p>",
+  "p1_u3u4-p4": "<p>(Summary of the passage) Coal has been used for centuries, but in the Western world it began replacing wood as a major fuel in the eighteenth century. It powered the steam engine and supplied energy for the Industrial Revolution, which started in the eighteenth century. Today utility companies use coal to produce electricity and heavy industry uses it to make steel. In recent years coal consumption has increased rapidly, especially in the fast-developing economies of India and China, which have large reserves. Different grades of coal are found, because heat and pressure during formation varied; more heat and pressure give drier, denser coal with a higher heating value.</p>",
+  "p1_u3u4-p5": "<p>(Summary of the passage) Santiniketan tried to build a culture that was Bengali/Indian in construction and approach yet significant to the modern world. Its Ashram-Sammilani was a body of elected students, with teachers in charge, that looked after the running of the school; it met twice a month (new-moon and full-moon nights), and there was also a student court for offences. During his long stay among villagers at Silaidaha, Rabindranath realised that only self-sufficiency, self-rule and self-respect could free the rural population, and that it was society that should rule, not a state imported from Europe. At Sriniketan (rural reconstruction, 1922) he applied the principles of the co-operative movement: equal respect for everybody, equal participation, and equal distribution of material and spiritual wealth.</p>",
+  "p1_u3u4-p6": "<p>India needs to manage daylight much better than it does. Maximizing it is also a good place to start to be more energy efficient. Not using daylight properly comes at cost of $ 4.1 billion, or 0.2% of GDP, according to a Cornell study, in addition to health impacts. Experts have suggested multiple time zones in India, perhaps reverting to the pre 1947 system of two time zones, as proposed by the Council Of scientific and Industrial Research (CSIR) National Physical laboratory, India’s official time keeper. But considering the huge investments required, as well as the logistical exercise of coordination, make this idea unattractive daylight savings is a more practical option. Daylight savings time, or summertime is the system, of advancing clock by an hour to get lighter out of the day. This would permit using the extra hour of daylight in summer months between march and October. And it would avoid using lights on winter mornings because the sun rises later. This system will be particularly useful in the eastern and northeast part of the country. To further maximise use of daylight, a shift from uniform opening hours at workplace can be advantageous. The sun sets roughly 90 minutes later in western parts of the country than in the eastern parts. In northeast and eastern states, establishments could begin work an hour earlier than elsewhere. It would allow people here to match their working hours to environmental cues, while giving a head start to others elsewhere. Advancing time to maximise use of daylight has energy saving potential, which will significantly alter energy usage, cut down India’s carbon footprint and help leverage the natural resource of sunlight. Its about maximising hay when the sun shines.</p>",
+  "p1_u3u4-p7": "<p>Climate change will have broad impacts on human society. Changes projected to occur in the coming century or two won’t have the apocalyptic, civilization- destroying character of, say an all – out nuclear war or a direct hit from a large asteroid. But climate change will be disruptive in many ways to a civilization whose planetary home is already under stress from the demands of billions of human beings. The physical impacts of climate change won’t be evenly distributed around the globe. Low- lying coastal regions, for example, will suffer more from sea-level rise, continental interiors will see more drought; and high latitudes will warm disproportionately. For that, reason alone, impacts will vary from country to country. But also alter the impact of a changing climate, social, political and economic considerations. That’s because wealthier countries are better able to adapt to and counter deleterious effects. Wealthy countries can build protective seawalls to ward off the rising oceans; they can engineer massive water projects to ensure continuing supplies of freshwater; they can outbid poorer countries if declines in domestic agriculture require increased food imports; their advanced health care systems can better cope with spreading tropical diseases; and their robust economies can speed recovery from extreme weather events. We’re forced to the unfortunate conclusion that climate change will exacerbate the gap between rich and poor nations, as those with the fewest resources will be the most vulnerable. This conclusion should be especially troubling because anthropogenic climate change is almost entirely the result of fossil fuel consumption, deforestation and other activities carried out by or for the benefit of the developed world.</p>",
+  "p1_u3u4-p8": "<p>With the decline of the Roman Empire, China had become a main focus of trade in the Indian Ocean. The Chinese consumed enormous quantities of spices which were imported from South-East Asia and India. They also imported ivory the best of which came from Africa and glassware which came from west Asia. To these were added medicinal herbs, lac, incense and all types of rare things. Generally, products from Africa and west Asia did not go beyond the Malabar in south India. Nor did Chinese ships go beyond the Moluccas in South-East Asia. Thus, both India and South-east Asia were important staging centres for trade between China and the countries of west Asia and Africa. Indian traders especially the Tamil and Kalinga (from modern Orissa and Bengal) played an active role in this trade, along with Persians and later the Arabs, much of the trade to China was carried in Indian ships, the teak-wood of Malabar, Bengal and Burma providing the base of a strong tradition of ship building. The weather conditions were also such that it was not possible for a ship to sail straight from the Middle-East to China. The ships would have to wait for a long period in ports in between for favourable winds which blow from the west to the east before the monsoon and from east to west after the monsoon.</p>",
+  "p1_u3u4-p9": "<p>During about a hundred years after the thirteen English colonies on the east coast of ‘North America had won their independence from England and emerged as the United States of America, that country had attained its present territories proportions. The westward territorial expansion of the United States took place at the cost of the American Indian tribes which inhabited those areas. The American Indians resisted these encroachments but by 1890 this resistance finally ended in a massacre at a place called wounded knee in south Dakota. USA also purchased vast territories of Louisiana and Alaska from France and Russia, respectively and seized Texas and California from Mexico after a war with that country. Between 1861 and 1865, there was a civil war when the southern states of USA, which were primarily agricultural with plantations worked by slave labour, seceded from the Union. As a result of the defeat of the southern states in the civil war, the union was preserved and slavery was abolished. Within about three decades after the end of the Civil War, USA had become the foremost industrial power in the world. By the end of the nineteenth century, she was producing about one-third of the total production of iron and steel in the world. In almost every branch of industry, she outstripped every other country in the world.</p>",
+  "p1_u3u4-p10": "<p>The war on poverty earlier was intertwined with the population problem. Statements and positions regarding population began to proliferate. In many instances, a cruse form of empiricism was followed. It made Malthusian views and prescriptions inevitable. This is despite the experts making serios attempts to conceptualise the effect of demographic factors on development models and theories were formulated seeking to relate various variables and to provide a basis for policy and programme formulation. As the experience of the West suggested, it was hoped that population growth rates would begin to fall as the countries developed. But as many waned, countries could not wait for this process to occur. They should speed up the reduction of population growth by more direct means. To be sure, this preoccupation with population had existed for several decades, especially in relation to Asia. It was a central topic in discussion on race and racism. But the scale and form that the discussion took were new. The discussion held in academic circle or in the ambit of th nascent international organisations also had a new tone. They focused on topics such as relationship between economic growth and population control. They also discussed topics such as demographic experience of rich countries and its possible impact on poor nations, now the need is a new view of population, with new scientific and technological instruments to manage it.</p>",
+  "p1_u3u4-p11": "<p>Reflected evaluation demands reasoning regarding relative importance, not just counting. This is an exercise in which we are constantly engaged. To that general understanding has to be added the possible importance of public reasoning as a way of extending the reach and reliability of valuations and making them more robust. The necessity of scrutiny and critical assessment is not just a demand for self-centred evaluation by secluded individuals, but a pointer to the fruitfulness of public discussion and of interactive pubic reasoning: social evaluations may be starved of useful information and good arguments if they are entirely based on separated and sequestered cognition. Public discussion and deliberation can lead to a better understanding of the role, reach and significance of particular functioning and their combinations. To illustrate, public discussion of gender- based inequalities in India has helped to bring out in recent years, the importance of certain freedoms that did not receive adequate acknowledgment earlier. Examples include the freedom to depart from fixed and time-honoured family roles that limit the social and economic opportunities of women. And also, from a social value system that is more geared to recognising men’s deprivation than women’s. These traditional antecedents of gender inequality in well- established, male dominated societies demand not only individual concern but also informative public discussion and often enough, agitation. The connection between public reasoning and the choice and weighting of capabilities in social assessment is important to emphasize. It also points to the absurdity of the argument that is sometimes presented, which claims that the capability approach would be sable and operational, only if it comes with a set of given weights on the distinct functioning in some fixed list of relevant capabilities.</p>",
+  "p1_u3u4-p12": "<p>The separation of work from knowledge was operational by separation of training from education. The former was intended to transfer the skills of labour and the secrets of craftsmanship to the younger generation of the tiling poor so as to enable them to produce value from the sweat of their labour. The latter was intended to pass on the abstracted generalisations of social practice as gems of knowledge to the younger generations of the propertied class so as to enable them to wield power through a monopoly of such knowledge and appropriate surpluses generated by the labour of the former. The essentially integrated task of transferring the accumulated social experience of mankind to the younger generation was thus fractured. The continuum of the primitive stage was transformed into the dichotomy of class societies. The world of the master craftsman and his disciples was a world apart from the protected cloisters where in the wise debated on the number of angles that could comfortably sit on the point of the needle. This tradition of separating work from knowledge and work from power has been the bass for the exclusion of the toilets from the domain of knowledge by denying education to them, and from the domain of power by closing its door to the uneducated. Viewed thus, education may be considered to be the most potent instrument of in equalisation in history. This distortion way partially corrected in the developed countries of the west under the impact of the industrial revolution. With qualitative transformation of technology, it was no longer possible for the skilled craftsman to participate in production without transcending the boundaries of training and moving into the work of education. The blacksmith was to be rooted in the science of metallurgy and the tanner in chemical technology. The hitherto unsurmountable wall between training and education had to be breached in the new situation. It became possible to do so in the traditionally virgin ethos of the lands across the Atlantic wherever the tanner and the historian, the blacksmith and the physicist, the tiller and the poet were put together in the wilderness of the wildest to fashion their common destiny.</p>",
+  "p1_u3u4-p13": "<p>As the world is becoming increasingly interconnected, Global Citizenship Education (GCED), a response to contemporary global challenge, will be provided to empower learners to become a aware of and understand global issues and to become active promoters of more peaceful, tolerant, inclusive, secure and sustainable societies. As a part of holistic education, students at all HEIs will be provided with opportunities for internships with local industry, businesses, artists, crafts person, etc. as well as research internship with faculty and researcher at their own or other HEIs/research institutions, so that students may actively engage with the practical side of their learning and as a by-product, further improve their employability. India will be promoted as global study destination providing premium education at affordable costs thereby helping to restore its role as a Vishwa guru. An international student’s office at each HEI hosting foreign students will be set up to coordinate all matters relating to welcoming and supporting students arriving from abroad. Research training collaboration and faculty/student exchanges with high quality foreign institutions will be facilitated, and relevant mutually beneficial MOU with foreign countries will be signed. High performing Indian universities will be encouraged to set up campuses in other countries and similarly selected universities e.g. Those from top 100 universities in the world will be facilitated to operate in India. A legislative framework facilitating such entry will be put in place and such universities will be given special dispensation regrading regulatory, governance and content norms on par with other autonomous institutions of India. Furthermore, research collaboration and students exchange between Indian institutions and global institutions will be promoted through special efforts. Credit acquired in foreign universities will be permitted, where appropriate as per the requirements of each HEI, to be counted for the award of a degree.</p>",
+  "p1_u3u4-p14": "<p>Once the decision has been made to enter an overseas market, a business must consider the extent o which it will adapt its offerings to local conditions. Is it possible to market the product in almost the same way in every country which is known as a global strategy or will the marketing have to be adjusted for each market? If a business pursues a global strategy this means it is adopting essentially the same marketing mix wherever it completes. A Pan global marketing strategy has been adopted by business in several markets such as jeans, soft drinks and luxury goods. One advantage of a global approach is that it offers marketing economies of scale. For example, the business can develop one advertising campaign and one approach to packaging worldwide. However, this type of strategy does not respond to the requirements of different national markets and so the business may lose sales to competitors who focus more o local needs. In markets such as food and drinks and the media, a business may need to adapt significantly to local requirements. On the other hand, a more local approach may meet customer needs more precisely, but may be more expensive and more complex to manage. In reality, most companies will choose a balance between the global and local approach. There are global brands that ell in many different markets. They have the same name and logo everywhere. However, some advertisements are made in the way the product is promotional to reflect local conditions.</p>",
+  "p1_u3u4-p15": "<p>All art is a blend of form and content; and it is through certain excellences characterising either, that the artist succeeds in inducing in us the artistic attitude. In the case of poetry, for example, the content is constituted by the figurative ideas and sentiments it expresses; and the form, by the musical language through which they find expression. Of these, the form varies much from one art to another; and it is also technical. We shall not refer to it here at any length and shall confine our attention mainly to the content. We shall only observe, in passing that the legitimate function of form is o subserve the content; and if it assumes greater importance, the work in which it does so makes a lapse from the best type of art. The content of art may be defined generally as the meaning which it expresses. The excellence that may characterise it are many, and they have been classified in various ways.</p>",
+  "p1_u3u4-p16": "<p>Indian organisations have traditionally not considered their human resource as a means of distinct competitive advantage. Rather, people management has been a big challenge for the Indian business head. This situation is undergoing a rapid change today; because as Indian organisations are recognising the need for professional human resource management, simultaneously there is a growing demand for trained human resource professionals. At most universities, business schools have begun to offer specialised, customised courses to train the human resource professional. Increasingly organisations are encouraging line manager to handle human resource responsibilities. Ancient India was known for its occupation-based hierarchy. The ancient Indian text, the Arthshastra refers to the job description of a supervisor and performance linked pay for artisans. It was only after the year 1850 that formal industrial organisations emerged in Indi. But it was only after India became an independent country in 1947 that significant improvement was witnessed in the personnel management policy of business organisations. After independence, when a mixed economy was encouraged as the Indians growth model, industrial organisations were broadly classified into public sector and private sector. Since the public sector units were the recipients of large investments and became the biggest employers, their approach towards personnel management received a lot of attention. The goal of a scientific society enshrined within the constitution of India implied that the protection of human resource became a significant objective. Many constitutional provisions were created in order to protect workers. Organisations had to appoint welfare officers to take care of all personnel. The next phase of development saw the rise of the trade unions, and manager unions in the Indian business organization. This further boosted the growth of personnel offices in most organisations.</p>",
+  "p1_u3u4-p17": "<p>We live in a world characterised by greater universal aspirations to full participation in the life of societies. What is more, in every society there is a constantly growing need to take full advantage of its reserves of intelligence, talent and energy. Here the need to improve the quality of education is emphasised. Clearly, any assessment of quality involves a value judgement that is coloured by what one expects of education. A good quality education should meet three essential criteria: it should be democratic; it should be socially effective and it should be motivated by a humanism that does not allow it to be subordinated exclusively to the criterion of productivity. This calls for acritical appraisal of highly debatable tendency to give priority to allegedly ‘practical’ knowledge as opposed to mind-broadening subjects, topics for thought, artistic expression or the philosophical approach. The link between education and work formed another me which was frequently brought up. There is a grave concern regarding the wide discrepancies between education and employment. UNESCO, for a long time now, has made a point of studying the interactions between education, wok and employment as part of its action in the field of planning. It has to be said that it is very difficult to plan education strictly in accordance with employment forecasts, in view of the growing diversity of modern economies and the extremely rapid changes to which they are subject. It has been shown that greater flexibility in the structures and functioning of education provides the best guarantee against the danger that it will be ill-adapted to rapid change.</p>"
+ },
+ "q": [
+  {
+   "n": 3001,
+   "label": "2026",
+   "q": "According to the passage, what is the primary risk when a state attempts to freeze collective memory into a rigid national canon?",
+   "o": [
+    "It leads to the complete loss of archival historical records.",
+    "It turns historical inquiry into state-sponsored propaganda.",
+    "It encourages extreme historical relativism among citizens.",
+    "It increases the academic workload of critical historians."
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "The author warns that freezing collective memory into a fixed national canon risks turning history into propaganda. Loss of archives and relativism are not the danger named; in fact a rigid canon is the opposite of relativism.",
+   "pid": "p1_u3u4-p1"
+  },
+  {
+   "n": 3002,
+   "label": "2026",
+   "q": "What is the main characteristic of a \"top-down approach\" to history as described in the text?",
+   "o": [
+    "It values subaltern and minority voices above all else.",
+    "It relies exclusively on computerized statistical data.",
+    "It prioritizes a monolithic past to legitimize political authority.",
+    "It completely rejects the concept of national identity."
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "The top-down, state-sponsored narrative favours a single, unified (monolithic) past to build cohesion and legitimise political power. It sidelines minority and subaltern voices rather than valuing them.",
+   "pid": "p1_u3u4-p1"
+  },
+  {
+   "n": 3003,
+   "label": "2026",
+   "q": "The author distinguishes \"multi-perspectival history\" from \"historical relativism\" by emphasizing:",
+   "o": [
+    "The complete rejection of collective memory.",
+    "The strict use of top-down state-sponsored narratives.",
+    "Rigorous adherence to empirical evidence and archival verification.",
+    "The belief that all subjective claims are equally valid."
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "Multi-perspectival history is not 'anything goes': the author says it still demands strict use of empirical evidence and archival checking. Option 4 is the description of relativism, which the author rejects.",
+   "pid": "p1_u3u4-p1"
+  },
+  {
+   "n": 3004,
+   "label": "2026",
+   "q": "Based on the text, how is \"collective memory\" characterized?",
+   "o": [
+    "As a static, permanent record that never changes over time.",
+    "As a fluid and contested domain shaped by evolving contemporary values.",
+    "As an objective science completely free of political influence.",
+    "As a monolithic construct accepted universally by all social classes."
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "The passage calls collective memory fluid and contested, changing as present-day values change. 'Static', 'objective' and 'monolithic' all contradict the text.",
+   "pid": "p1_u3u4-p1"
+  },
+  {
+   "n": 3005,
+   "label": "2026",
+   "q": "Which of the following best describes the tone of the author in the passage?",
+   "o": [
+    "Cynical and dismissive of national pride.",
+    "Objective, analytical, and supportive of democratic pluralism.",
+    "Emotional, aggressive, and revolutionary.",
+    "Indifferent to the teaching of history in schools."
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "The author analyses carefully, separates key terms, and ends by praising a democracy that debates its past openly. That is an objective, analytical tone in favour of pluralism, not cynical, aggressive or indifferent.",
+   "pid": "p1_u3u4-p1"
+  },
+  {
+   "n": 3006,
+   "label": "2026",
+   "q": "According to the passage, how does \"distant reading\" differ from traditional \"close reading\"?",
+   "o": [
+    "It requires researchers to physically travel to distant historical libraries.",
+    "It uses computational algorithms to analyze massive collections of texts simultaneously.",
+    "It completely ignores Victorian literature in favor of modern digital media.",
+    "It is an older method that was popularized by the New Criticism movement."
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "Close reading studies one text word by word; distant reading uses computing (text-mining, frequency mapping) to study huge corpora at once. Don't read 'distant' literally (option 1); New Criticism is linked to close reading, not distant reading.",
+   "pid": "p1_u3u4-p2"
+  },
+  {
+   "n": 3007,
+   "label": "2026",
+   "q": "Who coined the term \"distant reading\" as discussed in the passage?",
+   "o": [
+    "John Sweller",
+    "Franco Moretti",
+    "Lev Vygotsky",
+    "Stanley Smith Stevens"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "The passage says the term 'distant reading' was coined by Franco Moretti. The other names belong to other fields (Sweller: cognitive load; Vygotsky: psychology; Stevens: measurement scales).",
+   "pid": "p1_u3u4-p2"
+  },
+  {
+   "n": 3008,
+   "label": "2026",
+   "q": "What is the primary criticism raised by literary traditionalists against Digital Humanities?",
+   "o": [
+    "It makes the study of literature too simple and accessible to the public.",
+    "It relies too heavily on the subjective emotions of the computer programmer.",
+    "Algorithmic analysis strips literature of its emotional depth and aesthetic nuances.",
+    "It focuses exclusively on the biography of the author instead of the text."
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "Traditionalists say data metrics 'sanitise' literature, stripping away its aesthetic nuance, emotion and context; the 'melancholy' example makes the same point (a computer counts the word but misses the feeling).",
+   "pid": "p1_u3u4-p2"
+  },
+  {
+   "n": 3009,
+   "label": "2026",
+   "q": "How do proponents of Digital Humanities defend their methodology against critics?",
+   "o": [
+    "By claiming that computers can feel emotions better than human readers.",
+    "By arguing that traditional close reading is completely obsolete and should be banned.",
+    "By stating that distant reading complements close reading and reveals invisible macro-patterns.",
+    "By proving that computers can write better novels than Victorian authors."
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "Supporters say distant reading does not replace close reading; it adds to it by widening access and revealing large-scale patterns no single reader can see. So the two methods complement each other.",
+   "pid": "p1_u3u4-p2"
+  },
+  {
+   "n": 3010,
+   "label": "2026",
+   "q": "The New Criticism movement is associated with which pedagogical practice mentioned in the text?",
+   "o": [
+    "Distant Reading",
+    "Text-mining and data visualization",
+    "Close Reading",
+    "Quantitative survey methods"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "The passage links close reading (careful word-by-word study of a single text) with the New Criticism movement. Distant reading and text-mining belong to Digital Humanities.",
+   "pid": "p1_u3u4-p2"
+  },
+  {
+   "n": 3011,
+   "label": "2026",
+   "q": "According to the passage, what is the core limitation of human working memory as formulated by George Miller?",
+   "o": [
+    "It can hold information indefinitely.",
+    "It has an infinite capacity for storing complex schemas.",
+    "It can hold only about 7 ± 2 discrete elements of information at a time.",
+    "It is completely unaffected by extraneous cognitive load."
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "Following George Miller, working memory holds only about 7 ± 2 chunks at a time. Unlimited storage of schemas describes long-term memory, and working memory is easily overloaded by extraneous load.",
+   "pid": "p1_u3u4-p3"
+  },
+  {
+   "n": 3012,
+   "label": "2026",
+   "q": "What happens to a novice learner's working memory in an unstructured, complex learning scenario?",
+   "o": [
+    "It expands automatically to process unlimited amounts of information.",
+    "It becomes overloaded with extraneous cognitive load, leaving little room for learning.",
+    "It transitions immediately into long-term schema storage.",
+    "It completely rejects any form of instructional scaffolding."
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "In unstructured, complex tasks the novice's limited working memory is used up handling the chaos (extraneous load), leaving little capacity for real learning.",
+   "pid": "p1_u3u4-p3"
+  },
+  {
+   "n": 3013,
+   "label": "2026",
+   "q": "In Cognitive Load Theory, \"germane cognitive load\" is defined as:",
+   "o": [
+    "The mental effort spent dealing with poorly designed, chaotic instructional materials.",
+    "The automatic retrieval of unconscious motor skills.",
+    "The productive mental effort required to construct stable cognitive schemas in long-term memory.",
+    "The chemical energy required to maintain biological brain cells."
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "Germane load is the useful mental effort that builds stable schemas in long-term memory. Effort wasted on badly designed material (option 1) is extraneous load, not germane load.",
+   "pid": "p1_u3u4-p3"
+  },
+  {
+   "n": 3014,
+   "label": "2026",
+   "q": "How does the capacity of long-term memory compare to that of working memory according to the text?",
+   "o": [
+    "Both memories have the exact same capacity of 7 ± 2 elements.",
+    "Long-term memory is highly limited, while working memory is virtually infinite.",
+    "Long-term memory is virtually infinite, whereas working memory is extremely limited.",
+    "Working memory is used for schemas, while long-term memory handles temporary chunks."
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "The text says long-term memory is virtually unlimited while working memory is very limited (about 7 ± 2 chunks). Option 2 reverses this.",
+   "pid": "p1_u3u4-p3"
+  },
+  {
+   "n": 3015,
+   "label": "2026",
+   "q": "What instructional strategy does the author suggest to prevent cognitive overload in novice learners?",
+   "o": [
+    "Providing radical, completely unguided discovery environments from day one.",
+    "Forcing students to memorize random facts without any context.",
+    "Using structured, temporary \"scaffolding\" like worked examples that are gradually faded.",
+    "Banning the use of long-term memory in classrooms."
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "The author recommends scaffolding: temporary structured supports such as worked examples and step-by-step guidance, withdrawn gradually as expertise grows. Unguided discovery is exactly what overloads novices.",
+   "pid": "p1_u3u4-p3"
+  },
+  {
+   "n": 3016,
+   "label": "Dec 2024",
+   "q": "When did coal begin to replace wood as a major fuel in the Western world?",
+   "o": [
+    "Recently",
+    "In the sixteenth century",
+    "In the mid-nineteenth century",
+    "In the eighteenth century"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "The passage says coal began replacing wood as a major fuel in the West in the eighteenth century.",
+   "pid": "p1_u3u4-p4"
+  },
+  {
+   "n": 3017,
+   "label": "Dec 2024",
+   "q": "In recent years, coal consumption has",
+   "o": [
+    "Increased.",
+    "Decreased.",
+    "Remained unchanged (neither decreased nor increased).",
+    "Disappeared."
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "The passage says coal consumption has risen rapidly in recent years, especially in India and China.",
+   "pid": "p1_u3u4-p4"
+  },
+  {
+   "n": 3018,
+   "label": "Dec 2024",
+   "q": "China and India are.",
+   "o": [
+    "Slowly developing economies",
+    "Fast developing economies",
+    "Developed economies",
+    "Stagnant/stalled economies"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "India and China are described as fast-developing economies with large coal reserves.",
+   "pid": "p1_u3u4-p4"
+  },
+  {
+   "n": 3019,
+   "label": "Dec 2024",
+   "q": "Which of the following is untrue regarding coal?",
+   "o": [
+    "Coal has had a significant impact on human history.",
+    "Coal was used to power the steam engine.",
+    "Different grades of coal are found.",
+    "Utility companies do not use coal in the production of electricity."
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "The passage says utility companies use coal to generate electricity, so statement 4 is the untrue one. The others (historic impact, steam engines, different grades) are all stated.",
+   "pid": "p1_u3u4-p4"
+  },
+  {
+   "n": 3020,
+   "label": "Dec 2024",
+   "q": "When did the Industrial Revolution begin?",
+   "o": [
+    "In the twentieth century",
+    "In the twelfth century",
+    "In the mid-eighteenth century",
+    "In the mid-nineteenth century"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "The passage only says the Industrial Revolution started in the eighteenth century; of the choices, 'mid-eighteenth century' is the only one in that century, so it is the key.",
+   "pid": "p1_u3u4-p4"
+  },
+  {
+   "n": 3021,
+   "label": "2024 · Shift 2",
+   "q": "How often did the Ashram-Sammilani meet?",
+   "o": [
+    "Once a year",
+    "Twice a month",
+    "Weekly",
+    "Monthly"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "The passage says the Ashram-Sammilani met twice a month (on new-moon and full-moon nights).",
+   "pid": "p1_u3u4-p5"
+  },
+  {
+   "n": 3022,
+   "label": "2024 · Shift 2",
+   "q": "What did Rabindranath Tagore realize while he stayed in Silaidaha ?",
+   "o": [
+    "Only education can uplift the society.",
+    "Society should rule, not the state imported from Europe.",
+    "Industrialization is the major key to prosperity.",
+    "Traditional model of governance is the best approach."
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "At Silaidaha Tagore concluded that villagers needed self-sufficiency, self-rule and self-respect, and that society, not a state model imported from Europe, should rule.",
+   "pid": "p1_u3u4-p5"
+  },
+  {
+   "n": 3023,
+   "label": "2024 · Shift 2",
+   "q": "Main aim of Santiniketan can be stated as:",
+   "o": [
+    "To spread the culture of Kolkata",
+    "To completely ignore the western influences",
+    "To emphasize on a culture that was Bengali/Indian yet significant to the modern world",
+    "To focus only on the traditional folk culture"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "Santiniketan aimed at a culture rooted in Bengal/India yet meaningful to the modern world. It was neither limited to Kolkata or folk culture nor a rejection of the West.",
+   "pid": "p1_u3u4-p5"
+  },
+  {
+   "n": 3024,
+   "label": "2024 · Shift 2",
+   "q": "Aim of Ashram-Sammilani was:",
+   "o": [
+    "To function as a typical student union",
+    "To talk about the student's rights",
+    "To look after the functioning of the school with a body of elected students and teachers in-charge",
+    "To manage the financial situation of the institution"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "The Sammilani was a body of elected students, with teachers in charge, that looked after the running of the school; it was not a rights-based student union or a finance body.",
+   "pid": "p1_u3u4-p5"
+  },
+  {
+   "n": 3025,
+   "label": "2024 · Shift 2",
+   "q": "What principles did Rabindranath Tagore apply to Sriniketan's rural development program?",
+   "o": [
+    "Centralized governance",
+    "Industrial growth",
+    "Equal respect, participation and distribution of wealth.",
+    "Personal growth over community welfare"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "Sriniketan applied co-operative principles: equal respect for all, equal participation and equal sharing of material and spiritual wealth. Centralised rule and individual gain contradict this.",
+   "pid": "p1_u3u4-p5"
+  },
+  {
+   "n": 3026,
+   "label": "2023 · Shift 2",
+   "q": "Daylight saving time would do all of the following EXCEPT?\nA. Advance clock by an hour\nB. Begin work late in all parts of the country\nC. Get more light out of the day\nD. Would stagger work hours",
+   "o": [
+    "A and B",
+    "B",
+    "A, C and D",
+    "B and D"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "Daylight saving advances clocks by an hour to get more daylight, and the passage also suggests staggered work hours (east starts earlier). Starting work late everywhere is the one thing it does not propose, so only B.",
+   "pid": "p1_u3u4-p6"
+  },
+  {
+   "n": 3027,
+   "label": "2023 · Shift 2",
+   "q": "Given below are two statements:\nStatement I: Daylight savings time would permit using the extra hour of daylight from March to October.\nStatement II: uniform opening hours at all workplaces will maximize use of daylight.\nIn the light of the above statements, choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct and Statement II is incorrect",
+    "Statement I is incorrect and Statement II is correct"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "Statement I is stated (extra daylight hour between March and October). Statement II is wrong: the passage argues for moving away from uniform opening hours, not keeping them.",
+   "pid": "p1_u3u4-p6"
+  },
+  {
+   "n": 3028,
+   "label": "2023 · Shift 2",
+   "q": "Having multiple time zones or two zones is not a practical option because\nA. It cannot be done\nB. The costs involved are huge\nC. It will serve no purpose\nD. The logical exercise of coordination will be needed",
+   "o": [
+    "A, B, C",
+    "A, B, D",
+    "C, D",
+    "B, D"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "The passage rejects multiple/two time zones because of the huge investment (B) and the coordination exercise involved (D). It never says it is impossible or useless.",
+   "pid": "p1_u3u4-p6"
+  },
+  {
+   "n": 3029,
+   "label": "2023 · Shift 2",
+   "q": "Pre 1947, India used the system of?\nA. Multiple time zones\nB. Two time zones\nC. One time zones\nD. Daylight saving time",
+   "o": [
+    "A, B",
+    "B",
+    "C, D",
+    "B, C, D"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "The passage says India had two time zones before 1947 and suggests reverting to that system.",
+   "pid": "p1_u3u4-p6"
+  },
+  {
+   "n": 3030,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Climate change will impact the world?",
+   "o": [
+    "Uniformly",
+    "The developing world less",
+    "Disparately",
+    "The developed world more"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "Impacts will not be even: coasts face sea-level rise, interiors drought, high latitudes faster warming, and rich nations can adapt better. So the impact is disparate (uneven).",
+   "pid": "p1_u3u4-p7"
+  },
+  {
+   "n": 3031,
+   "label": "Jun 2023 · Shift 1",
+   "q": "How will climate change affect the gap between the rich and poor countries?",
+   "o": [
+    "It will increase the gap",
+    "It will reduce the gap",
+    "There will be no change in gap",
+    "It will bridge the gap"
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "Because poorer countries have the fewest resources to adapt, the passage concludes climate change will widen the gap between rich and poor nations.",
+   "pid": "p1_u3u4-p7"
+  },
+  {
+   "n": 3032,
+   "label": "Jun 2023 · Shift 1",
+   "q": "In the context of climate change which among the following statements are not correct?\nA. Low-lying area will be threatened\nB. Agricultural production will be affected\nC. Developing countries will adapt better to it\nD. Health will be affected\nE. Developed countries will suffer less",
+   "o": [
+    "C, E",
+    "A, B, C",
+    "A, C, E",
+    "A, D, E"
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "C is clearly wrong: the passage says wealthy (developed) countries, not developing ones, adapt better. A, B and D are supported. Note: E (developed countries suffer less) actually agrees with the passage, which says rich nations can counter the harmful effects better; the printed key nevertheless marks C and E as the incorrect statements.",
+   "pid": "p1_u3u4-p7"
+  },
+  {
+   "n": 3033,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: the developed world can cope better with climate change.\nStatement II: the developed world is largely responsible for climate change.\nIn the light of the above statements, choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct and Statement II is incorrect",
+    "Statement I is incorrect and Statement II is correct"
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "Both are stated: rich countries can cope better (seawalls, water projects, health systems), and climate change results almost entirely from activities of or for the developed world.",
+   "pid": "p1_u3u4-p7"
+  },
+  {
+   "n": 3034,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Impact of climate change on human society will be?",
+   "o": [
+    "Inconsequential",
+    "As disastrous as the impact of a nuclear war",
+    "Disruptive",
+    "Mild"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "The passage says the changes will not be apocalyptic like nuclear war, but will be disruptive in many ways.",
+   "pid": "p1_u3u4-p7"
+  },
+  {
+   "n": 3035,
+   "label": "Mar 2023 · Shift 2",
+   "q": "The wood for the Indian ship building industry came mainly from\nA. Middle- East\nB. Burma\nC. West- Asia\nD. Bengal\nE. Malabar",
+   "o": [
+    "A, B, C",
+    "B, C, D",
+    "B, D, E",
+    "C, D, E"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "The passage says teak from Malabar, Bengal and Burma supported Indian ship-building (B, D, E). The Middle East and West Asia supplied trade goods, not ship timber.",
+   "pid": "p1_u3u4-p8"
+  },
+  {
+   "n": 3036,
+   "label": "Mar 2023 · Shift 2",
+   "q": "The best ivory products came from?",
+   "o": [
+    "India",
+    "Africa",
+    "Persia",
+    "South East Asia"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "The passage says the best ivory came from Africa.",
+   "pid": "p1_u3u4-p8"
+  },
+  {
+   "n": 3037,
+   "label": "Mar 2023 · Shift 2",
+   "q": "Given below are two statements:\nStatement I: Chinese ships travelled all the way from China to Middle East and West Asia.\nStatement II: Chinese ships came to Malabar coast for trade.\nIn the light of the above statements, choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct and Statement II is incorrect",
+    "Statement I is incorrect and Statement II is correct"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "Both statements are false: Chinese ships did not sail beyond the Moluccas in South-East Asia, so they reached neither West Asia nor the Malabar coast.",
+   "pid": "p1_u3u4-p8"
+  },
+  {
+   "n": 3038,
+   "label": "Mar 2023 · Shift 2",
+   "q": "Given below are two statements:\nStatement I: Indian traders played an important role in China’s trade with West Asia and Africa.\nStatement II: Before the monsoons, favourable winds blow from east to west.\nIn the light of the above statements, choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct and Statement II is incorrect",
+    "Statement I is incorrect and Statement II is correct"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "Statement I is true (Tamil and Kalinga traders were active in this trade). Statement II is false: before the monsoon the winds blow from west to east, and from east to west after it.",
+   "pid": "p1_u3u4-p8"
+  },
+  {
+   "n": 3039,
+   "label": "Mar 2023 · Shift 2",
+   "q": "The Chinese imported spices mainly from\nA. Africa\nB. India\nC. West Asia\nD. South East Asia",
+   "o": [
+    "A, B",
+    "B, C",
+    "C, D",
+    "B, D"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "Spices came mainly from South-East Asia and India (B, D). Africa supplied ivory and West Asia glassware.",
+   "pid": "p1_u3u4-p8"
+  },
+  {
+   "n": 3040,
+   "label": "Mar 2024 · Shift 1",
+   "q": "USA purchased vast territories from\nA. France\nB. England\nC. Mexico\nD. Russia",
+   "o": [
+    "A, B",
+    "A, C",
+    "B, C",
+    "A, D"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "The USA bought Louisiana from France and Alaska from Russia (A, D). Texas and California were seized from Mexico after a war, not bought.",
+   "pid": "p1_u3u4-p9"
+  },
+  {
+   "n": 3041,
+   "label": "Mar 2024 · Shift 1",
+   "q": "USA became the topmost industrial power of the world by",
+   "o": [
+    "The end of eighteenth century",
+    "The beginning of the nineteenth century",
+    "The middle of the nineteenth century",
+    "The end of the nineteenth century"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "Within about three decades after the Civil War (1861–65), i.e. by the end of the 19th century, the USA became the leading industrial power.",
+   "pid": "p1_u3u4-p9"
+  },
+  {
+   "n": 3042,
+   "label": "Mar 2024 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: the territories near the West coast of North America became part of USA much later than those near the East Coast.\nStatement II: USA gained independence from England in the nineteenth century.\nIn the light of the above statements, choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct and Statement II is incorrect",
+    "Statement I is incorrect and Statement II is correct"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "Statement I is true: the country spread westward from the east-coast colonies over about a century. Statement II is false: independence from England came in the 18th century (1776–83).",
+   "pid": "p1_u3u4-p9"
+  },
+  {
+   "n": 3043,
+   "label": "Mar 2024 · Shift 1",
+   "q": "The resistance of America Indians against the territorial expansion of USA ended",
+   "o": [
+    "About 50 years after USA came into existence",
+    "About 25 to 30 years after the civil war in USA",
+    "About 25 to 30 years before the civil war in USA",
+    "About 25 to 30 years after USA came into existence"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "The resistance ended at Wounded Knee in 1890, about 25 years after the Civil War ended in 1865, so '25 to 30 years after the Civil War' fits.",
+   "pid": "p1_u3u4-p9"
+  },
+  {
+   "n": 3044,
+   "label": "Mar 2024 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: the southern stats were successful in receding from the USA after the civil war.\nStatement II: Abolition of slavery was one of the outcomes of civil war in USA.\nIn the light of the above statements, choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct and Statement II is incorrect",
+    "Statement I is incorrect and Statement II is correct"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "Statement I is false: the southern states were defeated and the Union was preserved. Statement II is true: slavery was abolished as a result of the war.",
+   "pid": "p1_u3u4-p9"
+  },
+  {
+   "n": 3045,
+   "label": "2022 · Shift 2",
+   "q": "What made the Malthusian views on population look inevitable?",
+   "o": [
+    "War on poverty",
+    "Proliferation of statements on population",
+    "Unrefined empiricism",
+    "Justification on unrelated grounds"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "The passage says a crude (unrefined) empiricism was followed, which made Malthusian views seem inevitable.",
+   "pid": "p1_u3u4-p10"
+  },
+  {
+   "n": 3046,
+   "label": "2022 · Shift 2",
+   "q": "Models relating to different variables of demography formed the basis of?",
+   "o": [
+    "Population distribution",
+    "Attempts to create new population concepts",
+    "Effects on poverty elimination",
+    "Development policy formulation"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "Theoretical models relating demographic variables were built to provide a basis for policy and programme formulation, i.e. development policy.",
+   "pid": "p1_u3u4-p10"
+  },
+  {
+   "n": 3047,
+   "label": "2022 · Shift 2",
+   "q": "The western experience was that development would bring in",
+   "o": [
+    "Racial equality",
+    "Decrease in population",
+    "The end of discussion on racism",
+    "International focus on Asia"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "The Western experience suggested that population growth rates would fall as countries developed.",
+   "pid": "p1_u3u4-p10"
+  },
+  {
+   "n": 3048,
+   "label": "2022 · Shift 2",
+   "q": "The new tone of academic discussion was related to\nA. Economic growth and population control\nB. Resource mobilisation and output\nC. Racial factors and demography\nD. The pre-occupation on the west with population control",
+   "o": [
+    "A, B",
+    "B, C",
+    "C, D",
+    "A, C"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "The new tone focused on links between economic growth and population control (A), within a debate also tied to race and demography (C), per the printed key. Resource mobilisation is not mentioned.",
+   "pid": "p1_u3u4-p10"
+  },
+  {
+   "n": 3049,
+   "label": "2022 · Shift 2",
+   "q": "The passage in the final analysis suggests",
+   "o": [
+    "A new scientific management of population control",
+    "The study of demographic dividends in the west",
+    "The rejection of all previous studies on population control",
+    "The linkage of racism, poverty and population with academic solutions"
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "The passage ends by calling for a new view of population, managed with new scientific and technological tools.",
+   "pid": "p1_u3u4-p10"
+  },
+  {
+   "n": 3050,
+   "label": "2022 · Shift 1",
+   "q": "Reflective evaluation takes into account:",
+   "o": [
+    "Subjective perception of public issues",
+    "Mere counting of societal developments",
+    "General understanding and public reasoning",
+    "Extensive arguments on inequalities"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "Reflective evaluation weighs relative importance (not mere counting); to the general understanding we must add public reasoning to make valuations more robust.",
+   "pid": "p1_u3u4-p11"
+  },
+  {
+   "n": 3051,
+   "label": "2022 · Shift 1",
+   "q": "A robust and critical evaluation will result in:",
+   "o": [
+    "Interactive public discussions",
+    "Self-centred assessment",
+    "Availability of useful information",
+    "Sequestered cogitation"
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "Scrutiny and critical assessment point to the value of interactive public discussion; isolated, self-centred evaluation is what the passage warns against.",
+   "pid": "p1_u3u4-p11"
+  },
+  {
+   "n": 3052,
+   "label": "2022 · Shift 1",
+   "q": "The public discussion on gender inequalities makes us support:",
+   "o": [
+    "Time honoured family roles",
+    "Restrictive social roles",
+    "Deprivation of men in society",
+    "Reforms in the present social value system"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "Public discussion of gender inequality highlighted freedoms such as leaving fixed family roles and changing a value system biased towards men's deprivation, i.e. reform of current social values.",
+   "pid": "p1_u3u4-p11"
+  },
+  {
+   "n": 3053,
+   "label": "2022 · Shift 1",
+   "q": "Gender inequality in traditional societies demands:\nA. Individual discourses only\nB. Public discussions\nC. Limitation on opportunities\nD. Agitation based on public reasoning",
+   "o": [
+    "A, B",
+    "B, C",
+    "B, D",
+    "C, D"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "The passage says these traditional roots of gender inequality need informed public discussion (B) and often agitation (D), not individual concern alone.",
+   "pid": "p1_u3u4-p11"
+  },
+  {
+   "n": 3054,
+   "label": "2022 · Shift 1",
+   "q": "The major takes away from the passage is:",
+   "o": [
+    "Promotion of a capability system",
+    "Separate social assessment of men and women",
+    "Recognition of the traditional value system",
+    "Absurdity of a capability approach with a fixed list of wights"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "The closing point is that it is absurd to demand that the capability approach work only with a fixed list of capabilities and fixed weights; weights should come through public reasoning.",
+   "pid": "p1_u3u4-p11"
+  },
+  {
+   "n": 3055,
+   "label": "2021 · Shift 2",
+   "q": "Inequalities due to education could be addressed by:\nA. Promoting the distinction between theory and practise\nB. Challenging the watertight distinction between training and education\nC. Qualitative transformation of technology\nD. Ushering in an age of specialization based on dichotomy between training and education",
+   "o": [
+    "A, B",
+    "A, D",
+    "B, C",
+    "C, D"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "Inequality came from the rigid split between training and education; it was partly corrected when changing technology forced craftsmen to cross into education. So challenge the split (B) and qualitative change in technology (C).",
+   "pid": "p1_u3u4-p12"
+  },
+  {
+   "n": 3056,
+   "label": "2021 · Shift 2",
+   "q": "Given below are two statements: one is labelled as Assertion (A) and the other is labelled as Reason (R):\nAssertion (A): Education may be considered to be an instrument of in equalisation.\nReason (R): The separation of work from knowledge was operationalized by separation of training from education.\nIn the light of the above statements, choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both A and R are correct and R is the correct Explanation of A",
+    "Both A and R are correct and R is not the correct Explanation of A",
+    "A is correct but R is not correct",
+    "A is not correct but R is correct"
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "Both are stated, and R explains A: separating work from knowledge via training versus education excluded toilers from knowledge and power, which is why education became an instrument of inequality.",
+   "pid": "p1_u3u4-p12"
+  },
+  {
+   "n": 3057,
+   "label": "2021 · Shift 2",
+   "q": "Given below are two statements:\nStatement I: Training is intended to transfer the skills of labour and secrets of craftsmanship to people who lack it.\nStatement II: Education is intended to pass on the abstracted generalizations of social practise to those who lack it.\nIn the light of the above statements, choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct and Statement II is incorrect",
+    "Statement I is incorrect and Statement II is correct"
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "Both statements follow the passage's description of training (skills/crafts passed on) and education (abstract generalisations passed on), as per the key.",
+   "pid": "p1_u3u4-p12"
+  },
+  {
+   "n": 3058,
+   "label": "2021 · Shift 2",
+   "q": "The author of the passage argues for:\nA. Classless society\nB. Technocratic society\nC. Interrelation between theory and practice\nD. Presentation of traditional crafts",
+   "o": [
+    "A, D",
+    "A, C",
+    "B, D",
+    "C, D"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "The author criticises the class dichotomy and praises bringing the tanner and historian, blacksmith and physicist together, i.e. a classless society (A) and joining theory with practice (C).",
+   "pid": "p1_u3u4-p12"
+  },
+  {
+   "n": 3059,
+   "label": "2021 · Shift 2",
+   "q": "Assign a suitable title to the paragraph",
+   "o": [
+    "Theory without practice infertile, practical benefit of theory is in vain",
+    "Theory and practical, complement each other’s",
+    "Dichotomy of theory and practice",
+    "Theory lends support to practice"
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "The passage argues that separating knowledge from work is harmful and both need each other, which the first title captures (theory without practice is barren; practice gains from theory).",
+   "pid": "p1_u3u4-p12"
+  },
+  {
+   "n": 3060,
+   "label": "2021 · Shift 1",
+   "q": "New national education policy is grounded in the assumption that:\nA. There is increasing interconnectedness among nations at the global level\nB. Technical knowledge should replace traditional models of learning\nC. HEIs must focus on promotion of desirable ethical values\nD. There is need for changes in legislative framework to facilitate free exchange of academic ideas and achievements.",
+   "o": [
+    "A, B, D",
+    "A, C",
+    "A, C, D",
+    "C, D"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "The passage starts from growing global interconnectedness (A), stresses values like tolerance and peace (C), and calls for a legislative framework for academic exchange (D). It does not say technical knowledge should replace traditional learning.",
+   "pid": "p1_u3u4-p13"
+  },
+  {
+   "n": 3061,
+   "label": "2021 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: National education policy is framed with an objective of saving national HEIs from competition at the global level.\nStatement II: national education policy is framed with an objective of encouraging exchange of knowledge and expertise both at local and global level.\nIn the light of the above statements, choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct and Statement II is incorrect",
+    "Statement I is incorrect and Statement II is correct"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "Statement I is wrong: the policy invites foreign universities and global exchange rather than shielding Indian HEIs. Statement II is right: it promotes exchange of knowledge locally and globally.",
+   "pid": "p1_u3u4-p13"
+  },
+  {
+   "n": 3062,
+   "label": "2021 · Shift 1",
+   "q": "Which of the following statements most appropriately represent one of the chief concerns regarding higher education?",
+   "o": [
+    "It argues for only local production and of knowledge and its implementation",
+    "It emphasizes only upon implementation of foreign higher education models in India",
+    "It argues for mutual exchange of knowledge and learning among national and international institutions of higher education",
+    "It argues for practical learning alone for employability putting social issues aside."
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "The passage repeatedly stresses research collaboration, exchanges and MoUs between Indian and foreign institutions, i.e. mutual exchange of learning.",
+   "pid": "p1_u3u4-p13"
+  },
+  {
+   "n": 3063,
+   "label": "2021 · Shift 1",
+   "q": "Holistic education at HEIs is aimed at:\nA. Research internships with researchers and faculty at different HEIs\nB. Recycling of traditional knowledge systems\nC. Providing opportunities for internships at local level\nD. Keeping social sciences and natural sciences within distinct sphere pf teaching and learning",
+   "o": [
+    "B, D",
+    "A, C",
+    "A, D",
+    "C, D"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "Holistic education includes internships with local industry, artists and crafts persons (C) and research internships with faculty at their own or other HEIs (A).",
+   "pid": "p1_u3u4-p13"
+  },
+  {
+   "n": 3064,
+   "label": "2021 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: National education policy envisages learning as a process of inculcating values of tolerance, inclusion and sustainability.\nStatement II: national education policy lays stress on employability of learners in businesses and industries.\nIn the light of the above statements, choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct and Statement II is incorrect",
+    "Statement I is incorrect and Statement II is correct"
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "GCED aims at peaceful, tolerant, inclusive and sustainable societies (I), and internships aim to improve employability (II). Both are correct.",
+   "pid": "p1_u3u4-p13"
+  },
+  {
+   "n": 3065,
+   "label": "2021 · Shift 1",
+   "q": "What should be the global strategy in business?",
+   "o": [
+    "Sell different brands in different overseas markets",
+    "Market the same product in every country the same way",
+    "Decide to enter the overseas market",
+    "Know the local conditions of the local market"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "A global strategy markets the product in almost the same way in every country.",
+   "pid": "p1_u3u4-p14"
+  },
+  {
+   "n": 3066,
+   "label": "2021 · Shift 1",
+   "q": "What does global strategy mean?",
+   "o": [
+    "Opting for the same marketing mix in every competitive market",
+    "Globalise the local conditions of marketing",
+    "Creating product differentiation to sit different markets",
+    "Making overseas marketing non-competitive"
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "The passage defines global strategy as using essentially the same marketing mix wherever the firm competes.",
+   "pid": "p1_u3u4-p14"
+  },
+  {
+   "n": 3067,
+   "label": "2021 · Shift 1",
+   "q": "If the global strategy is benefit of local conditions, the business consequence is?",
+   "o": [
+    "More investment in media advertising campaigns",
+    "Emergence of different national markets",
+    "Change in the customer needs",
+    "The dominance of competitors who focus on local conditions"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "(The question means a strategy that ignores local conditions.) The passage warns that such a firm may lose sales to competitors who focus on local needs.",
+   "pid": "p1_u3u4-p14"
+  },
+  {
+   "n": 3068,
+   "label": "2021 · Shift 1",
+   "q": "The assessment of global brands in the passage is that",
+   "o": [
+    "They should have a single packaging approach",
+    "They should advertise the product reflecting global conditions",
+    "The global products should have different names and logo",
+    "The glocalization of business marketing is a reality"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "Global brands keep one name and logo but adapt some advertising to local conditions; most firms balance global and local, i.e. 'glocalisation'.",
+   "pid": "p1_u3u4-p14"
+  },
+  {
+   "n": 3069,
+   "label": "Dec 2021",
+   "q": "What constitutes the content of poetry according to the passage?\nA. Figurative ideas\nB. Musical language\nC. Sentiments it expresses",
+   "o": [
+    "A, B",
+    "A, C",
+    "B, C",
+    "B"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "In poetry, content is the figurative ideas and the sentiments expressed (A, C); the musical language is the form.",
+   "pid": "p1_u3u4-p15"
+  },
+  {
+   "n": 3070,
+   "label": "Dec 2021",
+   "q": "Which of the following is correct with respect to the form of poetry as per the passage?\nA. Form doesn’t vary from one art to another\nB. Form is technical\nC. Form is figurative\nD. Form constitutes musical language",
+   "o": [
+    "A, B",
+    "B, D",
+    "B, C, D",
+    "A, C, D"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "Form varies between arts and is technical (B), and in poetry the form is the musical language (D). Figurative ideas belong to content.",
+   "pid": "p1_u3u4-p15"
+  },
+  {
+   "n": 3071,
+   "label": "Dec 2021",
+   "q": "What is legitimate function of form?",
+   "o": [
+    "To observe the content",
+    "To reject the content",
+    "To subserve the content",
+    "To subsume the content"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "The passage says the legitimate function of form is to subserve (serve) the content.",
+   "pid": "p1_u3u4-p15"
+  },
+  {
+   "n": 3072,
+   "label": "Dec 2021",
+   "q": "Content of the art is defined in the passage as",
+   "o": [
+    "The form it exhibits",
+    "The language it uses",
+    "The meaning it subsumes",
+    "The meaning it expresses"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "Content of art is defined as the meaning it expresses.",
+   "pid": "p1_u3u4-p15"
+  },
+  {
+   "n": 3073,
+   "label": "Dec 2021",
+   "q": "What kind of art is the best type as per the passage?",
+   "o": [
+    "The one which lends greater importance to content",
+    "The one which lends greater importance to form",
+    "The one in which form subserves the content",
+    "The one in which content subserves the form"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "If form gains more importance than content the work falls short of the best type; so the best art is where form serves the content.",
+   "pid": "p1_u3u4-p15"
+  },
+  {
+   "n": 3074,
+   "label": "Jun 2021",
+   "q": "More and more organisations are encouraging their line managers to handle",
+   "o": [
+    "The whole organisation",
+    "The responsibilities of human resource",
+    "The offices of juniors",
+    "The public relations"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "Organisations are increasingly encouraging line managers to handle human resource responsibilities.",
+   "pid": "p1_u3u4-p16"
+  },
+  {
+   "n": 3075,
+   "label": "Jun 2021",
+   "q": "The competitive advantages of human resource have not been",
+   "o": [
+    "Understood in the past",
+    "Realised in the present",
+    "Ignored in the past",
+    "Planned for the future"
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "Indian organisations traditionally did not see human resources as a source of competitive advantage, i.e. it was not understood in the past.",
+   "pid": "p1_u3u4-p16"
+  },
+  {
+   "n": 3076,
+   "label": "Jun 2021",
+   "q": "The hierarchy system in ancient India was based on?",
+   "o": [
+    "The job you did",
+    "The family you belonged to",
+    "The place you lived in",
+    "The year of your birth"
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "Ancient India had an occupation-based hierarchy, i.e. based on the job one did.",
+   "pid": "p1_u3u4-p16"
+  },
+  {
+   "n": 3077,
+   "label": "Jun 2021",
+   "q": "Significant improvement was seen in the personnel management policy of business organisations after",
+   "o": [
+    "1850",
+    "1857",
+    "1940",
+    "1947"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "Significant improvement in personnel management came only after independence in 1947; 1850 is when formal industrial organisations appeared.",
+   "pid": "p1_u3u4-p16"
+  },
+  {
+   "n": 3078,
+   "label": "Jun 2021",
+   "q": "Personnel offices in many organisations witnessed an increase because of?",
+   "o": [
+    "Independence of India",
+    "Industrial development",
+    "The rise of unions",
+    "Worker- friendly policies"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "The rise of trade unions and manager unions further boosted the growth of personnel offices.",
+   "pid": "p1_u3u4-p16"
+  },
+  {
+   "n": 3079,
+   "label": "2021",
+   "q": "Why is there a need in every society to take advantage of intelligence, talent and energy?",
+   "o": [
+    "To preserve the reserves of these factors cited",
+    "To participate in the life of societies",
+    "To characterise the world with universal aspirations",
+    "To assess the educational needs"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "Societies need to use their reserves of intelligence, talent and energy because of growing aspirations to full participation in the life of societies.",
+   "pid": "p1_u3u4-p17"
+  },
+  {
+   "n": 3080,
+   "label": "2021",
+   "q": "What is coloured by the expectation of education?",
+   "o": [
+    "Value judgement",
+    "Assessment of expected outcome",
+    "Identification of motivation",
+    "A critical appraisal of debatable tendencies"
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "Assessing quality involves a value judgement that is coloured by what one expects of education.",
+   "pid": "p1_u3u4-p17"
+  },
+  {
+   "n": 3081,
+   "label": "2021",
+   "q": "The characteristic of humanism should be?",
+   "o": [
+    "Priority to practical knowledge",
+    "Opposition to philosophical approach",
+    "Non subordination to productivity notion",
+    "Planning education for employment"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "Education should be guided by a humanism that is not subordinated solely to productivity.",
+   "pid": "p1_u3u4-p17"
+  },
+  {
+   "n": 3082,
+   "label": "2021",
+   "q": "What is the action of UNESCO in the field of planning?",
+   "o": [
+    "Focusing on artistic expression",
+    "Expressing grave concern on discrepancies between education and life",
+    "Not to plan education for work",
+    "To study the linkage between education and work"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "UNESCO studies the interactions between education, work and employment as part of its planning work.",
+   "pid": "p1_u3u4-p17"
+  },
+  {
+   "n": 3083,
+   "label": "2021",
+   "q": "The passage emphasises the factors of:\nA. Need for quality education\nB. Link between education and work\nC. Balance between mind- broadening subjects with practical knowledge\nD. Not planning education for meeting the needs of modern economies\nE. Flexibility in the structures of education F. Subjecting education to rapid changes",
+   "o": [
+    "A, D, E, F",
+    "B, D, E, F",
+    "A, C, D, F",
+    "A, B, C, E"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "The passage covers quality education (A), the education–work link (B), balancing practical with mind-broadening subjects (C) and flexible structures (E). It warns against planning strictly by employment forecasts rather than recommending D or F.",
+   "pid": "p1_u3u4-p17"
+  },
+  {
+   "n": 4001,
+   "label": "2026",
+   "q": "Given below are two statements: one is labelled as Assertion\n(A) and the other is labelled as Reason (R).\nAssertion (A): Gandhiji's papers published many advertisements.\nReason (R): They enjoyed wide circulation.\nIn the light of the above statements, choose the most appropriate answer from the options given below:",
+   "o": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are correct but (R) is not the correct explanation of (A)",
+    "(A) is correct but (R) is not correct",
+    "(A) is not correct but (R) is correct"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "A is false: Gandhi refused commercial advertisements in Young India, Navajivan and Harijan, running them on subscriptions instead. R is true: the papers still had very wide circulation.",
+   "pid": null
+  },
+  {
+   "n": 4002,
+   "label": "2026",
+   "q": "Arrange the following institutions chronologically according to their year of establishment:\nA. Advertising Agencies Association of India\nB. All India Federation of Working Journalists\nC. United News of India\nD. Indian Languages Newspaper Association\nE. Indian Society of Advertisers",
+   "o": [
+    "A, B, C, D, E",
+    "E, D, C, B, A",
+    "D, A, B, E, C",
+    "B, C, A, D, E"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Order by founding year as per the key: ILNA 1941 (D), AAAI 1945 (A), AIFWJ 1950 (B), ISA 1952 (E), UNI 1959/61 (C) → D, A, B, E, C.",
+   "pid": null
+  },
+  {
+   "n": 4003,
+   "label": "2026",
+   "q": "What are the communication media?",
+   "o": [
+    "A conference or a Meeting",
+    "Advertisers and Camera Crew",
+    "Newspapers, Radio, Video and Television",
+    "Mela or Procession"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Media are the channels that carry messages to audiences – newspapers, radio, video and TV. Meetings and melas are settings, and advertisers/crew are people, not media.",
+   "pid": null
+  },
+  {
+   "n": 4004,
+   "label": "2026",
+   "q": "Match List I with List - II:\nList - I (Folk Theatre Forms)\nList - II (States of Origin)\nA. Tamasha\nI. Gujarat\nB. Yakshagana\nII. Tamil Nadu\nC. Bhavai\nIII. Karnataka\nD. Therukoothu\nIV. Maharashtra",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–iv, b–iii, c–i, d–ii",
+    "a–iii, b–ii, c–iv, d–i",
+    "a–iv, b–iii, c–i, d–ii"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Tamasha – Maharashtra, Yakshagana – Karnataka, Bhavai – Gujarat, Therukoothu – Tamil Nadu. Options 2 and 4 are printed identically; both give this match.",
+   "pid": null
+  },
+  {
+   "n": 4005,
+   "label": "2026",
+   "q": "Which of the following are traditional forms of communication?\nA. Street plays\nB. Puppetry\nC. Nautanki\nD. Posters\nE. Single screen film theaters",
+   "o": [
+    "D and E Only",
+    "B, C and D Only",
+    "C, D and E Only",
+    "A, B and C Only"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "Street plays, puppetry and Nautanki are traditional folk media (A, B, C). Posters and single-screen cinemas are modern print/electronic media.",
+   "pid": null
+  },
+  {
+   "n": 4006,
+   "label": "2026",
+   "q": "Match List I with List - II:\nList - I (TV Services)\nList - II (Starting Year)\nA. International Satellite System, Intelsat began operating in\nI. September 15, 1959\nB. International Satellite System, Intersputnik began operating in\nII. January 1, 1976\nC. Delhi Television Centre went on air\nIII. 1971\nD. 'Commercials' came to be telecast at all the TV centres from\nIV. 1965",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–iv, b–iii, c–ii, d–i",
+    "a–iv, b–iii, c–i, d–ii",
+    "a–iii, b–ii, c–iv, d–i"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Intelsat's first satellite (Early Bird) – 1965; Intersputnik – 1971; Delhi TV centre on air – 15 Sept 1959; commercials on TV – 1 Jan 1976. So A–IV, B–III, C–I, D–II.",
+   "pid": null
+  },
+  {
+   "n": 4007,
+   "label": "2026",
+   "q": "What among the following are sources of News/News Agencies?\nA. Reuters\nB. Associated Press\nC. United News of India\nD. National Institute of Design\nE. Asian Academy of Film and Television",
+   "o": [
+    "A, B and C Only",
+    "D and E Only",
+    "B, C and D Only",
+    "C, D and E Only"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "Reuters, AP and UNI are news agencies (A, B, C). NID is a design institute and AAFT a media training school.",
+   "pid": null
+  },
+  {
+   "n": 4008,
+   "label": "2026",
+   "q": "'Who; Says what; In which channel; To whom; With what effect?' The above communication model was given by:",
+   "o": [
+    "Aristotle",
+    "Shannon and Weaver",
+    "Harold D. Lasswell",
+    "Osgood and Schramm"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "'Who says what in which channel to whom with what effect' is Harold Lasswell's verbal model (1948). Shannon–Weaver is the mathematical model with noise.",
+   "pid": null
+  },
+  {
+   "n": 4009,
+   "label": "2026",
+   "q": "Chronologically arrange the following communication models:\nA. Westley and Maclean's Communication Model\nB. Osgood's Communication Model\nC. Harold D. Lasswell's Communication Model\nD. Theodore M. Newcomb's Communication Model\nE. Claude Shannon and Warren Weaver's Communication Model",
+   "o": [
+    "A, B, C, D, E",
+    "E, D, C, B, A",
+    "D, B, A, E, C",
+    "C, E, D, B, A"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "Lasswell 1948 (C), Shannon–Weaver 1949 (E), Newcomb 1953 (D), Osgood (with Schramm) 1954 (B), Westley–MacLean 1957 (A) → C, E, D, B, A.",
+   "pid": null
+  },
+  {
+   "n": 4010,
+   "label": "2026",
+   "q": "Given below are two statements: one is labelled as Assertion\nA and the other is labelled as Reason R.\nAssertion A: The world has become a 'global village' due to Mass Media.\nReason R: People cannot share their opinions and views freely on social networking sites.",
+   "o": [
+    "Both A and R are correct and R is the correct explanation of A",
+    "Both A and R are correct but R is NOT the correct explanation of A",
+    "A is correct but R is not correct",
+    "A is not correct but R is correct"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "A is true: mass/electronic media made the world a 'global village' (McLuhan). R is false: social networking sites let people share views freely.",
+   "pid": null
+  },
+  {
+   "n": 4011,
+   "label": "2026",
+   "q": "People who exercise influence over decisions made by others are known as:",
+   "o": [
+    "Opinion Followers",
+    "Transmitters",
+    "Receivers",
+    "Opinion Leaders"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "In the two-step flow (Lazarsfeld & Katz), opinion leaders take in media messages and influence the decisions of others.",
+   "pid": null
+  },
+  {
+   "n": 4012,
+   "label": "2026",
+   "q": "McLuhan's conception of a new form of social organization emerging due to instantaneous electronic media connecting the entire world into one great social, political, and cultural system, is known as:",
+   "o": [
+    "Global Village",
+    "Global City",
+    "Global District",
+    "Global Block"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "McLuhan called the world joined by instant electronic media a 'global village' (The Gutenberg Galaxy, 1962).",
+   "pid": null
+  },
+  {
+   "n": 4013,
+   "label": "2026",
+   "q": "Given below are two statements:\nAssertion A: People tend to ignore media messages they feel are in accord with their already-held attitudes.\nReason R: Selective exposure theory suggests audiences match choice to tastes/ideas.",
+   "o": [
+    "Both A and R are correct and R is the correct explanation of A",
+    "Both A and R are correct but R is NOT the correct explanation of A",
+    "A is correct but R is not correct",
+    "A is not correct but R is correct"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "A is false: people seek out, not ignore, messages that agree with their views. R is true: selective exposure means people choose media matching their beliefs.",
+   "pid": null
+  },
+  {
+   "n": 4014,
+   "label": "Dec 2024",
+   "q": "In the context of digital communication, which of the following are examples of simplex type of communication?\nA. Radio broadcast\nB. Television broadcast\nC. Computer to Printer communication\nD. Keyboard to Computer communication\nE. Walkie-Talkie communication",
+   "o": [
+    "E Only",
+    "A, B, C and D Only",
+    "A, C and E Only",
+    "D and E Only"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Simplex = one-way only. Radio, TV broadcast, computer-to-printer and keyboard-to-computer are one-way (A–D). A walkie-talkie is half-duplex (both ways, one at a time).",
+   "pid": null
+  },
+  {
+   "n": 4015,
+   "label": "Dec 2024",
+   "q": "One of the major barriers in organizational communication is:",
+   "o": [
+    "Semantic distortion",
+    "Effective downward communication",
+    "Immediate feedback",
+    "Flexible human environment"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "Semantic distortion – the receiver reads a different meaning from the sender's words – is a classic barrier. The other options help communication.",
+   "pid": null
+  },
+  {
+   "n": 4016,
+   "label": "Dec 2024",
+   "q": "Which of the following helps in improving communication?\nA. Not paying attention to others' ideas\nB. Comprehensible encoding\nC. Clarifying the purpose of the message\nD. Identifying the needs of the receiver\nE. Ignoring the receiver's emotions",
+   "o": [
+    "A, B, C Only",
+    "B, C, D Only",
+    "C, D, E Only",
+    "A, D, E Only"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Clear encoding, a clear purpose and knowing the receiver's needs (B, C, D) improve communication; ignoring ideas or emotions creates barriers.",
+   "pid": null
+  },
+  {
+   "n": 4017,
+   "label": "Dec 2024",
+   "q": "The correct sequence of media's profit maximization strategies listed by B. L. Otayr is:\nA. Celebrity\nB. Spectacular performance\nC. Synergy\nD. Planned obsolescence\nE. Logic of safety",
+   "o": [
+    "E, A, B, C, D",
+    "A, B, C, D, E",
+    "C, D, E, A, B",
+    "D, E, A, B, C"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "The printed key gives the order Planned obsolescence → Logic of safety → Celebrity → Spectacular performance → Synergy (D, E, A, B, C). These are media-industry ways to cut risk and raise profit; learn the sequence as keyed.",
+   "pid": null
+  },
+  {
+   "n": 4018,
+   "label": "Dec 2024",
+   "q": "In the line organisation, the best suited communication (flow) is",
+   "o": [
+    "Horizontal",
+    "Upward",
+    "Downward",
+    "Gestural"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Line organisation is a chain of command from top to bottom, so communication flows mainly downward (orders and instructions).",
+   "pid": null
+  },
+  {
+   "n": 4019,
+   "label": "2024 · Shift 2",
+   "q": "As a mode of communication, drama has four forms from the western perspective. They are:\n(A) Tragedy\n(B) Comedy\n(C) Serious drama\n(D) Melodrama\n(E) Character drama",
+   "o": [
+    "(A), (B), (C), (D) Only",
+    "(B), (C), (E) Only",
+    "(A), (C), (D), (E) Only",
+    "(A), (B), (D), (E) Only"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "In the Western tradition, drama is classified as tragedy, comedy, serious drama and melodrama (A–D). 'Character drama' is not one of the four.",
+   "pid": null
+  },
+  {
+   "n": 4020,
+   "label": "2024 · Shift 2",
+   "q": "Identify the correct chronological sequence of the following:\n(A) Launch of Twitter\n(B) Launch of Facebook\n(C) Appearance of social network sites\n(D) Launch of Sputnik\n(E) 'War of the worlds' broadcast",
+   "o": [
+    "(A), (C), (B), (E), (D)",
+    "(E), (D), (C), (B), (A)",
+    "(B), (E), (D), (A), (C)",
+    "(C), (B), (A), (D), (E)"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "War of the Worlds broadcast 1938 → Sputnik 1957 → social network sites (late 1990s) → Facebook 2004 → Twitter 2006 → E, D, C, B, A.",
+   "pid": null
+  },
+  {
+   "n": 4021,
+   "label": "2024 · Shift 2",
+   "q": "A cartoon is of:",
+   "o": [
+    "High definition",
+    "Low definition",
+    "Neutral definition",
+    "Negative definition"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "McLuhan calls a cartoon low-definition: it gives little visual detail, so the viewer fills in the rest (a 'cool' medium).",
+   "pid": null
+  },
+  {
+   "n": 4022,
+   "label": "2024 · Shift 2",
+   "q": "Which of the following concepts are related to mass communication ?\n(A) Global village\n(B) Medium is the message\n(C) The extension of man\n(D) Pop culture prophet",
+   "o": [
+    "(A), (D) Only",
+    "(A), (B) and (C) Only",
+    "(B), (C) and (D) Only",
+    "(A) and (B) Only"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "'Global village', 'the medium is the message' and 'extensions of man' are McLuhan's mass-communication concepts (A, B, C). 'Pop culture prophet' is a nickname for McLuhan, not a concept.",
+   "pid": null
+  },
+  {
+   "n": 4023,
+   "label": "2024 · Shift 2",
+   "q": "The period of time when a communication network becomes inoperative, is referred to as:",
+   "o": [
+    "Time fit",
+    "Uptime",
+    "Downtime",
+    "Loadtime"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Downtime is the period when a network or system is not working; uptime is the time it works.",
+   "pid": null
+  },
+  {
+   "n": 4024,
+   "label": "Jun 2023 · Shift 2",
+   "q": "Which of the following features of narrowcasting?\nA. Large area of reach\nB. Weak reception\nC. Limited reach in terms of geographical area\nD. Noise free\nE. Appropriate for specialised media channels",
+   "o": [
+    "A, B, C only",
+    "B, C, D only",
+    "A, C, D only",
+    "C, D, E only"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "Narrowcasting targets a small, specific audience: limited reach (C), clear/noise-free reception (D) and suitability for specialised channels (E). Wide reach is broadcasting.",
+   "pid": null
+  },
+  {
+   "n": 4025,
+   "label": "Jun 2023 · Shift 2",
+   "q": "Given below are two statements.\nStatement I: in communication, meaning construction is a process of making choices.\nStatement II: use of language for communication is a restrictive practice in public domain.\nIn the light of the above statements, choose the Correct Answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both statement I and statement II are false",
+    "Statement I is true but statement II is false",
+    "Statement I is false but statement II is true"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "I is true: making meaning means choosing words, signs and channels. II is false: language enables public communication rather than restricting it.",
+   "pid": null
+  },
+  {
+   "n": 4026,
+   "label": "Jun 2023 · Shift 2",
+   "q": "In films, the elements of silence is identified as?",
+   "o": [
+    "Aural syntagm",
+    "Aural paradigm",
+    "Aural position",
+    "Aural resistance"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "In film semiotics, silence is one of the possible sound choices (sound vs silence) at a point – a choice from the aural paradigm. A syntagm is the sequence/arrangement.",
+   "pid": null
+  },
+  {
+   "n": 4027,
+   "label": "Jun 2023 · Shift 2",
+   "q": "media literacy is considered as a?",
+   "o": [
+    "Corporate campaign",
+    "Limited objective",
+    "Temporary fad",
+    "Continuous process"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "Media keep changing, so media literacy (accessing, analysing, evaluating media) must keep being learnt – a continuous process.",
+   "pid": null
+  },
+  {
+   "n": 4028,
+   "label": "Jun 2023 · Shift 2",
+   "q": "which of the following are the types of implicit memory?\nA. Semantic memory\nB. Procedural memory\nC. Priming\nD. Episodic memory\nE. Classical conditioning effects",
+   "o": [
+    "A and D",
+    "C, D and E",
+    "B, C and E",
+    "A and B"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Implicit (non-declarative) memory works without conscious recall: procedural memory, priming and classical conditioning (B, C, E). Semantic and episodic are explicit memory.",
+   "pid": null
+  },
+  {
+   "n": 4029,
+   "label": "Jun 2023 · Shift 1",
+   "q": "The audiences of digital media are affected by?",
+   "o": [
+    "Limited geographical area",
+    "Fragmentation",
+    "Passive messages",
+    "Identity - crisis"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Digital media spread audiences across countless platforms and niches – audience fragmentation. Digital media are not bound to a limited area.",
+   "pid": null
+  },
+  {
+   "n": 4030,
+   "label": "Jun 2023 · Shift 1",
+   "q": "In films, close-ups are termed as",
+   "o": [
+    "Pro-active paradigms",
+    "Static paradigms",
+    "Visual paradigms",
+    "Altered paradigms"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "A close-up is one choice from the set of possible shots (close-up, mid, long), i.e. a visual paradigm.",
+   "pid": null
+  },
+  {
+   "n": 4031,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Which of the following are the distinguishable features of Buddhist concept of communication?\nA. Unidirectional\nB. Process – oriented\nC. Competitiveness\nD. Creation of meaning\nE. Behaviour - centered",
+   "o": [
+    "A, B, C only",
+    "B, C, D only",
+    "C, D, E only",
+    "B, D, E only"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "The Buddhist view sees communication as a process (B) of creating shared meaning (D), linked to right conduct/behaviour (E). It is not one-way or competitive.",
+   "pid": null
+  },
+  {
+   "n": 4032,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: The words communication, community and communion are etymologically related.\nStatement II: As human society developed more and more simple system of communication emerged.\nIn the light of the above statements, choose the Correct Answer from the options give below:",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement 1 is correct but Statement II is incorrect",
+    "Statement I is incorrect but Statement II is correct"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "I is true: communication, community and communion all come from Latin 'communis' (common). II is false: as societies grew, communication systems became more complex, not simpler.",
+   "pid": null
+  },
+  {
+   "n": 4033,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: The study of mass communication process is characterized by a macroscopic view of messages.\nStatement II: Semiology seeks a microscopic view of deconstructing messages.\nIn the light of the above statements, choose the Correct Answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "Mass communication research takes a macro view of messages and their spread; semiology analyses individual signs and codes in detail (micro). Both are true.",
+   "pid": null
+  },
+  {
+   "n": 4034,
+   "label": "Mar 2023 · Shift 2",
+   "q": "To gain a good vocabulary for effective communication, learners should depend upon?",
+   "o": [
+    "Teachers",
+    "Backbenchers",
+    "Their own initiatives",
+    "Outside tutors"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Teachers and tutors can guide, but vocabulary grows mainly through the learner's own reading and practice.",
+   "pid": null
+  },
+  {
+   "n": 4035,
+   "label": "Mar 2023 · Shift 2",
+   "q": "__________ are made at the level of connotation, in communication.",
+   "o": [
+    "Complexities",
+    "False perceptions",
+    "Value judgement",
+    "Deceitful creation"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Denotation is the literal meaning; connotation adds cultural associations, where value judgements are made.",
+   "pid": null
+  },
+  {
+   "n": 4036,
+   "label": "Mar 2023 · Shift 2",
+   "q": "Which of the following are the characteristics of virtual interaction?\nA. Time-zone constraints are abundant within a small country.\nB. It is aspatial.\nC. It is spatial.\nD. Mutual presence is redundant.\nE. Virtual interaction through some system is asynchronous.",
+   "o": [
+    "A, B and C only",
+    "B, C and D only",
+    "C, D and E only",
+    "B, D and E only"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "Virtual interaction is not tied to place (aspatial, B), needs no physical co-presence (D), and often runs asynchronously (E). Time zones within a small country are not 'abundant'.",
+   "pid": null
+  },
+  {
+   "n": 4037,
+   "label": "Mar 2023 · Shift 2",
+   "q": "Given below are two statements:\nStatement I: John Fiske does not support the way in which the term ‘myth’ is used by Roland Barthes\nStatement II: Barthes links ‘myth’ with a capitalist social order which is a statement of falsehood.\nIn light of the above statements, choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both statement I and statement II are correct.",
+    "Both statement I and statement II are incorrect.",
+    "Statement I is correct but statement II is incorrect.",
+    "Statement I is incorrect but statement II is correct."
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "As per the key, I is correct: Fiske does not simply accept Barthes' use of 'myth'. II is incorrect: for Barthes, myth naturalises dominant (bourgeois) meanings; it is not just a 'statement of falsehood'.",
+   "pid": null
+  },
+  {
+   "n": 4038,
+   "label": "Mar 2023 · Shift 2",
+   "q": "In communication, paradigms are the basis of",
+   "o": [
+    "Numbers",
+    "Syntagms",
+    "Syntax",
+    "Punctuations"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Paradigms are the sets of choices; the units chosen from them are combined into syntagms (sequences). So paradigms underlie syntagms.",
+   "pid": null
+  },
+  {
+   "n": 4039,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: According to some experts, communication reflects the primary group affiliation of a person.\nStatement II: Communication should be understood within the broad social structure and process.\nIn the light of the above statements, choose the Correct Answer from the options given below:",
+   "o": [
+    "Both statement I and Statement II are correct",
+    "Both statement I and Statement II are incorrect",
+    "Statement I is correct but statement II is incorrect",
+    "Statement I is incorrect but statement II is correct"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "Both are correct: communication reflects a person's primary groups (family, peers), and it must be understood within the wider social structure.",
+   "pid": null
+  },
+  {
+   "n": 4040,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Match List I with List II.\nLIST-1 Motion pictures\nLIST II Audience types\nA High brow\nI Those who want to escape from daily routine\nB Middle brow II Much sophisticated and have deeper understanding of the medium\nC Low brow\nIII Intellectual satisfaction oriented\nd Post brow\nIV Can distinguish between good and bad films",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–ii, b–iii, c–iv, d–i",
+    "a–iii, b–iv, c–i, d–ii",
+    "a–iv, b–i, c–ii, d–iii"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "High-brow – intellectual satisfaction (III); middle-brow – can tell good films from bad (IV); low-brow – escape from routine (I); post-brow – very sophisticated understanding (II).",
+   "pid": null
+  },
+  {
+   "n": 4041,
+   "label": "Mar 2023 · Shift 1",
+   "q": "The three divisions of signs identified by Charles Pierce are:\nA. Modular\nB. Prescriptive\nC. Iconic\nD. Indexical\nE. Symbolic",
+   "o": [
+    "A, B, C",
+    "B, C, D",
+    "C, D, E",
+    "A, B, E"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "C. S. Peirce divided signs into icon (resemblance), index (causal link) and symbol (convention) – C, D, E.",
+   "pid": null
+  },
+  {
+   "n": 4042,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Western concepts of communication are based on",
+   "o": [
+    "Collectivism",
+    "Individualism",
+    "Impressionism",
+    "Absolutism"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Western communication models stress the individual sender, self-expression and persuasion – individualism. Eastern views lean towards collectivism and harmony.",
+   "pid": null
+  },
+  {
+   "n": 4043,
+   "label": "Mar 2023 · Shift 1",
+   "q": "When media create pictures in the head, they act as?",
+   "o": [
+    "Corporate agenda setters",
+    "Political representatives",
+    "Tools of dissonance",
+    "Agents of consonance"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "When media create 'pictures in our heads' (Lippmann), they make audiences' views of the world similar – they act as agents of consonance.",
+   "pid": null
+  },
+  {
+   "n": 4044,
+   "label": "2022 · Shift 2",
+   "q": "Communicative power is meaningful only in the network of.",
+   "o": [
+    "Social relations",
+    "Ethical resistance",
+    "Restrictive freedom",
+    "Political oneupmanship"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "Communicative power has meaning only within a network of social relations between people.",
+   "pid": null
+  },
+  {
+   "n": 4045,
+   "label": "2022 · Shift 2",
+   "q": "Referential framing connects communication media with",
+   "o": [
+    "Fantasy world",
+    "Reality",
+    "Self-regulation",
+    "Morality disruptions"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Referential framing ties media content to the real world it refers to, i.e. reality.",
+   "pid": null
+  },
+  {
+   "n": 4046,
+   "label": "2022 · Shift 2",
+   "q": "The key features of the interaction model of communication are:\nA. It is a two-way process\nB. The physical context of communication is unimportant.\nC. The psychological context of communication is always taken into account\nD. Feedback is not a response to the message received.\nE. It is less message- focussed.",
+   "o": [
+    "A, B and C only",
+    "B. C and D only",
+    "A, C and E only",
+    "C, D and E only"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "The interaction model is two-way (A), considers psychological context (C) and is less focused on the message alone (E). Physical context matters, and feedback is a response to the message.",
+   "pid": null
+  },
+  {
+   "n": 4047,
+   "label": "2022 · Shift 2",
+   "q": "Given below are two statements\nStatement I: In communication, codes have never neutral in their reception.\nStatement II: Codes always represent meaning, reflecting partiality.\nIn light of the above statemen choose the Correct Answer from the options given below",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "Codes are never neutral: they carry meanings that reflect a point of view, so both statements are true.",
+   "pid": null
+  },
+  {
+   "n": 4048,
+   "label": "2022 · Shift 2",
+   "q": "The sequence of common elements in the field of experience as related to communication and identified by Wilbur Schramm:\nA. Values\nB. language\nC. Attitudes\nD. Beliefs\nE. Culture",
+   "o": [
+    "A, B, C, D, E",
+    "B, E, C, D, A",
+    "B, A, D, E, C",
+    "C, D, E, A. B"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "As per the key, Schramm's common field of experience runs language → culture → attitudes → beliefs → values (B, E, C, D, A).",
+   "pid": null
+  },
+  {
+   "n": 4049,
+   "label": "2022 · Shift 1",
+   "q": "In terms of communication, most online platforms of teaching and learning are:",
+   "o": [
+    "Synchronous",
+    "Asynchronous",
+    "One- to – one",
+    "Tied to specific time frame"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Most online learning platforms (recorded lectures, forums, LMS) let people take part at different times – asynchronous.",
+   "pid": null
+  },
+  {
+   "n": 4050,
+   "label": "2022 · Shift 1",
+   "q": "Which of the following are barriers to acceptance of communicated messages?\nA. Body language with positive vibes\nB. Attitude of the listener\nC. Values of the decoder\nD. Status clash\nE. Knowledge stimuli",
+   "o": [
+    "A, B, C",
+    "B, C, D",
+    "C, D, E",
+    "A, D, E"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "The listener's attitude (B), the decoder's values (C) and status clashes (D) block acceptance of a message. Positive body language and knowledge stimuli help.",
+   "pid": null
+  },
+  {
+   "n": 4051,
+   "label": "2022 · Shift 1",
+   "q": "Match List-I with List-II.\nLIST-I\nLIST-II\nA People\nI Semanticism\nB Ideas\nII Lead to modification of physical environment\nC Noise\nIII Information processors\nD Language\nIV Expression of creativity",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–iv, b–i, c–iii, d–ii",
+    "a–ii, b–i, c–iv, d–iii",
+    "a–iii, b–iv, c–ii, d–i"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "As per the key: people – information processors (III); ideas – expression of creativity (IV); noise – modifies the physical environment (II); language – semanticism (I).",
+   "pid": null
+  },
+  {
+   "n": 4052,
+   "label": "2021 · Shift 2",
+   "q": "When the attitude of the communicator towards self is positive but towards others it is negative, the communicator is said to be?",
+   "o": [
+    "Self-confident",
+    "Lacking in self-confidence and authenticity",
+    "Self-conceited",
+    "Communicating without confidence and without optimism"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Positive about oneself but negative about others ('I'm OK, you're not OK') is self-conceit.",
+   "pid": null
+  },
+  {
+   "n": 4053,
+   "label": "2021 · Shift 2",
+   "q": "If the action desired in the message is satisfactorily performed or the information is faithfully received. it is said that,",
+   "o": [
+    "Communication loop has been closed",
+    "Communication has just begun",
+    "Communication is successful",
+    "Communication process is smooth"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "When the desired action is done or the information is faithfully received, the feedback loop is complete – the communication loop is closed.",
+   "pid": null
+  },
+  {
+   "n": 4054,
+   "label": "2021 · Shift 2",
+   "q": "Given below are two statements:\nStatement I: Society plays a key part in the shaping of communication process.\nStatement II: Communication is concerned with the production, distribution and formation of public knowledge in society.\nIn the light of the above statements, choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct but Statement II is incorrect",
+    "Statement I is incorrect but Statement II is correct"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "Both are correct: society shapes how communication works, and communication produces, distributes and forms public knowledge.",
+   "pid": null
+  },
+  {
+   "n": 4055,
+   "label": "2021 · Shift 2",
+   "q": "Many Voices, one world : Communication and Society : Today and Tomorrow (UNESCO). known as the MacBride commission, is about:\n(A) The needs of developing countries (B Industrial growth (C Disarmament and world peace\n(D) Balance information flow\n(E) International understanding",
+   "o": [
+    "(A). (D), (E) only",
+    "(A), (B), and (C) only",
+    "(A). (C), and (D) only",
+    "(A), (B), and (D) only"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "The MacBride Report (1980) dealt with developing countries' needs (A), a balanced flow of information (D) and international understanding (E) – the NWICO debate.",
+   "pid": null
+  },
+  {
+   "n": 4056,
+   "label": "2021 · Shift 2",
+   "q": "Given below are two statements : One is labelled as Assertion (A) and the other is labelled as Reason (R):\nAssertion (A): Those ·who receive the message and get themselves influenced by them in the process, are designated as audience\nReasons (R): An individual m many. who listen. watch or read the messages are called audience.\nIn the light of the above statements, choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both (A) and (R) are correct and (R) is the correct Explanation of (A)",
+    "Both (A) and (R) are correct and (R) is NOT the correct Explanation of (A)",
+    "(A) is correct but (R) is not correct",
+    "(A) is not correct but (R) is correct"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "Both are correct and R explains A: the people who listen, watch or read messages – and are influenced by them – are the audience.",
+   "pid": null
+  },
+  {
+   "n": 4057,
+   "label": "2021 · Shift 1",
+   "q": "Which of the following is an example of physical barrier to communication?",
+   "o": [
+    "Cultural disparity",
+    "Inattention",
+    "Verbalism",
+    "Ill health"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "Ill health is a physical (bodily) barrier. Cultural disparity is socio-cultural, inattention is psychological, verbalism is a language barrier.",
+   "pid": null
+  },
+  {
+   "n": 4058,
+   "label": "2021 · Shift 1",
+   "q": "When in a classroom communication, a teacher shows ability of creativity, correlation and analysis, it belongs to which category of skills?",
+   "o": [
+    "Thinking skills",
+    "Expression skills",
+    "Media utilization skills",
+    "Human skills"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "Creativity, correlation and analysis are thinking (cognitive) skills.",
+   "pid": null
+  },
+  {
+   "n": 4059,
+   "label": "2021 · Shift 1",
+   "q": "Why do we communicate?\n(A) For social interaction.\n(B) For happiness’s sake.\n(C) For messages to be understood.\n(D) For sharing of experience.\n(E) For protection of traditions.",
+   "o": [
+    "(A), (C), (E) only",
+    "(B), (C), (D) only",
+    "(A), (C), (D) only",
+    "(A), (B), (E) only"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "We communicate to interact socially (A), to be understood (C) and to share experience (D).",
+   "pid": null
+  },
+  {
+   "n": 4060,
+   "label": "2021 · Shift 1",
+   "q": "Match List I with List II\nList I Types of communication\nList II Function served\n(A) Mass communication\n(I) Corridor discussion\n(B) Intrapersonal communication\n(II) Classroom Teaching\n(C) Group communication\n(III) For communicates with oneself\n(D) Interpersonal communication\n(IV) For mechanical message transmission",
+   "o": [
+    "a–iv, b–iii, c–ii, d–i",
+    "a–i, b–ii, c–iii, d–iv",
+    "a–ii, b–iii, c–iv, d–i",
+    "a–iii, b–ii, c–i, d–iv"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "Mass communication – mechanical transmission (IV); intrapersonal – with oneself (III); group – classroom teaching (II); interpersonal – corridor talk (I).",
+   "pid": null
+  },
+  {
+   "n": 4061,
+   "label": "2021 · Shift 1",
+   "q": "Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason R.\nAssertion (A): A man pulls a loaded truck by his hair which becomes news.\nReasons (R): Unusual things make news called oddity and generate public interest.\nIn the light of the above statements, Choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both (A) and (R) are correct and (R) is the correct Explanation of (A).",
+    "Both (A) and (R) are correct but (R) is NOT the correct Explanation of (A).",
+    "(A) is correct but (R) is not correct.",
+    "(A) is not correct but (R) is correct."
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "Unusual events (oddity) are a news value; a man pulling a truck by his hair is newsworthy because it is odd. R explains A.",
+   "pid": null
+  },
+  {
+   "n": 4062,
+   "label": "Oct 2021",
+   "q": "Match List I with List II\nList I (Examples of communication barrier)\nList II (Types of communication barrier)\n(A) Unclear printing in a newspaper\n(I) Psychological noise\n(B) Different understanding of the message\n(II)Cultural stereotyping\n(C) Passive audience reception of the message\n(III)Physical noise\n(D) Prejudice against certain ethnic groups\n(IV)Semantic noise",
+   "o": [
+    "a–iv, b–iii, c–i, d–ii",
+    "a–ii, b–i, c–iv, d–iii",
+    "a–iii, b–iv, c–i, d–ii",
+    "a–i, b–ii, c–iii, d–iv"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Unclear printing – physical noise (III); different understanding of meaning – semantic noise (IV); passive reception – psychological noise (I); ethnic prejudice – cultural stereotyping (II).",
+   "pid": null
+  },
+  {
+   "n": 4063,
+   "label": "Oct 2021",
+   "q": "Identify the correct sequence of mass media functions:\n(A) Entertainment\n(B) Information\n(C))Transmission of culture\n(D) Social integration\n(E)Education",
+   "o": [
+    "(A), (C) (D), (E), (B",
+    "(B). (C), (E), (D), (A)",
+    "(B). (E). (A), (C), (D)",
+    "C . (D), (E, (A). (B)"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "As per the key, the sequence is information → education → entertainment → transmission of culture → social integration (B, E, A, C, D).",
+   "pid": null
+  },
+  {
+   "n": 4064,
+   "label": "Oct 2021",
+   "q": "Given below are two statements : One is labelled as Assertion • A) and the other is labelled as Reason (R) :\nAssertion (A): A society garners commonality through its language customs, history and geography.\nReasons (R) : A society s unity through commonality is facilitated by its communication system and culture.\nIn the light of the above statements choose the Correct Answer from the options given below:",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct Explanation of (A)",
+    "Both (A) and (R) are true but (R) is OT the correct Explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "Language, customs, history and geography give a society commonality, and communication and culture carry this to create unity – so R explains A.",
+   "pid": null
+  },
+  {
+   "n": 4065,
+   "label": "Oct 2021",
+   "q": "Which of the following are true in respect of communication? It is (A filtering process\n(B) barrierless process\n(C) life-long process\n(D) universal process (E collective process",
+   "o": [
+    "(A), (B), (C) only",
+    "(B), (C), (D) only",
+    "(C), (D), (E) only",
+    "(D), (E), (A) only"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Communication is lifelong (C), universal (D) and collective/social (E). It is never free of barriers.",
+   "pid": null
+  },
+  {
+   "n": 4066,
+   "label": "Dec 2021",
+   "q": "Identify the technical term used to describe body language from the following",
+   "o": [
+    "Proxemics",
+    "Chronemics",
+    "Kinesics",
+    "Haptics"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Kinesics is the study of body movement and gestures. Proxemics – space, chronemics – time, haptics – touch.",
+   "pid": null
+  },
+  {
+   "n": 4067,
+   "label": "Dec 2021",
+   "q": "Identify the correct sequence of one-way process of communication, from the following sequences",
+   "o": [
+    "Sender, Decoding, Message, Channel, Encoding, Receiver",
+    "Sender, Encoding, Message, Channel, Decoding, Receiver",
+    "Receiver, Encoding, Message, Channel, Decoding, Sender",
+    "Sender, Message, Decoding, Encoding, Channel, Receiver"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Sender encodes the message, sends it through a channel, the receiver decodes it: Sender → Encoding → Message → Channel → Decoding → Receiver.",
+   "pid": null
+  },
+  {
+   "n": 4068,
+   "label": "Dec 2021",
+   "q": "Identify the skills promoted by communication from the following:\n(a) Reading and Listening\n(b) Listening and helping\n(c) Helping and speaking\n(d) Speaking and writing",
+   "o": [
+    "(a) and (b) only",
+    "(b) and (c) only",
+    "(a) and (d) only",
+    "(c) and (d) only"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "The four language skills are listening, speaking, reading and writing; 'reading and listening' and 'speaking and writing' fit, 'helping' does not.",
+   "pid": null
+  },
+  {
+   "n": 4069,
+   "label": "Dec 2021",
+   "q": "Given below are two statements - one is labelled as Assertion (A) and the other is labelled as Reason (R):\nAssertion (A): No social activity is possible without communication.\nReasons (R): Communication plays vital role in our daily life.\nIn the light of the above statements choose the correct option:",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct Explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct Explanation of (A)",
+    "(A) is true, but (R) is false",
+    "(A) is false, but (R) is true"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "No social activity happens without communication because communication plays a vital role in daily life – R explains A.",
+   "pid": null
+  },
+  {
+   "n": 4070,
+   "label": "Jun 2021",
+   "q": "We listen attentively to and favourably interpret messages which boost our self-image, and reject or misinterpret messages which threaten that image. This is called:",
+   "o": [
+    "communication selectivity",
+    "change resistance",
+    "image rationalisation",
+    "communication distortion"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "Accepting messages that support our self-image and rejecting those that threaten it is selective perception – communication selectivity.",
+   "pid": null
+  },
+  {
+   "n": 4071,
+   "label": "Jun 2021",
+   "q": "Gate keeping by media to ensure what audiences consume is indicative of",
+   "o": [
+    "The audience’s voice in media programming",
+    "Media’s control on society",
+    "Feedback received by the media",
+    "Media’s role in creating culture"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Gatekeeping means the media decide what reaches the audience, showing the media's control over what society consumes.",
+   "pid": null
+  },
+  {
+   "n": 4072,
+   "label": "Jun 2021",
+   "q": "Assertion (A): The arts; have grown out of the fundamental desire and need to communicate\nReason (R): Language is inseparable from culture which is its very source of sustenance and fundamental to communication",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct Explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct Explanation of (A)",
+    "(A) is true but (R) is false",
+    "(A) is false but (R) is true"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Both are true but separate: A is about the arts coming from the need to communicate; R is about language and culture, so it does not explain A.",
+   "pid": null
+  },
+  {
+   "n": 4073,
+   "label": "Jun 2021",
+   "q": "Which of the following is a characteristic of interpersonal communication?",
+   "o": [
+    "It is both focused and unfocused",
+    "It is not participation friendly",
+    "It is philosophical",
+    "It is metaphorical"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "Interpersonal communication can be focused (purposeful talk) or unfocused (casual exchange), and it is highly participative.",
+   "pid": null
+  },
+  {
+   "n": 4074,
+   "label": "Jun 2021",
+   "q": "A teacher while offering feedback in a classroom transaction utters ‘No, you are incorrect’. This will be called which type of feedback?",
+   "o": [
+    "Positive",
+    "Negative",
+    "Confirmatory",
+    "Corrective"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "'No, you are incorrect' only says the answer is wrong without guidance, so it is negative feedback; corrective feedback would show how to fix it.",
+   "pid": null
+  },
+  {
+   "n": 4075,
+   "label": "Jun 2021",
+   "q": "Feedback makes the classroom communication process:\n(a) Linear\n(b) Circular\n(c) Complete\n(d) Interactive\n(e) Disorganised\nCode:",
+   "o": [
+    "(b), (c) and (d)",
+    "(c), (d) and (e)",
+    "(d), (e) and (a)",
+    "(e), (a) and (b)"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "Feedback makes classroom communication circular (b), complete (c) and interactive (d) rather than linear.",
+   "pid": null
+  },
+  {
+   "n": 4076,
+   "label": "Jun 2021",
+   "q": "Iconic production of classroom communication includes:",
+   "o": [
+    "Telephone",
+    "E-mail",
+    "Graphics",
+    "Scripting"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Iconic means using images that resemble the thing – graphics. Telephone and e-mail are channels; scripting is verbal.",
+   "pid": null
+  },
+  {
+   "n": 4077,
+   "label": "Jun 2021",
+   "q": "The primary bases of inter-personal power in relation to classroom communication are:\n(a) Coercive power\n(b) Reward power\n(c) Referent power\n(d) Legitimate power\n(e) Recreational power\nCode:",
+   "o": [
+    "(a) and (e)",
+    "(a), (c) and (e)",
+    "(b), (d) and (e)",
+    "(a), (b), (c) and (d)"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "French and Raven's bases of power: coercive, reward, referent, legitimate (plus expert). 'Recreational power' is not one.",
+   "pid": null
+  },
+  {
+   "n": 4078,
+   "label": "Jun 2021",
+   "q": "Assertion (A): Making good predictions in classroom communication may become difficult.\nReason (R): It happens when interactions with students takes place at superficial level.\nCode:",
+   "o": [
+    "Both (A) and (R) are true.",
+    "Both (A) and (R) are true, but (R) is not the correct Explanation of (A).",
+    "(A)is true, but (R) is false.",
+    "(A) is false, but (R) is true."
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "Predicting student responses is hard when interaction stays superficial, since the teacher has little information about the learners. The key treats R as explaining A.",
+   "pid": null
+  },
+  {
+   "n": 4079,
+   "label": "Jun 2021",
+   "q": "It is estimated that the meaning derived by the students from non-verbal communication in relation to verbal communication is ____ more.",
+   "o": [
+    "1/3",
+    "2/3",
+    "1/6",
+    "2/7"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Non-verbal cues carry far more meaning than words – roughly two-thirds (Birdwhistell's ~65%; Mehrabian's 93% for feelings). 2/3 is the keyed figure.",
+   "pid": null
+  }
+ ]
+}

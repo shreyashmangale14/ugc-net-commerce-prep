@@ -1,0 +1,1882 @@
+{
+ "paper": 2,
+ "source": "Commerce book pp. 934–949: UGC NET Commerce Dec 2014 Paper II & III (printed answer keys)",
+ "passages": {},
+ "q": [
+  {
+   "n": 1,
+   "label": "Dec 2014 · Paper II",
+   "q": "The responsibility of the organization to the workers includes:\n(i) The payment of fair wages\n(ii) Arrangement of proper training and education of the workers\n(iii) The installation of an efficient grievance handling system\n(iv) Welfare of family members\n(v) The provision of the best possible working conditions\nIdentify the correct combination:",
+   "o": [
+    "(i), (ii), (iii) and (v)",
+    "(ii), (iii), (iv) and (v)",
+    "(i), (ii), (iii) and (iv)",
+    "(i), (iii), (iv) and (v)"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "A firm's social responsibility towards its workers covers fair wages, training, grievance handling and good working conditions. Welfare of the workers' family members is not a direct duty of the employer, so (iv) is left out.",
+   "pid": null
+  },
+  {
+   "n": 2,
+   "label": "Dec 2014 · Paper II",
+   "q": "Match List-I (Act) with List-II (Year):\nList I: (a) Industries (Development and Regulation) Act | (b) Imports and Exports (Control) Act | (c) Foreign Exchange Management Act | (d) Factories Act\nList II: (i) 1947 | (ii) 1948 | (iii) 1951 | (iv) 1999",
+   "o": [
+    "a–i, b–iii, c–iv, d–ii",
+    "a–iii, b–i, c–ii, d–iv",
+    "a–iii, b–i, c–iv, d–ii",
+    "a–iii, b–iv, c–ii, d–i"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "IDRA 1951 (a–iii), Imports and Exports (Control) Act 1947 (b–i), FEMA 1999 (c–iv), Factories Act 1948 (d–ii). Now (FY 2025-26): the 1947 import-export Act was replaced by the Foreign Trade (Development and Regulation) Act, 1992.",
+   "pid": null
+  },
+  {
+   "n": 3,
+   "label": "Dec 2014 · Paper II",
+   "q": "Which among the following is not a correct sequential combination?",
+   "o": [
+    "Macro Environment → Economic Environment → National Income → Pattern of Income Distribution",
+    "Business Environment → Internal Environment → Business Ethics → Payment of Fair Wages",
+    "Business Environment → External Environment → Micro Environment → Suppliers",
+    "Macro Environment → External Environment → Customers → Prospects of Business Development"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "Customers are part of the micro (task) environment, not the macro environment, so chain (D) is wrong. The other chains move correctly from broad to specific.",
+   "pid": null
+  },
+  {
+   "n": 4,
+   "label": "Dec 2014 · Paper II",
+   "q": "Which among the following is not a correct combination?",
+   "o": [
+    "Industrial Policy – 1948",
+    "Industrial Policy Statement – 1977",
+    "Industrial Policy Statement – 1980",
+    "Industrial Policy Statement – 1993"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "India's industrial policies came in 1948, 1956, 1977, 1980 and 1991. There was no Industrial Policy Statement in 1993.",
+   "pid": null
+  },
+  {
+   "n": 5,
+   "label": "Dec 2014 · Paper II",
+   "q": "Statement I: The industrial policy of the Government of India is aimed at increasing the tempo of industrial development.\nStatement II: After the New Industrial Policy – 1991, the Balance of Trade for India has always been positive.",
+   "o": [
+    "Statement (I) is correct, but (II) is incorrect.",
+    "Statement (II) is correct, but (I) is incorrect.",
+    "Both Statements (I) and (II) are correct.",
+    "Both Statements (I) and (II) are incorrect."
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Statement I is the stated aim of industrial policy. Statement II is false: India's merchandise trade balance has stayed in deficit (imports more than exports) almost every year since 1991.",
+   "pid": null
+  },
+  {
+   "n": 6,
+   "label": "Dec 2014 · Paper II",
+   "q": "Current Ratio 2.5, Liquid Ratio 1.5 and Working Capital Rs. 60,000. What is Current Assets?",
+   "o": [
+    "Rs. 60,000",
+    "Rs. 80,000",
+    "Rs. 1,00,000",
+    "Rs. 1,20,000"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Working capital = CA − CL = 2.5CL − CL = 1.5CL = 60,000, so CL = 40,000. CA = 2.5 × 40,000 = Rs. 1,00,000. The liquid ratio is extra data you don't need.",
+   "pid": null
+  },
+  {
+   "n": 7,
+   "label": "Dec 2014 · Paper II",
+   "q": "X, Y, Z are sharing profits in the ratio of 6 : 5 : 3. A is admitted into partnership for 1/8th share. The sacrificing ratio of X, Y and Z is",
+   "o": [
+    "Equal",
+    "6 : 5 : 3",
+    "5/14, 4/14, 5/14",
+    "4 : 5 : 5"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "When nothing is said about how the new partner gets his share, the old partners are taken to give it up in their old profit ratio. So the sacrificing ratio equals the old ratio, 6 : 5 : 3.",
+   "pid": null
+  },
+  {
+   "n": 8,
+   "label": "Dec 2014 · Paper II",
+   "q": "Accounting information given by a company:\nTotal assets turnover: 3 times\nNet profit margin: 10%\nTotal assets: Rs. 1,00,000\nThe net profit is",
+   "o": [
+    "Rs. 10,000",
+    "Rs. 15,000",
+    "Rs. 25,000",
+    "Rs. 30,000"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "Sales = 3 × 1,00,000 = Rs. 3,00,000. Net profit = 10% of sales = Rs. 30,000. The trap is taking 10% of total assets (Rs. 10,000).",
+   "pid": null
+  },
+  {
+   "n": 9,
+   "label": "Dec 2014 · Paper II",
+   "q": "\"Make sufficient provisions for future losses, but do not anticipate future profits.\" This statement is in accordance to the concept of:",
+   "o": [
+    "Matching",
+    "Objectivity",
+    "Conservatism",
+    "Materiality"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "This is the prudence or conservatism concept: record all likely losses but no profits until they are earned.",
+   "pid": null
+  },
+  {
+   "n": 10,
+   "label": "Dec 2014 · Paper II",
+   "q": "When a firm is dissolved, profit or loss on realisation is shared by the partners",
+   "o": [
+    "Equal",
+    "In the ratio of their capital balances",
+    "In the profit sharing ratio",
+    "In the ratio laid down in Garner Vs. Murray"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Profit or loss on realisation is an ordinary gain or loss of the firm, so it is shared in the profit-sharing ratio. Garner v. Murray deals only with how solvent partners bear an insolvent partner's capital deficiency.",
+   "pid": null
+  },
+  {
+   "n": 11,
+   "label": "Dec 2014 · Paper II",
+   "q": "The inverse relationship between variations in the price and quantity demanded is not due to",
+   "o": [
+    "Income Effects",
+    "Substitution Effects",
+    "Future Expectations",
+    "Law of Diminishing Marginal Utility"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "The law of demand is explained by the income effect, the substitution effect and diminishing marginal utility. Expectations of future price changes are an exception to the law: if people expect prices to rise, they buy more even at a higher price.",
+   "pid": null
+  },
+  {
+   "n": 12,
+   "label": "Dec 2014 · Paper II",
+   "q": "Consumer is said to be in equilibrium, maximizing his total utility, when",
+   "o": [
+    "the marginal utilities of the two goods consumed are equal.",
+    "the proportions of the marginal utilities and respective prices are equal.",
+    "the consumer gets full satisfaction from the consumption.",
+    "the consumer feels satisfied with his expenditure on the various goods."
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "Under the law of equi-marginal utility, the consumer is in equilibrium when MUx/Px = MUy/Py, so marginal utility per rupee is the same for every good. Equal marginal utilities alone (A) is enough only when the prices are equal.",
+   "pid": null
+  },
+  {
+   "n": 13,
+   "label": "Dec 2014 · Paper II",
+   "q": "Match List-I with List-II:\nList I: (a) Zero Income Elasticity | (b) Unit Cross Elasticity | (c) Positive Cross Elasticity | (d) Negative Cross Elasticity\nList II: (i) Substitute goods | (ii) Complementary goods | (iii) Indifferent goods | (iv) Independent goods",
+   "o": [
+    "a–iii, b–ii, c–i, d–iv",
+    "a–ii, b–iii, c–iv, d–i",
+    "a–iii, b–iv, c–i, d–ii",
+    "a–iv, b–i, c–ii, d–iii"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "Positive cross elasticity means substitutes (c–i) and negative cross elasticity means complements (d–ii). Zero income elasticity means demand doesn't respond to income, which the paper calls 'indifferent' goods (a–iii). That leaves b–iv, and only code (C) fits.",
+   "pid": null
+  },
+  {
+   "n": 14,
+   "label": "Dec 2014 · Paper II",
+   "q": "Statement (A): The isoquant curves are drawn convex to the origin due to diminishing technical rate of substitution.\nStatement (B): The lesser the convexity of the isoquant curve the greater the possibility of the complementarity of the two inputs.",
+   "o": [
+    "Statements (A) and (B) both are correct.",
+    "Statement (A) is correct but (B) is incorrect.",
+    "Statement (A) is incorrect but (B) is correct.",
+    "Statements (A) and (B) both are incorrect."
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "A is right: a diminishing MRTS makes isoquants convex. B has it backwards. A flatter, less convex isoquant means the inputs substitute easily (a straight line means perfect substitutes). Strong convexity, up to an L-shape, means the inputs are complements.",
+   "pid": null
+  },
+  {
+   "n": 15,
+   "label": "Dec 2014 · Paper II",
+   "q": "Match List-I with List-II:\nList I: (a) Constant average cost over a range of output | (b) Average cost becomes constant momentarily | (c) Normal average cost is a U-shaped curve | (d) Modern long-run average cost is L-shaped\nList II: (i) Economic capacity | (ii) Reserve capacity | (iii) Production and managerial costs effects | (iv) Economies and diseconomies",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–ii, b–iii, c–iv, d–i",
+    "a–iii, b–iv, c–ii, d–i",
+    "a–ii, b–i, c–iv, d–iii"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "In modern cost theory, a flat stretch of the SAC is built-in reserve capacity (a–ii), and AC being constant only at its lowest point marks economic capacity (b–i). The traditional U-shaped LAC comes from economies and then diseconomies of scale (c–iv). The modern L-shaped LAC comes from production and managerial cost effects (d–iii).",
+   "pid": null
+  },
+  {
+   "n": 16,
+   "label": "Dec 2014 · Paper II",
+   "q": "Which one of the following is not probability sampling method?",
+   "o": [
+    "Simple Random Sampling",
+    "Cluster Sampling",
+    "Judgemental Sampling",
+    "Systematic Sampling"
+   ],
+   "a": 2,
+   "u": 5,
+   "e": "In judgement (purposive) sampling the researcher picks the units, so not every unit has a known chance of selection. That makes it non-probability sampling. The other three are probability methods.",
+   "pid": null
+  },
+  {
+   "n": 17,
+   "label": "Dec 2014 · Paper II",
+   "q": "The research carried out to expand the knowledge of a particular field is known as",
+   "o": [
+    "Applied research",
+    "Qualitative research",
+    "Quantitative research",
+    "Basic research"
+   ],
+   "a": 3,
+   "u": 5,
+   "e": "Basic (pure or fundamental) research aims to add to knowledge. Applied research aims to solve a practical problem.",
+   "pid": null
+  },
+  {
+   "n": 18,
+   "label": "Dec 2014 · Paper II",
+   "q": "In univariate data analysis t-test is used when the data are in the form of",
+   "o": [
+    "Metric data with one sample",
+    "Non-metric data",
+    "Non-metric data with independent variable",
+    "Metric data with independent two sample"
+   ],
+   "a": 3,
+   "u": 5,
+   "e": "t-tests need metric (interval or ratio) data. The classic two-group t-test compares the means of two independent samples. Non-metric data need tests like chi-square or Mann-Whitney. Note: a one-sample t-test (option A) also exists, but the printed key says (D).",
+   "pid": null
+  },
+  {
+   "n": 19,
+   "label": "Dec 2014 · Paper II",
+   "q": "To show the trend for a variable, which one of the presentation method is used?",
+   "o": [
+    "Histogram",
+    "Frequency polygon",
+    "Line graph",
+    "Scatter graph"
+   ],
+   "a": 2,
+   "u": 5,
+   "e": "A line graph plots a variable against time and shows its trend best. Histograms and frequency polygons show a frequency distribution, and a scatter graph shows the relation between two variables.",
+   "pid": null
+  },
+  {
+   "n": 20,
+   "label": "Dec 2014 · Paper II",
+   "q": "Which one of the following objectives is not the objective of secondary data collection?",
+   "o": [
+    "Identify the problem",
+    "Test the hypotheses of the relevant present problem",
+    "Better define the problem",
+    "Interpret primary data more insightfully"
+   ],
+   "a": 1,
+   "u": 5,
+   "e": "Secondary data were collected for some other purpose. They help identify and define the problem and interpret primary data, but testing the hypotheses of the current problem normally needs fresh primary data.",
+   "pid": null
+  },
+  {
+   "n": 21,
+   "label": "Dec 2014 · Paper II",
+   "q": "The structure of an organisation in which there is separation of ownership and management is called",
+   "o": [
+    "Sole proprietorship",
+    "Partnership",
+    "Company",
+    "Cooperative society"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "In a company the shareholders own it, but a board and professional managers run it, so ownership and management are separate. In a proprietorship or partnership the owners manage the business themselves.",
+   "pid": null
+  },
+  {
+   "n": 22,
+   "label": "Dec 2014 · Paper II",
+   "q": "When a person transacts with a company on matters which is beyond the power of the company, the person will be governed by the Doctrine of",
+   "o": [
+    "Management by Exception",
+    "Constructive Notice",
+    "Indoor Management",
+    "Self Management"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "The MoA and AoA are public documents, so outsiders are deemed to know what they say (constructive notice). Someone who deals in a matter beyond the company's powers cannot plead ignorance. Indoor management protects outsiders only against internal irregularities, not against ultra vires acts.",
+   "pid": null
+  },
+  {
+   "n": 23,
+   "label": "Dec 2014 · Paper II",
+   "q": "Assertion (A): MBO is effective way of planning and organizing the work.\nReason (R): Employees participate in setting the objectives.",
+   "o": [
+    "Both (A) and (R) are true.",
+    "Both (A) and (R) are false.",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is correct."
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Both are true. Under Management by Objectives (Drucker), superiors and subordinates set goals together, and that shared goal-setting is what makes MBO work as a planning tool.",
+   "pid": null
+  },
+  {
+   "n": 24,
+   "label": "Dec 2014 · Paper II",
+   "q": "The appropriate sequence of the formation of a company are in the following order:",
+   "o": [
+    "Promotion, commencement of business and incorporation",
+    "Promotion, incorporation, capital subscription and commencement of business",
+    "Capital subscription, promotion, incorporation and commencement of business",
+    "Incorporation, capital subscription, commencement of business and promotion"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "The classic stages are promotion, then incorporation (registration), then capital subscription (raising funds), then commencement of business. Now (FY 2025-26): under Sec 10A of the Companies Act 2013 (inserted 2019), a company with share capital must file a declaration that subscribers have paid for their shares before it starts business. The old separate certificate of commencement no longer exists.",
+   "pid": null
+  },
+  {
+   "n": 25,
+   "label": "Dec 2014 · Paper II",
+   "q": "Delegation of authority makes the size of the organization:",
+   "o": [
+    "Smaller organization",
+    "Larger organization",
+    "Very big organization",
+    "It does not affect the size of the organization"
+   ],
+   "a": 1,
+   "u": 6,
+   "e": "A manager can personally handle only so much. Delegation spreads authority to subordinates, which lets the organisation grow larger.",
+   "pid": null
+  },
+  {
+   "n": 26,
+   "label": "Dec 2014 · Paper II",
+   "q": "Managerial Grid suggests the following as the best leader behaviour:",
+   "o": [
+    "High structure and high consideration",
+    "Low structure and low consideration",
+    "High concern both for production and people",
+    "Low concern both for production and people"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "Blake and Mouton's Managerial Grid rates the 9,9 'team management' style as best: high concern for both production and people. 'Structure and consideration' (A) is Ohio State terminology, so it's a trap.",
+   "pid": null
+  },
+  {
+   "n": 27,
+   "label": "Dec 2014 · Paper II",
+   "q": "Marketing strategy development is also known as",
+   "o": [
+    "Marketing Control",
+    "Marketing Exercise",
+    "Marketing Planning",
+    "Situation Analysis"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "Developing the marketing strategy (target markets, positioning and the marketing mix) is the core of marketing planning. Situation analysis is only an input to it, and control comes after.",
+   "pid": null
+  },
+  {
+   "n": 28,
+   "label": "Dec 2014 · Paper II",
+   "q": "For most people, the purchase of cheese for daily use can be described as a",
+   "o": [
+    "Completely novel buy",
+    "Modified re-buy",
+    "Routine re-buy",
+    "High involvement product"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "Cheese bought regularly is a low-involvement habitual purchase. People simply reorder it without searching, which is a routine (straight) re-buy.",
+   "pid": null
+  },
+  {
+   "n": 29,
+   "label": "Dec 2014 · Paper II",
+   "q": "The promotion mix of a company consists of these –",
+   "o": [
+    "Marketing communication, promotion decisions",
+    "Personal selling, product objectives",
+    "Advertising, personal selling, sales promotion, publicity and public relations",
+    "Consumer psychology, buyers motives, brand equity"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "The promotion (marketing communication) mix is advertising, personal selling, sales promotion, and publicity or public relations. The other options mix in non-promotional items.",
+   "pid": null
+  },
+  {
+   "n": 30,
+   "label": "Dec 2014 · Paper II",
+   "q": "Rational buying motives that determine purchase decisions are mostly based on",
+   "o": [
+    "Price factor",
+    "Psychological factors",
+    "Quality of product",
+    "Advertisement"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "The printed key links buying motives to psychological factors. Note: in standard texts rational motives are the economic, logical ones (price, quality, durability, economy), while psychological factors drive emotional motives. Price (A) or quality (C) is more defensible, but the printed key says (B).",
+   "pid": null
+  },
+  {
+   "n": 31,
+   "label": "Dec 2014 · Paper II",
+   "q": "Statement I: Capital structure refers to composition of long-term funds.\nStatement II: These include equity share capital, preference share capital, debentures, all debts and all reserves.",
+   "o": [
+    "Both Statements I and II are correct.",
+    "Statement I is correct but Statement II is incorrect.",
+    "Statement I is incorrect but Statement II is correct.",
+    "Both statements are incorrect."
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Capital structure is the mix of long-term sources: equity, preference, reserves and long-term debt. Statement II is wrong because it says 'all debts', and short-term debts and current liabilities are not part of capital structure.",
+   "pid": null
+  },
+  {
+   "n": 32,
+   "label": "Dec 2014 · Paper II",
+   "q": "Match List-I with List-II:\nList I: (a) Pay-back Rate of Return | (b) Internal Rate of Return | (c) Benefit Cost Ratio | (d) Net Terminal Value Method\nList II: (i) Discounted Cash Flow Technique | (ii) Compounded values of investments and returns | (iii) Crude method for project evaluation | (iv) Varying sized projects evaluation",
+   "o": [
+    "a–ii, b–iii, c–i, d–iv",
+    "a–iii, b–i, c–iv, d–ii",
+    "a–i, b–iv, c–ii, d–iii",
+    "a–iv, b–ii, c–iii, d–i"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Payback is a crude non-discounting method (a–iii). IRR is a DCF technique (b–i). The benefit-cost ratio (profitability index) suits projects of different sizes (c–iv). Net terminal value compounds the flows forward to the terminal date (d–ii).",
+   "pid": null
+  },
+  {
+   "n": 33,
+   "label": "Dec 2014 · Paper II",
+   "q": "Match List-I with List-II:\nList I: (a) Realised yield method | (b) Taxation | (c) Cost of total capital employed | (d) Dividend growth is a consideration\nList II: (i) Cost of equity share capital | (ii) Cost of equity capital | (iii) Cost of debt capital | (iv) Weighted cost of capital",
+   "o": [
+    "a–iv, b–iii, c–ii, d–i",
+    "a–ii, b–iv, c–i, d–iii",
+    "a–ii, b–iii, c–iv, d–i",
+    "a–i, b–ii, c–iii, d–iv"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "The realised yield approach estimates the cost of equity (a–ii). The tax shield affects only the cost of debt, kd(1−t) (b–iii). The cost of all capital employed is the weighted average cost of capital (c–iv). The dividend growth (Gordon) model gives the cost of equity shares (d–i).",
+   "pid": null
+  },
+  {
+   "n": 34,
+   "label": "Dec 2014 · Paper II",
+   "q": "Cash Flow Management involves:\nI. Lock-box system\nII. Marketable securities\nIII. Playing the float\nIV. Concentration Bank Account",
+   "o": [
+    "I, II and III only",
+    "II, III and IV only",
+    "I, III and IV only",
+    "I, II and IV only"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Lock-box systems and concentration banking speed up collections, and playing the float slows down disbursements. All three manage cash flows. Marketable securities are where surplus cash is invested, which is a separate decision.",
+   "pid": null
+  },
+  {
+   "n": 35,
+   "label": "Dec 2014 · Paper II",
+   "q": "Dividend capitalisation model was developed by",
+   "o": [
+    "Ezra Solomon",
+    "Myron J. Gordon",
+    "James E. Walter",
+    "Merton H. Miller and Franco Modigliani"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Gordon's model values a share as the present value of its growing dividend stream, P = D1/(ke − g). That's why it is called the dividend capitalisation model. Walter and MM have their own separate dividend models.",
+   "pid": null
+  },
+  {
+   "n": 36,
+   "label": "Dec 2014 · Paper II",
+   "q": "The process of narrowing a large number of candidates to a smaller field is called",
+   "o": [
+    "Rushing",
+    "Recruitment",
+    "Selection",
+    "Enrollment"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "Recruitment builds a large pool of applicants (a positive process). Selection screens that pool down to the few who get offers, which is why it's called a negative process.",
+   "pid": null
+  },
+  {
+   "n": 37,
+   "label": "Dec 2014 · Paper II",
+   "q": "According to which theory, people are motivated to the extent to which they expect that their actions will help in achievement of goals?",
+   "o": [
+    "Vroom's Vector Valence Theory",
+    "Need Theory",
+    "Z Theory",
+    "X Theory"
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Vroom's expectancy (VIE: valence–instrumentality–expectancy) theory says motivation = expectancy × instrumentality × valence. People work harder when they expect effort to lead to valued outcomes.",
+   "pid": null
+  },
+  {
+   "n": 38,
+   "label": "Dec 2014 · Paper II",
+   "q": "Match List-I (Work) with List-II (Author):\nList I: (a) Getting Effective Leadership in the Industrial Organization | (b) The Nature of Leadership, Organization and Management | (c) Industrial Management | (d) Personnel Management\nList II: (i) Dale Yoder | (ii) Alford and Beatty | (iii) Douglas McGregor | (iv) Chester I. Barnard",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–iii, b–iv, c–ii, d–i",
+    "a–iii, b–iv, c–i, d–ii",
+    "a–iv, b–iii, c–ii, d–i"
+   ],
+   "a": 1,
+   "u": 6,
+   "e": "McGregor wrote 'Getting Effective Leadership in the Industrial Organization' (a–iii). Barnard wrote on the nature of leadership and organisation (b–iv). Alford and Beatty wrote on industrial management (c–ii), and Dale Yoder is the classic author on personnel management (d–i).",
+   "pid": null
+  },
+  {
+   "n": 39,
+   "label": "Dec 2014 · Paper II",
+   "q": "Match List-I (Trade union) with List-II (Political affiliation):\nList I: (a) AITUC | (b) BMS | (c) INTUC | (d) CITU\nList II: (i) Indian National Congress | (ii) Socialists | (iii) Rashtriya Swayamsevak Sangh | (iv) Communist Party of India",
+   "o": [
+    "a–iv, b–iii, c–ii, d–i",
+    "a–iv, b–i, c–ii, d–iii",
+    "a–iv, b–iii, c–i, d–ii",
+    "a–iv, b–i, c–iii, d–ii"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "AITUC is linked to the CPI (a–iv), BMS to the RSS (b–iii) and INTUC to the Congress (c–i). That leaves CITU with 'socialists' (d–ii). Strictly, CITU belongs to the CPI(M), and HMS is the socialist union, but option C is the only consistent code.",
+   "pid": null
+  },
+  {
+   "n": 40,
+   "label": "Dec 2014 · Paper II",
+   "q": "The main characteristics of Weber's bureaucracy are:",
+   "o": [
+    "Specialization",
+    "Hierarchy of authority",
+    "System of rules",
+    "All of the above"
+   ],
+   "a": 3,
+   "u": 6,
+   "e": "Weber's ideal bureaucracy has division of labour or specialisation, a clear hierarchy of authority, formal rules and procedures, impersonality and selection on merit. So all three apply.",
+   "pid": null
+  },
+  {
+   "n": 41,
+   "label": "Dec 2014 · Paper II",
+   "q": "Match List-I (Event) with List-II (Year):\nList I: (a) RBI Nationalization | (b) Imperial Bank Nationalization | (c) Nationalization of 14 Commercial Banks | (d) Establishment of IDBI\nList II: (i) 1964 | (ii) 1949 | (iii) 1955 | (iv) 1969",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–ii, b–iii, c–i, d–iv",
+    "a–iii, b–ii, c–iv, d–i",
+    "a–ii, b–iii, c–iv, d–i"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "RBI was nationalised on 1 Jan 1949 (a–ii). The Imperial Bank became SBI in 1955 (b–iii). Fourteen banks were nationalised in July 1969 (c–iv), and IDBI was set up in 1964 (d–i).",
+   "pid": null
+  },
+  {
+   "n": 42,
+   "label": "Dec 2014 · Paper II",
+   "q": "As per the RBI Act, 1934, the following functions are described as the functions of a Central Bank:\n(i) Banking functions\n(ii) Advisory functions\n(iii) Supervisory functions\n(iv) Promotional functions\nIdentify the correct combination:",
+   "o": [
+    "(i), (iii) and (iv)",
+    "(i), (ii) and (iv)",
+    "(ii), (iii) and (iv)",
+    "Only (i) and (iii)"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "RBI's functions are usually grouped as banking (issuing notes, banker to government and banks), supervisory (regulating banks) and promotional or developmental. 'Advisory' is not one of the standard groups in this classification.",
+   "pid": null
+  },
+  {
+   "n": 43,
+   "label": "Dec 2014 · Paper II",
+   "q": "Phishing is an attempt to acquire:",
+   "o": [
+    "Loan from unauthorized firms",
+    "Sensitive information such as username, password, etc.",
+    "Personal information from banks",
+    "None of the above"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "Phishing uses fake emails, SMS or websites that pretend to be trusted entities. The aim is to trick people into revealing user IDs, passwords, card details or OTPs.",
+   "pid": null
+  },
+  {
+   "n": 44,
+   "label": "Dec 2014 · Paper II",
+   "q": "What is Call Money?",
+   "o": [
+    "Money borrowed or lent for a day or overnight.",
+    "Money borrowed for more than one day but upto 3 days.",
+    "Money borrowed for more than one day but upto 7 days.",
+    "Money borrowed for more than one day but upto 14 days."
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "Call money is borrowed or lent for one day (overnight). For more than 1 day up to 14 days it is notice money, and for 15 days to 1 year it is term money.",
+   "pid": null
+  },
+  {
+   "n": 45,
+   "label": "Dec 2014 · Paper II",
+   "q": "The Regulatory Authority of Regional Rural Banks is",
+   "o": [
+    "NABARD",
+    "Central Government",
+    "State Government",
+    "Sponsor Bank"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "NABARD oversees RRBs: it supervises and inspects them and gives them refinance, so the exam key names NABARD. Now (FY 2025-26): strictly, RBI is the regulator of RRBs under the Banking Regulation Act, and NABARD is the supervising and inspecting body.",
+   "pid": null
+  },
+  {
+   "n": 46,
+   "label": "Dec 2014 · Paper II",
+   "q": "Which of the following is not ensured to the consumer in the globalization?",
+   "o": [
+    "Lower prices",
+    "Better selection",
+    "Clear origin of goods and services",
+    "Improved services"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Globalisation brings competition, so prices fall and choice and service improve. But with global supply chains, consumers often can't tell where a product or its parts really come from.",
+   "pid": null
+  },
+  {
+   "n": 47,
+   "label": "Dec 2014 · Paper II",
+   "q": "In international trade which of the following is a non-tariff trade barrier?",
+   "o": [
+    "Quotas",
+    "Import bans",
+    "Export controls",
+    "Anti dumping laws"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "An import ban (embargo) is a non-tariff barrier: it blocks trade without any duty. Note: quotas and export controls are also classic non-tariff barriers, so the question is loosely framed; the printed key says (B).",
+   "pid": null
+  },
+  {
+   "n": 48,
+   "label": "Dec 2014 · Paper II",
+   "q": "Match List-I with List-II (Balance of Payments):\nList I: (a) Current Account | (b) Capital Account | (c) Unilateral Payments | (d) Official Settlement Account\nList II: (i) Official Capital | (ii) Reserves from foreign countries | (iii) Reparations | (iv) Visible Exports and Imports",
+   "o": [
+    "a–i, b–iii, c–ii, d–iv",
+    "a–iv, b–i, c–ii, d–iii",
+    "a–iv, b–i, c–iii, d–ii",
+    "a–iii, b–ii, c–i, d–iv"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "The current account records visible trade (a–iv), and official capital flows go in the capital account (b–i). War reparations are one-way (unilateral) transfers (c–iii). The official settlement account shows changes in reserves (d–ii).",
+   "pid": null
+  },
+  {
+   "n": 49,
+   "label": "Dec 2014 · Paper II",
+   "q": "Match List-I (Scheme) with List-II (Description):\nList I: (a) Vishesh Krishi Upaj Yojana | (b) EPCG | (c) DFRC | (d) DEPB\nList II: (i) Scheme intended to reduce difficulties of exporters | (ii) Duty Entitlement Pass Book | (iii) To boost exports of fruits, vegetables, flowers, minor forest produce etc. | (iv) Relating to import of duty free fuel",
+   "o": [
+    "a–iv, b–i, c–ii, d–iii",
+    "a–iv, b–iii, c–i, d–ii",
+    "a–iii, b–iv, c–ii, d–i",
+    "a–iii, b–i, c–iv, d–ii"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "Two anchors decide it. VKUY boosted farm, horticulture and forest-produce exports (a–iii), and DEPB is literally the Duty Entitlement Pass Book (d–ii). Only code (D) has both, giving EPCG–i and DFRC–iv. Now (FY 2025-26): VKUY, DFRC and DEPB have been discontinued; EPCG (zero-duty import of capital goods against an export obligation) still exists.",
+   "pid": null
+  },
+  {
+   "n": 50,
+   "label": "Dec 2014 · Paper II",
+   "q": "Which of the following is not the agency of World Bank?",
+   "o": [
+    "MIGA",
+    "ICSID",
+    "ADB",
+    "IDA"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "The World Bank Group has five bodies: IBRD, IDA, IFC, MIGA and ICSID. The Asian Development Bank is a separate regional bank based in Manila.",
+   "pid": null
+  },
+  {
+   "n": 101,
+   "label": "Dec 2014 · Paper III",
+   "q": "Match List-I (International Economic Group) with List-II (Year of Establishment):\nList I: (a) European Union (EU) | (b) European Free Trade Association (EFTA) | (c) Caribbean Community (CARICOM) | (d) South Asian Association for Regional Cooperation (SAARC)\nList II: (i) 1973 | (ii) 1992 | (iii) 1985 | (iv) 1960",
+   "o": [
+    "a–ii, b–iv, c–iii, d–i",
+    "a–ii, b–iv, c–i, d–iii",
+    "a–iv, b–ii, c–i, d–iii",
+    "a–iii, b–i, c–ii, d–iv"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "EU: Maastricht Treaty 1992 (a–ii). EFTA: 1960 (b–iv). CARICOM: 1973 (c–i). SAARC: 1985 (d–iii).",
+   "pid": null
+  },
+  {
+   "n": 102,
+   "label": "Dec 2014 · Paper III",
+   "q": "The important objectives of WTO are:\n(i) To improve the quality of technology in the member countries.\n(ii) To improve the standard of living of people in the member countries.\n(iii) To ensure full employment and broad increase in effective demand.\n(iv) To enlarge production and trade of goods.\n(v) To increase trade of services",
+   "o": [
+    "(i), (ii), (iii) and (iv)",
+    "(ii), (iii), (iv) and (v)",
+    "(i), (ii), (iii) and (v)",
+    "(i), (iii), (iv) and (v)"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "The WTO Agreement's preamble lists higher living standards, full employment, growth in real income and effective demand, and expansion of production and trade in goods and services. Improving technology quality is not one of its stated objectives.",
+   "pid": null
+  },
+  {
+   "n": 103,
+   "label": "Dec 2014 · Paper III",
+   "q": "Assertion (A): The industrial growth in India has been hampered by the burden of many controls and regulations.\nReason (R): The New Industrial Policy seeks to liberate the industry from the shackles of Licensing System.",
+   "o": [
+    "Assertion (A) is correct, but Reason (R) is not correct.",
+    "Assertion (A) is correct and Reason (R) is right explanation of (A).",
+    "Both Assertion (A) and Reason (R) are correct.",
+    "Both Assertion (A) and Reason (R) are incorrect."
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "The printed key treats only A as correct. A is the standard criticism of the licence-permit raj. Note: R describes the 1991 policy accurately too (it abolished licensing for most industries), so (C) looks more defensible, but the printed key says (A).",
+   "pid": null
+  },
+  {
+   "n": 104,
+   "label": "Dec 2014 · Paper III",
+   "q": "Internal environment of a business includes:\n(i) Business ethics and moral standards\n(ii) Business and managerial policies\n(iii) Prospects of business development\n(iv) Government rules and regulations\n(v) Industrial relations",
+   "o": [
+    "(i), (ii), (iv) and (v)",
+    "(ii), (iii), (iv) and (v)",
+    "(i), (ii), (iii) and (iv)",
+    "(i), (ii), (iii) and (v)"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "Ethics, policies, growth prospects and industrial relations all sit inside the firm and are largely under its control. Government rules and regulations are part of the external (macro) environment.",
+   "pid": null
+  },
+  {
+   "n": 105,
+   "label": "Dec 2014 · Paper III",
+   "q": "Identify the incorrect combination (Finance Commission – Constituted – Report Submitted – Chairman):",
+   "o": [
+    "1st – 1951 – 1953 – K.C. Neogi",
+    "7th – 1977 – 1978 – J.M. Shelat",
+    "11th – 1998 – 2000 – N.K.P. Salve",
+    "13th – 2007 – 2009 – V.L. Kelkar"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "The 11th Finance Commission was chaired by Prof. A.M. Khusro. N.K.P. Salve chaired the 9th. The other rows are correct.",
+   "pid": null
+  },
+  {
+   "n": 106,
+   "label": "Dec 2014 · Paper III",
+   "q": "A flexible budget requires careful study and classification of expenses into",
+   "o": [
+    "Product expenses and period expenses",
+    "Past and current expenses",
+    "Administrative, selling and factory expenses",
+    "Fixed, semi-variable and variable expenses"
+   ],
+   "a": 3,
+   "u": 2,
+   "e": "A flexible budget shows costs at different activity levels, so costs must be split by behaviour into fixed, semi-variable and variable. Only then can they be flexed to the actual output.",
+   "pid": null
+  },
+  {
+   "n": 107,
+   "label": "Dec 2014 · Paper III",
+   "q": "Responsibility accounting aims at collecting and reporting costing information",
+   "o": [
+    "Department-wise",
+    "Cost centre-wise",
+    "Function-wise",
+    "Product-wise"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "Responsibility accounting collects and reports costs by responsibility centre (cost, profit or investment centre). Each manager then answers for the costs they control.",
+   "pid": null
+  },
+  {
+   "n": 108,
+   "label": "Dec 2014 · Paper III",
+   "q": "Return on Investment (RoI) is computed as",
+   "o": [
+    "Net Profit Ratio × Capital Turnover Ratio",
+    "Operating Net Profit Ratio × Shareholders Fund",
+    "Net Profit / Sales",
+    "Cost of Sales / Capital Employed"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "This is the DuPont breakdown: ROI = (Profit/Sales) × (Sales/Capital employed), which is the net profit ratio × the capital turnover ratio.",
+   "pid": null
+  },
+  {
+   "n": 109,
+   "label": "Dec 2014 · Paper III",
+   "q": "Margin of Safety is calculated by using",
+   "o": [
+    "Profit / P/V Ratio",
+    "Fixed Cost / Contribution",
+    "Break Even Sales / Sales",
+    "Profit / Sales"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "Margin of safety = Actual sales − BEP sales = Profit ÷ P/V ratio. Fixed cost ÷ P/V ratio gives BEP sales instead.",
+   "pid": null
+  },
+  {
+   "n": 110,
+   "label": "Dec 2014 · Paper III",
+   "q": "Pre-acquisition profit in subsidiary company is considered as",
+   "o": [
+    "Revenue profit",
+    "Capital profit",
+    "Goodwill",
+    "Minority interest"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "Profits a subsidiary earned before the holding company bought its shares are already built into the price paid. So the holding company's share of them is capital profit, adjusted against the cost of control (goodwill or capital reserve).",
+   "pid": null
+  },
+  {
+   "n": 111,
+   "label": "Dec 2014 · Paper III",
+   "q": "Assertion (A): The financial statements prepared on historical cost basis result into an erosion of capital in the long run.\nReason (R): Maintaining the books of accounts as per Current Purchasing Power Technique only may contain the inflationary pressure.",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct explanation of (A).",
+    "Both (A) and (R) are true, but (R) is not the correct explanation of (A).",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is true."
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "In inflation, historical-cost accounts overstate profit (for example, depreciation on old costs is too low), so distributing those profits erodes real capital. CPP accounting is a remedy for that. But R states a remedy, not the cause of A, so both are true without R explaining A.",
+   "pid": null
+  },
+  {
+   "n": 112,
+   "label": "Dec 2014 · Paper III",
+   "q": "Secondary market intermediaries for corporate securities in India are\nI. Investors\nII. Jobbers\nIII. Brokers and sub-brokers\nIV. Portfolio consultants",
+   "o": [
+    "I, II and III only",
+    "II, III and IV only",
+    "II and III only",
+    "III and IV only"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Intermediaries stand between buyers and sellers: jobbers, brokers and sub-brokers, and portfolio consultants or managers. Investors are the principals themselves, not intermediaries.",
+   "pid": null
+  },
+  {
+   "n": 113,
+   "label": "Dec 2014 · Paper III",
+   "q": "The type of lease requiring an agreement between the financier and lessor is known as",
+   "o": [
+    "Financial lease",
+    "Sale and lease back",
+    "Leveraged lease",
+    "Operating lease"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "A leveraged lease has three parties. The lessor puts in part of the asset's cost and borrows the rest from a financier (lender), so there is a separate agreement between the lessor and the financier.",
+   "pid": null
+  },
+  {
+   "n": 114,
+   "label": "Dec 2014 · Paper III",
+   "q": "Match List-I (Stock exchange) with List-II (Year of establishment):\nList I: (a) National Stock Exchange (NSE) | (b) MCX Stock Exchange (MCX-SX) | (c) Bombay Stock Exchange (BSE) | (d) Inter-connected Stock Exchange of India (ISEI)\nList II: (i) 1875 | (ii) 1992 | (iii) 2000 | (iv) 2008",
+   "o": [
+    "a–ii, b–iv, c–i, d–iii",
+    "a–ii, b–iii, c–iv, d–i",
+    "a–i, b–iii, c–ii, d–iv",
+    "a–iii, b–ii, c–iv, d–i"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "BSE is Asia's oldest exchange (1875, c–i). NSE was incorporated in 1992 (a–ii) and MCX-SX began in 2008 (b–iv), which leaves ISE at 2000 (d–iii). Now: MCX-SX was later renamed the Metropolitan Stock Exchange of India.",
+   "pid": null
+  },
+  {
+   "n": 115,
+   "label": "Dec 2014 · Paper III",
+   "q": "Monopolists prefer to sell the products in the markets with",
+   "o": [
+    "Elastic demand",
+    "Unitary elastic demand",
+    "Inelastic demand",
+    "Absence of elasticity of demand"
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "A profit-maximising monopolist sets MR = MC, and MC is positive, so MR must be positive. MR = P(1 − 1/e) is positive only when e > 1. So the monopolist always operates where demand is elastic and never on the inelastic part.",
+   "pid": null
+  },
+  {
+   "n": 116,
+   "label": "Dec 2014 · Paper III",
+   "q": "Assertion (A): In long run under Perfect Competition all firms invariably get only normal profit.\nReason (R): All firms incur minimum average cost and incur no selling cost due to absence of product differentiation.",
+   "o": [
+    "Assertion (A) and Reason (R) both are correct.",
+    "Assertion (A) is correct, but Reason (R) is incorrect.",
+    "Assertion (A) is incorrect, but Reason (R) is correct.",
+    "Assertion (A) and Reason (R) both are incorrect."
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "R is true: in long-run equilibrium firms produce at minimum LAC, and with a homogeneous product there is no selling cost. The key rejects A because of 'invariably': firms with superior (scarce) factors can earn rents above normal profit. Note: most textbooks state that all firms earn only normal profit in the long run, so (A) is also often expected; the printed key says (C).",
+   "pid": null
+  },
+  {
+   "n": 117,
+   "label": "Dec 2014 · Paper III",
+   "q": "Assertion (A): Differential pricing structure is designed to accommodate the various categories of buyers.\nReason (R): It aims at increasing sales and revenues and driving the competitors out from the market.",
+   "o": [
+    "Assertion (A) and Reasoning (R) both are correct.",
+    "Assertion (A) is correct, but Reasoning (R) is incorrect.",
+    "Assertion (A) is incorrect, but Reasoning (R) is correct.",
+    "Assertion (A) and Reasoning (R) both are incorrect."
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "Differential pricing charges different buyer groups different prices to match their willingness to pay, which raises revenue. Pushing competitors out of the market is predatory pricing, not its aim, so R is wrong.",
+   "pid": null
+  },
+  {
+   "n": 118,
+   "label": "Dec 2014 · Paper III",
+   "q": "Cost-plus pricing is considered appropriate for:\nI. Product Tailoring\nII. Public Utility Pricing\nIII. Refusal Pricing\nIV. Monopoly Pricing",
+   "o": [
+    "I and II only",
+    "I, II and III only",
+    "II, III and IV only",
+    "III and IV only"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "Joel Dean lists the uses of cost-plus pricing as product tailoring (designing a product to fit a price), regulated public-utility pricing ('fair return' on cost) and refusal pricing (a floor below which an order is refused). A monopolist prices by demand (MR = MC), not cost-plus.",
+   "pid": null
+  },
+  {
+   "n": 119,
+   "label": "Dec 2014 · Paper III",
+   "q": "For promoting sales advertising endeavours may be made as per\nI. Competitive parity\nII. Objective and task\nIII. Tied sales\nIV. All-one-can-Afford",
+   "o": [
+    "I and II only",
+    "II, III and IV only",
+    "I, II and IV only",
+    "III and IV only"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "The standard ways to set an advertising budget are affordable, percentage of sales, competitive parity, and objective-and-task. Tied sales is a selling practice (buy X to get Y), not an advertising budget method.",
+   "pid": null
+  },
+  {
+   "n": 120,
+   "label": "Dec 2014 · Paper III",
+   "q": "In the hypothesis testing procedure a researcher may commit type II error in which of the following conditions?",
+   "o": [
+    "When the true null hypothesis is rejected.",
+    "When the alternative hypothesis is accepted.",
+    "When the false null hypothesis is accepted.",
+    "When the true null hypothesis is accepted."
+   ],
+   "a": 2,
+   "u": 5,
+   "e": "A Type II error (β) means accepting (failing to reject) a null hypothesis that is actually false. Rejecting a true null is a Type I error (α).",
+   "pid": null
+  },
+  {
+   "n": 121,
+   "label": "Dec 2014 · Paper III",
+   "q": "Which one of the following tenets is not correct in the context of Central Limit Theorem?",
+   "o": [
+    "If a population from which a sample is drawn is normally distributed the sampling distribution of mean (SDM) will be normal for all sample sizes.",
+    "The mean of the SDM is the population mean.",
+    "If the population is not normal from which the sample is drawn, the SDM is not normal for any sample size.",
+    "If the population is not normal from which a sample is drawn, the SDM approaches normality as the sample size increases."
+   ],
+   "a": 2,
+   "u": 5,
+   "e": "The CLT says that even for a non-normal population, the sampling distribution of the mean approaches normal as n grows (usually n ≥ 30). So C contradicts the theorem; D states it correctly.",
+   "pid": null
+  },
+  {
+   "n": 122,
+   "label": "Dec 2014 · Paper III",
+   "q": "Which one of the following is not an example of tax evasion?",
+   "o": [
+    "Submitting misleading documents.",
+    "Not maintaining proper accounts of income earned.",
+    "Suppression of facts.",
+    "Interpreting the tax law in ones own way to minimise tax liability."
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "Evasion is illegal: false documents, hidden income, suppressed facts. Using one's own reading of the law to cut tax is avoidance or planning, which is legal (subject to GAAR if it is an impermissible arrangement).",
+   "pid": null
+  },
+  {
+   "n": 123,
+   "label": "Dec 2014 · Paper III",
+   "q": "Which one of the following is not the purpose of performance-monitoring research?",
+   "o": [
+    "To provide feedback for evaluation and control.",
+    "To indicate things that are not going as planned.",
+    "To help the organisation to plan various activities.",
+    "It is required to explain why something went wrong."
+   ],
+   "a": 2,
+   "u": 5,
+   "e": "Performance-monitoring research tracks results after a plan is put into action. It gives feedback for control, flags deviations and helps explain them. Planning activities belongs to an earlier stage, not to monitoring.",
+   "pid": null
+  },
+  {
+   "n": 124,
+   "label": "Dec 2014 · Paper III",
+   "q": "The transformation of raw data into a form that will make them easy to understand and interpret, rearranging and manipulating data to generate information is called",
+   "o": [
+    "Descriptive research",
+    "Descriptive analysis",
+    "Causal research",
+    "Exploratory research"
+   ],
+   "a": 1,
+   "u": 5,
+   "e": "Descriptive analysis summarises and rearranges raw data (tables, averages, percentages) into understandable information. The other options are types of research design, not analysis.",
+   "pid": null
+  },
+  {
+   "n": 125,
+   "label": "Dec 2014 · Paper III",
+   "q": "Assertion (A): The span of management at the upper level is generally narrow while at the lower level span is wide.\nReason (R): The task allocated to subordinates at the lower level of management are more specific and precise and thus making supervision easy and simple.",
+   "o": [
+    "(A) is correct, but (R) is wrong.",
+    "(A) is wrong, but (R) is correct.",
+    "Both (A) and (R) are correct.",
+    "Both (A) and (R) are wrong."
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "Top managers handle complex, non-routine work, so their span is narrow. Supervisors oversee routine, well-defined tasks, so their span can be wide. Both statements are true, and R is the reason for A.",
+   "pid": null
+  },
+  {
+   "n": 126,
+   "label": "Dec 2014 · Paper III",
+   "q": "Match List-I (Purpose) with List-II (Taylor's functional foreman):\nList I: (a) To check the quality of work | (b) To see that work is completed in time | (c) To check absenteeism of workers | (d) To issue instructions regarding methods of work\nList II: (i) Speed boss | (ii) Inspector | (iii) Instruction card clerk | (iv) Shop disciplinarian",
+   "o": [
+    "a–iii, b–ii, c–i, d–iv",
+    "a–ii, b–i, c–iv, d–iii",
+    "a–ii, b–i, c–iii, d–iv",
+    "a–iv, b–iii, c–i, d–ii"
+   ],
+   "a": 1,
+   "u": 6,
+   "e": "Under Taylor's functional foremanship, the inspector checks quality (a–ii) and the speed boss keeps work on time (b–i). The shop disciplinarian deals with absence and discipline (c–iv), and the instruction card clerk issues method instructions (d–iii).",
+   "pid": null
+  },
+  {
+   "n": 127,
+   "label": "Dec 2014 · Paper III",
+   "q": "F.W. Taylor called \"The Military type of Foreman\" to",
+   "o": [
+    "Unity of Command",
+    "Span of Control",
+    "Delegated Legislature",
+    "Department"
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Taylor described the traditional single-boss 'military' foreman system, where each worker takes orders from one foreman. That is unity of command, which his functional foremanship replaced with eight specialist bosses.",
+   "pid": null
+  },
+  {
+   "n": 128,
+   "label": "Dec 2014 · Paper III",
+   "q": "Match List-I with List-II:\nList I: (a) Commentry-Fourchambault | (b) Midvale Steel Works | (c) Chorlton Twist Company | (d) Crédit Mobilier\nList II: (i) F.W. Taylor | (ii) Claude Henri Saint-Simon | (iii) Henri Fayol | (iv) Robert Owen",
+   "o": [
+    "a–iii, b–ii, c–iv, d–i",
+    "a–i, b–ii, c–iii, d–iv",
+    "a–iii, b–i, c–ii, d–iv",
+    "a–iii, b–i, c–iv, d–ii"
+   ],
+   "a": 3,
+   "u": 6,
+   "e": "Fayol ran the Commentry-Fourchambault mining company (a–iii), and Taylor did his experiments at Midvale Steel (b–i). Robert Owen managed the Chorlton Twist Company mills (c–iv). Crédit Mobilier was a Saint-Simonian bank (d–ii).",
+   "pid": null
+  },
+  {
+   "n": 129,
+   "label": "Dec 2014 · Paper III",
+   "q": "Assertion (A): The risk condition exists when decision makers have absolutely no idea of what the results of an implemented alternative would be.\nReason (R): When operating under complete uncertainty condition, decision makers usually find that sound decisions are a matter of chance.",
+   "o": [
+    "Both (A) and (R) are correct.",
+    "Both (A) and (R) are wrong.",
+    "(A) is correct, but (R) is wrong.",
+    "(A) is wrong, but (R) is correct."
+   ],
+   "a": 3,
+   "u": 6,
+   "e": "Under risk, the decision maker knows the possible outcomes and their probabilities. 'Absolutely no idea' describes uncertainty, so A is wrong. R correctly says that under full uncertainty a good outcome is largely chance.",
+   "pid": null
+  },
+  {
+   "n": 130,
+   "label": "Dec 2014 · Paper III",
+   "q": "Assertion (A): In product concept, focus is on innovating and improving products.\nReason (R): In selling concept, consumers are persuaded to buy products.",
+   "o": [
+    "Both (A) and (R) are true.",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is true.",
+    "Both (A) and (R) are false."
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "The product concept assumes consumers want the best quality and features, so firms focus on improving products. The selling concept assumes consumers must be pushed through aggressive selling. Both statements are true.",
+   "pid": null
+  },
+  {
+   "n": 131,
+   "label": "Dec 2014 · Paper III",
+   "q": "Which of the following is not a method of segmenting a market?",
+   "o": [
+    "Behavioural segmentation",
+    "Psychographic segmentation",
+    "Benefits segmentation",
+    "Customer segmentation"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "Behavioural, psychographic and benefit segmentation are bases for dividing a market. 'Customer segmentation' is just another name for segmentation itself, not a method or base.",
+   "pid": null
+  },
+  {
+   "n": 132,
+   "label": "Dec 2014 · Paper III",
+   "q": "Consumer attitudes and beliefs about diet, health and nutrition are influenced by",
+   "o": [
+    "Economic environment",
+    "Cultural environment",
+    "Social environment",
+    "Natural environment"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "Beliefs about food, health and diet come from culture: shared values, customs and traditions. Examples are vegetarianism, fasting habits and health trends.",
+   "pid": null
+  },
+  {
+   "n": 133,
+   "label": "Dec 2014 · Paper III",
+   "q": "Select the phases of Product Life Cycle:\n1. Initiation\n2. Decline\n3. Boom\n4. Introduction\n5. Maturity\n6. Growth",
+   "o": [
+    "1, 3, 5, 6",
+    "1, 2, 3, 4",
+    "4, 6, 5, 2",
+    "2, 3, 5, 6"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "The PLC stages are introduction, growth, maturity and decline (4, 6, 5, 2). 'Initiation' and 'boom' are not PLC stages.",
+   "pid": null
+  },
+  {
+   "n": 134,
+   "label": "Dec 2014 · Paper III",
+   "q": "Which of the following is not a product-mix strategy?",
+   "o": [
+    "Trading up",
+    "Alteration",
+    "Simplification",
+    "Value addition"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "Product-mix strategies include expansion, contraction or simplification, alteration of existing products, and trading up or down. Value addition is a general goal, not a named product-mix strategy.",
+   "pid": null
+  },
+  {
+   "n": 135,
+   "label": "Dec 2014 · Paper III",
+   "q": "\"Relationship\" in marketing means",
+   "o": [
+    "Relation between buyer and seller",
+    "Relation between sales person",
+    "Relation between company and consumers",
+    "All of the above"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "Relationship marketing means building long-term, profitable relationships between the company and its customers, so they stay loyal and keep buying.",
+   "pid": null
+  },
+  {
+   "n": 136,
+   "label": "Dec 2014 · Paper III",
+   "q": "Match List-I (Company) with List-II (Brand):\nList I: (a) HUL | (b) ITC | (c) Nestle | (d) Cadbury\nList II: (i) Cerelac | (ii) Eclairs | (iii) Vivel | (iv) Sunsilk",
+   "o": [
+    "a–iv, b–iii, c–i, d–ii",
+    "a–i, b–ii, c–iii, d–iv",
+    "a–iv, b–ii, c–iii, d–i",
+    "a–iv, b–iii, c–ii, d–i"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "Sunsilk is HUL's (a–iv), Vivel is ITC's soap brand (b–iii), Cerelac is Nestlé's baby food (c–i) and Eclairs is Cadbury's (d–ii).",
+   "pid": null
+  },
+  {
+   "n": 137,
+   "label": "Dec 2014 · Paper III",
+   "q": "The following are the steps in designing the market driven distribution:\n1. Know what customers want\n2. Determine the costs\n3. Review assumptions\n4. Decide on the outlet\n5. Compare alternatives\n6. Implement changes\nSelect the right sequence:",
+   "o": [
+    "1, 4, 2, 5, 3, 6",
+    "1, 2, 3, 5, 4, 6",
+    "1, 3, 4, 5, 2, 6",
+    "2, 3, 4, 5, 6, 1"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "A market-driven channel starts from what customers want (1). Then decide the outlets that can serve them (4), cost each option (2), compare the alternatives (5), review your assumptions (3) and finally implement (6).",
+   "pid": null
+  },
+  {
+   "n": 138,
+   "label": "Dec 2014 · Paper III",
+   "q": "Which of the following are consumption values that customers look for in any product or service in a society?\n1. Functional value\n2. Social value\n3. Money value\n4. Emotional value\n5. Maximum value",
+   "o": [
+    "1, 2, 3, 5",
+    "1, 3, 4, 5",
+    "5, 4, 3, 2, 1",
+    "1, 2 and 4"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "Sheth, Newman and Gross list five consumption values: functional, social, emotional, epistemic and conditional. Of the items given, only functional, social and emotional fit. 'Money value' and 'maximum value' are not in the model.",
+   "pid": null
+  },
+  {
+   "n": 139,
+   "label": "Dec 2014 · Paper III",
+   "q": "Franchising is a practice of:",
+   "o": [
+    "Leasing for a prescribed period of time, the right to use firm's successful business model and brand.",
+    "Selling out a successful business model and brand.",
+    "Hiring a firm's successful business model and brand.",
+    "None of the above."
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "In franchising, the franchisor grants (in effect leases) the right to use its brand, format and know-how for a set period, in return for fees or royalties. Ownership of the brand is not sold.",
+   "pid": null
+  },
+  {
+   "n": 140,
+   "label": "Dec 2014 · Paper III",
+   "q": "Underwriters of the security issues are required to",
+   "o": [
+    "Purchase the securities underwritten",
+    "Work as agent of the company for marketing the securities",
+    "Manage the issues of the securities",
+    "Take up securities not subscribed by investors"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "Underwriting is a guarantee: if the public doesn't fully subscribe the issue, the underwriter must take up the unsubscribed portion. It does not buy the whole issue outright, and managing the issue is the lead manager's job.",
+   "pid": null
+  },
+  {
+   "n": 141,
+   "label": "Dec 2014 · Paper III",
+   "q": "The optimum capital structure of a company is planned as per considerations of\nI. Profitability\nII. Solvency\nIII. Marketability of shares\nIV. Control",
+   "o": [
+    "I, II and IV only",
+    "II, III and IV only",
+    "I and II only",
+    "III and IV only"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "The key treats solvency (risk), marketability of securities and control as the planning considerations. Note: most texts also list profitability (and flexibility) as a core factor in capital structure, so (A) is arguably better; the printed key says (B).",
+   "pid": null
+  },
+  {
+   "n": 142,
+   "label": "Dec 2014 · Paper III",
+   "q": "Assertion (A): Investors in capital market seem to be inclined for fixed income securities.\nReason (R): Debt instruments now have active secondary market.",
+   "o": [
+    "Assertion (A) and Reason (R) both are correct and (R) is correct explanation of (A).",
+    "Assertion (A) and Reason (R) both are correct, but (R) is not correct explanation of (A).",
+    "Assertion (A) is correct, but Reason (R) is incorrect.",
+    "Assertion (A) is not correct, but Reason (R) is correct."
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Risk-averse Indian investors do favour fixed-income instruments. But India's corporate debt market has a thin, inactive secondary market, so R is false.",
+   "pid": null
+  },
+  {
+   "n": 143,
+   "label": "Dec 2014 · Paper III",
+   "q": "Insufficient working capital in any enterprise may also result into\nI. Failure to adapt to changes\nII. Overcapitalisation\nIII. Reduced availability of trade and cash discounts\nIV. Reduced volume of production and sales",
+   "o": [
+    "I, II and III only",
+    "I, III and IV only",
+    "II and III only",
+    "I and IV only"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Too little working capital means the firm can't respond to opportunities, misses cash discounts and cuts production and sales. Overcapitalisation is linked to excess or idle funds, not a shortage.",
+   "pid": null
+  },
+  {
+   "n": 144,
+   "label": "Dec 2014 · Paper III",
+   "q": "Assertion (A): Arbitrage keeps the cost of capital constant despite change in the capital structure.\nReason (R): It ensures compensating inverse change in cost of equity capital with a change in the cost of debt capital.",
+   "o": [
+    "Assertion (A) and Reason (R) both are correct and (R) is correct explanation of (A).",
+    "Assertion (A) and Reason (R) are correct, but (R) is not correct explanation of (A).",
+    "Assertion (A) is correct, but Reason (R) is incorrect.",
+    "Assertion (A) is not correct, but Reason (R) is correct."
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "In the MM (no-tax) model, investors' arbitrage between levered and unlevered firms keeps the overall cost of capital constant. It does this because the gain from cheaper debt is exactly offset by a rise in the cost of equity. So R explains A.",
+   "pid": null
+  },
+  {
+   "n": 145,
+   "label": "Dec 2014 · Paper III",
+   "q": "Assertion (A): High morale and high productivity go hand-in-hand.\nReason (R): Workers do not have their own ways for relief from fatigue and monotony.",
+   "o": [
+    "Both (A) and (R) are true.",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is true.",
+    "Both (A) and (R) are false."
+   ],
+   "a": 3,
+   "u": 6,
+   "e": "Research (for example, Likert) shows morale and productivity need not move together: a contented group can have low output, and pressure can raise output while morale falls. Workers do find their own relief from fatigue (rest pauses, chatting, informal groups), so R is false too.",
+   "pid": null
+  },
+  {
+   "n": 146,
+   "label": "Dec 2014 · Paper III",
+   "q": "Relationship at work is the source of",
+   "o": [
+    "Status anxiety",
+    "Managerial stress",
+    "Legitimate power",
+    "Expert power"
+   ],
+   "a": 1,
+   "u": 6,
+   "e": "Poor relationships with bosses, peers and subordinates are a major organisational source of stress for managers. Legitimate and expert power come from position and knowledge, not from relationships.",
+   "pid": null
+  },
+  {
+   "n": 147,
+   "label": "Dec 2014 · Paper III",
+   "q": "Match List-I with List-II:\nList I: (a) Grievances | (b) Impact of technology | (c) Adjustment to technology | (d) Morale improvement\nList II: (i) Profit sharing | (ii) Effective planning | (iii) Index of low morale | (iv) Changes in occupation",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–iv, b–iii, c–ii, d–i",
+    "a–iii, b–ii, c–iv, d–i",
+    "a–iii, b–iv, c–ii, d–i"
+   ],
+   "a": 3,
+   "u": 6,
+   "e": "Frequent grievances signal low morale (a–iii), and new technology changes the occupation structure (b–iv). Adjusting to technology needs effective planning (c–ii), and profit sharing is a way to improve morale (d–i).",
+   "pid": null
+  },
+  {
+   "n": 148,
+   "label": "Dec 2014 · Paper III",
+   "q": "Assertion (A): Functional conflict is a type of institutionalised conflict.\nReason (R): Politics is a kind of emergent conflict.",
+   "o": [
+    "Both (A) and (R) are true.",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is true.",
+    "Both (A) and (R) are false."
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Functional (line-staff, departmental) conflict is built into the formal structure, so it is institutionalised. Organisational politics arises informally from personal and group interests, so it is emergent. Both are true.",
+   "pid": null
+  },
+  {
+   "n": 149,
+   "label": "Dec 2014 · Paper III",
+   "q": "Formal conflict is a kind of",
+   "o": [
+    "Goal Conflict",
+    "Organisational Conflict",
+    "Role Conflict",
+    "Emergent Conflict"
+   ],
+   "a": 1,
+   "u": 6,
+   "e": "Formal (institutionalised) conflict comes from the organisation's own structure, such as departments, hierarchy and line-staff relations. That makes it organisational conflict, the opposite of informal, emergent conflict.",
+   "pid": null
+  },
+  {
+   "n": 150,
+   "label": "Dec 2014 · Paper III",
+   "q": "One of the objectives of organisational change is",
+   "o": [
+    "Increased motivation",
+    "Greater innovation",
+    "Solving inter-group problems",
+    "Changes in an organisation's level of adaptation to its environment"
+   ],
+   "a": 3,
+   "u": 6,
+   "e": "Planned organisational change has two broad aims: improving the organisation's ability to adapt to its environment, and changing employee behaviour. Motivation, innovation and solving group problems are means or by-products.",
+   "pid": null
+  },
+  {
+   "n": 151,
+   "label": "Dec 2014 · Paper III",
+   "q": "Assertion (A): Job design relates to the manner in which tasks are put together to form complete job.\nReason (R): The matrix organisation is a project organisation plus a functional organisation.",
+   "o": [
+    "Both (A) and (R) are true.",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is true.",
+    "Both (A) and (R) are false."
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Job design is how tasks are combined into a whole job, and a matrix structure lays project lines over functional departments. Both are true, though unrelated.",
+   "pid": null
+  },
+  {
+   "n": 152,
+   "label": "Dec 2014 · Paper III",
+   "q": "HRD as a total system includes the following major sub-systems:\n1. Performance Appraisal\n2. Career Planning\n3. Role Analysis\n4. ABC Analysis\n5. Rewards\nSelect the correct answer.",
+   "o": [
+    "1, 2, 3, 4",
+    "1, 2, 3, 5",
+    "2, 3, 4, 5",
+    "1, 3, 4, 5"
+   ],
+   "a": 1,
+   "u": 6,
+   "e": "Pareek and Rao's HRD system covers appraisal, career planning, role analysis, rewards, training and OD. ABC analysis is an inventory-control technique, not part of HRD.",
+   "pid": null
+  },
+  {
+   "n": 153,
+   "label": "Dec 2014 · Paper III",
+   "q": "Which of the following is not true about employee grievances?",
+   "o": [
+    "Grievance is a sign of employee's discontent with job or its nature.",
+    "Grievance provides a downward channel of communication.",
+    "Grievance arises only when an employee feels that injustice has been done to him.",
+    "Grievance can be real or imaginary."
+   ],
+   "a": 1,
+   "u": 6,
+   "e": "A grievance flows from the employee up to management, so it is an upward channel of communication, not a downward one. The other statements are standard features of grievances.",
+   "pid": null
+  },
+  {
+   "n": 154,
+   "label": "Dec 2014 · Paper III",
+   "q": "Which of the following is not a component of Job Analysis?",
+   "o": [
+    "Job Description",
+    "Role Analysis",
+    "Job Summary",
+    "Job Specification"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "Job analysis produces the job description (what the job involves) and the job specification (what the person needs). A job summary is just one section inside the job description, not a separate output.",
+   "pid": null
+  },
+  {
+   "n": 155,
+   "label": "Dec 2014 · Paper III",
+   "q": "As per the Master Circular on \"Prudential Norms on Capital Adequacy – Basel I Framework\", elements of Tier I capital include:\n(i) Authorised Capital (Ordinary shares), statutory reserves, all other free reserves (disclosed), if any.\n(ii) Paid-up capital (Preference shares).\n(iii) Perpetual Non-Cumulative Preference Shares (PNCPS).\n(iv) Innovative Perpetual Debt Instruments (IPDI).",
+   "o": [
+    "(i) and (ii) only",
+    "(ii) and (iii) only",
+    "(i) and (iii) only",
+    "(iii) and (iv) only"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "Tier I includes paid-up equity (not authorised capital), disclosed reserves, PNCPS and IPDI. Ordinary preference capital is not Tier I. Now (FY 2025-26): under Basel III, Tier 1 = Common Equity Tier 1 + Additional Tier 1, and PNCPS and perpetual debt (AT1 bonds) qualify as AT1.",
+   "pid": null
+  },
+  {
+   "n": 156,
+   "label": "Dec 2014 · Paper III",
+   "q": "What is true about the Basel Committee on Banking Supervision (BCBS)?\n(i) BCBS is an Indian National Committee of banking supervisory authority.\n(ii) BCBS was established by a group of 19 nationalized commercial banks.\n(iii) BCBS was established in 1996.\n(iv) It provides a forum for regular cooperation on banking supervisory matters.",
+   "o": [
+    "(i) and (ii) only",
+    "(ii) and (iii) only",
+    "(iii) and (iv) only",
+    "(iv) only"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "BCBS was set up in 1974 by the G-10 central bank governors and is housed at the BIS in Basel. It is an international forum for cooperation on banking supervision, so only (iv) is true.",
+   "pid": null
+  },
+  {
+   "n": 157,
+   "label": "Dec 2014 · Paper III",
+   "q": "Under the Cooperative Bank structure, the apex institution is",
+   "o": [
+    "National Cooperative Bank",
+    "State Cooperative Bank",
+    "District Cooperative Bank",
+    "IDBI Bank"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "The short-term rural cooperative credit structure has three tiers: the State Cooperative Bank at the apex (state level), District Central Cooperative Banks in the middle, and primary agricultural credit societies at the base.",
+   "pid": null
+  },
+  {
+   "n": 158,
+   "label": "Dec 2014 · Paper III",
+   "q": "What is SLR ratio of a bank?",
+   "o": [
+    "Ratio of total deposits against total investments.",
+    "Amount deposited by the bank with the Central Bank in the form of cash, gold and securities.",
+    "Amount that commercial banks are required to maintain before providing credit to customers.",
+    "Amount that commercial banks deposit with the foreign banks."
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "SLR is the share of net demand and time liabilities that a bank must keep in liquid assets (cash, gold, approved government securities) before it lends. Those assets are held by the bank itself, not deposited with RBI; reserves kept with RBI are the CRR. Now (FY 2025-26): SLR is 18% of NDTL.",
+   "pid": null
+  },
+  {
+   "n": 159,
+   "label": "Dec 2014 · Paper III",
+   "q": "Assertion (A): The USA remains the world's largest FDI recipient country.\nReason (R): The global economic crisis of 2009, causes a reduction of global FDI flows took place to USA.",
+   "o": [
+    "Both (A) and (R) are correct and (R) is the correct explanation of (A).",
+    "(A) is correct, but (R) is not correct.",
+    "Both (A) and (R) are incorrect.",
+    "Both (A) and (R) are correct, but (R) is not correct explanation of (A)."
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "UNCTAD's reports at the time showed the USA as the largest FDI recipient, and the 2008–09 crisis cut global FDI flows, including to the USA. The printed key treats R as explaining A. Note: a fall in flows doesn't really explain why the USA stays top, so (D) is arguably better; the printed key says (A).",
+   "pid": null
+  },
+  {
+   "n": 160,
+   "label": "Dec 2014 · Paper III",
+   "q": "As per the South Asia Free Trade Agreement, 1993 of SAARC, the member countries have to bring their duties down to",
+   "o": [
+    "25 percent by 2006",
+    "15 percent by 2006",
+    "10 percent by 2007",
+    "20 percent by 2007"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "Under SAFTA's trade liberalisation programme, members first had to cut tariffs to 20% within about two years (by 2007–08), then to 0–5% in later phases. Note: the 1993 agreement was actually SAPTA (preferential); SAFTA was signed in 2004 and came into force in 2006.",
+   "pid": null
+  },
+  {
+   "n": 161,
+   "label": "Dec 2014 · Paper III",
+   "q": "Which of the following is the correct combination about a Global Strategic Alliance (GSA)?\n(i) A GSA allows an MNE to enter into activities that might be too costly and risky to pursue on its own.\n(ii) A GSA does not allow a firm to enhance economies of scale.\n(iii) A GSA does not allow a firm to bypass entry barriers into a target foreign country.\n(iv) A GSA allows a firm to acquire partner knowledge.",
+   "o": [
+    "(i), (iv) are correct.",
+    "(i), (ii) are correct.",
+    "(i), (ii), (iii) and (iv) are correct.",
+    "(ii) and (iii) are correct."
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Strategic alliances share cost and risk, give access to the partner's knowledge, build economies of scale and help get past entry barriers. So (ii) and (iii) are false, and only (i) and (iv) are correct.",
+   "pid": null
+  },
+  {
+   "n": 162,
+   "label": "Dec 2014 · Paper III",
+   "q": "Which of the following are the outcomes of the Sixth Ministerial Conference of WTO held at Hong Kong in December 2005?\n(i) Resolve to complete the Doha Work Programme fully and to conclude negotiations in 2006.\n(ii) Amendments to TRIPS agreement reaffirmed to address public health concerns of developing countries.\n(iii) To continue export subsidies in agriculture upto 2018.\n(iv) Duty free, quota free market access for all LDC's products to all developed countries.",
+   "o": [
+    "(i), (ii) and (iv)",
+    "(i), (ii), (iii) and (iv)",
+    "(i) and (iii) only",
+    "(ii) and (iv) only"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Hong Kong 2005 aimed to finish Doha in 2006, reaffirmed the TRIPS public-health amendment and agreed duty-free, quota-free access for LDC exports (at least 97% of tariff lines). On farm export subsidies it agreed to eliminate them by 2013, not continue them to 2018, so (iii) is wrong.",
+   "pid": null
+  },
+  {
+   "n": 163,
+   "label": "Dec 2014 · Paper III",
+   "q": "Which of the following is not a function of Foreign Exchange Market?",
+   "o": [
+    "Stabilization function",
+    "Hedging function",
+    "Credit function",
+    "Transfer function"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "The forex market's three classic functions are transfer of purchasing power, credit for international trade and hedging against exchange risk. Stabilising the currency is the central bank's role, not a market function.",
+   "pid": null
+  },
+  {
+   "n": 164,
+   "label": "Dec 2014 · Paper III",
+   "q": "Assertion (A): The impact of depreciating Indian Rupee leads to less competition for Indian firms from imports.\nReason (R): The depreciating Indian Rupee results in downward pressure on inflation.",
+   "o": [
+    "Both (A) and (R) are correct.",
+    "(A) is false, but (R) is correct.",
+    "Both (A) and (R) are false.",
+    "(A) is true, but (R) is false."
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "A weaker rupee makes imports dearer, so domestic firms face less import competition (A true). But dearer imports, especially oil, push prices up, so depreciation adds upward pressure on inflation and R is false.",
+   "pid": null
+  },
+  {
+   "n": 165,
+   "label": "Dec 2014 · Paper III",
+   "q": "In which of the following Stock Exchanges the GDRs are listed?\n(i) London Stock Exchange\n(ii) New-York Stock Exchange\n(iii) Luxembourg Stock Exchange\n(iv) Bombay Stock Exchange\n(v) Singapore Stock Exchange\n(vi) Hong Kong Exchange",
+   "o": [
+    "(i), (ii) and (iii)",
+    "(i), (iv), (v) and (vi)",
+    "(iii), (iv), (v) and (vi)",
+    "(i), (iii), (v) and (vi)"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "GDRs are issued outside the issuer's home market and the USA, and are typically listed in London, Luxembourg, Singapore or Hong Kong. Instruments listed in New York are ADRs, and the BSE is the home market for the underlying shares.",
+   "pid": null
+  },
+  {
+   "n": 166,
+   "label": "Dec 2014 · Paper III",
+   "q": "Statement I: FIIs do not invest in unlisted entities. They participate only through stock exchanges.\nStatement II: FIIs cannot invest at the time of initial allotment.",
+   "o": [
+    "Statements I and II are correct.",
+    "Statement I is true and II is false.",
+    "Statement I is false and II is correct.",
+    "Statements I and II are false."
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "FIIs could invest in unlisted securities within limits and could subscribe in primary issues (IPOs and private placements), not just buy on exchanges. So both statements are false. Now (FY 2025-26): FIIs are covered by SEBI's Foreign Portfolio Investor (FPI) Regulations, 2019.",
+   "pid": null
+  },
+  {
+   "n": 167,
+   "label": "Dec 2014 · Paper III",
+   "q": "ADRs and GDRs are an excellent means of investment to invest in India for",
+   "o": [
+    "NRIs",
+    "Foreign nationals",
+    "Both (A) & (B)",
+    "None of the above"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "ADRs and GDRs let investors abroad, whether NRIs or foreign nationals, own Indian companies' shares in a foreign currency on a foreign exchange. That avoids direct registration in India.",
+   "pid": null
+  },
+  {
+   "n": 168,
+   "label": "Dec 2014 · Paper III",
+   "q": "Which of the following is not provided by EXIM Bank, for financing overseas investments?",
+   "o": [
+    "Term loans to Indian Companies upto 80% of their equity investment in overseas JV/WOS.",
+    "Term loans to Indian Companies towards upto 100% of loan extended by them to the overseas JV/WOS.",
+    "Term loan to overseas JV/WOS towards part financing.",
+    "Guarantee facility to the overseas JV/WOS for raising term loan/working capital"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "EXIM Bank's overseas investment finance covers term loans to Indian firms for part of their equity in an overseas JV or WOS, direct term loans to the JV or WOS, and guarantees. It does not fund 100% of a loan the Indian parent gives its overseas unit; such finance is only partial (up to 80%).",
+   "pid": null
+  },
+  {
+   "n": 169,
+   "label": "Dec 2014 · Paper III",
+   "q": "Under Section 271C of the Income Tax Act, 1961 the amount of penalty for failure to deduct tax at source is",
+   "o": [
+    "10% of tax which is otherwise deductible under Section 194C.",
+    "100% of tax which is otherwise deductible under Section 194C.",
+    "200% of tax which is otherwise deductible under Section 194C.",
+    "300% of tax which is otherwise deductible under Section 194C."
+   ],
+   "a": 1,
+   "u": 10,
+   "e": "Under Sec 271C, the penalty for failing to deduct (or pay) TDS equals the amount of tax that should have been deducted, i.e. 100%. Sec 194C is the TDS provision for contractor payments.",
+   "pid": null
+  },
+  {
+   "n": 170,
+   "label": "Dec 2014 · Paper III",
+   "q": "Match List-I (Section) with List-II (Maximum deduction, as in 2014):\nList I: (a) Section 80C | (b) Section 80D | (c) Section 80DDB | (d) Section 80TTA\nList II: (i) Rs. 10,000 | (ii) Rs. 40,000 | (iii) Rs. 1,00,000 | (iv) Rs. 15,000",
+   "o": [
+    "a–iii, b–i, c–iv, d–ii",
+    "a–iii, b–iv, c–ii, d–i",
+    "a–iv, b–iii, c–ii, d–i",
+    "a–ii, b–iii, c–i, d–iv"
+   ],
+   "a": 1,
+   "u": 10,
+   "e": "The limits as of 2014 were 80C ₹1,00,000 (a–iii), 80D ₹15,000 (b–iv), 80DDB ₹40,000 (c–ii) and 80TTA ₹10,000 (d–i). Now (FY 2025-26): 80C is ₹1,50,000; 80D is ₹25,000 (₹50,000 for senior citizens); 80DDB is ₹40,000 (₹1,00,000 for senior citizens); 80TTA is ₹10,000. These deductions are available only under the old regime, not the default new regime u/s 115BAC.",
+   "pid": null
+  },
+  {
+   "n": 171,
+   "label": "Dec 2014 · Paper III",
+   "q": "In which of the following cases, income of previous year is assessable in the previous year itself?",
+   "o": [
+    "A person in employment.",
+    "A person engaged in illegal business.",
+    "A person who is running charitable business.",
+    "A person leaving India permanently."
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "Normally a previous year's income is taxed in the next assessment year. Exceptions let it be taxed in the same year, and one of them is a person leaving India with no intention of returning (Sec 174). Others are shipping by non-residents, a discontinued business, and persons likely to transfer property to avoid tax.",
+   "pid": null
+  },
+  {
+   "n": 172,
+   "label": "Dec 2014 · Paper III",
+   "q": "Long term capital loss can be set off from which of the following?",
+   "o": [
+    "Short term capital gain only",
+    "Long term capital gain only",
+    "Income from business and profession",
+    "Capital gain head of income"
+   ],
+   "a": 1,
+   "u": 10,
+   "e": "Under Sec 70(3) and 74, a long-term capital loss can be set off only against long-term capital gains, in the same year or carried forward up to 8 years. A short-term capital loss, by contrast, can be set off against both STCG and LTCG.",
+   "pid": null
+  },
+  {
+   "n": 173,
+   "label": "Dec 2014 · Paper III",
+   "q": "In which of the following long term assets, cost indexation benefit is allowed?",
+   "o": [
+    "Debentures issued by a company",
+    "Self generated goodwill of a business",
+    "Bonus shares allotted on 1-4-2000",
+    "Jewellery"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "Indexation was denied for debentures and bonds (except capital-indexed bonds) and is meaningless for nil-cost assets like self-generated goodwill and post-2001 bonus shares. Jewellery got indexation. Now (FY 2025-26): indexation is removed for transfers on or after 23-07-2024, and LTCG is taxed at 12.5% without it. Only resident individuals and HUFs selling land or buildings bought before that date can still choose 20% with indexation.",
+   "pid": null
+  },
+  {
+   "n": 174,
+   "label": "Dec 2014 · Paper III",
+   "q": "Calculate the Gross Annual Value from the following details:\nMunicipal Value – Rs. 45,000\nFair Rental Value – Rs. 50,000\nStandard Rent – Rs. 48,000\nActual Rent – Rs. 42,000",
+   "o": [
+    "Rs. 50,000",
+    "Rs. 48,000",
+    "Rs. 45,000",
+    "Rs. 42,000"
+   ],
+   "a": 1,
+   "u": 10,
+   "e": "Expected rent = higher of MV (45,000) and FRV (50,000) = 50,000, but capped at standard rent, so it is 48,000. Actual rent (42,000) is lower than expected rent. So GAV = Rs. 48,000.",
+   "pid": null
+  },
+  {
+   "n": 175,
+   "label": "Dec 2014 · Paper III",
+   "q": "Minimum Alternate Tax (MAT) is imposed on",
+   "o": [
+    "All companies",
+    "Public Limited Companies only",
+    "Private Limited Companies only",
+    "Partnership Firms and Companies"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "MAT u/s 115JB applies to every company, Indian or foreign, public or private, whose normal tax is below the MAT on book profit. Firms face AMT, not MAT. Now (FY 2025-26): MAT is 15% of book profit, and companies that opt for the concessional regimes u/s 115BAA or 115BAB are exempt from MAT.",
+   "pid": null
+  }
+ ]
+}

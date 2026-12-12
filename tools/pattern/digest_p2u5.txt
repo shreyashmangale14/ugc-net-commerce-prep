@@ -1,0 +1,811 @@
+UNIT p2u5 — 162 PYQs. Formats: {"NUMERIC":19,"DIRECT":101,"ORDER":11,"A-R":6,"MATCH":16,"MULTI-STATEMENT":2,"TWO-STATEMENT":7}
+
+[ORDER] (Dec 2025) Arrange the following steps of Sampling Design Process in correct order : / A. Determine the sample size / B. Select a sampling technique / C. Selection of sampling frame / D. Target Population definitions / Choose the correct answer from the options given below :
+   OPTIONS: 1) A, B, C, D  2) D, C, B, A  3) C, D, B, A  4) B, D, C, A
+   ANSWER: (2) D, C, B, A
+   WHY: Sampling design process (Malhotra): define target population → determine sampling frame → select sampling technique → determine sample size → execute. D, C, B, A.
+
+[ORDER] (Dec 2025) Arrange the following steps of research process in correct order : / A. Developing an approach to the problem / B. Problem definition / C. Data Collection, Preparation and analysis / D. Research design formulation / E. Report writing and presentation / Choose the correct answer from the options given below :
+   OPTIONS: 1) A, B, C, D, E  2) B, A, D, C, E  3) D, B, A, E, C  4) A, B, D, E, C
+   ANSWER: (2) B, A, D, C, E
+   WHY: Marketing research process (Malhotra): define the problem → develop an approach → formulate research design → collect & prepare data → analyse → prepare & present report. B, A, D, C, E.
+
+[ORDER] (Jun 2025) Identify the correct sequence of Research Design Process: / A. Measurement technique selection / B. Research approach selection / C. Data collection technique selection / D. Sample design selection / E. Data analysis method selection / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D, E  2) B, A, D, C, E  3) D, C, E, A, B  4) C, E, D, B, A
+   ANSWER: (2) B, A, D, C, E
+   WHY: Research design process: select approach → measurement technique → sample design → data collection technique → data analysis method. B, A, D, C, E.
+
+[ORDER] (Jun 2025) Identify the correct sequence of sampling design process: / A. Determine the Sample size / B. Select a sampling technique / C. Selection of sampling frame / D. Defining target population / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D  2) B, A, D, C  3) A, B, D, C  4) D, C, B, A
+   ANSWER: (4) D, C, B, A
+   WHY: Sampling design: define target population → determine sampling frame → select technique → determine sample size → execute. D, C, B, A.
+
+[ORDER] (Jun 2024) Arrange the steps of Sampling Design in a form of questions that are to be answered in securing a sample / A. What is the appropriate sampling method? / B. What are the parameters of interest? / C. What size sample is needed? / D. What is the target population? / E. What is the sampling frame? / Choose the correct answer from the options given below:
+   OPTIONS: 1) E, D, B, A, C  2) B, E, A, C, D  3) C, B, A, E, D  4) D, B, E, A, C
+   ANSWER: (4) D, B, E, A, C
+   WHY: Sampling design questions (Cooper & Schindler): target population → parameters of interest → sampling frame → appropriate sampling method → sample size needed. D, B, E, A, C.
+
+[ORDER] (Jun 2024) Arrange the given Prefatory Information sub - modules into a sequence to form a Long Management Report - / A. Title Page / B. Executive Summary / C. Table of contents / D. Letter of transmittal / E. Authorization statement / Choose the correct answer from the options given below:
+   OPTIONS: 1) B, C, D, A, E  2) E, D, B, C, A  3) D, A, E, B, C  4) C, A, D, E, B
+   ANSWER: (3) D, A, E, B, C
+   WHY: Prefatory part of a long report (as per key): letter of transmittal → title page → authorisation statement → executive summary → table of contents. D, A, E, B, C.
+
+[ORDER] (Dec 2023) Arrange the following steps of a well-planned experiment in the sequential order. / a. Specify the treatment levels / b. Assign subject to groups and conduct pilot test / c. Choose an experimental design suited to the hypotheses / d. Control the environmental and extraneous factors / e. Select relevant variables for testing / Choose the correct answer from the option given below:
+   OPTIONS: 1) C, D, E, A, B  2) A, C, D, E, B  3) E, A, D, C, B  4) D, C, B, A, E
+   ANSWER: (3) E, A, D, C, B
+   WHY: Steps of a well-planned experiment: select relevant variables → specify treatment levels → control the environment/extraneous factors → choose an experimental design → assign subjects & pilot test → conduct.
+
+[ORDER] (Jun 2023) The problem-definition process involves following steps. Arrange them in a logical Sequence. / a) Determine the unit of analysis / b) Determine the relevant variables / c) Write managerial decision statement and research objectives / d) Write research question and/or research hypothesis / e) Identify key problems / Choose the correct answer from the options given below:
+   OPTIONS: 1) a, b, e, d, c  2) c, d, a, b, e  3) b, e, a, c, d  4) e, c, a, b, d
+   ANSWER: (4) e, c, a, b, d
+   WHY: Problem definition (Zikmund): identify key problems → write managerial decision statement & objectives → determine unit of analysis → determine relevant variables → write research questions/hypotheses.
+
+[ORDER] (Dec 2019) For calculating posterior probabilities (conditional probabilities under statistical dependence), the following information is available: / (a) conditional probabilities. / (b) original probability estimates (prior - probabilities) of mutually exclusive and collectively exhaustive events. / (c) Arbitrary event with probability # 0 and for which conditional probabilities are also known. / (d) Joint probabilities of prior probability and conditional probability. Given the information that the arbitrary event has occurred, arrange the above information in a sequence of their requirement as per Baye’s Theorem. / Choose the correct option: Codes
+   OPTIONS: 1) a→ b→ d→ c  2) c→ b→ a→ d  3) b→ c→ d→ a  4) b→ a→ d→ c
+   ANSWER: (4) b→ a→ d→ c
+   WHY: Bayes' theorem uses: prior probabilities → conditional probabilities (likelihoods) → joint probabilities (prior × likelihood) → given that the event has occurred, posterior = joint/P(event). b, a, d, c.
+
+[ORDER] (Dec 2024) Arrange the following management research questions in the ascending order. / A. Management Question / B. Measurement Question / C. Management Dilemma / D. Research Question / E. Investigative Question / Choose the correct answer from the options given below:
+   OPTIONS: 1) C, A, B, D, E  2) C, A, D, E, B  3) A, C, D, E, B  4) B, C, A, D, E
+   ANSWER: (2) C, A, D, E, B
+   WHY: Cooper & Schindler research question hierarchy: management dilemma → management question → research question → investigative questions → measurement questions. C, A, D, E, B.
+
+[ORDER] (Dec 2024) Arrange the prefatory information of report writing in a logical sequence. / A. Executive Summary / B. Authorization Statement / C. Title Page / D. Letter of Transmittal / E. Table of Contents / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C, D, E  2) C, D, E, B, A  3) D, C, B, A, E  4) D, B, C, E, A
+   ANSWER: (3) D, C, B, A, E
+   WHY: As per the official key, prefatory items run: letter of transmittal → title page → authorisation statement → executive summary → table of contents.
+
+[MATCH] (Dec 2025) Match List - I with List - II. / List - I / A. Probable Error of Correlation Coefficient / B. Standard Error of Correlation Coefficient / C. Coefficient of Determination / D. Coefficient of Alienation / List - II / I. Explained Variation / Total Variation / II. Unexplained Variation / Total Variation / III. (1 − r²) / √n / IV. 0.6745 [(1 − r²) / √n] / Choose the correct answer from the options given below :
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-IV, B-III, C-II, D-I  3) A-III, B-IV, C-I, D-II  4) A-IV, B-III, C-I, D-II
+   ANSWER: (4) A-IV, B-III, C-I, D-II
+   WHY: PE of r = 0.6745 × (1 − r²)/√n (IV); SE of r = (1 − r²)/√n (III); coefficient of determination r² = explained/total variation (I); coefficient of alienation (1 − r²) = unexplained/total variation (II).
+
+[MATCH] (Dec 2025) Match List - I with List - II. / List - I / A. Occurs when a true null hypothesis is rejected / B. Occurs when false null hypothesis does not get rejected / C. Used for data from interval or ratio scales / D. Used to test hypotheses with nominal and ordinal data / List - II / I. Type II Error / II. Type I Error / III. Nonparametric Tests / IV. Parametric Tests / Choose the correct answer from the options given below :
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-I, B-II, C-IV, D-III  3) A-II, B-I, C-IV, D-III  4) A-II, B-I, C-III, D-IV
+   ANSWER: (3) A-II, B-I, C-IV, D-III
+   WHY: True H₀ rejected = Type I error (α) (II); false H₀ not rejected = Type II error (β) (I); interval/ratio data → parametric tests (IV); nominal/ordinal data → non-parametric tests (III).
+
+[MATCH] (Jun 2025) Match the LIST-I with / LIST-II: / List–I (Relative measures of Skewness) / A. Karl Pearson’s coefficient of skewness / B. Bowley’s coefficient of skewness / C. Kelly’s coefficient of skewness / D. Moment coefficient of skewness / List–II (Formula) / I. (𝜇₂)² / (𝜇₃) / II. (𝑃90 + 𝑃10 −2 𝑀𝑒𝑑𝑖𝑎𝑛) / (𝑃90 −𝑃10) / III. (𝑄3 + 𝑄1 −2 𝑀𝑒𝑑𝑖𝑎𝑛) / (𝑄3 −𝑄1) / IV. (Mean−Mode) / Standard Deviation / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-IV, B-III, C-II, D-I  3) A-II, B-III, C-IV, D-I  4) A-III, B-IV, C-I, D-II
+   ANSWER: (2) A-IV, B-III, C-II, D-I
+   WHY: Karl Pearson = (Mean − Mode)/SD (IV); Bowley = (Q3 + Q1 − 2Md)/(Q3 − Q1) (III); Kelly = (P90 + P10 − 2Md)/(P90 − P10) (II); moment coefficient β₁ = μ₃²/μ₂³ (I, as given).
+
+[MATCH] (Jun 2025) Match the LIST-I with / LIST-II: / List–I (Components commonly present in reports) / A. Prefatory Information / B. Introductory Information / C. Main Research Body / D. Supplementary Information / List–II (Contents) / I. Executive Summary / II. Glossary / III. Problem Definition / IV. Research Design / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-II, B-I, C-IV, D-III  3) A-I, B-III, C-II, D-IV  4) A-I, B-III, C-IV, D-II
+   ANSWER: (4) A-I, B-III, C-IV, D-II
+   WHY: Prefatory → executive summary (I); introductory → problem definition (III); main body → research design, findings (IV); supplementary → glossary, appendices (II).
+
+[MATCH] (Dec 2023) Match List I with the / List II: / List I (Description Identifiers) / a. The time dimension / b. The purpose of the study / c. The topical scope of the study / d. The degree to which the research question has been crystallized / List II (Research design) / i. Exploratory study / ii. Statistical study / iii. Descriptive study / iv. Cross-sectional study / Choose the correct answer from the option given below:
+   OPTIONS: 1) a-i, b-ii, c-iii, d-iv  2) a-iii, b-i, c-iv, d-ii  3) a-iv, b-iii, c-ii, d-i  4) a-ii, b-iv, c-i, d-iii
+   ANSWER: (3) a-iv, b-iii, c-ii, d-i
+   WHY: Cooper & Schindler descriptors: time dimension → cross-sectional/longitudinal (iv); purpose → descriptive/causal (iii); topical scope → statistical/case study (ii); degree of crystallisation → exploratory/formal (i).
+
+[MATCH] (Jun 2023) Match List I with / List II / List I (Non-Parametric Test) A) Friedman Test B) Mann-Whitney U Test C) Kruskal Wallis Test D) Wilcoxon signed Rank Test / List II (Parametric test) I) One-way ANOVA II) t-test III) Paired t-test IV) two-way ANOVA / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-III, C-IV, D-II  2) A-IV, B-II, C-I, D-III  3) A-III, B-I, C-II, D-IV  4) A-II, B-IV, C-III, D-I
+   ANSWER: (2) A-IV, B-II, C-I, D-III
+   WHY: Non-parametric ↔ parametric equivalents: Friedman ↔ two-way ANOVA; Mann–Whitney U ↔ independent t-test; Kruskal–Wallis ↔ one-way ANOVA; Wilcoxon signed-rank ↔ paired t-test.
+
+[MATCH] (Dec 2019) Match the tests with suitable situations of their application for hypothesis-testing: Test / (a) Z-test / (b) ANOVA / (c) Chi-square Test / (d) Kruskal-Wallis Test Situation / (i) Comparing the differences in the mean values of more than two sample groups (Parametric data) / (ii) Testing the significance of the difference between averages of two large sized sample groups (Parametric data) / (iii) Comparing the differences in the mean values of more than two sample groups (Non-Parametric data) / (iv) Testing the significance of the association between two attributes / Choose the correct option from those given below: Codes
+   OPTIONS: 1) (a)-(i), (b)-(ii), (c)-(iii), (d)-(iv)  2) (a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)  3) (a)-(ii), (b)-(iii), (c)-(i), (d)-(iv)  4) (a)-(i), (b)-(iv), (c)-(ii), (d)-(iii)
+   ANSWER: (2) (a)-(ii), (b)-(i), (c)-(iv), (d)-(iii)
+   WHY: Z-test → difference of two large-sample means (ii); ANOVA → more than two means, parametric (i); chi-square → association between attributes (iv); Kruskal–Wallis → more than two groups, non-parametric (iii).
+
+[MATCH] (Dec 2024) Match the LIST-I with / LIST-II / LIST-I (Statistical Test) / A. Z-Test / B. Chi-Square / C. ANOVA / D. Mann-Whitney Test (U-test) / LIST-II (Explanation) / I. Tests the significance of the association between two attributes / II. Compares the difference in the mean values of two independent sample groups (non-parametric data) / III. Tests the significance of the difference between average of two large sized sample groups (Parametric data) / IV. Compares the difference in the mean values of more than two sample groups (Parametric data) / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-I, B-II, C-III, D-IV  2) A-III, B-I, C-IV, D-II  3) A-II, B-III, C-I, D-IV  4) A-IV, B-I, C-III, D-II
+   ANSWER: (2) A-III, B-I, C-IV, D-II
+   WHY: Z-test → difference of means of two large samples (III); chi-square → association between attributes (I); ANOVA → means of more than two groups (IV); Mann–Whitney U → two independent groups, non-parametric (II).
+
+[MATCH] (Jun 2026) Match the LIST-I with / LIST-II / LIST-I (Concept) / A. Kurtosis / B. Dispersion / C. Skewness / D. Leptokurtic / LIST-II (Definition) / I. measure the amount of peakedness of a distribution / II. distribution which is more peaked than a normal distribution / III. distribution is asymmetrical or lack symmetry / IV. measures deviation of data value from a measure of central tendency. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A-II, B-III, C-I, D-IV  2) A-I, B-IV, C-III, D-II  3) A-III, B-II, C-IV, D-I  4) A-I, B-III, C-IV, D-II
+   ANSWER: (2) A-I, B-IV, C-III, D-II
+   WHY: A-I: kurtosis measures how peaked a distribution is. B-IV: dispersion measures how far values spread from a central value. C-III: skewness means the distribution lacks symmetry. D-II: a leptokurtic curve is more peaked than the normal curve (beta2 > 3).
+
+[MATCH] (Dec 2015 · Paper III) Match the items of / List-I and / List-II and indicate the code of correct matching of the items: / List-I: / (a) z²·σp² / e² | / (b) |X̄1 − X̄2| / √(σp²(1/n1 + 1/n2)) | / (c) μ4 / μ2² | / (d) σs1² / σs2² / List-II: / (i) Measurement for Kurtosis | / (ii) Calculated value of F ratio | / (iii) Statistical approach to find out the size of sample | / (iv) Calculated z value of mean differences
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–ii, b–iv, c–iii, d–i  3) a–iii, b–iv, c–ii, d–i  4) a–iii, b–iv, c–i, d–ii
+   ANSWER: (4) a–iii, b–iv, c–i, d–ii
+   WHY: n = z²σ²/e² is the sample-size formula (iii). The difference of two means divided by its standard error is the z statistic for mean differences (iv). β2 = μ4/μ2² measures kurtosis (i). A ratio of two sample variances is the F ratio (ii).
+
+[MATCH] (Jan 2017 · Paper II) Match List-I with List-II with regard to hypothesis testing. / List I: / (a) The ability of a test to reject the null hypothesis when it is false | / (b) The probability of accepting a false null hypothesis | / (c) The probability of rejecting a true null hypothesis due to sampling error | / (d) The probability of rejecting a true null hypothesis / List II: / (i) Level of significance | / (ii) Type I error | / (iii) Type II error | / (iv) Power of a test
+   OPTIONS: 1) a–iv, b–ii, c–i, d–iii  2) a–iv, b–iii, c–i, d–ii  3) a–i, b–ii, c–iii, d–iv  4) a–ii, b–iii, c–i, d–iv
+   ANSWER: (2) a–iv, b–iii, c–i, d–ii
+   WHY: Power = rejecting a false H0 (1 – β); accepting a false H0 = Type II error; the chance we fix for rejecting a true H0 = level of significance (α); rejecting a true H0 = Type I error.
+
+[MATCH] (Jul 2016 · Paper III) Match the items of List I with / List II and indicate the code of correct matching: / List I: / (i) Contingency coefficient for any size of contingency table | / (ii) Statistical approach to decide size of a sample | / (iii) Finite population multiplier | / (iv) Standard error of mean / List II: / (a) √[(N − n) ÷ (N − 1)] | / (b) σp ÷ √n | / (c) √[χ² ÷ (χ² + n)] | / (d) z²·σp² ÷ e²
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iii, b–iv, c–i, d–ii  3) a–i, b–iii, c–ii, d–iv  4) a–iii, b–ii, c–iv, d–i
+   ANSWER: (2) a–iii, b–iv, c–i, d–ii
+   WHY: √[(N−n)/(N−1)] is the finite population multiplier (iii); σ/√n is the standard error of the mean (iv); √[χ²/(χ²+n)] is the contingency coefficient (i); n = z²σ²/e² is the formula for sample size (ii).
+
+[MATCH] (Jul 2018) Match the items of List-II with the items of List-I. / List I: / (a) Standard error of mean | / (b) Base of point estimate of the mean of the population | / (c) Non-specific hypothesis | / (d) Parameter value of descriptive statistics / List II: / (i) Ha: µ1 ≠ µ2 | / (ii) Values based on all the observations of the population | / (iii) Mean of the sampling distribution of mean | / (iv) Standard deviation of the sampling distribution of mean
+   OPTIONS: 1) a–iv, b–iii, c–i, d–ii  2) a–i, b–ii, c–iii, d–iv  3) a–iv, b–iii, c–ii, d–i  4) a–iii, b–iv, c–i, d–ii
+   ANSWER: (1) a–iv, b–iii, c–i, d–ii
+   WHY: Standard error is the SD of the sampling distribution (iv); the population mean is estimated from the mean of the sampling distribution (iii); a non-directional alternative is µ1 ≠ µ2 (i); a parameter is computed from the whole population (ii).
+
+[MATCH] (Jul 2018) Match the items of List-II with the items of List-I. / List I: / (a) Chi-square test | / (b) ANOVA (F-test) | / (c) Z-test | / (d) t-test / List II: / (i) Testing the significance of the differences of the mean values among more than two sample groups | / (ii) Testing the goodness of fit of a distribution | / (iii) Testing the significance of the difference of the mean values between two large sized samples | / (iv) Testing the significance of the difference of the mean values between two small sized samples when population standard deviation is not available
+   OPTIONS: 1) a–i, b–ii, c–iii, d–iv  2) a–iv, b–iii, c–ii, d–i  3) a–i, b–ii, c–iv, d–iii  4) a–ii, b–i, c–iii, d–iv
+   ANSWER: (4) a–ii, b–i, c–iii, d–iv
+   WHY: Chi-square tests goodness of fit (ii); ANOVA compares means of more than two groups (i); Z-test compares means of large samples (iii); t-test compares means of small samples when population SD is unknown (iv).
+
+[MATCH] (Jun 2014 · Paper III) Two lists of items are given below: / List I: / (i) Charles Babbage | / (ii) Herbert / A. Simon | / (iii) Tim Berners-Lee | / (iv) Marc Andreessen / List II: / (a) Mosaic | / (b) HTML | / (c) Computer design | / (d) Decision model Which one of the following is the correct match?
+   OPTIONS: 1) i–c, ii–b, iii–a, iv–d  2) i–a, ii–c, iii–d, iv–b  3) i–b, ii–a, iii–c, iv–d  4) i–c, ii–d, iii–b, iv–a
+   ANSWER: (4) i–c, ii–d, iii–b, iv–a
+   WHY: Babbage designed the Analytical Engine (computer design); Herbert Simon gave the intelligence–design–choice decision model; Tim Berners-Lee created HTML and the Web; Marc Andreessen co-wrote the Mosaic browser.
+
+[MATCH] (Jun 2019) Match List-I with / List-II: / List I: / (a) j = (X̄ − M) / σ | / (b) j = (Q3 + Q1 − 2Me) / (Q3 − Q1) | / (c) j = (P90 + P10 − 2P50) / (P90 − P10) / List II: / (i) Kelly's coefficient of skewness | / (ii) Bowley's measure of skewness | / (iii) Karl Pearson's coefficient of skewness
+   OPTIONS: 1) a–iii, b–ii, c–i  2) a–iii, b–i, c–ii  3) a–i, b–ii, c–iii  4) a–ii, b–i, c–iii
+   ANSWER: (1) a–iii, b–ii, c–i
+   WHY: Karl Pearson uses mean and mode/median with SD; Bowley uses quartiles and the median; Kelly uses the 10th and 90th percentiles with P50. (The book misprints the '+' signs in (b) and (c) as '−'.)
+
+[NUMERIC] (Dec 2025) The probability that a leap year selected at random contains either 53 Sundays or 53 Mondays is:
+   OPTIONS: 1) 1 7  2) 2 7  3) 3 7  4) 4 7
+   ANSWER: (3) 3 7
+   WHY: A leap year = 52 weeks + 2 extra days. The 7 possible pairs: (Sun-Mon), (Mon-Tue), (Tue-Wed), (Wed-Thu), (Thu-Fri), (Fri-Sat), (Sat-Sun). Pairs containing Sunday or Monday: Sat-Sun, Sun-Mon, Mon-Tue = 3. P = 3/7.
+
+[NUMERIC] (Dec 2025) Karl Pearson’s Coefficient of Skewness for a distribution having mean of 6.82, median of 6.8 and standard Deviation of 1.4 is :
+   OPTIONS: 1) 0.014  2) 0.028  3) 0.043  4) 0.056
+   ANSWER: (3) 0.043
+   WHY: Karl Pearson's skewness (using median) = 3(Mean − Median)/SD = 3(6.82 − 6.80)/1.4 = 0.06/1.4 ≈ 0.043.
+
+[NUMERIC] (Dec 2025) If the first quartile is 48 and quartile deviation is 6, the value of median assuming the distribution to be symmetrical is :
+   OPTIONS: 1) 50  2) 52  3) 54  4) 56
+   ANSWER: (3) 54
+   WHY: QD = (Q3 − Q1)/2 → Q3 = 48 + 12 = 60. In a symmetrical distribution Median = (Q1 + Q3)/2 = (48 + 60)/2 = 54.
+
+[NUMERIC] (Jun 2025) What is the Harmonic Mean of two numbers whose Arithmetic Mean and Geometric Mean are 30 and 24 respectively?
+   OPTIONS: 1) 4.8  2) 9.6  3) 19.2  4) 76.8
+   ANSWER: (3) 19.2
+   WHY: For two numbers, G² = A × H → H = G²/A = 24²/30 = 576/30 = 19.2.
+
+[NUMERIC] (Jun 2025) If a random variable X follows a Poisson distribution such that P (X=1) = 4P (X=2). The variance of X is:
+   OPTIONS: 1) 1/2  2) 1  3) 2  4) 1/4
+   ANSWER: (1) 1/2
+   WHY: Poisson: P(1) = λe^−λ, P(2) = λ²e^−λ/2. λe^−λ = 4 × λ²e^−λ/2 → 1 = 2λ → λ = 1/2. Variance = mean = λ = 1/2.
+
+[NUMERIC] (Jun 2024) If two regression lines are: 8x - 10y + 66 = 0 and 40x - 18y = 214, then 𝑋 − & 𝑌 − are respectively:
+   OPTIONS: 1) 13, 14  2) 16, 15  3) 14, 13  4) 13, 17
+   ANSWER: (4) 13, 17
+   WHY: Regression lines intersect at (X̄, Ȳ). Solve 8x − 10y = −66 and 40x − 18y = 214: multiplying the first by 5 and subtracting gives 32y = 544 → y = 17; then 8x = 170 − 66 = 104 → x = 13.
+
+[NUMERIC] (Jun 2024) A person applies for a loan of 51,00,000. The bank informed him that over the years, it had received 2920 loan applications per year and the probability of approval was, on an average 0.85. The applicant wants to know the average number of loans approved per year by the bank. What can be that number?
+   OPTIONS: 1) 1920  2) 3250  3) 1000  4) 2482
+   ANSWER: (4) 2482
+   WHY: Binomial mean = np = 2920 × 0.85 = 2482 loans per year on average.
+
+[NUMERIC] (Dec 2023) The price earnings ratio for firms in a certain industry follows the normal distribution. A firm's price- earnings ratio has a standardized value (Z) = 1.0 and it is included in the highest _______ of firms in the industry.
+   OPTIONS: 1) 99.73%  2) 68.27%  3) 15.87%  4) 34.13%
+   ANSWER: (3) 15.87%
+   WHY: Area to the right of Z = 1 is 0.5 − 0.3413 = 0.1587, so the firm is among the highest 15.87% of firms.
+
+[NUMERIC] (Dec 2023) In a certain population, 22% of people are smokers, 57% of people are males and 12% are males who smoke. If a person is chosen at random from the population, what is that probability that selected person is either a male or a smoker?
+   OPTIONS: 1) 0.79  2) 0.22  3) 0.45  4) 0.67
+   ANSWER: (4) 0.67
+   WHY: P(Male ∪ Smoker) = P(M) + P(S) − P(M ∩ S) = 0.57 + 0.22 − 0.12 = 0.67.
+
+[NUMERIC] (Jun 2023) A population has a mean of 200 and a standard deviation of 50. Suppose a simple random sample of size 100 is selected then the probability that the sample mean will be ± 5 of the population mean is:
+   OPTIONS: 1) 0.7523  2) 0.6928  3) 0.9544  4) 0.6826
+   ANSWER: (4) 0.6826
+   WHY: SE of mean = σ/√n = 50/√100 = 5. ±5 = ±1 SE → probability ≈ 0.6826.
+
+[NUMERIC] (Dec 2015 · Paper III) The following are the estimated regression equations for x and y variables: x = 0.85y y = 0.89x With this information, the value of the coefficient of correlation would be:
+   OPTIONS: 1) 0.87  2) 0.86  3) 0.89  4) 0.75
+   ANSWER: (2) 0.86
+   WHY: bxy = 0.85 and byx = 0.89. r = √(bxy × byx) = √0.7565 ≈ 0.8698, and it is positive because both coefficients are positive. Note: this rounds to 0.87 (option 1); the printed key says (2) 0.86, which only fits if you truncate.
+
+[NUMERIC] (Jan 2017 · Paper III) If unexplained variation between variables X and Y is 36%, what is the coefficient of correlation between the variables?
+   OPTIONS: 1) 0.36  2) 0.64  3) 0.60  4) 0.80
+   ANSWER: (4) 0.80
+   WHY: Explained variation r² = 1 – 0.36 = 0.64, so r = √0.64 = 0.80. Trap: 0.64 is r², not r.
+
+[NUMERIC] (Jul 2018) There is a very high inverse relationship between measures of 'Overweight' and 'life expectancy'. Which one of the following value of the coefficient of correlation is consistent with the statement?
+   OPTIONS: 1) 0.80  2) 0.20  3) -0.20  4) -0.80
+   ANSWER: (4) -0.80
+   WHY: Inverse means a negative sign, and 'very high' means a value close to -1. So -0.80 fits; -0.20 is only weak.
+
+[NUMERIC] (Jun 2014 · Paper II) A hypothesis test is being performed for a process in which a Type-I error will be very costly, but a Type-II error will be relatively inexpensive and unimportant. Which of the following would be the best choice for alpha (α) in this test?
+   OPTIONS: 1) 0.10  2) 0.05  3) 0.01  4) 0.50
+   ANSWER: (3) 0.01
+   WHY: Alpha is the probability of a Type-I error. If that error is very costly, keep alpha as small as possible — 0.01 among the choices. The price is a higher Type-II risk, which here does not matter much.
+
+[NUMERIC] (Jun 2014 · Paper II) If the dependent variable increases as the independent variable increases in an estimating equation, the coefficient of correlation will be in the range
+   OPTIONS: 1) 0 to (–)1  2) 0 to (–)0  3) 0 to (–)0.05  4) 0 to 1
+   ANSWER: (4) 0 to 1
+   WHY: Both variables moving in the same direction means positive correlation, so r lies between 0 and +1. Negative values (0 to –1) mean they move in opposite directions.
+
+[NUMERIC] (Jun 2019) The arithmetic mean of 10 items is 50. If each item is increased by 5, then the new arithmetic mean would be:
+   OPTIONS: 1) 50  2) 55  3) 60  4) 45
+   ANSWER: (2) 55
+   WHY: Adding a constant to every item adds the same constant to the mean: 50 + 5 = 55.
+
+[NUMERIC] (Jun 2019) Study the following information: Covariance between X and Y series = –17.8 Standard deviation of X series = 6.6 Standard deviation of Y series = 4.2 No. of pairs of observations = 20 The coefficient of correlation is:
+   OPTIONS: 1) –0.642  2) 0.642  3) 0.253  4) –0.253
+   ANSWER: (1) –0.642
+   WHY: r = Cov(X,Y) / (σx × σy) = −17.8 / (6.6 × 4.2) = −17.8 / 27.72 = −0.642. The number of pairs is not needed.
+
+[NUMERIC] (Jun 2019) For a very large population the ratio between SE(X̄) and σ is 8:40. The sample size n will be:
+   OPTIONS: 1) 5  2) 25  3) 32  4) 48
+   ANSWER: (2) 25
+   WHY: SE(X̄) = σ/√n, so SE/σ = 1/√n = 8/40 = 1/5. Hence √n = 5 and n = 25.
+
+[NUMERIC] (Jun 2019) What is the probability that the sum of outcomes on a pair of dice is equal to 8?
+   OPTIONS: 1) 6/36  2) 5/36  3) 4/36  4) 3/36
+   ANSWER: (2) 5/36
+   WHY: Favourable outcomes: (2,6), (3,5), (4,4), (5,3), (6,2) = 5 out of 36, so P = 5/36.
+
+[A-R] (Dec 2025) Given below are two statements : one is labelled as Assertion (A) and the other is labelled as Reason (R). / Assertion (A) : Filter questions in questionnaire measure the familiarity of the respondents with the topic of research. / Reason (R) : Questions that try to capture multiple information at once are referred to as leading questions. / In the light of the above statements, choose the most appropriate answer from the options given below :
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the correct explanation of (A)  2) Both (A) and (R) are correct but (R) is not the correct explanation of (A)  3) (A) is correct but (R) is not correct  4) (A) is not correct but (R) is correct
+   ANSWER: (3) (A) is correct but (R) is not correct
+   WHY: A is correct: filter questions screen respondents' familiarity/eligibility. R is wrong: a question asking two things at once is a DOUBLE-BARRELLED question; a leading question suggests the answer.
+
+[A-R] (Dec 2015 · Paper III) Assertion (A): A reasonably large sized sample drawn randomly from a given population contains almost all the characteristics of the population. / Reason (R): As per the sampling theory, the assertion is based only on the 'Law of Inertia of Large Numbers'.
+   OPTIONS: 1) Assertion (A) is correct and Reason (R) as per the sampling theory is also fully correct.  2) Assertion (A) is correct but the Reason (R) as per the sampling theory is not fully correct.  3) Both Assertion (A) and Reason (R) are incorrect.  4) Assertion (A) is incorrect but the Reason (R) is sufficient as per the sampling theory.
+   ANSWER: (2) Assertion (A) is correct but the Reason (R) as per the sampling theory is not fully correct.
+   WHY: A large random sample does tend to represent the population, so (A) is correct. But sampling theory rests on two laws: the Law of Statistical Regularity and the Law of Inertia of Large Numbers. Saying it rests "only" on the second makes (R) not fully correct.
+
+[A-R] (Jun 2014 · Paper II) Assertion (A): When there is an evidence of a linear relationship between two variables, it may not always mean an independent-dependent relationship between the two variables. / Reason (R): The causal relationship between the two variables may not imply a reasonable theoretical relationship between the two.
+   OPTIONS: 1) Both (A) and (R) are true and (R) is the correct explanation.  2) Both (A) and (R) are true, but (R) is not the correct explanation.  3) (A) is true, but (R) is false.  4) (A) is false, but (R) is true.
+   ANSWER: (1) Both (A) and (R) are true and (R) is the correct explanation.
+   WHY: Correlation is not causation: two variables can move together by chance or because of a third factor. A cause-effect (dependent-independent) reading needs a sound theoretical basis, which is what R points to, so the key treats R as explaining A.
+
+[A-R] (Jun 2014 · Paper II) Assertion (A): User interface is the most critical task in DSS design. / Reason (R): DSS is used by outside customers frequently.
+   OPTIONS: 1) (A) is correct, but (R) is wrong.  2) Both (A) and (R) are wrong.  3) (A) is wrong, but (R) is correct.  4) Both (A) and (R) are correct.
+   ANSWER: (1) (A) is correct, but (R) is wrong.
+   WHY: A Decision Support System is used directly by managers who are not IT experts, so an easy, interactive user interface is critical. But DSS users are internal decision-makers, not outside customers, so R is wrong.
+
+[A-R] (Jun 2014 · Paper III) Assertion (A): The expected values should be at least 5 to apply the chi-square test. / Reason (R): The chi-square distribution provides an adequate approximation of the sampling distribution.
+   OPTIONS: 1) Both (A) and (R) are true, and (R) is the right explanation.  2) Both (A) and (R) are true, but (R) is not the correct explanation.  3) (A) is true, but (R) is false.  4) (A) is false, but (R) is true.
+   ANSWER: (1) Both (A) and (R) are true, and (R) is the right explanation.
+   WHY: The chi-square statistic only approximately follows the chi-square distribution; the approximation is adequate when each expected frequency is at least 5. That is why the rule of 5 exists, so R explains A.
+
+[A-R] (Nov 2017 · Paper II) Assertion (A): A reasonably sized sample drawn randomly from large sized population contains almost all the characteristics which exist in the population. Reasoning (R): The theory of sampling is based on the two important laws of statistics, viz., Law of statistical Regularity and law of inertia of large numbers.
+   OPTIONS: 1) Both (A) and (R) are correct and (R) is the complete explanation of (A).  2) Both (A) and (R) are correct but (R) is not the complete explanation of (A).  3) (A) is not correct while (R) is correct.  4) Both (A) and (R) are not correct.
+   ANSWER: (1) Both (A) and (R) are correct and (R) is the complete explanation of (A).
+   WHY: The law of statistical regularity says a random sample of reasonable size tends to reflect the population, and the law of inertia of large numbers says larger samples give stable results. These two laws are exactly why (A) holds.
+
+[TWO-STATEMENT] (Dec 2023) Given below are two statements: / Statement I: For a given sample size and level of significance (α), the critical value of Students t always exceeds that of z. / Statement II: For a given level of significance (α), the critical value of Students t increases as n increases. / In the light of the above statements, choose the correct answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are true  2) Both Statement I and Statement II are false  3) Statement I is true but Statement II is false  4) Statement I is false but Statement II is true
+   ANSWER: (3) Statement I is true but Statement II is false
+   WHY: Statement I is true — t has fatter tails, so its critical value exceeds z. Statement II is false — as n (df) increases, t critical value DECREASES and approaches z.
+
+[TWO-STATEMENT] (Dec 2018) Choose the correct code for the statements being correct or incorrect. / Statement I: If the value of β2, i.e., μ4/σ4, of a distribution is more than 3, its curve is platykurtic. / Statement II: In a moderately asymmetrical distribution, the standard deviation is 1.25 times of mean deviation.
+   OPTIONS: 1) Both statements I and II are incorrect  2) Both statements I and II are correct  3) Statement I is correct, but II is incorrect  4) Statement II is correct, but I is incorrect
+   ANSWER: (4) Statement II is correct, but I is incorrect
+   WHY: β2 > 3 means leptokurtic (more peaked). β2 < 3 is platykurtic and β2 = 3 is mesokurtic, so Statement I is wrong. The usual approximation is MD ≈ 4/5 SD, so SD ≈ 1.25 MD, which makes Statement II correct.
+
+[TWO-STATEMENT] (Dec 2018) Choose the correct code for the statements being correct or incorrect. / Statement I: The geometric mean of the two regression coefficients of X and Y variables gives the value of the coefficient of correlation. / Statement II: If the population distribution is not normal and a sampling distribution of mean is prepared by taking small sized samples, the sampling distribution of mean is not normal.
+   OPTIONS: 1) Statement I is correct, but II is incorrect  2) Statement II is correct, but I is incorrect  3) Both statements I and II are correct  4) Both statements I and II are incorrect
+   ANSWER: (3) Both statements I and II are correct
+   WHY: r = ±√(bxy × byx), the geometric mean of the two regression coefficients, with the sign they share, so Statement I is correct. The central limit theorem makes the sample mean nearly normal only for large samples. With small samples from a non-normal population
+
+[TWO-STATEMENT] (Jan 2017 · Paper II) Statement I: The absolute value of the difference between an unbiased estimate and the corresponding population parameter is called sampling error. / Statement II: Multi-stage sampling is a restricted non-probability based sampling technique.
+   OPTIONS: 1) Both the Statements are correct  2) Both the Statements are incorrect  3) Statement I is correct, while Statement II is incorrect  4) Statement I is incorrect, while Statement II is correct
+   ANSWER: (3) Statement I is correct, while Statement II is incorrect
+   WHY: Statement I is the definition of sampling error. Multi-stage sampling selects units randomly at each stage, so it is a (restricted) probability sampling method, not non-probability.
+
+[TWO-STATEMENT] (Jul 2016 · Paper II) Statement I: When the null hypothesis is true but as per the hypothesis testing it is rejected, it is known as beta type error in hypothesis testing. / Statement II: Chi-square test is exclusively a non-parametric test.
+   OPTIONS: 1) Both the statements are true.  2) Both the statements are false.  3) Statement I is true while Statement II is false.  4) Statement I is false while Statement II is true.
+   ANSWER: (2) Both the statements are false.
+   WHY: Rejecting a true null hypothesis is a Type I (alpha) error, not beta. Chi-square is used as a non-parametric test (goodness of fit, independence) but also as a parametric test of a population variance, so it is not 'exclusively' non-parametric. Both are false.
+
+[TWO-STATEMENT] (Jul 2016 · Paper III) Read the following statements and choose the correct code: / Statement I: Non-parametric tests are based on some assumptions about the parent population from which the sample has been drawn. / Statement II: The standard deviation of the sampling distribution of mean is called standard error of mean.
+   OPTIONS: 1) Both statements are true.  2) Both statements are false.  3) Statement I is true while Statement II is false.  4) Statement I is false while Statement II is true.
+   ANSWER: (4) Statement I is false while Statement II is true.
+   WHY: Non-parametric tests are 'distribution-free': they make no assumption about the shape of the parent population, so I is false. The SD of the sampling distribution of the mean is indeed the standard error of the mean, so II is true.
+
+[TWO-STATEMENT] (Jun 2015 · Paper III) Consider the following statements and identify the wrong statements: / Statement I: Accepting null hypothesis, when it is false, is called a level of significance. / Statement II: 1 − α is called power of a test. Statement III: Critical value of Z-statistic for two-tailed test at 5% level of significance is 1.96.
+   OPTIONS: 1) Statements I, II and III  2) Statements I and III  3) Statements II and III  4) Statements I and II
+   ANSWER: (4) Statements I and II
+   WHY: Accepting a false H0 is a Type II error (β), not the level of significance (α = probability of Type I error), so I is wrong. Power = 1 − β (1 − α is the confidence level), so II is wrong. III is right: ±1.96.
+
+[MULTI-STATEMENT] (Jun 2025) Which of the following statements are correct with regard to mathematical properties of standard deviation? / A. Standard deviation is independent of change of origin and change of scale. / B. Standard deviation is independent of change of origin but not of scale. / C. The standard deviation of first n natural numbers is √(𝑛² −1)/12. / D. The standard deviation of first n natural numbers is √(𝑛² −1)/6. / E. For moderately skewed distributions standard deviation is 0.8 of mean deviation. / Choose the correct answer from the options given below:
+   OPTIONS: 1) B and C Only  2) B, C, and E Only  3) A and C Only  4) B, D and E Only
+   ANSWER: (1) B and C Only
+   WHY: SD is independent of change of origin but NOT of scale (B). SD of first n natural numbers = √[(n² − 1)/12] (C). For moderately skewed distributions, MD ≈ 0.8 SD (not SD = 0.8 MD).
+
+[MULTI-STATEMENT] (Jun 2026) Which of the following statement is Incorrect in the context of standardized normal distribution? / A. It is a continuous probability distribution. / B. It has mean value of 1. / C. The mean of the normal distribution lies at the centre of the normal curve. / D. The value of mean, median, and mode are alike. / E. It is non-symmetrical probability distribution. / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) Only B and E  2) Only A, C, and D  3) Only A, B, and C  4) Only C, D, and E
+   ANSWER: (1) Only B and E
+   WHY: The standard normal distribution is continuous (A), its mean sits at the centre (C), and its mean = median = mode (D). Statement B is incorrect because its mean is 0 and SD is 1, not mean 1. Statement E is incorrect because it is perfectly symmetrical.
+
+[DIRECT] (Dec 2025) Which of the following sections of research reports contains Executive Summary ?
+   OPTIONS: 1) Prefatory Information  2) Introductory Information  3) Main Research Body  4) Supplementary Information
+   ANSWER: (1) Prefatory Information
+   WHY: Prefatory part of a research report: title page, letter of transmittal, table of contents and executive summary. Then introduction → body → conclusions → appendices (supplementary).
+
+[DIRECT] (Dec 2025) Which of the followings are properties of Normal Distribution ? / A. The normal curve approaches the x-axis asymptotically as we proceed in either direction away from the mean. / B. The normal curve has its points of inflection at X̄ ± 2σ / C. Irrespective of the shape, the total area under the normal curve and above the horizontal axis is always equal to 1 / D. About 68.27% of the total area under the normal curve is covered from μ − 2σ to μ + 2σ. / E. The normal distribution is unimodal. / Choose the correct answer from the options given below :
+   OPTIONS: 1) A, B and E Only  2) B, C and D Only  3) C, D and E Only  4) A, C and E Only
+   ANSWER: (4) A, C and E Only
+   WHY: Normal curve is asymptotic to the x-axis (A), total area = 1 (C) and unimodal (E). Points of inflection are at μ ± 1σ (not 2σ); μ ± 1σ covers 68.27%, μ ± 2σ covers 95.45%.
+
+[DIRECT] (Jun 2025) Which of the following are properties of regression coefficient? / A. The coefficient of correlation and the two regression coefficients have the same signs. / B. The coefficient of correlation is the harmonic mean between the regression coefficients. / C. If one of the regression coefficients is greater than unity, the other must also be greater than unity. / D. If one of the regression coefficients is greater than unity, the other must be less than unity. / E. The regression coefficient are independent of change of origin but not of scale. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A and D Only  2) B, C and E Only  3) A, B and C Only  4) A, D and E Only
+   ANSWER: (4) A, D and E Only
+   WHY: Regression coefficient properties: same sign as r (A); if one > 1 the other must be < 1 (D); independent of origin but not of scale (E). r is the GEOMETRIC mean of bxy and byx (not harmonic).
+
+[DIRECT] (Jun 2025) The questions that are asked from the respondent are known as:
+   OPTIONS: 1) Management Questions  2) Research Questions  3) Investigative Questions  4) Measurement Questions
+   ANSWER: (4) Measurement Questions
+   WHY: Management–research question hierarchy (Cooper & Schindler): management question → research question → investigative questions → MEASUREMENT questions (those actually asked of respondents).
+
+[DIRECT] (Jun 2025) The parametric test that can be used for hypothesis testing of paired samples is:
+   OPTIONS: 1) t test  2) z test  3) Chi-Square test  4) Mann-Whitney test
+   ANSWER: (1) t test
+   WHY: For paired (dependent) samples the paired t-test is used. Mann–Whitney is non-parametric for independent samples; chi-square is for categorical data.
+
+[DIRECT] (Jun 2024) For test hypothesis 𝐻0: 𝜇1 ≤𝜇2 and 𝐻1: 𝜇1 > 𝜇2, the critical region (Z) at α = 0.10 and n > 30 will be
+   OPTIONS: 1) Z < 1.96  2) Z > 1.96  3) Z > 1.645  4) Z > 1.28
+   ANSWER: (4) Z > 1.28
+   WHY: H₁: μ₁ > μ₂ is a right-tailed test. At α = 0.10 the one-tailed critical Z = 1.28 → reject H₀ if Z > 1.28. (α = 0.05 one-tailed = 1.645; two-tailed = 1.96.)
+
+[DIRECT] (Jun 2024) Data preparation needs to ensure the accuracy of the data and their conversion from raw form to reduced and classified forms for analysis. It includes which of the following: / A. Coding / B. Data Entry / C. Editing / D. Steming / E. Aliasing / Choose the correct answer from the options given below:
+   OPTIONS: 1) A & C only  2) B & D only  3) A, B & C only  4) C, D & E only
+   ANSWER: (3) A, B & C only
+   WHY: Data preparation includes editing, coding and data entry (with cleaning/tabulation). "Stemming" and "aliasing" are not steps of data preparation.
+
+[DIRECT] (Jun 2024) An exploratory study is finished when the researcher has achieved the following: / A. Established the major dimensions of the research task / B. Defined a set of subsidiary investigative questions that can be used as guides to a detailed research design / C. Developed several hypotheses about possible causes of a management dilemma / D. Learned that certain other hypothesis are such remote possibilities that they can be safely ignored in any subsequent study / E. Concluded additional research is needed and it is feasible / Choose the correct answer from the options given below:
+   OPTIONS: 1) A & B only  2) A, B & C only  3) A, B, C & D only  4) B, C, D & E only
+   ANSWER: (3) A, B, C & D only
+   WHY: Cooper & Schindler: an exploratory study ends when the researcher has established major dimensions, defined investigative questions, developed hypotheses and learnt which hypotheses can be ignored — or concluded that further research is not needed.
+
+[DIRECT] (Dec 2023) A discrete probability distribution
+   OPTIONS: 1) is a listing of all possible values of the random variable  2) assigns a probability to each possible value of the random variable  3) can assume the value between -1 and +1  4) is independent of the parameters of the distribution
+   ANSWER: (2) assigns a probability to each possible value of the random variable
+   WHY: A discrete probability distribution assigns a probability to each possible value of the random variable (and the probabilities add up to 1).
+
+[DIRECT] (Dec 2023) In one-factor ANOVA, the computed F-value will be negative:
+   OPTIONS: 1) when there is no difference in the treatment of means.  2) when there is no difference within treatments.  3) when SST (total variance) is larger than SSE (error variance)  4) under no circumstances
+   ANSWER: (4) under no circumstances
+   WHY: F = MS between/MS within. Both are variances (sums of squares), which can never be negative — so F is never negative.
+
+[DIRECT] (Dec 2023) In order to conduct exploratory data analysis, which of following are used by a researcher in the five number summary? / a. Median / b. First quartile / c. Mean / d. Third quartile / e. Smallest and largest values / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, C, D and E Only  2) A, B, D and E Only  3) B, C, D and E Only  4) A, B, C and E Only
+   ANSWER: (2) A, B, D and E Only
+   WHY: Tukey's five-number summary: minimum, first quartile (Q1), median, third quartile (Q3), maximum — the basis of a box plot. Mean is not included.
+
+[DIRECT] (Dec 2023) Which of following are pre-experimental designs? / a. One-group pre test-post test / b. Pre-test post-test control group / c. Quasi-experiments / d. Static group comparison / e. After-only study / Choose the correct answer from the options given below:
+   OPTIONS: 1) D, B, C Only  2) A, D, E Only  3) A, C, E Only  4) E, B, D Only
+   ANSWER: (2) A, D, E Only
+   WHY: Pre-experimental designs (no randomisation): one-shot (after-only) case study, one-group pretest–posttest, static group comparison. Pretest-posttest control group is a true experiment; quasi-experiments are separate.
+
+[DIRECT] (Jun 2023) To remove ‘order bias’ in a questionnaire, usually researcher use which of the following? / a) Pivot questions / b) Multiple grid questions / c) Funnel technique / d) Filter questions / e) Leading questions / Choose the most appropriate answer from the options given below:
+   OPTIONS: 1) b, e and a only  2) d, e and b only  3) e, b and c only  4) c, d and a only
+   ANSWER: (4) c, d and a only
+   WHY: Order bias is reduced by careful question sequencing: funnel technique (general → specific), filter questions and pivot (branching) questions.
+
+[DIRECT] (Jun 2023) Experimental treatment in research design signifies which of the following?
+   OPTIONS: 1) Selection of dependent variable  2) Manipulating independent variable  3) Selection of independent variable  4) Manipulating dependent variable
+   ANSWER: (2) Manipulating independent variable
+   WHY: Experimental treatment = the researcher manipulates the independent variable to observe its effect on the dependent variable.
+
+[DIRECT] (Jun 2023) In case of presence of outliers in a data set, which of the following can better measure the central tendency? / a) Mode / b) Trimmed Mean / c) Arithmetic Mean / d) Median / e) Harmonic Mean / Choose the correct answer from the options given below:
+   OPTIONS: 1) a and b only  2) b and c only  3) c and e only  4) b and d only
+   ANSWER: (4) b and d only
+   WHY: Outliers distort the mean; the median and the trimmed mean are robust measures of central tendency.
+
+[DIRECT] (Jun 2023) A box-plot is a graphical summary measures of data that displays: / a) Mean / b) 𝑄1 / c) Median / d) 𝑄3 / e) Mode / Choose the correct answer from the options given below:
+   OPTIONS: 1) c and e only  2) a, c and e only  3) c, d and b only  4) d, b and a only
+   ANSWER: (3) c, d and b only
+   WHY: A box plot shows the five-number summary: minimum, Q1, median, Q3, maximum — not mean or mode.
+
+[DIRECT] (Jun 2023) A point estimator is said to be consistent when:
+   OPTIONS: 1) It has smaller standard error  2) Its expected value is equal to the population parameter  3) It tends to become closer to the population parameter as the sample size become larger  4) It is based on all available information
+   ANSWER: (3) It tends to become closer to the population parameter as the sample size become larger
+   WHY: A consistent estimator converges to the population parameter as sample size increases. Unbiased = expected value equals parameter; efficient = smaller variance; sufficient = uses all information.
+
+[DIRECT] (Jun 2023) In case of two variables, the estimated regression equation is 𝑦̂ = 60 + 5𝑥. The total sum of squares is 15730 and sum of square due to error is 1530. The estimated regression line based on this information is a:
+   OPTIONS: 1) Poorest fit  2) Moderate fit  3) Good fit  4) Best fit
+   ANSWER: (3) Good fit
+   WHY: R² = 1 − SSE/SST = 1 − 1530/15730 ≈ 0.90. About 90% of the variation is explained → a good fit.
+
+[DIRECT] (Dec 2019) Which of the following statements are true? / (a) Skewness studies the flatness or peakedness of the distribution. / (b) A positively skewed distribution curve is stretched more to the right than to the left. / (c) On the basis of empirical relationship between mean, mode and median for moderately asymmetrical distribution, Karl Pearson’s coefficient of skewness can be measured by 3 (Mean-Median) divided by standard Deviation. / (d) If mean<mode, the distribution is positively skewed. / Choose the correct option from those given below:
+   OPTIONS: 1) (a) and (b)  2) (b) and (c)  3) (c) and (d)  4) (b) and (d)
+   ANSWER: (2) (b) and (c)
+   WHY: b is true (positive skew = longer right tail) and c is true (Pearson's second coefficient = 3(Mean − Median)/SD). a describes kurtosis; if Mean < Mode the distribution is NEGATIVELY skewed.
+
+[DIRECT] (Dec 2019) Which of the following measures of central tendency are NOT capable of algebraic treatment? / (a) Geometric Mean / (b) Median / (c) Arithmetic Mean / (d) Mode / (e) Harmonic Mean / Choose the correct answer from the options given below:
+   OPTIONS: 1) (a) and (b)  2) (d) and (e)  3) (b) and (d)  4) (c) and (e)
+   ANSWER: (3) (b) and (d)
+   WHY: Median and mode are positional averages and are not capable of further algebraic treatment. AM, GM and HM are.
+
+[DIRECT] (Dec 2019) Which of the following is the non-random method of selecting samples from a given population? / (A) Stratified Sampling / (B) Systematic Sampling / (C) Quota Sampling / (D) Multi-stage Sampling
+   OPTIONS: 1) Stratified Sampling  2) Systematic Sampling  3) Quota Sampling  4) Multi-stage Sampling
+   ANSWER: (3) Quota Sampling
+   WHY: Quota sampling is non-random (non-probability). Stratified, systematic and multi-stage sampling are random (probability) methods.
+
+[DIRECT] (Dec 2019) Which two of the following statements are true? / (a) The sum of the deviations from mean (ignoring algebraic signs) is greater than the sum of the deviations from median (ignoring algebraic signs) / (b) Standard deviation is independent of change of origin and change of scale / (c) In a symmetrical distribution, mean deviation equals 4/5of standard deviation / (d) In a symmetrical and bell shaped distribution, quartile deviation is 1/3 of standard deviation / Choose the correct option from the options given below:
+   OPTIONS: 1) (b) and (d)  2) (a) and (c)  3) (c) and (d)  4) (a) and (b)
+   ANSWER: (2) (a) and (c)
+   WHY: Sum of absolute deviations is minimum from the median, so it is greater from the mean (a ✔). In a symmetrical distribution MD = 4/5 SD (c ✔) and QD = 2/3 SD (so d ✘). SD is independent of origin but not of scale.
+
+[DIRECT] (Dec 2019) Which two of the following statements is false?
+   OPTIONS: 1) When value of correlation coefficient is one, the two regression lines coincide  2) The regression coefficients are independent of the change of origin and of scale  3) The sign of the regression coefficients are always the same  4) The square of the coefficient of correlation is called coefficient of determination
+   ANSWER: (2) The regression coefficients are independent of the change of origin and of scale
+   WHY: The FALSE statement: regression coefficients are independent of change of origin but NOT of scale. The other three are true properties.
+
+[DIRECT] (Dec 2019) The sum total of the values of two variables ‘X’ and ‘Y’ is equal for all the observations. The value of the coefficient of correlation between ‘X’ and ‘Y’ is:
+   OPTIONS: 1) +1 (perfectly positive)  2) -1 (perfectly negative)  3) Zero (no correlation)  4) > 0<1 (Imperfect correlation)
+   ANSWER: (2) -1 (perfectly negative)
+   WHY: If X + Y = constant for every observation, then whenever X rises Y falls by exactly the same amount — a perfect linear negative relationship, r = −1.
+
+[DIRECT] (Dec 2019) Which of the following is an incomplete experimental research design?
+   OPTIONS: 1) Before and after with control group design  2) Factorial design  3) One group before-after design  4) Latin Square design
+   ANSWER: (3) One group before-after design
+   WHY: The one-group before–after design has no control group, so it is an incomplete (pre-experimental) design. Factorial and Latin square are complete statistical designs.
+
+[DIRECT] (Dec 2024) What is the value of Standard Deviation of first seven natural numbers?
+   OPTIONS: 1) √48  2) 2  3) √8  4) 4
+   ANSWER: (2) 2
+   WHY: SD of first n natural numbers = √[(n² − 1)/12] = √[(49 − 1)/12] = √4 = 2.
+
+[DIRECT] (Dec 2024) Which of the following is a non-probability method of selecting a sample from a population?
+   OPTIONS: 1) Simple Random Sampling  2) Multi-Stage Sampling  3) Cluster Sampling  4) Snow Ball Sampling
+   ANSWER: (4) Snow Ball Sampling
+   WHY: Snowball sampling (referral chain) is a non-probability method. Simple random, cluster and multi-stage are probability methods.
+
+[DIRECT] (Dec 2024) Which of the following are True for a random variable? / A. A random variable is a certain quantity whose value depends on chance. / B. A continuous random variable can assume at most two countable number of values. / C. A discrete random variable can assume at most a countable number of values. / D. A random variable is a function of the sample space. / E. A random variable is an uncertain quantity whose value depends on chance. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, D Only  2) A, B, C Only  3) B, C, D Only  4) C, D, E Only
+   ANSWER: (4) C, D, E Only
+   WHY: A discrete random variable takes at most countably many values (C); a random variable is a real-valued function defined on the sample space (D); it is an uncertain quantity whose value depends on chance (E).
+
+[DIRECT] (Dec 2024) Standard Deviation of Sampling Distribution is called:
+   OPTIONS: 1) Sampling Error  2) Probable Error  3) Standard Error  4) Measurable Error
+   ANSWER: (3) Standard Error
+   WHY: The standard deviation of the sampling distribution of a statistic is called its Standard Error (e.g., SE of mean = σ/√n).
+
+[DIRECT] (Dec 2024) Which of the following are true for Skewness? / A. It is a measure of symmetry of a frequency distribution. / B. For the right-skewed distribution, the mean is to be to the right of the median. / C. For the right-skewed distribution, the mean is to be to the right of the mode. / D. For the right-skewed distribution, the mean is to be to the left of the median. / E. For the right-skewed distribution, the mean is to be to the left of the mode. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B, C Only  2) A, C, D Only  3) A, D, E Only  4) A, B, D Only
+   ANSWER: (1) A, B, C Only
+   WHY: Skewness measures lack of symmetry (A). In a positively (right) skewed distribution, Mean > Median > Mode — the mean lies to the right of both median and mode (B, C).
+
+[DIRECT] (Dec 2024) Which of the following research designs is the most precise one?
+   OPTIONS: 1) Experimental  2) Exploratory  3) Diagnostic  4) Descriptive
+   ANSWER: (1) Experimental
+   WHY: Experimental research design is the most precise — it controls variables and establishes cause-and-effect. Exploratory is the least structured.
+
+[DIRECT] (Jun 2026) In which type of sampling method we divide population into non-overlapping area?
+   OPTIONS: 1) Convenience sampling  2) Systematic Sampling  3) Cluster Sampling  4) Simple Random Sampling
+   ANSWER: (3) Cluster Sampling
+   WHY: In cluster (area) sampling, the population is divided into non-overlapping groups or areas, such as city blocks or villages, and whole clusters are picked at random. Systematic sampling picks every kth unit, and simple random sampling gives every unit an equal
+
+[DIRECT] (Jun 2026) Which of the following is NOT a key factor in determining sample size?
+   OPTIONS: 1) Confidence level  2) Test-statistic  3) Magnitude of acceptable error  4) Heterogeneity of the population
+   ANSWER: (2) Test-statistic
+   WHY: Sample size depends on the confidence level (Z value), the acceptable error (precision) and the population's variability or heterogeneity (sigma), as in n = Z^2 sigma^2 / e^2. A test statistic is computed from the sample after the data are collected, so it doe
+
+[DIRECT] (Jun 2026) Which of the following error is NOT a type of non sampling error?
+   OPTIONS: 1) Non-response bias  2) Sample is not truly representing the population  3) Inefficiency of the field worker  4) Errors occurred during data compilation
+   ANSWER: (2) Sample is not truly representing the population
+   WHY: When a sample does not truly represent the population, the error comes from studying a sample instead of the whole population; that is a sampling error. Non-response bias, field-worker inefficiency and compiling mistakes are non-sampling errors, and they can h
+
+[DIRECT] (Jun 2026) Which of the following is NOT a property of a good estimator of parameter?
+   OPTIONS: 1) Consistency  2) Efficiency  3) Simplicity  4) Sufficiency
+   ANSWER: (3) Simplicity
+   WHY: Fisher's properties of a good estimator are unbiasedness, consistency, efficiency and sufficiency. Simplicity is nice to have, but it is not a formal property.
+
+[DIRECT] (Jun 2026) Which of the following is NOT a method of variation?
+   OPTIONS: 1) Lorenz Curve  2) Standard deviation  3) Correlation  4) Range
+   ANSWER: (3) Correlation
+   WHY: Range, standard deviation and the Lorenz curve (a graphical measure of dispersion or inequality) all measure variation. Correlation measures how strongly two variables are related, not how spread out one variable is.
+
+[DIRECT] (Jun 2026) Mann-Whitney U test is the analogue of which test?
+   OPTIONS: 1) One-sample t-test  2) Two-independent sample t-test  3) Paired t-test  4) Chi-square test
+   ANSWER: (2) Two-independent sample t-test
+   WHY: The Mann-Whitney U test is the non-parametric version of the independent two-sample t-test, and it compares two independent groups using ranks. The Wilcoxon signed-rank test matches the paired t-test, and the sign test or Wilcoxon test matches the one-sample t
+
+[DIRECT] (Jun 2026) Which of the following is NOT considered as a mistake while structuring the questionnaire for a survey design?
+   OPTIONS: 1) Asking loaded questions  2) Asking double barreled questions  3) Asking leading questions  4) Asking filtering questions
+   ANSWER: (4) Asking filtering questions
+   WHY: Filter (screening or skip) questions are good practice: they route respondents so they only answer questions that apply to them. Loaded questions (emotionally charged), double-barrelled questions (two issues in one question) and leading questions (which push a
+
+[DIRECT] (Dec 2014 · Paper II) Which one of the following is not probability sampling method?
+   OPTIONS: 1) Simple Random Sampling  2) Cluster Sampling  3) Judgemental Sampling  4) Systematic Sampling
+   ANSWER: (3) Judgemental Sampling
+   WHY: In judgement (purposive) sampling the researcher picks the units, so not every unit has a known chance of selection. That makes it non-probability sampling. The other three are probability methods.
+
+[DIRECT] (Dec 2014 · Paper II) The research carried out to expand the knowledge of a particular field is known as
+   OPTIONS: 1) Applied research  2) Qualitative research  3) Quantitative research  4) Basic research
+   ANSWER: (4) Basic research
+   WHY: Basic (pure or fundamental) research aims to add to knowledge. Applied research aims to solve a practical problem.
+
+[DIRECT] (Dec 2014 · Paper II) In univariate data analysis t-test is used when the data are in the form of
+   OPTIONS: 1) Metric data with one sample  2) Non-metric data  3) Non-metric data with independent variable  4) Metric data with independent two sample
+   ANSWER: (4) Metric data with independent two sample
+   WHY: t-tests need metric (interval or ratio) data. The classic two-group t-test compares the means of two independent samples. Non-metric data need tests like chi-square or Mann-Whitney. Note: a one-sample t-test (option A) also exists, but the printed key says (D)
+
+[DIRECT] (Dec 2014 · Paper II) To show the trend for a variable, which one of the presentation method is used?
+   OPTIONS: 1) Histogram  2) Frequency polygon  3) Line graph  4) Scatter graph
+   ANSWER: (3) Line graph
+   WHY: A line graph plots a variable against time and shows its trend best. Histograms and frequency polygons show a frequency distribution, and a scatter graph shows the relation between two variables.
+
+[DIRECT] (Dec 2014 · Paper II) Which one of the following objectives is not the objective of secondary data collection?
+   OPTIONS: 1) Identify the problem  2) Test the hypotheses of the relevant present problem  3) Better define the problem  4) Interpret primary data more insightfully
+   ANSWER: (2) Test the hypotheses of the relevant present problem
+   WHY: Secondary data were collected for some other purpose. They help identify and define the problem and interpret primary data, but testing the hypotheses of the current problem normally needs fresh primary data.
+
+[DIRECT] (Dec 2014 · Paper III) In the hypothesis testing procedure a researcher may commit type II error in which of the following conditions?
+   OPTIONS: 1) When the true null hypothesis is rejected.  2) When the alternative hypothesis is accepted.  3) When the false null hypothesis is accepted.  4) When the true null hypothesis is accepted.
+   ANSWER: (3) When the false null hypothesis is accepted.
+   WHY: A Type II error (β) means accepting (failing to reject) a null hypothesis that is actually false. Rejecting a true null is a Type I error (α).
+
+[DIRECT] (Dec 2014 · Paper III) Which one of the following tenets is not correct in the context of Central Limit Theorem?
+   OPTIONS: 1) If a population from which a sample is drawn is normally distributed the sampling distribution of mean (SDM) will be normal for all sample sizes.  2) The mean of the SDM is the population mean.  3) If the population is not normal from which the sample is drawn, the SDM is not normal for any sample size.  4) If the population is not normal from which a sample is drawn, the SDM approaches normality as the sample size increases.
+   ANSWER: (3) If the population is not normal from which the sample is drawn, the SDM is not normal for any sample size.
+   WHY: The CLT says that even for a non-normal population, the sampling distribution of the mean approaches normal as n grows (usually n ≥ 30). So C contradicts the theorem; D states it correctly.
+
+[DIRECT] (Dec 2014 · Paper III) Which one of the following is not the purpose of performance-monitoring research?
+   OPTIONS: 1) To provide feedback for evaluation and control.  2) To indicate things that are not going as planned.  3) To help the organisation to plan various activities.  4) It is required to explain why something went wrong.
+   ANSWER: (3) To help the organisation to plan various activities.
+   WHY: Performance-monitoring research tracks results after a plan is put into action. It gives feedback for control, flags deviations and helps explain them. Planning activities belongs to an earlier stage, not to monitoring.
+
+[DIRECT] (Dec 2014 · Paper III) The transformation of raw data into a form that will make them easy to understand and interpret, rearranging and manipulating data to generate information is called
+   OPTIONS: 1) Descriptive research  2) Descriptive analysis  3) Causal research  4) Exploratory research
+   ANSWER: (2) Descriptive analysis
+   WHY: Descriptive analysis summarises and rearranges raw data (tables, averages, percentages) into understandable information. The other options are types of research design, not analysis.
+
+[DIRECT] (Dec 2015 · Paper II) Which one of the following is not a method of studying association of attributes?
+   OPTIONS: 1) Concurrent Deviation Method  2) Proportion Method  3) Yule's Method  4) Coefficient of Contingency
+   ANSWER: (1) Concurrent Deviation Method
+   WHY: Association of attributes (qualities that cannot be measured) is studied with the comparison of proportions, Yule's coefficient of association and the coefficient of contingency. The concurrent deviation method measures correlation between quantitative variabl
+
+[DIRECT] (Dec 2015 · Paper II) Identify which of the following steps would be included in hypothesis testing: / (a) State the null and alternative hypothesis. / (b) Set the significance level before the research study. / (c) Eliminate all outliers. / (d) Obtain the probability value using a computer program such as SPSS. / (e) Compare the probability value to the significance level and make the statistical decision.
+   OPTIONS: 1) (a), (c) and (d)  2) (c), (d), and (e)  3) (a), (b), (d) and (e)  4) (b), (c), (d) and (e)
+   ANSWER: (3) (a), (b), (d) and (e)
+   WHY: The standard steps are: state H0 and H1, fix the significance level, get the p-value, then compare it with the significance level to decide. Removing all outliers is not a required step, and doing it automatically can bias the result.
+
+[DIRECT] (Dec 2015 · Paper II) Select the methods of finding out correlation from the following: / (a) Karl Pearson's Method / (b) Spearman's Rank Method / (c) Yule's Method / (d) Coefficient of Contingency / (e) Concurrent Deviation Method
+   OPTIONS: 1) (a), (b), (c)  2) (a), (b), (c), (d)  3) (a), (b), (e)  4) (c), (d), (e)
+   ANSWER: (3) (a), (b), (e)
+   WHY: Karl Pearson's coefficient, Spearman's rank correlation and the concurrent deviation method all measure correlation. Yule's method and the coefficient of contingency measure association of attributes instead.
+
+[DIRECT] (Dec 2015 · Paper II) A set of data can be distinguished from other set of data by means of:
+   OPTIONS: 1) Central value and dispersion  2) Central value, dispersion and skewness  3) Central value, dispersion, skewness and Kurtosis  4) None of the above
+   ANSWER: (3) Central value, dispersion, skewness and Kurtosis
+   WHY: A distribution is fully described by four features: its average (central value), its spread (dispersion), its lack of symmetry (skewness) and how peaked it is (kurtosis). Two data sets can match on some of these and still differ on others.
+
+[DIRECT] (Dec 2015 · Paper II) The advent of computers in research has led to:
+   OPTIONS: 1) Limitations of options in analysis  2) Tremendous amount of flexibility with marginal increase in cost  3) Myopic exposure of statistics to the researcher  4) None of the above
+   ANSWER: (2) Tremendous amount of flexibility with marginal increase in cost
+   WHY: Computers let researchers run many kinds of analysis quickly on large data sets at very little extra cost. They widen the options; they do not limit them.
+
+[DIRECT] (Dec 2015 · Paper III) Statement-I: When a null hypothesis gets rejected in statistical hypothesis testing, it is known as II type-error in hypothesis testing. Statement-II: When a sample is small sized and parametric value of the standard deviation is not known, z-test is the most appropriate test for hypothesis testing.
+   OPTIONS: 1) Both statements are correct  2) Both statements are incorrect  3) Statement-I is correct while statement-II is incorrect  4) Statement-I is incorrect while statement-II is correct
+   ANSWER: (2) Both statements are incorrect
+   WHY: Rejecting a true null hypothesis is a Type I error; accepting a false one is a Type II error. Simply rejecting H0 is not an error at all, so Statement I is wrong. With a small sample and an unknown population SD, the t-test is used, not the z-test, so Statemen
+
+[DIRECT] (Dec 2015 · Paper III) The power of the statistical hypothesis testing is denoted by:
+   OPTIONS: 1) α (alpha)  2) β (beta)  3) 1 − α  4) 1 − β
+   ANSWER: (4) 1 − β
+   WHY: β is the probability of a Type II error (failing to reject a false H0). Power is the probability of correctly rejecting a false H0, which is 1 − β. α is the significance level and 1 − α is the confidence level.
+
+[DIRECT] (Dec 2018) If a perpendicular on X-axis from the point of intersection of both 'less than' and 'more than' frequency curves is drawn, it gives the value of
+   OPTIONS: 1) Median  2) Mode  3) Third quartile  4) Arithmetic mean
+   ANSWER: (1) Median
+   WHY: The less-than and more-than ogives cross at the point where cumulative frequency is N/2 from each side. Dropping a perpendicular from that point to the X-axis gives the median. Mode is found from a histogram, not from ogives.
+
+[DIRECT] (Dec 2018) Which of the following statements relating to the sampling theory are correct? / (i) The values of the statistical measures based on the sampled units are called values of statistic. / (ii) In the simple random sampling technique, the element of the population and the unit of the sample are different. / (iii) Snow-ball sampling technique is a probability-based sampling technique. / (iv) The 'law of statistical regularity' and the 'law of inertia of large numbers' are the main bases of the sample to become representative of the population.
+   OPTIONS: 1) (i) and (iv)  2) (ii) and (iii)  3) (ii), (iii) and (iv)  4) (i), (ii) and (iii)
+   ANSWER: (1) (i) and (iv)
+   WHY: A measure calculated from a sample is a statistic, and the two laws named in (iv) explain why samples represent populations, so (i) and (iv) are true. In simple random sampling the sampling unit is the population element, so (ii) is false. Snowball sampling is
+
+[DIRECT] (Dec 2018) Which one of the following is not the advantage of database management system?
+   OPTIONS: 1) Improved data integrity  2) Centralized control  3) High acquisition costs  4) Shared data
+   ANSWER: (3) High acquisition costs
+   WHY: A DBMS gives shared, centrally controlled data with better integrity and less redundancy. Its high cost of acquisition (software, hardware and trained staff) is a disadvantage.
+
+[DIRECT] (Dec 2018) The probable error of the coefficient of correlation (r) is calculated by which one of the following formulae?
+   OPTIONS: 1) 0.6745 × √[(1 − r²)/n]  2) 0.6745 × (1 − r²)/√n  3) 0.6745 × (1 + r²)/√n  4) 0.6745 × (1 + r²)/n
+   ANSWER: (4) 0.6745 × (1 + r²)/n
+   WHY: The standard error of r is (1 − r²)/√n, and the probable error is 0.6745 times that: PE = 0.6745 (1 − r²)/√n. Note: this is option (2). The printed key says (4), which is wrong because it uses (1 + r²) and n.
+
+[DIRECT] (Dec 2018) Which one of the following is not the correct property of normal distribution?
+   OPTIONS: 1) Equality of central values (mean, mode and median)  2) Uni-modal distribution  3) Standard deviation is the sole parameter of the distribution  4) Continuous distribution
+   ANSWER: (3) Standard deviation is the sole parameter of the distribution
+   WHY: A normal distribution needs two parameters, the mean μ and the standard deviation σ. It is continuous, has one mode, and its mean, median and mode are equal.
+
+[DIRECT] (Jan 2017 · Paper II) Which one of the following is a false statement?
+   OPTIONS: 1) The signs of the regression coefficients are always the same  2) Correlation coefficient is the geometric mean of the two regression coefficients  3) The covariance between two variables divided by the product of their standard deviations produces the value of coefficient of correlation  4) Coefficient of correlation is independent of origin but not of scale
+   ANSWER: (4) Coefficient of correlation is independent of origin but not of scale
+   WHY: r is independent of both change of origin and change of scale (only the sign can flip if one scale is negative). The other three statements are standard properties.
+
+[DIRECT] (Jan 2017 · Paper II) If the two regression coefficients are 0.8 and 0.2, then the value of coefficient of correlation is:
+   OPTIONS: 1) –0.16  2) +0.50  3) +0.40  4) –0.40
+   ANSWER: (3) +0.40
+   WHY: r = √(bxy × byx) = √(0.8 × 0.2) = √0.16 = 0.4. Both coefficients are positive, so r = +0.40.
+
+[DIRECT] (Jan 2017 · Paper II) Process of arranging data into a new order is called:
+   OPTIONS: 1) Manipulation of data  2) Standardization of data  3) Sequencing of data  4) Standardized input
+   ANSWER: (1) Manipulation of data
+   WHY: In data-processing terms, manipulation covers operations like sorting, classifying and re-arranging data into a new order. Trap: "sequencing" sounds right but is not the term the key uses.
+
+[DIRECT] (Jan 2017 · Paper III) Which one of the following statements is false regarding the normal distribution?
+   OPTIONS: 1) Mean, Median and Mode always coincide  2) Within ±1.96σ limits from the mean, the area under the distribution is 99 percent of the total area  3) The area under the normal curve represents probabilities for the normal random variable and the total area is one  4) For every pair of values of mean and standard deviation, the curve is bell-shaped and symmetric
+   ANSWER: (2) Within ±1.96σ limits from the mean, the area under the distribution is 99 percent of the total area
+   WHY: ±1.96σ covers 95% of the area; 99% needs ±2.58σ.
+
+[DIRECT] (Jan 2017 · Paper III) Which one of the following is the formula to calculate standard error of the difference between means of two sample groups?
+   OPTIONS: 1) σp / √n  2) √(σ1²/n1 + σ2²/n2)  3) σ1²/n1 when σ1² < σ2²  4) √(p1q1/n1 + p2q2/n2)
+   ANSWER: (2) √(σ1²/n1 + σ2²/n2)
+   WHY: SE of (x̄1 – x̄2) = √(σ1²/n1 + σ2²/n2). Option (4) is the SE of the difference between two proportions.
+
+[DIRECT] (Jan 2017 · Paper III) A researcher wants to test the significance of the difference between the average performance of two small samples when the population standard deviation is not known. Which hypothesis test is suitable?
+   OPTIONS: 1) Z-test  2) Chi-square test  3) F-test  4) t-test
+   ANSWER: (4) t-test
+   WHY: Small samples (n < 30) and unknown σ call for the t-test (two-sample t-test for difference of means). The Z-test needs large samples or known σ.
+
+[DIRECT] (Jul 2016 · Paper II) When the data are classified only on the basis of descriptive characteristics which cannot be quantified, it is known as:
+   OPTIONS: 1) Geographical classification  2) Chronological classification  3) Qualitative classification  4) Quantitative classification
+   ANSWER: (3) Qualitative classification
+   WHY: Classification by attributes such as sex, literacy or religion (which cannot be measured numerically) is qualitative classification. Geographical is by place, chronological by time and quantitative by measurable variables.
+
+[DIRECT] (Jul 2016 · Paper II) Which one of the following is a false description?
+   OPTIONS: 1) In a moderately asymmetrical distribution, the empirical relationship between Mean, Mode and Median suggested by Karl Pearson is Mean – Mode = 3 (Mean – Median).  2) Coefficient of variation is an absolute measure of dispersion.  3) Measure of skewness indicates the direction and extent of skewness in the distribution of numerical values in the data set.  4) Kurtosis refers to the degree of flatness or peakedness in the region around the mode of a frequency curve.
+   ANSWER: (2) Coefficient of variation is an absolute measure of dispersion.
+   WHY: Coefficient of variation = (σ ÷ mean) × 100 is a relative measure (unit-free), used to compare variability. So calling it 'absolute' is false; the other statements are correct.
+
+[DIRECT] (Jul 2016 · Paper II) Computers that recognize data as discrete signals are called:
+   OPTIONS: 1) Analog computers  2) Digital computers  3) Hybrid computers  4) Super computers
+   ANSWER: (2) Digital computers
+   WHY: Digital computers work with discrete values (binary 0 and 1). Analog computers handle continuous signals; hybrid ones combine both.
+
+[DIRECT] (Jul 2016 · Paper II) Which of the following represents consistency of results when the test instrument is used repeatedly?
+   OPTIONS: 1) Validity  2) Reliability  3) Relativity  4) Sensitivity
+   ANSWER: (2) Reliability
+   WHY: Reliability is the consistency of results on repeated measurement. Validity is whether the instrument measures what it is meant to measure.
+
+[DIRECT] (Jul 2016 · Paper III) Which one of the following is not a characteristic of the normal distribution?
+   OPTIONS: 1) Mean, median and mode for the normal distribution are equal.  2) The two tails of the normal curve extend to infinity in both directions but never touch the horizontal axis.  3) For different values of standard deviation, the height of the mean ordinate remains the same.  4) The number of independent constraints of normal distribution are N, X̄ and σ.
+   ANSWER: (3) For different values of standard deviation, the height of the mean ordinate remains the same.
+   WHY: The maximum height of the normal curve at the mean is 1/(σ√2π), so it changes with σ: a larger σ gives a flatter, lower curve. The other statements are standard properties.
+
+[DIRECT] (Jul 2016 · Paper III) Which one of the following formulae is used to calculate the standard error of the coefficient of correlation between 25 paired observations of a sample?
+   OPTIONS: 1) (1 − r²) ÷ √n  2) √[(1 − r²) ÷ (n − 2)]  3) 0.6745 × (1 − r²) ÷ √n  4) √[(n − 2) ÷ (1 − r²)]
+   ANSWER: (2) √[(1 − r²) ÷ (n − 2)]
+   WHY: For a small sample (n = 25 is below 30), the standard error of r is taken as √[(1 − r²)/(n − 2)]. (1 − r²)/√n is the large-sample formula, and multiplying it by 0.6745 gives the probable error, not the standard error.
+
+[DIRECT] (Jul 2016 · Paper III) Which of the following requires consumers to interpret ambiguous stimuli?
+   OPTIONS: 1) Focus group method  2) Projective techniques  3) Rejective techniques  4) Semantic differential scales
+   ANSWER: (2) Projective techniques
+   WHY: Projective techniques (word association, sentence completion, TAT pictures) give vague stimuli so that respondents 'project' their hidden motives and attitudes while interpreting them.
+
+[DIRECT] (Jul 2018) Assignment of numerals to the objects to represent their attributes is known as:
+   OPTIONS: 1) Nominal data  2) Ordinal data  3) Interval data  4) Ratio data
+   ANSWER: (2) Ordinal data
+   WHY: The key treats this as ordinal: numbers are assigned to objects to show the order or degree of an attribute (rank 1, 2, 3...), without equal intervals. Trap: nominal numbers are only labels for categories and show no amount of the attribute.
+
+[DIRECT] (Jul 2018) A graph of a cumulative frequency distribution is called:
+   OPTIONS: 1) Frequency polygon  2) Frequency curve  3) Ogive  4) Pie diagram
+   ANSWER: (3) Ogive
+   WHY: An ogive plots cumulative frequencies (less-than or more-than) against class limits. It is used to find the median and quartiles graphically.
+
+[DIRECT] (Jul 2018) In the case of classification of data, the class having its upper limit is treated as the lower limit of its next class is called:
+   OPTIONS: 1) Open ended class  2) Close ended class  3) Exclusive class  4) Inclusive class
+   ANSWER: (3) Exclusive class
+   WHY: When the upper limit of one class is the lower limit of the next (10-20, 20-30), the upper limit is excluded from the class, so this is the exclusive method. Note: the book's printed key says (4); the correct answer is (3) because the inclusive method (10-19, 
+
+[DIRECT] (Jul 2018) For a standard normal probability distribution, the mean (m) and the standard deviation (s) are:
+   OPTIONS: 1) m = 0, s = 1  2) m = 16, s = 4  3) m = 25, s = 5  4) m = 100, s = 10
+   ANSWER: (1) m = 0, s = 1
+   WHY: The standard normal (Z) distribution is a normal curve converted by Z = (X - mean)/SD, so it always has mean 0 and standard deviation 1.
+
+[DIRECT] (Jun 2014 · Paper II) Which one of the following options deals with the process of making estimates, predictions and decisions?
+   OPTIONS: 1) Descriptive statistics  2) Inferential statistics  3) Probability theory  4) None of the above
+   ANSWER: (2) Inferential statistics
+   WHY: Inferential statistics uses sample data to estimate population values, test hypotheses and make predictions/decisions. Descriptive statistics only summarises the data in hand.
+
+[DIRECT] (Jun 2014 · Paper III) In a decision problem having four possible alternative decisions and six possible states of nature, the pay-off table will include
+   OPTIONS: 1) Four payoffs  2) Six payoffs  3) Twenty four payoffs  4) Ten payoffs
+   ANSWER: (3) Twenty four payoffs
+   WHY: A payoff table has one payoff for every combination of decision and state of nature: 4 × 6 = 24 payoffs.
+
+[DIRECT] (Jun 2014 · Paper III) The mathematical formula for joint probabilities P(AB) = P(A/B) × P(B) holds when
+   OPTIONS: 1) The events are statistically independent.  2) The events are statistically dependent.  3) The event is either independent or dependent.  4) None of the above
+   ANSWER: (2) The events are statistically dependent.
+   WHY: P(AB) = P(A|B) × P(B) is the multiplication rule for dependent events, using conditional probability. For independent events P(A|B) = P(A), so it reduces to P(A) × P(B).
+
+[DIRECT] (Jun 2014 · Paper III) Which one of the following statements is the correct interpretation of a P-value of less than 0.01 in hypothesis testing?
+   OPTIONS: 1) There is overwhelming evidence to infer that the alternative hypothesis is true.  2) There is strong evidence to infer that the alternative hypothesis is true.  3) There is weak evidence to indicate that the alternative hypothesis is true.  4) There is no evidence to infer that the alternative hypothesis is true.
+   ANSWER: (1) There is overwhelming evidence to infer that the alternative hypothesis is true.
+   WHY: Common scale (Keller): p < 0.01 overwhelming evidence; 0.01–0.05 strong; 0.05–0.10 weak; p > 0.10 no evidence for the alternative hypothesis.
+
+[DIRECT] (Jun 2015 · Paper II) Which one of the following formulae is used to calculate probable error of correlation coefficient between two variables of ‘n’ pairs of observations?
+   OPTIONS: 1) 0.6745 × (1 − r²)/√n  2) 0.5758 × (1 − r²)/√n  3) 0.675 × (1 − r²)/n  4) 0.5758 × (1 − r²)/n
+   ANSWER: (1) 0.6745 × (1 − r²)/√n
+   WHY: Standard error of r = (1 − r²)/√n, and probable error = 0.6745 × SE. If r is more than 6 × PE, the correlation is taken as significant.
+
+[DIRECT] (Jun 2015 · Paper II) If the population is heterogeneous, which one of the following probability sampling methods is more appropriate?
+   OPTIONS: 1) Sequential sampling  2) Quota sampling  3) Double sampling  4) Stratified sampling
+   ANSWER: (4) Stratified sampling
+   WHY: Stratified sampling splits a mixed population into fairly uniform groups (strata) and samples from each, so every group is represented. Quota sampling looks similar but is a non-probability method.
+
+[DIRECT] (Jun 2015 · Paper II) Which of the following relating to normal distribution are not correct? / (i) Coefficient of skewness is three. / (ii) It is mesokurtic. / (iii) Mean deviation for it is (2/3)σ. / (iv) µ ± 2σ covers 95.45% area. / (v) Mean, median and mode are equal. (vi) The standard normal variate z has mean one and SD zero.
+   OPTIONS: 1) (i), (iii) and (vi)  2) (iii), (iv) and (v)  3) (i), (iii) and (v)  4) (i), (iii) and (iv)
+   ANSWER: (1) (i), (iii) and (vi)
+   WHY: Wrong: (i) skewness is zero (it is kurtosis β2 that equals 3); (iii) mean deviation is about 0.8σ (4/5 σ), not 2/3 σ; (vi) z has mean 0 and SD 1. The other statements are true.
+
+[DIRECT] (Jun 2015 · Paper II) Which one of the following statements is false?
+   OPTIONS: 1) Both correlation and regression coefficients have same sign.  2) Arithmetic mean of the regression coefficients is always more than the correlation coefficient.  3) Regression coefficients are independent of both the origin and scale.  4) Correlation coefficient is the square root of two regression coefficients.
+   ANSWER: (3) Regression coefficients are independent of both the origin and scale.
+   WHY: Regression coefficients are independent of change of origin but NOT of scale; only the correlation coefficient is independent of both. So (3) is false. (r is the geometric mean of the two regression coefficients, and their arithmetic mean is at least r.)
+
+[DIRECT] (Jun 2015 · Paper III) All the properties of order, interval and zero origin are simultaneously possessed by:
+   OPTIONS: 1) Nominal data  2) Interval data  3) Ratio data  4) Ordinal data
+   ANSWER: (3) Ratio data
+   WHY: Nominal has only categories; ordinal adds order; interval adds equal distances; ratio adds a true zero, so ratios like "twice as much" make sense (e.g. income, weight).
+
+[DIRECT] (Jun 2015 · Paper III) Under which of the following situations is chi-square test applicable? / (a) testing homogeneity / (b) testing goodness of fit / (c) testing equality of two sample means / (d) testing equality of two sample proportions / (e) testing independence of attributes
+   OPTIONS: 1) Only (a), (b) and (c)  2) Only (a), (b) and (e)  3) Only (c), (d) and (e)  4) Only (a), (c) and (e)
+   ANSWER: (2) Only (a), (b) and (e)
+   WHY: The three classic uses of chi-square are goodness of fit, independence of attributes and homogeneity. Equality of means needs a t or Z test, and two proportions are usually tested with a Z test.
+
+[DIRECT] (Jun 2015 · Paper III) Which one of the following is not the correct statement regarding sampling distribution of mean?
+   OPTIONS: 1) Sampling distribution of mean is normally distributed for large sized samples.  2) Sampling distribution of mean is normally distributed for small sized samples drawn from not normally distributed population.  3) ‘t’ distribution is not normally distributed.  4) Mean of the sampling distribution of mean is equal to the parametric value of mean.
+   ANSWER: (2) Sampling distribution of mean is normally distributed for small sized samples drawn from not normally distributed population.
+   WHY: By the central limit theorem, sample means become normal only when the sample is large; with small samples from a non-normal population, normality cannot be assumed. So (2) is wrong.
+
+[DIRECT] (Jun 2015 · Paper III) The process of thoroughly checking the collected data to ensure optimal quality level is referred to as
+   OPTIONS: 1) Validation  2) Editing  3) Classification  4) Entry
+   ANSWER: (1) Validation
+   WHY: The key treats this as data validation: checking collected data for accuracy, completeness and consistency before analysis. Note: many research-methods texts call the scrutiny of filled-in forms "editing", so (2) is a close trap; the printed key says (1).
+
+[DIRECT] (Jun 2019) Which of the following are NOT sources of secondary data? / (a) Interview / (b) Questionnaire / (c) Observation / (d) Unpublished thesis / (e) Annual report / Choose the correct option from the following:
+   OPTIONS: 1) (a), (d) and (e)  2) (b), (c) and (d)  3) (c), (d) and (e)  4) (a), (b) and (c)
+   ANSWER: (4) (a), (b) and (c)
+   WHY: Interview, questionnaire and observation are methods of collecting primary (first-hand) data. An unpublished thesis and an annual report already exist, so they are secondary sources.
+
+[DIRECT] (Jun 2019) Statement (I): The arithmetic mean is an all-purpose average. Statement (II): Median and mode are called positional averages.
+   OPTIONS: 1) Both Statements (I) and (II) are correct  2) Both Statements (I) and (II) are incorrect  3) Statement (I) is correct but (II) is incorrect  4) Statement (II) is correct but (I) is incorrect
+   ANSWER: (4) Statement (II) is correct but (I) is incorrect
+   WHY: No single average is suitable for every purpose: the AM is distorted by extreme values and cannot be used for open-ended classes or qualitative data, so (I) is wrong. Median and mode depend on the position/frequency of items, so they are positional averages: (
+
+[DIRECT] (Jun 2019) If the two regression coefficients are –0.8 and –0.2, then the value of the coefficient of correlation is:
+   OPTIONS: 1) –0.16  2) –0.50  3) +0.40  4) –0.40
+   ANSWER: (4) –0.40
+   WHY: r = ±√(bxy × byx) = √(0.8 × 0.2) = √0.16 = 0.4, and r takes the common sign of the regression coefficients, so r = −0.4.
+
+[DIRECT] (Jun 2019) Statement (I): t-test and F-test are based on identical assumptions. Statement (II): t-test is used for comparison between two groups whereas F-test is used for comparison between more than two groups.
+   OPTIONS: 1) Both Statements (I) and (II) are correct  2) Both Statements (I) and (II) are incorrect  3) Statement (I) is correct but (II) is incorrect  4) Statement (II) is correct but (I) is incorrect
+   ANSWER: (1) Both Statements (I) and (II) are correct
+   WHY: Both are parametric tests that assume normal populations, random independent samples and (for comparing means) equal variances. The t-test compares two means while the F-test/ANOVA compares several group means, so both statements are accepted as correct.
+
+[DIRECT] (Jun 2019) Which of the following are considered non-parametric tests? / (a) Mann-Whitney U test / (b) Kruskal-Wallis test / (c) F-test / (d) t-test / (e) Chi-square test / Choose the correct option from the following:
+   OPTIONS: 1) (a), (b) and (e)  2) (a), (b) and (c)  3) (a), (b), (c) and (d)  4) (a), (b), (c), (d) and (e)
+   ANSWER: (1) (a), (b) and (e)
+   WHY: Mann-Whitney U, Kruskal-Wallis H and chi-square make no assumption about the population distribution, so they are non-parametric. The t-test and F-test assume normality and are parametric.
+
+[DIRECT] (Nov 2017 · Paper II) The scale of measurement which has no order, distance and unique origin is known as which one of the following?
+   OPTIONS: 1) Nominal scale  2) Ordinal scale  3) Interval scale  4) Ratio scale
+   ANSWER: (1) Nominal scale
+   WHY: A nominal scale only labels or classifies (e.g. gender, region) with no order, distance or origin. Ordinal adds order, interval adds equal distances, ratio adds a true zero.
+
+[DIRECT] (Nov 2017 · Paper II) The formula to determine the number of classes given by Sturge's Rule is which one of the following? (K = number of classes, N = total number of observations)
+   OPTIONS: 1) K = 1 + 3.322 (log N)  2) K = (log N) 1.322  3) K = 1/3.322 + (log N)  4) K = 3.322/(log N) + 1
+   ANSWER: (1) K = 1 + 3.322 (log N)
+   WHY: Sturges' rule: K = 1 + 3.322 log10 N. For example, N = 100 gives K ≈ 1 + 3.322 × 2 ≈ 7.6, i.e. about 8 classes.
+
+[DIRECT] (Nov 2017 · Paper II) Which one of the following is not the characteristics of normal distribution?
+   OPTIONS: 1) Bell-shaped and symmetric  2) Mean, Median and Mode of the distribution are equal  3) The total area under the curve for the normal probability distribution is one  4) The two tails of the distribution in both the directions touches the horizontal axis
+   ANSWER: (4) The two tails of the distribution in both the directions touches the horizontal axis
+   WHY: The normal curve is asymptotic: its tails come ever closer to the horizontal axis but never touch it. The other features are true.
+
+[DIRECT] (Nov 2017 · Paper II) Statement (I): If the alternative hypothesis is Ha: µ ≠ µ0, a researcher requires two-tailed test in hypothesis testing. Statement (II): The mean of the sampling distribution of mean is not equal to the parametric value of mean.
+   OPTIONS: 1) Both the statements are true.  2) Both the statements are false.  3) Statement (I) is true, while statement (II) is false.  4) Statement (I) is false, while statement (II) is true.
+   ANSWER: (3) Statement (I) is true, while statement (II) is false.
+   WHY: A 'not equal to' alternative can be rejected in either direction, so a two-tailed test is used. The mean of the sampling distribution of the mean equals the population mean µ, so (II) is false.
+
+[DIRECT] (Nov 2017 · Paper III) Which of the following statements are true? / (a) The coefficient of rank correlation has the same limits as the Karl Pearson's coefficient of correlation. / (b) The coefficient of correlation is independent of the change of origin but not of scale. / (c) The covariance between X and Y is defined as Σxy / n where x = (X − X̄), y = (Y − Ȳ) and n = no. of paired observations. / (d) bxy is called regression coefficient of X variable on Y variable. / (e) If bxy is 0.4 and byx is 1.6, coefficient of determination would be 0.8.
+   OPTIONS: 1) (a), (b) and (c)  2) (a), (c) and (d)  3) (c), (d) and (e)  4) (b), (c) and (e)
+   ANSWER: (2) (a), (c) and (d)
+   WHY: (a) both lie between −1 and +1; (c) is the covariance formula; (d) bxy is X on Y. (b) is false: r is independent of change of both origin and scale. (e) is false: r² = 0.4 × 1.6 = 0.64 (r = 0.8).
+
+[DIRECT] (Nov 2017 · Paper III) The application of χ²-test as parametric test will be in which one of the following situations?
+   OPTIONS: 1) Test of independence of attributes  2) Test of goodness of fit of a specific type of distribution  3) Test for population variance on the basis of small sized sample variance  4) Test of homogeneity of several populations with respect to some characteristic of interest
+   ANSWER: (3) Test for population variance on the basis of small sized sample variance
+   WHY: Testing whether a population variance equals a given value uses χ² = (n−1)s²/σ², which involves a parameter and assumes normality, so it is a parametric use. Independence, goodness of fit and homogeneity are non-parametric uses.
+
+[DIRECT] (Nov 2017 · Paper III) In which one of the following situations is the application of t-test most appropriate?
+   OPTIONS: 1) Testing the significance of coefficient of correlation between paired observations of small sized sample  2) Testing the significance of coefficient of correlation between paired observations of large sized sample  3) Comparing variances of two small sized samples  4) Testing the significance of the difference among mean values of more than two samples groups
+   ANSWER: (1) Testing the significance of coefficient of correlation between paired observations of small sized sample
+   WHY: For small samples, the significance of r is tested with t = r√(n−2)/√(1−r²). Large samples use z, comparing variances uses F, and more than two means use ANOVA (F).
+
+[DIRECT] (Nov 2017 · Paper III) Which of the following is not a logical data structure?
+   OPTIONS: 1) Chain  2) Stack  3) List  4) Tree
+   ANSWER: (1) Chain
+   WHY: Stack, list (linked list) and tree are standard logical data structures. 'Chain' is not a recognised data structure type.

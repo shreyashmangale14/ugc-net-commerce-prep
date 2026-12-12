@@ -1,0 +1,566 @@
+UNIT p1u3 — 113 PYQs. Formats: {"DIRECT":99,"TWO-STATEMENT":10,"NUMERIC":2,"A-R":1,"ORDER":1}
+
+[ORDER] (2021 · Shift 1) If the global strategy is benefit of local conditions, the business consequence is?
+   OPTIONS: 1) More investment in media advertising campaigns  2) Emergence of different national markets  3) Change in the customer needs  4) The dominance of competitors who focus on local conditions
+   ANSWER: (4) The dominance of competitors who focus on local conditions
+   WHY: (The question means a strategy that ignores local conditions.) The passage warns that such a firm may lose sales to competitors who focus on local needs.
+
+[NUMERIC] (Mar 2024 · Shift 1) The resistance of America Indians against the territorial expansion of USA ended
+   OPTIONS: 1) About 50 years after USA came into existence  2) About 25 to 30 years after the civil war in USA  3) About 25 to 30 years before the civil war in USA  4) About 25 to 30 years after USA came into existence
+   ANSWER: (2) About 25 to 30 years after the civil war in USA
+   WHY: The resistance ended at Wounded Knee in 1890, about 25 years after the Civil War ended in 1865, so '25 to 30 years after the Civil War' fits.
+
+[NUMERIC] (Jun 2021) Significant improvement was seen in the personnel management policy of business organisations after
+   OPTIONS: 1) 1850  2) 1857  3) 1940  4) 1947
+   ANSWER: (4) 1947
+   WHY: Significant improvement in personnel management came only after independence in 1947; 1850 is when formal industrial organisations appeared.
+
+[A-R] (2021 · Shift 2) Given below are two statements: one is labelled as Assertion (A) and the other is labelled as / Reason (R): / Assertion (A): Education may be considered to be an instrument of in equalisation. / Reason (R): The separation of work from knowledge was operationalized by separation of training from education. / In the light of the above statements, choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both A and R are correct and R is the correct Explanation of A  2) Both A and R are correct and R is not the correct Explanation of A  3) A is correct but R is not correct  4) A is not correct but R is correct
+   ANSWER: (1) Both A and R are correct and R is the correct Explanation of A
+   WHY: Both are stated, and R explains A: separating work from knowledge via training versus education excluded toilers from knowledge and power, which is why education became an instrument of inequality.
+
+[TWO-STATEMENT] (Dec 2023) Given below are two statements: / Statement I: Schools should only be centers of education. / Statement II: Youngsters form a minimal part of our population.
+   OPTIONS: 1) Both statement I and II are correct.  2) Both statement I and statement II are incorrect.  3) Statement I is correct, but statement II is incorrect.  4) Statement I is incorrect, but statement II is correct.
+   ANSWER: (2) Both statement I and statement II are incorrect.
+   WHY: Passage-based: the passage says schools should be more than centres of education, and youngsters form a large (not minimal) part of the population. Both statements are false.
+
+[TWO-STATEMENT] (2023 · Shift 2) Given below are two statements: / Statement I: Daylight savings time would permit using the extra hour of daylight from March to October. / Statement II: uniform opening hours at all workplaces will maximize use of daylight. / In the light of the above statements, choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct and Statement II is incorrect  4) Statement I is incorrect and Statement II is correct
+   ANSWER: (3) Statement I is correct and Statement II is incorrect
+   WHY: Statement I is stated (extra daylight hour between March and October). Statement II is wrong: the passage argues for moving away from uniform opening hours, not keeping them.
+
+[TWO-STATEMENT] (Jun 2023 · Shift 1) Given below are two statements: / Statement I: the developed world can cope better with climate change. / Statement II: the developed world is largely responsible for climate change. / In the light of the above statements, choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct and Statement II is incorrect  4) Statement I is incorrect and Statement II is correct
+   ANSWER: (1) Both Statement I and Statement II are correct
+   WHY: Both are stated: rich countries can cope better (seawalls, water projects, health systems), and climate change results almost entirely from activities of or for the developed world.
+
+[TWO-STATEMENT] (Mar 2023 · Shift 2) Given below are two statements: / Statement I: Chinese ships travelled all the way from China to Middle East and West Asia. / Statement II: Chinese ships came to Malabar coast for trade. / In the light of the above statements, choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct and Statement II is incorrect  4) Statement I is incorrect and Statement II is correct
+   ANSWER: (2) Both Statement I and Statement II are incorrect
+   WHY: Both statements are false: Chinese ships did not sail beyond the Moluccas in South-East Asia, so they reached neither West Asia nor the Malabar coast.
+
+[TWO-STATEMENT] (Mar 2023 · Shift 2) Given below are two statements: / Statement I: Indian traders played an important role in China’s trade with West Asia and Africa. / Statement II: Before the monsoons, favourable winds blow from east to west. / In the light of the above statements, choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct and Statement II is incorrect  4) Statement I is incorrect and Statement II is correct
+   ANSWER: (3) Statement I is correct and Statement II is incorrect
+   WHY: Statement I is true (Tamil and Kalinga traders were active in this trade). Statement II is false: before the monsoon the winds blow from west to east, and from east to west after it.
+
+[TWO-STATEMENT] (Mar 2024 · Shift 1) Given below are two statements: / Statement I: the territories near the West coast of North America became part of USA much later than those near the East Coast. / Statement II: USA gained independence from England in the nineteenth century. / In the light of the above statements, choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct and Statement II is incorrect  4) Statement I is incorrect and Statement II is correct
+   ANSWER: (3) Statement I is correct and Statement II is incorrect
+   WHY: Statement I is true: the country spread westward from the east-coast colonies over about a century. Statement II is false: independence from England came in the 18th century (1776–83).
+
+[TWO-STATEMENT] (Mar 2024 · Shift 1) Given below are two statements: / Statement I: the southern stats were successful in receding from the USA after the civil war. / Statement II: Abolition of slavery was one of the outcomes of civil war in USA. / In the light of the above statements, choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct and Statement II is incorrect  4) Statement I is incorrect and Statement II is correct
+   ANSWER: (4) Statement I is incorrect and Statement II is correct
+   WHY: Statement I is false: the southern states were defeated and the Union was preserved. Statement II is true: slavery was abolished as a result of the war.
+
+[TWO-STATEMENT] (2021 · Shift 2) Given below are two statements: / Statement I: Training is intended to transfer the skills of labour and secrets of craftsmanship to people who lack it. / Statement II: Education is intended to pass on the abstracted generalizations of social practise to those who lack it. / In the light of the above statements, choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct and Statement II is incorrect  4) Statement I is incorrect and Statement II is correct
+   ANSWER: (1) Both Statement I and Statement II are correct
+   WHY: Both statements follow the passage's description of training (skills/crafts passed on) and education (abstract generalisations passed on), as per the key.
+
+[TWO-STATEMENT] (2021 · Shift 1) Given below are two statements: / Statement I: National education policy is framed with an objective of saving national HEIs from competition at the global level. / Statement II: national education policy is framed with an objective of encouraging exchange of knowledge and expertise both at local and global level. / In the light of the above statements, choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct and Statement II is incorrect  4) Statement I is incorrect and Statement II is correct
+   ANSWER: (4) Statement I is incorrect and Statement II is correct
+   WHY: Statement I is wrong: the policy invites foreign universities and global exchange rather than shielding Indian HEIs. Statement II is right: it promotes exchange of knowledge locally and globally.
+
+[TWO-STATEMENT] (2021 · Shift 1) Given below are two statements: / Statement I: National education policy envisages learning as a process of inculcating values of tolerance, inclusion and sustainability. / Statement II: national education policy lays stress on employability of learners in businesses and industries. / In the light of the above statements, choose the most appropriate Answer from the options given below:
+   OPTIONS: 1) Both Statement I and Statement II are correct  2) Both Statement I and Statement II are incorrect  3) Statement I is correct and Statement II is incorrect  4) Statement I is incorrect and Statement II is correct
+   ANSWER: (1) Both Statement I and Statement II are correct
+   WHY: GCED aims at peaceful, tolerant, inclusive and sustainable societies (I), and internships aim to improve employability (II). Both are correct.
+
+[DIRECT] (Jun 2024) Who is A.K. Ramanujan compared to in the text?
+   OPTIONS: 1) Chomsky  2) Sigmund Freud  3) Brunvand  4) British Mill Owners
+   ANSWER: (2) Sigmund Freud
+   WHY: Passage-based: the text compares A.K. Ramanujan with thinkers like Sigmund Freud.
+
+[DIRECT] (Jun 2024) What did Ramanujan teach in America?
+   OPTIONS: 1) Process raw fibers in British mills  2) Weave theories, folktales, poems and books  3) Only Sanskrit literature  4) Only English Literature
+   ANSWER: (2) Weave theories, folktales, poems and books
+   WHY: Passage-based: the passage uses a weaving metaphor — he "wove" theories, folktales, poems and books while teaching in America.
+
+[DIRECT] (Jun 2024) The languages that Ramanujan tried to bring to limelight in Indological studies is
+   OPTIONS: 1) Greek and Latin  2) Only Sanskrit  3) Tamil, Bengali and other mother tongues  4) French and German
+   ANSWER: (3) Tamil, Bengali and other mother tongues
+   WHY: Passage-based: he tried to bring Tamil, Kannada, Bengali and other mother tongues into the limelight of Indological studies, beyond Sanskrit.
+
+[DIRECT] (Jun 2024) Ramanujan emphasised on
+   OPTIONS: 1) The criticism on the British mills  2) Creating controversies in American Indological Studies  3) A path through Indological Studies  4) The study of Western languages only
+   ANSWER: (3) A path through Indological Studies
+   WHY: Passage-based: the passage says Ramanujan's emphasis was on charting a path through Indological studies.
+
+[DIRECT] (Jun 2024) Who were the ‘Founding Fathers’ that Ramanujan joined in Chicago?
+   OPTIONS: 1) British Mill Owners  2) American Indo-logical establishment leaders  3) Edward C. Dimock and others  4) Greek and Latin scholars
+   ANSWER: (3) Edward C. Dimock and others
+   WHY: Passage-based: the "Founding Fathers" he joined in Chicago included Edward C. Dimock and others.
+
+[DIRECT] (Dec 2023) A child becomes an enlightened human being as a result of the value-based education received: / A. At home only / B. In school only / C. At home, in school and in society / D. In society only / E. Between the ages of 5 and 16 / Choose the correct answer from the options given below:
+   OPTIONS: 1) A and E only  2) A, D and E only  3) C and E only  4) A and B only
+   ANSWER: (3) C and E only
+   WHY: Passage-based: the passage says values are learnt at home, in school and in society, especially during the formative years (ages 5–16). Hence C and E.
+
+[DIRECT] (Dec 2023) What is essential for building the nation of our dreams?
+   OPTIONS: 1) More schools  2) Value based education  3) Democracy  4) Rapid Urbanization
+   ANSWER: (2) Value based education
+   WHY: Passage-based: the passage stresses that value-based education is essential to build the nation of our dreams.
+
+[DIRECT] (Dec 2023) Who needs to have an integrated mission: education with a good value system at home and in school?
+   OPTIONS: 1) Politicians  2) Philanthropists  3) Parents and Teachers  4) Businessmen
+   ANSWER: (3) Parents and Teachers
+   WHY: Passage-based: parents and teachers together must carry out the integrated mission of education with a good value system at home and in school.
+
+[DIRECT] (Dec 2023) A good examination system should: / A. Recognize a child’s creativity. / B. Recognize a child’s individuality. / C. Encourage rote learning. / D. Encourage new thinking. / Choose the correct answer from the options given below:
+   OPTIONS: 1) A, B and D only  2) B and C only  3) A, B and C only  4) C and D only
+   ANSWER: (1) A, B and D only
+   WHY: Passage-based: a good examination system should recognise creativity and individuality and encourage new thinking; it should not encourage rote learning.
+
+[DIRECT] (Jun 2025) After going through this passage, it can be inferred that the capitalist system is —
+   OPTIONS: 1) Ambitious  2) Biased  3) Humane  4) Realistic
+   ANSWER: (2) Biased
+   WHY: Passage-based: the author shows capitalism favouring owners and dividing society, i.e., it is biased.
+
+[DIRECT] (Jun 2025) The maximum control over the means of production is under
+   OPTIONS: 1) All the stakeholders  2) Proletariat class  3) Owners of the system  4) Working class
+   ANSWER: (3) Owners of the system
+   WHY: Passage-based: under capitalism the owners of the system control the means of production.
+
+[DIRECT] (Jun 2025) In a capitalist system,
+   OPTIONS: 1) The ends justify the means  2) The means justify the ends  3) The means leading to exploitation are strictly prohibited  4) The religion decides the issue related to means
+   ANSWER: (1) The ends justify the means
+   WHY: Passage-based: the passage says that in the capitalist system the ends (profit) justify the means.
+
+[DIRECT] (Jun 2025) Capitalism is determined in equality as it divides the society into the groups, namely —
+   OPTIONS: 1) Working and non-working  2) Workers and Sellers  3) Exploiters and Exploited  4) Religious and Atheist
+   ANSWER: (3) Exploiters and Exploited
+   WHY: Passage-based: capitalism divides society into exploiters and exploited.
+
+[DIRECT] (Jun 2025) The capitalist system focuses on —
+   OPTIONS: 1) Maximum production  2) Unusual benefits  3) Investment on Human Resources  4) Reduction of expenditure
+   ANSWER: (2) Unusual benefits
+   WHY: Passage-based: as per the passage, the capitalist system focuses on unusual benefits (profits) for owners.
+
+[DIRECT] (Dec 2025) What becomes an excuse to not learn something new?
+   OPTIONS: 1) The plasticity of the brain  2) The rationale of ideational fluency  3) The presence of micro mastery  4) Each person has a unique learning style
+   ANSWER: (4) Each person has a unique learning style
+   WHY: Passage-based: the myth that each person has a unique learning style becomes an excuse not to learn something new.
+
+[DIRECT] (Dec 2025) Ideational fluency in the passage is defined as:
+   OPTIONS: 1) The ability to switch between contradictory idea sets  2) Various kinds of learning strategies and ideas  3) Possessing the skill in one kind of learning strategy  4) The ability to avoid many kinds of idea sets
+   ANSWER: (1) The ability to switch between contradictory idea sets
+   WHY: Passage-based: ideational fluency = the ability to switch between contradictory sets of ideas.
+
+[DIRECT] (Dec 2025) Another word for "seamlessly" can be:
+   OPTIONS: 1) speedily  2) slowly  3) smoothly  4) gracefully
+   ANSWER: (3) smoothly
+   WHY: Vocabulary: "seamlessly" = smoothly, without breaks.
+
+[DIRECT] (Dec 2025) According to the passage micromastery refers to:
+   OPTIONS: 1) The ability to master both macro and micro skills  2) The ability to experiment and apply diverse learning strategies  3) The aptitude to learn better and achieve all goals  4) The ability to be a master of both process and product
+   ANSWER: (2) The ability to experiment and apply diverse learning strategies
+   WHY: Passage-based: micromastery = the ability to experiment with and apply diverse learning strategies.
+
+[DIRECT] (Dec 2025) Select the skill which would be the best one in a fast-changing rapid learning environment, according to the passage:
+   OPTIONS: 1) Ideational fluency  2) A unique learning style  3) Plasticity of the brain  4) Capacity of hard work
+   ANSWER: (1) Ideational fluency
+   WHY: Passage-based: in a fast-changing environment, ideational fluency is the best skill.
+
+[DIRECT] (Jun 2026) As per the passage, which of the following provides a political aspiration to a group?
+   OPTIONS: 1) Ethnic identity  2) National identity  3) Gender identity  4) Linguistic identity
+   ANSWER: (2) National identity
+   WHY: The passage says national identity provides a political aspiration for the group — a desire for freedom through self-government. Ethnicity only gives group identity and solidarity.
+
+[DIRECT] (Jun 2026) The author states that an individual can have _____ identities at a time.
+   OPTIONS: 1) three  2) four  3) six  4) two
+   ANSWER: (3) six
+   WHY: The passage lists six identities that people everywhere have: ethnicity, national identity, citizenship, political attitude, ideology and political culture.
+
+[DIRECT] (Jun 2026) Culture, ideology and political attitudes determine :
+   OPTIONS: 1) The ethnicity and solidarity of an individual within a group  2) The ideal relation between freedom and duties in a society  3) The source of conflict among groups in a society  4) The positioning of an individual within a group
+   ANSWER: (4) The positioning of an individual within a group
+   WHY: The second paragraph says an individual is positioned within a group by political attitudes, ideologies and culture. (They also shape views on freedom and equality — not freedom and duties.)
+
+[DIRECT] (Jun 2026) The identity of Ethnicity provides :
+   OPTIONS: 1) Solidarity  2) Aspiration  3) Citizenship  4) Conflict
+   ANSWER: (1) Solidarity
+   WHY: The passage says ethnicity provides a group identity, binding individuals to a group, providing solidarity and separating them from others.
+
+[DIRECT] (Jun 2026) The relationship between a specific group and a state is created and developed by
+   OPTIONS: 1) Culture  2) Identity  3) Citizenship  4) Ideology
+   ANSWER: (3) Citizenship
+   WHY: The passage says citizenship establishes a relation between the group and a state.
+
+[DIRECT] (Sep 2026) At the surface level, perception seems to be simple by nature because it is :
+   OPTIONS: 1) always complex  2) always rapid  3) always incorrect  4) always accurate
+   ANSWER: (4) always accurate
+   WHY: The passage says the apparent simplicity of perception "is reinforced by the fact that our perceptions are always accurate". So it seems simple because it is always accurate.
+
+[DIRECT] (Sep 2026) The structure of the brain that is highly developed, is called the :
+   OPTIONS: 1) neuron  2) cerebral cortex  3) vision  4) perceptual proficiency
+   ANSWER: (2) cerebral cortex
+   WHY: The passage calls the cerebral cortex the brain's most highly developed structure.
+
+[DIRECT] (Sep 2026) More than fifty percent of the neurons in the cortex are dedicated to :
+   OPTIONS: 1) Emotions  2) Injury  3) Perception  4) Vision
+   ANSWER: (4) Vision
+   WHY: The passage says vision alone consumes over half of the neurons in the cortex.
+
+[DIRECT] (Sep 2026) Some persons suffer from deficits in their capability to perceive because of :
+   OPTIONS: 1) computers  2) nutrition  3) cultural background  4) brain damage
+   ANSWER: (4) brain damage
+   WHY: The passage states that brain damage through injury or disease causes some individuals to suffer perceptual deficits.
+
+[DIRECT] (Sep 2026) As per the given passage General–purpose computer systems do NOT have :
+   OPTIONS: 1) perceptual proficiency  2) power to think  3) any feelings  4) vision
+   ANSWER: (1) perceptual proficiency
+   WHY: The passage says computer scientists have not built general-purpose systems with the perceptual proficiency of even an infant.
+
+[DIRECT] (2026) According to the passage, what is the primary risk when a state attempts to freeze collective memory into a rigid national canon?
+   OPTIONS: 1) It leads to the complete loss of archival historical records.  2) It turns historical inquiry into state-sponsored propaganda.  3) It encourages extreme historical relativism among citizens.  4) It increases the academic workload of critical historians.
+   ANSWER: (2) It turns historical inquiry into state-sponsored propaganda.
+   WHY: The author warns that freezing collective memory into a fixed national canon risks turning history into propaganda. Loss of archives and relativism are not the danger named; in fact a rigid canon is the opposite of relativism.
+
+[DIRECT] (2026) What is the main characteristic of a "top-down approach" to history as described in the text?
+   OPTIONS: 1) It values subaltern and minority voices above all else.  2) It relies exclusively on computerized statistical data.  3) It prioritizes a monolithic past to legitimize political authority.  4) It completely rejects the concept of national identity.
+   ANSWER: (3) It prioritizes a monolithic past to legitimize political authority.
+   WHY: The top-down, state-sponsored narrative favours a single, unified (monolithic) past to build cohesion and legitimise political power. It sidelines minority and subaltern voices rather than valuing them.
+
+[DIRECT] (2026) The author distinguishes "multi-perspectival history" from "historical relativism" by emphasizing:
+   OPTIONS: 1) The complete rejection of collective memory.  2) The strict use of top-down state-sponsored narratives.  3) Rigorous adherence to empirical evidence and archival verification.  4) The belief that all subjective claims are equally valid.
+   ANSWER: (3) Rigorous adherence to empirical evidence and archival verification.
+   WHY: Multi-perspectival history is not 'anything goes': the author says it still demands strict use of empirical evidence and archival checking. Option 4 is the description of relativism, which the author rejects.
+
+[DIRECT] (2026) Based on the text, how is "collective memory" characterized?
+   OPTIONS: 1) As a static, permanent record that never changes over time.  2) As a fluid and contested domain shaped by evolving contemporary values.  3) As an objective science completely free of political influence.  4) As a monolithic construct accepted universally by all social classes.
+   ANSWER: (2) As a fluid and contested domain shaped by evolving contemporary values.
+   WHY: The passage calls collective memory fluid and contested, changing as present-day values change. 'Static', 'objective' and 'monolithic' all contradict the text.
+
+[DIRECT] (2026) Which of the following best describes the tone of the author in the passage?
+   OPTIONS: 1) Cynical and dismissive of national pride.  2) Objective, analytical, and supportive of democratic pluralism.  3) Emotional, aggressive, and revolutionary.  4) Indifferent to the teaching of history in schools.
+   ANSWER: (2) Objective, analytical, and supportive of democratic pluralism.
+   WHY: The author analyses carefully, separates key terms, and ends by praising a democracy that debates its past openly. That is an objective, analytical tone in favour of pluralism, not cynical, aggressive or indifferent.
+
+[DIRECT] (2026) According to the passage, how does "distant reading" differ from traditional "close reading"?
+   OPTIONS: 1) It requires researchers to physically travel to distant historical libraries.  2) It uses computational algorithms to analyze massive collections of texts simultaneously.  3) It completely ignores Victorian literature in favor of modern digital media.  4) It is an older method that was popularized by the New Criticism movement.
+   ANSWER: (2) It uses computational algorithms to analyze massive collections of texts simultaneously.
+   WHY: Close reading studies one text word by word; distant reading uses computing (text-mining, frequency mapping) to study huge corpora at once. Don't read 'distant' literally (option 1); New Criticism is linked to close reading, not distant reading.
+
+[DIRECT] (2026) Who coined the term "distant reading" as discussed in the passage?
+   OPTIONS: 1) John Sweller  2) Franco Moretti  3) Lev Vygotsky  4) Stanley Smith Stevens
+   ANSWER: (2) Franco Moretti
+   WHY: The passage says the term 'distant reading' was coined by Franco Moretti. The other names belong to other fields (Sweller: cognitive load; Vygotsky: psychology; Stevens: measurement scales).
+
+[DIRECT] (2026) What is the primary criticism raised by literary traditionalists against Digital Humanities?
+   OPTIONS: 1) It makes the study of literature too simple and accessible to the public.  2) It relies too heavily on the subjective emotions of the computer programmer.  3) Algorithmic analysis strips literature of its emotional depth and aesthetic nuances.  4) It focuses exclusively on the biography of the author instead of the text.
+   ANSWER: (3) Algorithmic analysis strips literature of its emotional depth and aesthetic nuances.
+   WHY: Traditionalists say data metrics 'sanitise' literature, stripping away its aesthetic nuance, emotion and context; the 'melancholy' example makes the same point (a computer counts the word but misses the feeling).
+
+[DIRECT] (2026) How do proponents of Digital Humanities defend their methodology against critics?
+   OPTIONS: 1) By claiming that computers can feel emotions better than human readers.  2) By arguing that traditional close reading is completely obsolete and should be banned.  3) By stating that distant reading complements close reading and reveals invisible macro-patterns.  4) By proving that computers can write better novels than Victorian authors.
+   ANSWER: (3) By stating that distant reading complements close reading and reveals invisible macro-patterns.
+   WHY: Supporters say distant reading does not replace close reading; it adds to it by widening access and revealing large-scale patterns no single reader can see. So the two methods complement each other.
+
+[DIRECT] (2026) The New Criticism movement is associated with which pedagogical practice mentioned in the text?
+   OPTIONS: 1) Distant Reading  2) Text-mining and data visualization  3) Close Reading  4) Quantitative survey methods
+   ANSWER: (3) Close Reading
+   WHY: The passage links close reading (careful word-by-word study of a single text) with the New Criticism movement. Distant reading and text-mining belong to Digital Humanities.
+
+[DIRECT] (2026) According to the passage, what is the core limitation of human working memory as formulated by George Miller?
+   OPTIONS: 1) It can hold information indefinitely.  2) It has an infinite capacity for storing complex schemas.  3) It can hold only about 7 ± 2 discrete elements of information at a time.  4) It is completely unaffected by extraneous cognitive load.
+   ANSWER: (3) It can hold only about 7 ± 2 discrete elements of information at a time.
+   WHY: Following George Miller, working memory holds only about 7 ± 2 chunks at a time. Unlimited storage of schemas describes long-term memory, and working memory is easily overloaded by extraneous load.
+
+[DIRECT] (2026) What happens to a novice learner's working memory in an unstructured, complex learning scenario?
+   OPTIONS: 1) It expands automatically to process unlimited amounts of information.  2) It becomes overloaded with extraneous cognitive load, leaving little room for learning.  3) It transitions immediately into long-term schema storage.  4) It completely rejects any form of instructional scaffolding.
+   ANSWER: (2) It becomes overloaded with extraneous cognitive load, leaving little room for learning.
+   WHY: In unstructured, complex tasks the novice's limited working memory is used up handling the chaos (extraneous load), leaving little capacity for real learning.
+
+[DIRECT] (2026) In Cognitive Load Theory, "germane cognitive load" is defined as:
+   OPTIONS: 1) The mental effort spent dealing with poorly designed, chaotic instructional materials.  2) The automatic retrieval of unconscious motor skills.  3) The productive mental effort required to construct stable cognitive schemas in long-term memory.  4) The chemical energy required to maintain biological brain cells.
+   ANSWER: (3) The productive mental effort required to construct stable cognitive schemas in long-term memory.
+   WHY: Germane load is the useful mental effort that builds stable schemas in long-term memory. Effort wasted on badly designed material (option 1) is extraneous load, not germane load.
+
+[DIRECT] (2026) How does the capacity of long-term memory compare to that of working memory according to the text?
+   OPTIONS: 1) Both memories have the exact same capacity of 7 ± 2 elements.  2) Long-term memory is highly limited, while working memory is virtually infinite.  3) Long-term memory is virtually infinite, whereas working memory is extremely limited.  4) Working memory is used for schemas, while long-term memory handles temporary chunks.
+   ANSWER: (3) Long-term memory is virtually infinite, whereas working memory is extremely limited.
+   WHY: The text says long-term memory is virtually unlimited while working memory is very limited (about 7 ± 2 chunks). Option 2 reverses this.
+
+[DIRECT] (2026) What instructional strategy does the author suggest to prevent cognitive overload in novice learners?
+   OPTIONS: 1) Providing radical, completely unguided discovery environments from day one.  2) Forcing students to memorize random facts without any context.  3) Using structured, temporary "scaffolding" like worked examples that are gradually faded.  4) Banning the use of long-term memory in classrooms.
+   ANSWER: (3) Using structured, temporary "scaffolding" like worked examples that are gradually faded.
+   WHY: The author recommends scaffolding: temporary structured supports such as worked examples and step-by-step guidance, withdrawn gradually as expertise grows. Unguided discovery is exactly what overloads novices.
+
+[DIRECT] (Dec 2024) When did coal begin to replace wood as a major fuel in the Western world?
+   OPTIONS: 1) Recently  2) In the sixteenth century  3) In the mid-nineteenth century  4) In the eighteenth century
+   ANSWER: (4) In the eighteenth century
+   WHY: The passage says coal began replacing wood as a major fuel in the West in the eighteenth century.
+
+[DIRECT] (Dec 2024) In recent years, coal consumption has
+   OPTIONS: 1) Increased.  2) Decreased.  3) Remained unchanged (neither decreased nor increased).  4) Disappeared.
+   ANSWER: (1) Increased.
+   WHY: The passage says coal consumption has risen rapidly in recent years, especially in India and China.
+
+[DIRECT] (Dec 2024) China and India are.
+   OPTIONS: 1) Slowly developing economies  2) Fast developing economies  3) Developed economies  4) Stagnant/stalled economies
+   ANSWER: (2) Fast developing economies
+   WHY: India and China are described as fast-developing economies with large coal reserves.
+
+[DIRECT] (Dec 2024) Which of the following is untrue regarding coal?
+   OPTIONS: 1) Coal has had a significant impact on human history.  2) Coal was used to power the steam engine.  3) Different grades of coal are found.  4) Utility companies do not use coal in the production of electricity.
+   ANSWER: (4) Utility companies do not use coal in the production of electricity.
+   WHY: The passage says utility companies use coal to generate electricity, so statement 4 is the untrue one. The others (historic impact, steam engines, different grades) are all stated.
+
+[DIRECT] (Dec 2024) When did the Industrial Revolution begin?
+   OPTIONS: 1) In the twentieth century  2) In the twelfth century  3) In the mid-eighteenth century  4) In the mid-nineteenth century
+   ANSWER: (3) In the mid-eighteenth century
+   WHY: The passage only says the Industrial Revolution started in the eighteenth century; of the choices, 'mid-eighteenth century' is the only one in that century, so it is the key.
+
+[DIRECT] (2024 · Shift 2) How often did the Ashram-Sammilani meet?
+   OPTIONS: 1) Once a year  2) Twice a month  3) Weekly  4) Monthly
+   ANSWER: (2) Twice a month
+   WHY: The passage says the Ashram-Sammilani met twice a month (on new-moon and full-moon nights).
+
+[DIRECT] (2024 · Shift 2) What did Rabindranath Tagore realize while he stayed in Silaidaha ?
+   OPTIONS: 1) Only education can uplift the society.  2) Society should rule, not the state imported from Europe.  3) Industrialization is the major key to prosperity.  4) Traditional model of governance is the best approach.
+   ANSWER: (2) Society should rule, not the state imported from Europe.
+   WHY: At Silaidaha Tagore concluded that villagers needed self-sufficiency, self-rule and self-respect, and that society, not a state model imported from Europe, should rule.
+
+[DIRECT] (2024 · Shift 2) Main aim of Santiniketan can be stated as:
+   OPTIONS: 1) To spread the culture of Kolkata  2) To completely ignore the western influences  3) To emphasize on a culture that was Bengali/Indian yet significant to the modern world  4) To focus only on the traditional folk culture
+   ANSWER: (3) To emphasize on a culture that was Bengali/Indian yet significant to the modern world
+   WHY: Santiniketan aimed at a culture rooted in Bengal/India yet meaningful to the modern world. It was neither limited to Kolkata or folk culture nor a rejection of the West.
+
+[DIRECT] (2024 · Shift 2) Aim of Ashram-Sammilani was:
+   OPTIONS: 1) To function as a typical student union  2) To talk about the student's rights  3) To look after the functioning of the school with a body of elected students and teachers in-charge  4) To manage the financial situation of the institution
+   ANSWER: (3) To look after the functioning of the school with a body of elected students and teachers in-charge
+   WHY: The Sammilani was a body of elected students, with teachers in charge, that looked after the running of the school; it was not a rights-based student union or a finance body.
+
+[DIRECT] (2024 · Shift 2) What principles did Rabindranath Tagore apply to Sriniketan's rural development program?
+   OPTIONS: 1) Centralized governance  2) Industrial growth  3) Equal respect, participation and distribution of wealth.  4) Personal growth over community welfare
+   ANSWER: (3) Equal respect, participation and distribution of wealth.
+   WHY: Sriniketan applied co-operative principles: equal respect for all, equal participation and equal sharing of material and spiritual wealth. Centralised rule and individual gain contradict this.
+
+[DIRECT] (2023 · Shift 2) Daylight saving time would do all of the following EXCEPT? / A. Advance clock by an hour / B. Begin work late in all parts of the country / C. Get more light out of the day / D. Would stagger work hours
+   OPTIONS: 1) A and B  2) B  3) A, C and D  4) B and D
+   ANSWER: (2) B
+   WHY: Daylight saving advances clocks by an hour to get more daylight, and the passage also suggests staggered work hours (east starts earlier). Starting work late everywhere is the one thing it does not propose, so only B.
+
+[DIRECT] (2023 · Shift 2) Having multiple time zones or two zones is not a practical option because / A. It cannot be done / B. The costs involved are huge / C. It will serve no purpose / D. The logical exercise of coordination will be needed
+   OPTIONS: 1) A, B, C  2) A, B, D  3) C, D  4) B, D
+   ANSWER: (4) B, D
+   WHY: The passage rejects multiple/two time zones because of the huge investment (B) and the coordination exercise involved (D). It never says it is impossible or useless.
+
+[DIRECT] (2023 · Shift 2) Pre 1947, India used the system of? / A. Multiple time zones / B. Two time zones / C. One time zones / D. Daylight saving time
+   OPTIONS: 1) A, B  2) B  3) C, D  4) B, C, D
+   ANSWER: (2) B
+   WHY: The passage says India had two time zones before 1947 and suggests reverting to that system.
+
+[DIRECT] (Jun 2023 · Shift 1) Climate change will impact the world?
+   OPTIONS: 1) Uniformly  2) The developing world less  3) Disparately  4) The developed world more
+   ANSWER: (3) Disparately
+   WHY: Impacts will not be even: coasts face sea-level rise, interiors drought, high latitudes faster warming, and rich nations can adapt better. So the impact is disparate (uneven).
+
+[DIRECT] (Jun 2023 · Shift 1) How will climate change affect the gap between the rich and poor countries?
+   OPTIONS: 1) It will increase the gap  2) It will reduce the gap  3) There will be no change in gap  4) It will bridge the gap
+   ANSWER: (1) It will increase the gap
+   WHY: Because poorer countries have the fewest resources to adapt, the passage concludes climate change will widen the gap between rich and poor nations.
+
+[DIRECT] (Jun 2023 · Shift 1) In the context of climate change which among the following statements are not correct? / A. Low-lying area will be threatened / B. Agricultural production will be affected / C. Developing countries will adapt better to it / D. Health will be affected / E. Developed countries will suffer less
+   OPTIONS: 1) C, E  2) A, B, C  3) A, C, E  4) A, D, E
+   ANSWER: (1) C, E
+   WHY: C is clearly wrong: the passage says wealthy (developed) countries, not developing ones, adapt better. A, B and D are supported. Note: E (developed countries suffer less) actually agrees with the passage, which says rich nations can counter the harmful effects
+
+[DIRECT] (Jun 2023 · Shift 1) Impact of climate change on human society will be?
+   OPTIONS: 1) Inconsequential  2) As disastrous as the impact of a nuclear war  3) Disruptive  4) Mild
+   ANSWER: (3) Disruptive
+   WHY: The passage says the changes will not be apocalyptic like nuclear war, but will be disruptive in many ways.
+
+[DIRECT] (Mar 2023 · Shift 2) The wood for the Indian ship building industry came mainly from / A. Middle- East / B. Burma / C. West- Asia / D. Bengal / E. Malabar
+   OPTIONS: 1) A, B, C  2) B, C, D  3) B, D, E  4) C, D, E
+   ANSWER: (3) B, D, E
+   WHY: The passage says teak from Malabar, Bengal and Burma supported Indian ship-building (B, D, E). The Middle East and West Asia supplied trade goods, not ship timber.
+
+[DIRECT] (Mar 2023 · Shift 2) The best ivory products came from?
+   OPTIONS: 1) India  2) Africa  3) Persia  4) South East Asia
+   ANSWER: (2) Africa
+   WHY: The passage says the best ivory came from Africa.
+
+[DIRECT] (Mar 2023 · Shift 2) The Chinese imported spices mainly from / A. Africa / B. India / C. West Asia / D. South East Asia
+   OPTIONS: 1) A, B  2) B, C  3) C, D  4) B, D
+   ANSWER: (4) B, D
+   WHY: Spices came mainly from South-East Asia and India (B, D). Africa supplied ivory and West Asia glassware.
+
+[DIRECT] (Mar 2024 · Shift 1) USA purchased vast territories from / A. France / B. England / C. Mexico / D. Russia
+   OPTIONS: 1) A, B  2) A, C  3) B, C  4) A, D
+   ANSWER: (4) A, D
+   WHY: The USA bought Louisiana from France and Alaska from Russia (A, D). Texas and California were seized from Mexico after a war, not bought.
+
+[DIRECT] (Mar 2024 · Shift 1) USA became the topmost industrial power of the world by
+   OPTIONS: 1) The end of eighteenth century  2) The beginning of the nineteenth century  3) The middle of the nineteenth century  4) The end of the nineteenth century
+   ANSWER: (4) The end of the nineteenth century
+   WHY: Within about three decades after the Civil War (1861–65), i.e. by the end of the 19th century, the USA became the leading industrial power.
+
+[DIRECT] (2022 · Shift 2) What made the Malthusian views on population look inevitable?
+   OPTIONS: 1) War on poverty  2) Proliferation of statements on population  3) Unrefined empiricism  4) Justification on unrelated grounds
+   ANSWER: (3) Unrefined empiricism
+   WHY: The passage says a crude (unrefined) empiricism was followed, which made Malthusian views seem inevitable.
+
+[DIRECT] (2022 · Shift 2) Models relating to different variables of demography formed the basis of?
+   OPTIONS: 1) Population distribution  2) Attempts to create new population concepts  3) Effects on poverty elimination  4) Development policy formulation
+   ANSWER: (4) Development policy formulation
+   WHY: Theoretical models relating demographic variables were built to provide a basis for policy and programme formulation, i.e. development policy.
+
+[DIRECT] (2022 · Shift 2) The western experience was that development would bring in
+   OPTIONS: 1) Racial equality  2) Decrease in population  3) The end of discussion on racism  4) International focus on Asia
+   ANSWER: (2) Decrease in population
+   WHY: The Western experience suggested that population growth rates would fall as countries developed.
+
+[DIRECT] (2022 · Shift 2) The new tone of academic discussion was related to / A. Economic growth and population control / B. Resource mobilisation and output / C. Racial factors and demography / D. The pre-occupation on the west with population control
+   OPTIONS: 1) A, B  2) B, C  3) C, D  4) A, C
+   ANSWER: (4) A, C
+   WHY: The new tone focused on links between economic growth and population control (A), within a debate also tied to race and demography (C), per the printed key. Resource mobilisation is not mentioned.
+
+[DIRECT] (2022 · Shift 2) The passage in the final analysis suggests
+   OPTIONS: 1) A new scientific management of population control  2) The study of demographic dividends in the west  3) The rejection of all previous studies on population control  4) The linkage of racism, poverty and population with academic solutions
+   ANSWER: (1) A new scientific management of population control
+   WHY: The passage ends by calling for a new view of population, managed with new scientific and technological tools.
+
+[DIRECT] (2022 · Shift 1) Reflective evaluation takes into account:
+   OPTIONS: 1) Subjective perception of public issues  2) Mere counting of societal developments  3) General understanding and public reasoning  4) Extensive arguments on inequalities
+   ANSWER: (3) General understanding and public reasoning
+   WHY: Reflective evaluation weighs relative importance (not mere counting); to the general understanding we must add public reasoning to make valuations more robust.
+
+[DIRECT] (2022 · Shift 1) A robust and critical evaluation will result in:
+   OPTIONS: 1) Interactive public discussions  2) Self-centred assessment  3) Availability of useful information  4) Sequestered cogitation
+   ANSWER: (1) Interactive public discussions
+   WHY: Scrutiny and critical assessment point to the value of interactive public discussion; isolated, self-centred evaluation is what the passage warns against.
+
+[DIRECT] (2022 · Shift 1) The public discussion on gender inequalities makes us support:
+   OPTIONS: 1) Time honoured family roles  2) Restrictive social roles  3) Deprivation of men in society  4) Reforms in the present social value system
+   ANSWER: (4) Reforms in the present social value system
+   WHY: Public discussion of gender inequality highlighted freedoms such as leaving fixed family roles and changing a value system biased towards men's deprivation, i.e. reform of current social values.
+
+[DIRECT] (2022 · Shift 1) Gender inequality in traditional societies demands: / A. Individual discourses only / B. Public discussions / C. Limitation on opportunities / D. Agitation based on public reasoning
+   OPTIONS: 1) A, B  2) B, C  3) B, D  4) C, D
+   ANSWER: (3) B, D
+   WHY: The passage says these traditional roots of gender inequality need informed public discussion (B) and often agitation (D), not individual concern alone.
+
+[DIRECT] (2022 · Shift 1) The major takes away from the passage is:
+   OPTIONS: 1) Promotion of a capability system  2) Separate social assessment of men and women  3) Recognition of the traditional value system  4) Absurdity of a capability approach with a fixed list of wights
+   ANSWER: (4) Absurdity of a capability approach with a fixed list of wights
+   WHY: The closing point is that it is absurd to demand that the capability approach work only with a fixed list of capabilities and fixed weights; weights should come through public reasoning.
+
+[DIRECT] (2021 · Shift 2) Inequalities due to education could be addressed by: / A. Promoting the distinction between theory and practise / B. Challenging the watertight distinction between training and education / C. Qualitative transformation of technology / D. Ushering in an age of specialization based on dichotomy between training and education
+   OPTIONS: 1) A, B  2) A, D  3) B, C  4) C, D
+   ANSWER: (3) B, C
+   WHY: Inequality came from the rigid split between training and education; it was partly corrected when changing technology forced craftsmen to cross into education. So challenge the split (B) and qualitative change in technology (C).
+
+[DIRECT] (2021 · Shift 2) The author of the passage argues for: / A. Classless society / B. Technocratic society / C. Interrelation between theory and practice / D. Presentation of traditional crafts
+   OPTIONS: 1) A, D  2) A, C  3) B, D  4) C, D
+   ANSWER: (2) A, C
+   WHY: The author criticises the class dichotomy and praises bringing the tanner and historian, blacksmith and physicist together, i.e. a classless society (A) and joining theory with practice (C).
+
+[DIRECT] (2021 · Shift 2) Assign a suitable title to the paragraph
+   OPTIONS: 1) Theory without practice infertile, practical benefit of theory is in vain  2) Theory and practical, complement each other’s  3) Dichotomy of theory and practice  4) Theory lends support to practice
+   ANSWER: (1) Theory without practice infertile, practical benefit of theory is in vain
+   WHY: The passage argues that separating knowledge from work is harmful and both need each other, which the first title captures (theory without practice is barren; practice gains from theory).
+
+[DIRECT] (2021 · Shift 1) New national education policy is grounded in the assumption that: / A. There is increasing interconnectedness among nations at the global level / B. Technical knowledge should replace traditional models of learning / C. HEIs must focus on promotion of desirable ethical values / D. There is need for changes in legislative framework to facilitate free exchange of academic ideas and achievements.
+   OPTIONS: 1) A, B, D  2) A, C  3) A, C, D  4) C, D
+   ANSWER: (3) A, C, D
+   WHY: The passage starts from growing global interconnectedness (A), stresses values like tolerance and peace (C), and calls for a legislative framework for academic exchange (D). It does not say technical knowledge should replace traditional learning.
+
+[DIRECT] (2021 · Shift 1) Which of the following statements most appropriately represent one of the chief concerns regarding higher education?
+   OPTIONS: 1) It argues for only local production and of knowledge and its implementation  2) It emphasizes only upon implementation of foreign higher education models in India  3) It argues for mutual exchange of knowledge and learning among national and international institutions of higher education  4) It argues for practical learning alone for employability putting social issues aside.
+   ANSWER: (3) It argues for mutual exchange of knowledge and learning among national and international institutions of higher education
+   WHY: The passage repeatedly stresses research collaboration, exchanges and MoUs between Indian and foreign institutions, i.e. mutual exchange of learning.
+
+[DIRECT] (2021 · Shift 1) Holistic education at HEIs is aimed at: / A. Research internships with researchers and faculty at different HEIs / B. Recycling of traditional knowledge systems / C. Providing opportunities for internships at local level / D. Keeping social sciences and natural sciences within distinct sphere pf teaching and learning
+   OPTIONS: 1) B, D  2) A, C  3) A, D  4) C, D
+   ANSWER: (2) A, C
+   WHY: Holistic education includes internships with local industry, artists and crafts persons (C) and research internships with faculty at their own or other HEIs (A).
+
+[DIRECT] (2021 · Shift 1) What should be the global strategy in business?
+   OPTIONS: 1) Sell different brands in different overseas markets  2) Market the same product in every country the same way  3) Decide to enter the overseas market  4) Know the local conditions of the local market
+   ANSWER: (2) Market the same product in every country the same way
+   WHY: A global strategy markets the product in almost the same way in every country.
+
+[DIRECT] (2021 · Shift 1) What does global strategy mean?
+   OPTIONS: 1) Opting for the same marketing mix in every competitive market  2) Globalise the local conditions of marketing  3) Creating product differentiation to sit different markets  4) Making overseas marketing non-competitive
+   ANSWER: (1) Opting for the same marketing mix in every competitive market
+   WHY: The passage defines global strategy as using essentially the same marketing mix wherever the firm competes.
+
+[DIRECT] (2021 · Shift 1) The assessment of global brands in the passage is that
+   OPTIONS: 1) They should have a single packaging approach  2) They should advertise the product reflecting global conditions  3) The global products should have different names and logo  4) The glocalization of business marketing is a reality
+   ANSWER: (4) The glocalization of business marketing is a reality
+   WHY: Global brands keep one name and logo but adapt some advertising to local conditions; most firms balance global and local, i.e. 'glocalisation'.
+
+[DIRECT] (Dec 2021) What constitutes the content of poetry according to the passage? / A. Figurative ideas / B. Musical language / C. Sentiments it expresses
+   OPTIONS: 1) A, B  2) A, C  3) B, C  4) B
+   ANSWER: (2) A, C
+   WHY: In poetry, content is the figurative ideas and the sentiments expressed (A, C); the musical language is the form.
+
+[DIRECT] (Dec 2021) Which of the following is correct with respect to the form of poetry as per the passage? / A. Form doesn’t vary from one art to another / B. Form is technical / C. Form is figurative / D. Form constitutes musical language
+   OPTIONS: 1) A, B  2) B, D  3) B, C, D  4) A, C, D
+   ANSWER: (2) B, D
+   WHY: Form varies between arts and is technical (B), and in poetry the form is the musical language (D). Figurative ideas belong to content.
+
+[DIRECT] (Dec 2021) What is legitimate function of form?
+   OPTIONS: 1) To observe the content  2) To reject the content  3) To subserve the content  4) To subsume the content
+   ANSWER: (3) To subserve the content
+   WHY: The passage says the legitimate function of form is to subserve (serve) the content.
+
+[DIRECT] (Dec 2021) Content of the art is defined in the passage as
+   OPTIONS: 1) The form it exhibits  2) The language it uses  3) The meaning it subsumes  4) The meaning it expresses
+   ANSWER: (4) The meaning it expresses
+   WHY: Content of art is defined as the meaning it expresses.
+
+[DIRECT] (Dec 2021) What kind of art is the best type as per the passage?
+   OPTIONS: 1) The one which lends greater importance to content  2) The one which lends greater importance to form  3) The one in which form subserves the content  4) The one in which content subserves the form
+   ANSWER: (3) The one in which form subserves the content
+   WHY: If form gains more importance than content the work falls short of the best type; so the best art is where form serves the content.
+
+[DIRECT] (Jun 2021) More and more organisations are encouraging their line managers to handle
+   OPTIONS: 1) The whole organisation  2) The responsibilities of human resource  3) The offices of juniors  4) The public relations
+   ANSWER: (2) The responsibilities of human resource
+   WHY: Organisations are increasingly encouraging line managers to handle human resource responsibilities.
+
+[DIRECT] (Jun 2021) The competitive advantages of human resource have not been
+   OPTIONS: 1) Understood in the past  2) Realised in the present  3) Ignored in the past  4) Planned for the future
+   ANSWER: (1) Understood in the past
+   WHY: Indian organisations traditionally did not see human resources as a source of competitive advantage, i.e. it was not understood in the past.
+
+[DIRECT] (Jun 2021) The hierarchy system in ancient India was based on?
+   OPTIONS: 1) The job you did  2) The family you belonged to  3) The place you lived in  4) The year of your birth
+   ANSWER: (1) The job you did
+   WHY: Ancient India had an occupation-based hierarchy, i.e. based on the job one did.
+
+[DIRECT] (Jun 2021) Personnel offices in many organisations witnessed an increase because of?
+   OPTIONS: 1) Independence of India  2) Industrial development  3) The rise of unions  4) Worker- friendly policies
+   ANSWER: (3) The rise of unions
+   WHY: The rise of trade unions and manager unions further boosted the growth of personnel offices.
+
+[DIRECT] (2021) Why is there a need in every society to take advantage of intelligence, talent and energy?
+   OPTIONS: 1) To preserve the reserves of these factors cited  2) To participate in the life of societies  3) To characterise the world with universal aspirations  4) To assess the educational needs
+   ANSWER: (2) To participate in the life of societies
+   WHY: Societies need to use their reserves of intelligence, talent and energy because of growing aspirations to full participation in the life of societies.
+
+[DIRECT] (2021) What is coloured by the expectation of education?
+   OPTIONS: 1) Value judgement  2) Assessment of expected outcome  3) Identification of motivation  4) A critical appraisal of debatable tendencies
+   ANSWER: (1) Value judgement
+   WHY: Assessing quality involves a value judgement that is coloured by what one expects of education.
+
+[DIRECT] (2021) The characteristic of humanism should be?
+   OPTIONS: 1) Priority to practical knowledge  2) Opposition to philosophical approach  3) Non subordination to productivity notion  4) Planning education for employment
+   ANSWER: (3) Non subordination to productivity notion
+   WHY: Education should be guided by a humanism that is not subordinated solely to productivity.
+
+[DIRECT] (2021) What is the action of UNESCO in the field of planning?
+   OPTIONS: 1) Focusing on artistic expression  2) Expressing grave concern on discrepancies between education and life  3) Not to plan education for work  4) To study the linkage between education and work
+   ANSWER: (4) To study the linkage between education and work
+   WHY: UNESCO studies the interactions between education, work and employment as part of its planning work.
+
+[DIRECT] (2021) The passage emphasises the factors of: / A. Need for quality education / B. Link between education and work / C. Balance between mind- broadening subjects with practical knowledge / D. Not planning education for meeting the needs of modern economies / E. Flexibility in the structures of education F. Subjecting education to rapid changes
+   OPTIONS: 1) A, D, E, F  2) B, D, E, F  3) A, C, D, F  4) A, B, C, E
+   ANSWER: (4) A, B, C, E
+   WHY: The passage covers quality education (A), the education–work link (B), balancing practical with mind-broadening subjects (C) and flexible structures (E). It warns against planning strictly by employment forecasts rather than recommending D or F.

@@ -1,0 +1,1507 @@
+{
+ "paper": 2,
+ "source": "UGC NET Commerce June 2019 Paper II (book.pdf pp. 1073–1085; key p. 1085)",
+ "passages": {},
+ "q": [
+  {
+   "n": 1,
+   "label": "Jun 2019",
+   "q": "The arithmetic mean of 10 items is 50. If each item is increased by 5, then the new arithmetic mean would be:",
+   "o": [
+    "50",
+    "55",
+    "60",
+    "45"
+   ],
+   "a": 1,
+   "u": 5,
+   "e": "Adding a constant to every item adds the same constant to the mean: 50 + 5 = 55.",
+   "pid": null
+  },
+  {
+   "n": 2,
+   "label": "Jun 2019",
+   "q": "Which of the following are NOT sources of secondary data?\n(a) Interview\n(b) Questionnaire\n(c) Observation\n(d) Unpublished thesis\n(e) Annual report\nChoose the correct option from the following:",
+   "o": [
+    "(a), (d) and (e)",
+    "(b), (c) and (d)",
+    "(c), (d) and (e)",
+    "(a), (b) and (c)"
+   ],
+   "a": 3,
+   "u": 5,
+   "e": "Interview, questionnaire and observation are methods of collecting primary (first-hand) data. An unpublished thesis and an annual report already exist, so they are secondary sources.",
+   "pid": null
+  },
+  {
+   "n": 3,
+   "label": "Jun 2019",
+   "q": "The attitude based on beliefs, opinion, knowledge or information about a particular event which the employee possesses is:",
+   "o": [
+    "Behavioral attitude",
+    "Positive attitude",
+    "Cognitive attitude",
+    "Affective attitude"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "Attitude has three components: cognitive (beliefs, knowledge, opinions), affective (feelings/emotions) and behavioural (intention to act). Beliefs and information make up the cognitive component.",
+   "pid": null
+  },
+  {
+   "n": 4,
+   "label": "Jun 2019",
+   "q": "Assertion (A): Brainstorming technique demands generation of a number of alternatives to a problem.\nReason (R): Participants generate as many alternatives as possible without evaluating them in brainstorming sessions.",
+   "o": [
+    "Statement (A) is correct and (R) is the correct explanation of (A)",
+    "Both (A) and (R) are correct but (R) is not the right explanation of (A)",
+    "Statement (A) is correct but (R) is incorrect",
+    "Both (A) and (R) are correct"
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Brainstorming aims at a large number of ideas, and it gets them precisely because criticism and evaluation are postponed. So R explains A.",
+   "pid": null
+  },
+  {
+   "n": 5,
+   "label": "Jun 2019",
+   "q": "Which of the following is the predecessor of the IRDA Act, 1999?",
+   "o": [
+    "The Insurance Act, 1938",
+    "The Life Insurance Corporation Act, 1956",
+    "The Marine Insurance Act, 1963",
+    "The Public Liability Insurance Act, 1991"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "The Insurance Act, 1938 was the original comprehensive law regulating insurance in India (via the Controller of Insurance). The IRDA Act, 1999 created the regulator IRDA, which works alongside and amended the 1938 Act.",
+   "pid": null
+  },
+  {
+   "n": 6,
+   "label": "Jun 2019",
+   "q": "A 'sale and lease back' arrangement is more suitable for a lessee having:",
+   "o": [
+    "Liquidity crisis",
+    "Surplus fund",
+    "High profit",
+    "No-profit no-loss"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "In sale and lease back, a firm sells an asset it owns and leases it back, so it gets immediate cash while continuing to use the asset. This suits a firm facing a liquidity crunch.",
+   "pid": null
+  },
+  {
+   "n": 7,
+   "label": "Jun 2019",
+   "q": "Statement (I): The arithmetic mean is an all-purpose average.\nStatement (II): Median and mode are called positional averages.",
+   "o": [
+    "Both Statements (I) and (II) are correct",
+    "Both Statements (I) and (II) are incorrect",
+    "Statement (I) is correct but (II) is incorrect",
+    "Statement (II) is correct but (I) is incorrect"
+   ],
+   "a": 3,
+   "u": 5,
+   "e": "No single average is suitable for every purpose: the AM is distorted by extreme values and cannot be used for open-ended classes or qualitative data, so (I) is wrong. Median and mode depend on the position/frequency of items, so they are positional averages: (II) is right.",
+   "pid": null
+  },
+  {
+   "n": 8,
+   "label": "Jun 2019",
+   "q": "Match List-I with List-II:\nList I: (a) Net income approach | (b) Gordon model | (c) Internal rate of return | (d) Reorder level\nList II: (i) Inventory management | (ii) Capital budgeting | (iii) Capital structure theory | (iv) Dividend theory",
+   "o": [
+    "a–ii, b–iii, c–iv, d–i",
+    "a–iii, b–iv, c–ii, d–i",
+    "a–iii, b–iv, c–i, d–ii",
+    "a–ii, b–i, c–iv, d–iii"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Net income approach (Durand) is a capital structure theory; Gordon's model values shares on dividend policy; IRR is a capital budgeting technique; reorder level is an inventory control level.",
+   "pid": null
+  },
+  {
+   "n": 9,
+   "label": "Jun 2019",
+   "q": "Which of the following types of goodwill is considered to be the best?",
+   "o": [
+    "Dog goodwill",
+    "Cat goodwill",
+    "Rat goodwill",
+    "Cow goodwill"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "In the animal classification of goodwill, 'cat' goodwill comes from customers attached to the place/premises, so it stays with the business when it is sold. 'Dog' goodwill follows the person (owner) and 'rat' goodwill has no loyalty, so cat goodwill is the most valuable to a buyer.",
+   "pid": null
+  },
+  {
+   "n": 10,
+   "label": "Jun 2019",
+   "q": "Which of the following are included in the digital payment system?\n(a) RTGS\n(b) Demand draft\n(c) NEFT\n(d) Cheque\nChoose the correct option from the following:",
+   "o": [
+    "(a), (c) and (d)",
+    "(b) and (d) only",
+    "(a) and (c) only",
+    "(b), (c) and (d)"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "RTGS and NEFT are electronic fund transfer systems run by RBI. A demand draft and a cheque are paper-based instruments.",
+   "pid": null
+  },
+  {
+   "n": 11,
+   "label": "Jun 2019",
+   "q": "Assertion (A): At times, a business may face the situation where it has to shut down its operations.\nReason (R): If the revenue is less than its variable cost, the operation should be closed down.",
+   "o": [
+    "(A) is correct but (R) is not correct",
+    "(A) and (R) both are correct and (R) is the right explanation of (A)",
+    "(A) and (R) both are correct and (R) is not the right explanation of (A)",
+    "Both (A) and (R) are incorrect"
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "A is clearly true. The standard short-run shut-down rule is: close when price falls below average variable cost, i.e. total revenue does not even cover total variable cost. Note: by that textbook rule R looks correct and explains A, which points to option (2); the printed key says (1), presumably treating R as an incomplete statement of the rule.",
+   "pid": null
+  },
+  {
+   "n": 12,
+   "label": "Jun 2019",
+   "q": "The One Belt, One Road initiative (BRI) is NOT intended to:",
+   "o": [
+    "Trade protectionism",
+    "Strengthening logistics and supply chain",
+    "Improve cost competitiveness",
+    "Rebalance trade dominance"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "China's Belt and Road Initiative builds ports, railways and roads across Asia, Europe and Africa to improve connectivity, logistics and trade. It promotes trade flows, the opposite of protectionism.",
+   "pid": null
+  },
+  {
+   "n": 13,
+   "label": "Jun 2019",
+   "q": "Following are the elements of an organizational culture:\n(a) Customer orientation and employee policies\n(b) Quality orientation, directing and motivating styles\n(c) Decision-making, products and services and responsibilities to society\n(d) Reaction to competitors and gratitude towards nation\n(e) Role ambiguities, trade union and policies\nSelect the correct option:",
+   "o": [
+    "(a), (b), (d) and (e)",
+    "(a), (c), (d) and (e)",
+    "(b), (c), (d) and (e)",
+    "(a), (b), (c) and (d)"
+   ],
+   "a": 3,
+   "u": 6,
+   "e": "Organisational culture shows up in shared ways of dealing with customers, employees, quality, leadership style, decisions, society and competitors, i.e. (a) to (d). Role ambiguity and trade unions are structural/industrial-relations issues, not culture elements.",
+   "pid": null
+  },
+  {
+   "n": 14,
+   "label": "Jun 2019",
+   "q": "'The social environment of the job affects people and is also affected by them, and not by management alone' is the main proposition of:",
+   "o": [
+    "Contingency theory of organization",
+    "System theory of organization",
+    "Classical theory of organization",
+    "Neo-classical theory of organization"
+   ],
+   "a": 3,
+   "u": 6,
+   "e": "The neo-classical (human relations) school, growing out of the Hawthorne studies, stressed that informal groups and the social setting of work shape behaviour, not just formal management design.",
+   "pid": null
+  },
+  {
+   "n": 15,
+   "label": "Jun 2019",
+   "q": "The channel alternative is NOT to be assessed on the basis of:",
+   "o": [
+    "Economic criteria",
+    "Control criteria",
+    "Adaptive criteria",
+    "Accumulation criteria"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "Kotler evaluates channel alternatives on economic, control and adaptive criteria. 'Accumulation' is a sorting function of intermediaries, not an evaluation criterion.",
+   "pid": null
+  },
+  {
+   "n": 16,
+   "label": "Jun 2019",
+   "q": "'Motivation (force or level of effort) is not equal to satisfaction and performance' is propounded by:",
+   "o": [
+    "Porter-Lawler model",
+    "Vroom's expectancy theory",
+    "X and Y theory",
+    "Adam's equity theory"
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Porter and Lawler extended Vroom's model and argued that effort does not automatically give performance (ability and role perception intervene), and that performance leads to satisfaction rather than the other way round.",
+   "pid": null
+  },
+  {
+   "n": 17,
+   "label": "Jun 2019",
+   "q": "As per Section 52 of the Companies Act, 2013, the balance in the Securities Premium Account cannot be utilized for:",
+   "o": [
+    "Payment of dividend",
+    "Writing off discount on issue of shares",
+    "Issue of fully paid-up bonus shares",
+    "Capital losses"
+   ],
+   "a": 0,
+   "u": 9,
+   "e": "Section 52(2) lists the permitted uses: fully paid bonus shares, writing off preliminary expenses, writing off expenses/commission/discount on issue of shares or debentures, premium on redemption, and buy-back. Paying dividend out of it is not allowed.",
+   "pid": null
+  },
+  {
+   "n": 18,
+   "label": "Jun 2019",
+   "q": "Match List-I with List-II:\nList I: (a) Cyber crime | (b) Doctrine of caveat emptor | (c) Dishonour of bill | (d) Patent and copyrights\nList II: (i) Intellectual Property Right Act | (ii) Negotiable Instruments Act | (iii) Sale of Goods Act | (iv) The Information Technology Act",
+   "o": [
+    "a–iii, b–iv, c–i, d–ii",
+    "a–iii, b–ii, c–iv, d–i",
+    "a–iv, b–iii, c–ii, d–i",
+    "a–ii, b–iv, c–iii, d–i"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "Cyber crime – IT Act, 2000; caveat emptor – Sale of Goods Act (s.16); dishonour of a bill – Negotiable Instruments Act; patents and copyrights – IPR laws.",
+   "pid": null
+  },
+  {
+   "n": 19,
+   "label": "Jun 2019",
+   "q": "The Chalapathi Rao Committee was constituted for restructuring of:",
+   "o": [
+    "State Financial Corporations in India",
+    "Commercial Banks in India",
+    "Co-operative Banks in India",
+    "Regional Rural Banks in India"
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "As per the official key, the Chalapathi Rao Committee looked at restructuring of Regional Rural Banks. RRBs were the subject of several such committees (e.g. Kelkar, Bhandari) because many were loss-making.",
+   "pid": null
+  },
+  {
+   "n": 20,
+   "label": "Jun 2019",
+   "q": "Product A requires 10 kg of material at the rate of Rs. 5 per kg. The actual consumption of material for the manufacturing of product A comes to 12 kg at the rate of Rs. 6 per kg. Direct material cost variance is:",
+   "o": [
+    "Rs. 22 (favourable)",
+    "Rs. 22 (unfavourable)",
+    "Rs. 12 (favourable)",
+    "Rs. 12 (unfavourable)"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "MCV = Standard cost − Actual cost = (10 × 5) − (12 × 6) = 50 − 72 = −22, i.e. Rs. 22 adverse (unfavourable).",
+   "pid": null
+  },
+  {
+   "n": 21,
+   "label": "Jun 2019",
+   "q": "Which among the following is NOT included in negotiable instruments?",
+   "o": [
+    "Cheque",
+    "Demand Draft",
+    "Promissory Note",
+    "Mutual Fund"
+   ],
+   "a": 3,
+   "u": 9,
+   "e": "The NI Act covers promissory notes, bills of exchange and cheques; a demand draft is a kind of bill/cheque drawn by a bank. A mutual fund unit is a security, not a negotiable instrument.",
+   "pid": null
+  },
+  {
+   "n": 22,
+   "label": "Jun 2019",
+   "q": "Building long-term mutually satisfying relations with key customers, suppliers and distributors in order to earn and retain their long-term preference and business is known as:",
+   "o": [
+    "Relationship marketing",
+    "Social marketing",
+    "Niche marketing",
+    "Service marketing"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "This is Kotler's definition of relationship marketing: focus on long-term bonds with key parties rather than single transactions.",
+   "pid": null
+  },
+  {
+   "n": 23,
+   "label": "Jun 2019",
+   "q": "Credit worthiness score in India ranges between:",
+   "o": [
+    "300 to 600",
+    "300 to 900",
+    "500 to 1000",
+    "900 to 1600"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "CIBIL (and other bureau) credit scores in India run from 300 to 900; above about 750 is considered good.",
+   "pid": null
+  },
+  {
+   "n": 24,
+   "label": "Jun 2019",
+   "q": "If the two regression coefficients are –0.8 and –0.2, then the value of the coefficient of correlation is:",
+   "o": [
+    "–0.16",
+    "–0.50",
+    "+0.40",
+    "–0.40"
+   ],
+   "a": 3,
+   "u": 5,
+   "e": "r = ±√(bxy × byx) = √(0.8 × 0.2) = √0.16 = 0.4, and r takes the common sign of the regression coefficients, so r = −0.4.",
+   "pid": null
+  },
+  {
+   "n": 25,
+   "label": "Jun 2019",
+   "q": "Excess capacity is NOT noticed in which of the following market conditions?",
+   "o": [
+    "Monopoly",
+    "Monopolistic competition",
+    "Oligopoly",
+    "Perfect competition"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "In long-run equilibrium a perfectly competitive firm produces at the minimum of LAC, so it has no excess capacity; monopolistic competition is the classic case of excess capacity (tangency on the falling part of LAC). Note: the correct answer by theory is perfect competition (4); the printed key says (2).",
+   "pid": null
+  },
+  {
+   "n": 26,
+   "label": "Jun 2019",
+   "q": "New reforms in the Indian banking system include:\n(a) Digitization of bank operations\n(b) Banking consolidation\n(c) Borrowing from Government\n(d) Agency work\nChoose the correct option from the following:",
+   "o": [
+    "(a) and (b)",
+    "(c) and (d)",
+    "(b), (d) and (c)",
+    "(a), (c) and (d)"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "Recent reforms are digitisation (core banking, digital payments) and consolidation (mergers of public sector banks, e.g. 2019–20 mergers). Agency work is an old traditional function, and borrowing from government is not a reform.",
+   "pid": null
+  },
+  {
+   "n": 27,
+   "label": "Jun 2019",
+   "q": "Match List-I with List-II (Income Tax deductions):\nList I: (a) 80TTA | (b) 80CCD | (c) 80E | (d) 80EE\nList II: (i) Interest on loan taken for higher education | (ii) Interest on loan taken for residential house property | (iii) Interest on deposits in savings account | (iv) Contribution to National Pension System",
+   "o": [
+    "a–iii, b–iv, c–i, d–ii",
+    "a–iii, b–iv, c–ii, d–i",
+    "a–iii, b–i, c–ii, d–iv",
+    "a–i, b–ii, c–iii, d–iv"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "80TTA – savings account interest (up to Rs. 10,000); 80CCD – NPS contribution; 80E – interest on education loan; 80EE – interest on home loan for first-time buyers. Now (FY 2025-26): these are available only under the old regime (except employer NPS contribution u/s 80CCD(2), allowed in the new regime too), and 80EE applies only to loans sanctioned in FY 2016-17.",
+   "pid": null
+  },
+  {
+   "n": 28,
+   "label": "Jun 2019",
+   "q": "List out from the given statements the important ethical principles that a business should follow:\n(a) To take the necessary action for the development of the concerned industry or business\n(b) Pay taxes and discharge other obligations promptly\n(c) To ensure the best utilization of the human resources\n(d) Refrain from secret kickbacks or payoffs to customers, suppliers, administrators, etc.\n(e) Ensure payment of fair wages and fair treatment of employees\nChoose the correct answer:",
+   "o": [
+    "(c), (d) and (e)",
+    "(b), (d) and (e)",
+    "(a), (b) and (c)",
+    "(a), (c) and (e)"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "Ethics is about doing what is morally right: honest tax payment, no bribes/kickbacks and fair wages are ethical duties. Industry development and best use of human resources are business/efficiency goals, not ethical principles as such.",
+   "pid": null
+  },
+  {
+   "n": 29,
+   "label": "Jun 2019",
+   "q": "A company issues 10% irredeemable preference shares. The face value per share is Rs. 100, but the issue price is Rs. 95. What is the cost of preference share?",
+   "o": [
+    "10.63%",
+    "10.73%",
+    "10.83%",
+    "10.53%"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "Kp = Annual dividend / Net proceeds = 10 / 95 = 10.53%.",
+   "pid": null
+  },
+  {
+   "n": 30,
+   "label": "Jun 2019",
+   "q": "Under which of the following situations does the decision outcome in evaluating investment opportunities vary under NPV and IRR methods?\n(a) Time disparity\n(b) Cost disparity\n(c) Life disparity\n(d) Volume disparity\nChoose the correct combination:",
+   "o": [
+    "(a) and (d) only",
+    "(b) and (d) only",
+    "(a), (b) and (c) only",
+    "(b), (c) and (d) only"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "NPV and IRR can rank mutually exclusive projects differently when projects differ in size of outlay (cost disparity), timing of cash flows (time disparity) or length of life (life disparity). The root cause is the different reinvestment-rate assumption.",
+   "pid": null
+  },
+  {
+   "n": 31,
+   "label": "Jun 2019",
+   "q": "Which of the following does NOT fall within the ambit of the objectives of the Competition Act, 2002?",
+   "o": [
+    "Encourage competition",
+    "Prevent abuse of dominant position",
+    "Prevent monopolistic rights arising out of intellectual property",
+    "Regulate mergers and acquisitions"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "The Act prohibits anti-competitive agreements and abuse of dominance and regulates combinations, to promote competition. It expressly protects reasonable exercise of IP rights (s.3(5)), so preventing IP monopolies is not its objective.",
+   "pid": null
+  },
+  {
+   "n": 32,
+   "label": "Jun 2019",
+   "q": "Match List-I with List-II (Income-tax Act):\nList I: (a) Sec 6(1) | (b) Sec 10(10AA) | (c) Sec 10(1) | (d) Sec 10(5)\nList II: (i) Agricultural income | (ii) Leave travel concession | (iii) Resident | (iv) Leave salary",
+   "o": [
+    "a–i, b–iv, c–iii, d–ii",
+    "a–iii, b–iv, c–ii, d–i",
+    "a–iii, b–ii, c–iv, d–i",
+    "a–iii, b–iv, c–i, d–ii"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "Sec 6(1) – residential status of an individual; 10(10AA) – leave encashment (leave salary); 10(1) – agricultural income exempt; 10(5) – leave travel concession. (The book prints 'Sec 10AA'; the leave-salary exemption is 10(10AA).)",
+   "pid": null
+  },
+  {
+   "n": 33,
+   "label": "Jun 2019",
+   "q": "Find the marginal revenue of a firm that sells a product at a price of Rs. 10 when the price elasticity of demand for the product is (–) 2.",
+   "o": [
+    "Rs. 5",
+    "Rs. 10",
+    "Rs. 30",
+    "Rs. 15"
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "MR = AR × (1 − 1/e) = 10 × (1 − 1/2) = Rs. 5.",
+   "pid": null
+  },
+  {
+   "n": 34,
+   "label": "Jun 2019",
+   "q": "When a company distributes its products through a channel structure that includes one or more resellers, it is known as:",
+   "o": [
+    "Direct marketing",
+    "Indirect marketing",
+    "Integrated marketing",
+    "Multi-level marketing"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "Selling through intermediaries (wholesalers, retailers, resellers) is an indirect channel; direct marketing reaches the customer with no intermediary.",
+   "pid": null
+  },
+  {
+   "n": 35,
+   "label": "Jun 2019",
+   "q": "After the US dollar, which of the following currencies has the largest weightage in determining the value of the SDR?",
+   "o": [
+    "Japanese Yen",
+    "Chinese Yuan (Renminbi)",
+    "Euro",
+    "British Pound"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "The SDR basket is USD, Euro, Chinese Renminbi, Japanese Yen and Pound sterling. The Euro has the second-largest weight (about 29% in the 2022 review, after USD at about 43%).",
+   "pid": null
+  },
+  {
+   "n": 36,
+   "label": "Jun 2019",
+   "q": "An organization structure that shows a unique combination of strategy, structure and management process is known as:",
+   "o": [
+    "Free-form organization",
+    "Virtual organization",
+    "Network organization",
+    "Horizontal organization"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "As per the key, the network organization is described as a distinct combination of strategy, structure and management processes: a central firm coordinating a web of independent partners (suppliers, distributors) rather than doing everything in-house.",
+   "pid": null
+  },
+  {
+   "n": 37,
+   "label": "Jun 2019",
+   "q": "Redeemable preference shares of Rs. 2,00,000 are to be redeemed at par, for which fresh equity shares of Rs. 80,000 are issued at a discount of 10%. What amount should be transferred to Capital Redemption Reserve Account?",
+   "o": [
+    "Rs. 2,00,000",
+    "Rs. 1,20,000",
+    "Rs. 1,28,000",
+    "Rs. 72,000"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Only the actual proceeds of the fresh issue count: 80,000 − 10% = 72,000. CRR = Nominal value redeemed − proceeds of fresh issue = 2,00,000 − 72,000 = Rs. 1,28,000 (to come out of divisible profits). Now (FY 2025-26): s.53 of the Companies Act, 2013 bars issuing shares at a discount (except sweat equity and certain debt conversions), so the fresh issue itself would not be allowed today.",
+   "pid": null
+  },
+  {
+   "n": 38,
+   "label": "Jun 2019",
+   "q": "Match List-I with List-II:\nList I: (a) Ind AS-16 | (b) Ind AS-38 | (c) Ind AS-17 | (d) Ind AS-12\nList II: (i) Income tax | (ii) Leasing | (iii) Intangible assets | (iv) Property, plant and equipment",
+   "o": [
+    "a–iv, b–iii, c–i, d–ii",
+    "a–iv, b–iii, c–ii, d–i",
+    "a–iii, b–ii, c–iv, d–i",
+    "a–iv, b–ii, c–i, d–iii"
+   ],
+   "a": 1,
+   "u": 2,
+   "e": "Ind AS 16 – PPE; Ind AS 38 – intangible assets; Ind AS 17 – leases; Ind AS 12 – income taxes. Now (FY 2025-26): Ind AS 17 was replaced by Ind AS 116 'Leases' from 1 April 2019.",
+   "pid": null
+  },
+  {
+   "n": 39,
+   "label": "Jun 2019",
+   "q": "Deduction u/s 37(1) is allowed under tax laws for those expenditures which are:",
+   "o": [
+    "Revenue",
+    "Capital",
+    "Both revenue and capital",
+    "Deferred revenue expenses"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "Section 37(1) is the residual clause: business expenditure not covered by ss.30–36, not capital and not personal, laid out wholly and exclusively for business, is allowed. Capital expenditure is excluded.",
+   "pid": null
+  },
+  {
+   "n": 40,
+   "label": "Jun 2019",
+   "q": "The current market price of a company's share is Rs. 90 and the expected dividend per share next year is Rs. 4.5. If the dividend is expected to grow at a constant rate of 8%, the shareholders' required rate of return will be:",
+   "o": [
+    "8%",
+    "5%",
+    "20%",
+    "13%"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "Gordon growth model: Ke = D1/P0 + g = 4.5/90 + 0.08 = 0.05 + 0.08 = 13%.",
+   "pid": null
+  },
+  {
+   "n": 41,
+   "label": "Jun 2019",
+   "q": "Which of the following is NOT a main stage in a customer relationship life cycle?",
+   "o": [
+    "Customer acquisition",
+    "Customer development",
+    "Customer satisfaction",
+    "Customer annoyance"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "The customer life cycle is described as stages of the relationship: acquiring the customer, developing (growing) the relationship, and later decline when the customer becomes annoyed and may defect. Satisfaction is an outcome you measure at every stage, not a stage itself, which is why the key picks it.",
+   "pid": null
+  },
+  {
+   "n": 42,
+   "label": "Jun 2019",
+   "q": "Capital structure and leverage decisions come within the ambit of:",
+   "o": [
+    "Investment decisions",
+    "Distribution decisions",
+    "Financing decisions",
+    "Dividend decisions"
+   ],
+   "a": 2,
+   "u": 4,
+   "e": "Deciding the mix of debt and equity (capital structure) and the degree of financial leverage is the financing decision; investment decisions are about which assets to buy.",
+   "pid": null
+  },
+  {
+   "n": 43,
+   "label": "Jun 2019",
+   "q": "Quantitative import restrictions that limit the quantity of a product being imported are called:",
+   "o": [
+    "Embargo",
+    "Quota",
+    "Trade restraint",
+    "Import tariff"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "A quota fixes the maximum quantity (or value) that may be imported. A tariff is a tax, and an embargo is a total ban.",
+   "pid": null
+  },
+  {
+   "n": 44,
+   "label": "Jun 2019",
+   "q": "The Miller-Orr model is used in the management of:",
+   "o": [
+    "Inventory",
+    "Leverage",
+    "Receivables",
+    "Cash"
+   ],
+   "a": 3,
+   "u": 4,
+   "e": "Miller-Orr is a cash management model for uncertain cash flows: cash moves between upper and lower control limits around a return point.",
+   "pid": null
+  },
+  {
+   "n": 45,
+   "label": "Jun 2019",
+   "q": "SUGAM is also known as:",
+   "o": [
+    "ITR-1",
+    "ITR-2",
+    "ITR-3",
+    "ITR-4"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "ITR-4 'Sugam' is for presumptive income under ss.44AD/44ADA/44AE; ITR-1 is 'Sahaj'. This is still the position for FY 2025-26.",
+   "pid": null
+  },
+  {
+   "n": 46,
+   "label": "Jun 2019",
+   "q": "Statement (I): t-test and F-test are based on identical assumptions.\nStatement (II): t-test is used for comparison between two groups whereas F-test is used for comparison between more than two groups.",
+   "o": [
+    "Both Statements (I) and (II) are correct",
+    "Both Statements (I) and (II) are incorrect",
+    "Statement (I) is correct but (II) is incorrect",
+    "Statement (II) is correct but (I) is incorrect"
+   ],
+   "a": 0,
+   "u": 5,
+   "e": "Both are parametric tests that assume normal populations, random independent samples and (for comparing means) equal variances. The t-test compares two means while the F-test/ANOVA compares several group means, so both statements are accepted as correct.",
+   "pid": null
+  },
+  {
+   "n": 47,
+   "label": "Jun 2019",
+   "q": "Promoting team spirit, harmony and unity within the organization is the principle of:",
+   "o": [
+    "Order",
+    "Scalar chain",
+    "Esprit de corps",
+    "Equity"
+   ],
+   "a": 2,
+   "u": 6,
+   "e": "Fayol's 'esprit de corps' means 'union is strength': management should build team spirit and harmony.",
+   "pid": null
+  },
+  {
+   "n": 48,
+   "label": "Jun 2019",
+   "q": "Match List-I (Objectives of business firms) with List-II (Hypothesis):\nList I: (a) Maximization of firm's growth rate | (b) Managerial utility function | (c) Satisficing behaviour | (d) Sales maximization\nList II: (i) Baumol's hypothesis | (ii) Marris hypothesis | (iii) Williamson hypothesis | (iv) Cyert-March hypothesis",
+   "o": [
+    "a–ii, b–iii, c–iv, d–i",
+    "a–iii, b–iv, c–i, d–ii",
+    "a–iv, b–i, c–ii, d–iii",
+    "a–i, b–i, c–iii, d–iv"
+   ],
+   "a": 0,
+   "u": 3,
+   "e": "Marris – balanced growth maximisation; Williamson – managerial utility (staff, perks); Cyert and March – behavioural theory with satisficing; Baumol – sales revenue maximisation subject to a profit constraint.",
+   "pid": null
+  },
+  {
+   "n": 49,
+   "label": "Jun 2019",
+   "q": "Following are the steps in activity-based cost allocation:\n(a) Identification of the main activities\n(b) Collection of cost pools\n(c) Determination of the activity cost drivers\n(d) Calculation of activity driver rate\n(e) Charging the cost of activities to products\nSelect the correct sequence:",
+   "o": [
+    "(a), (b), (c), (e), (d)",
+    "(a), (b), (e), (d), (c)",
+    "(a), (b), (c), (d), (e)",
+    "(a), (d), (c), (b), (e)"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "ABC: identify activities, pool their costs, pick the driver for each pool, compute rate = pool cost / driver volume, then charge products by their use of drivers.",
+   "pid": null
+  },
+  {
+   "n": 50,
+   "label": "Jun 2019",
+   "q": "Which one of the following analyses is suitable for risk-return analysis in financial decisions?",
+   "o": [
+    "CAPM analysis",
+    "SWOT analysis",
+    "Capital gearing",
+    "EVA analysis"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "CAPM links expected return to systematic risk (beta): Ke = Rf + β(Rm − Rf), so it is the risk-return model. SWOT is strategic; gearing and EVA are not risk-return trade-off tools.",
+   "pid": null
+  },
+  {
+   "n": 51,
+   "label": "Jun 2019",
+   "q": "Statement (I): Agreement without consideration is always valid.\nStatement (II): All contracts are agreements but all agreements are not contracts.",
+   "o": [
+    "Statements (I) and (II) both are correct",
+    "Both Statements (I) and (II) are incorrect",
+    "Statement (I) is incorrect and Statement (II) is correct",
+    "Statement (I) is correct and Statement (II) is incorrect"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "Under s.25 of the Contract Act an agreement without consideration is void, except in listed cases (natural love and affection in writing, past voluntary service, time-barred debt promise), so it is not 'always' valid. Only agreements enforceable by law are contracts, so (II) is true.",
+   "pid": null
+  },
+  {
+   "n": 52,
+   "label": "Jun 2019",
+   "q": "Which of the following is an instance of non-conventional dumping?",
+   "o": [
+    "Sporadic dumping",
+    "Predatory dumping",
+    "Reverse dumping",
+    "Persistent dumping"
+   ],
+   "a": 2,
+   "u": 1,
+   "e": "Normal dumping means selling abroad cheaper than at home (sporadic, predatory, persistent are its forms). Reverse dumping is the unusual case of selling cheaper at home than abroad.",
+   "pid": null
+  },
+  {
+   "n": 53,
+   "label": "Jun 2019",
+   "q": "Shopping goods have which of the following features?\n(a) These products are generally durable in nature\n(b) Consumers generally compare the goods of various sellers and then buy such goods\n(c) Per unit price of these goods is generally high\n(d) These goods are regularly and continuously in demand\n(e) These goods are sold as a result of aggressive promotional efforts\nChoose the right answer:",
+   "o": [
+    "(c), (d) and (e)",
+    "(a), (b) and (c)",
+    "(b), (c) and (d)",
+    "(a), (c) and (e)"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "Shopping goods (furniture, appliances, clothes) are durable, relatively costly and bought after comparing price, quality and style. Continuous demand describes convenience goods; heavy push promotion describes unsought goods.",
+   "pid": null
+  },
+  {
+   "n": 54,
+   "label": "Jun 2019",
+   "q": "Which among the following is NOT a correct statement?",
+   "o": [
+    "Hedge funds are not mutual funds.",
+    "Hedge funds can be sold to the public.",
+    "Investors in mutual funds must pay various fees and expenses.",
+    "Mutual funds provide economies of scale to investment decisions."
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "Hedge funds are lightly regulated pools for wealthy/accredited investors and cannot be offered to the general public (in India they are Category III AIFs with a high minimum investment). Mutual funds are public schemes that charge fees and give small investors economies of scale.",
+   "pid": null
+  },
+  {
+   "n": 55,
+   "label": "Jun 2019",
+   "q": "In tax laws, donation to an approved and notified association for scientific research is allowed as:",
+   "o": [
+    "125% of the donation",
+    "100% of the donation",
+    "175% of the donation",
+    "150% of the donation"
+   ],
+   "a": 1,
+   "u": 10,
+   "e": "As per the key, the deduction is 100% of the sum paid (e.g. u/s 80GGA for a non-business assessee). Note: for business assessees s.35(1)(ii) gave a weighted 150% for FY 2017-18 to 2019-20, which some books give. Now (FY 2025-26): the s.35(1)(ii) deduction is 100% (from AY 2021-22), and such deductions are not available under the new regime (s.115BAC).",
+   "pid": null
+  },
+  {
+   "n": 56,
+   "label": "Jun 2019",
+   "q": "Consumer behaviour does NOT consist of which of the following activities?",
+   "o": [
+    "Obtaining",
+    "Consuming",
+    "Disposition",
+    "Producing"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "Consumer behaviour covers obtaining (searching, buying), consuming (using) and disposing of products. Producing is a business/producer activity.",
+   "pid": null
+  },
+  {
+   "n": 57,
+   "label": "Jun 2019",
+   "q": "Which among the following institutions is NOT a part of the World Bank Group?",
+   "o": [
+    "International Development Association (IDA)",
+    "International Monetary Fund (IMF)",
+    "International Finance Corporation (IFC)",
+    "Multilateral Investment Guarantee Agency (MIGA)"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "The World Bank Group has five members: IBRD, IDA, IFC, MIGA and ICSID. The IMF is a separate Bretton Woods institution.",
+   "pid": null
+  },
+  {
+   "n": 58,
+   "label": "Jun 2019",
+   "q": "Currency swap is a method of:",
+   "o": [
+    "Hedging against foreign exchange risk",
+    "Speculating in foreign exchange",
+    "A leverage instrument used by co-operative banks",
+    "A mode of payment in international trade"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "In a currency swap two parties exchange principal and interest in different currencies, locking in exchange rates, so it is mainly a hedge against exchange-rate risk.",
+   "pid": null
+  },
+  {
+   "n": 59,
+   "label": "Jun 2019",
+   "q": "Study the following information:\nCovariance between X and Y series = –17.8\nStandard deviation of X series = 6.6\nStandard deviation of Y series = 4.2\nNo. of pairs of observations = 20\nThe coefficient of correlation is:",
+   "o": [
+    "–0.642",
+    "0.642",
+    "0.253",
+    "–0.253"
+   ],
+   "a": 0,
+   "u": 5,
+   "e": "r = Cov(X,Y) / (σx × σy) = −17.8 / (6.6 × 4.2) = −17.8 / 27.72 = −0.642. The number of pairs is not needed.",
+   "pid": null
+  },
+  {
+   "n": 60,
+   "label": "Jun 2019",
+   "q": "Which of the following are considered non-parametric tests?\n(a) Mann-Whitney U test\n(b) Kruskal-Wallis test\n(c) F-test\n(d) t-test\n(e) Chi-square test\nChoose the correct option from the following:",
+   "o": [
+    "(a), (b) and (e)",
+    "(a), (b) and (c)",
+    "(a), (b), (c) and (d)",
+    "(a), (b), (c), (d) and (e)"
+   ],
+   "a": 0,
+   "u": 5,
+   "e": "Mann-Whitney U, Kruskal-Wallis H and chi-square make no assumption about the population distribution, so they are non-parametric. The t-test and F-test assume normality and are parametric.",
+   "pid": null
+  },
+  {
+   "n": 61,
+   "label": "Jun 2019",
+   "q": "SIDBI was set up as a subsidiary of IDBI to:",
+   "o": [
+    "Take over the functions of small business financing of IDBI",
+    "Take over the venture capital operations of IDBI",
+    "Reconstruct and rehabilitate the sick and closed industrial units financed by IDBI",
+    "Facilitate, finance and promote India's foreign trade"
+   ],
+   "a": 0,
+   "u": 7,
+   "e": "SIDBI (1990) took over IDBI's small-scale industry financing to be the principal institution for MSMEs. Foreign trade is EXIM Bank's job; sick-unit revival was IRBI's. (SIDBI was delinked from IDBI in 2000.)",
+   "pid": null
+  },
+  {
+   "n": 62,
+   "label": "Jun 2019",
+   "q": "Which one of the following is NOT a prerequisite of price discrimination?",
+   "o": [
+    "Firm must have monopoly power",
+    "Product has multiple close substitutes and different uses",
+    "Markets are separated and segmented",
+    "Price elasticity of the product must differ in different markets"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "Price discrimination needs market power, separable markets (no resale) and different elasticities. If the product has many close substitutes, buyers would switch and the firm could not charge different prices.",
+   "pid": null
+  },
+  {
+   "n": 63,
+   "label": "Jun 2019",
+   "q": "Which one of the following is used for international money transfer?",
+   "o": [
+    "RTGS",
+    "NEFT",
+    "SWIFT",
+    "DD"
+   ],
+   "a": 2,
+   "u": 7,
+   "e": "SWIFT is the global messaging network banks use for cross-border payment instructions. RTGS and NEFT are domestic Indian systems.",
+   "pid": null
+  },
+  {
+   "n": 64,
+   "label": "Jun 2019",
+   "q": "In which of the following pricing policies does a firm charge a higher initial price for the product and reduce it over time as the demand at the higher price is satisfied?",
+   "o": [
+    "Peak load pricing",
+    "Incremental pricing",
+    "Skimming",
+    "Penetration pricing"
+   ],
+   "a": 2,
+   "u": 8,
+   "e": "Price skimming starts high to 'skim' buyers willing to pay more, then cuts the price step by step. Penetration pricing does the opposite: low entry price to gain share.",
+   "pid": null
+  },
+  {
+   "n": 65,
+   "label": "Jun 2019",
+   "q": "X is an individual of 55 years of age having gross total income of Rs. 3,50,000. What is the tax liability for assessment year 2018-19?",
+   "o": [
+    "Rs. 5,000",
+    "Rs. 2,500",
+    "Rs. 2,580",
+    "Rs. 3,000"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "AY 2018-19: tax on (3,50,000 − 2,50,000) at 5% = 5,000; less rebate u/s 87A (income up to 3.5 lakh) 2,500 = 2,500; add education cess 3% = 75; total 2,575, rounded off u/s 288B to Rs. 2,580. Now (FY 2025-26): under the default new regime the 87A rebate makes income up to Rs. 12 lakh tax-free, and cess is 4%.",
+   "pid": null
+  },
+  {
+   "n": 66,
+   "label": "Jun 2019",
+   "q": "Match List-I with List-II:\nList I: (a) Interbank call market | (b) Commercial bills | (c) Commercial papers | (d) Treasury bills\nList II: (i) Money market | (ii) Promissory note | (iii) Short-term maturity | (iv) Government papers",
+   "o": [
+    "a–i, b–ii, c–iv, d–iii",
+    "a–iii, b–i, c–ii, d–iv",
+    "a–i, b–iii, c–iv, d–ii",
+    "a–iv, b–iii, c–ii, d–i"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "Call money is ultra short-term (overnight to 14 days) interbank borrowing; commercial bills are a money market instrument; commercial paper is an unsecured usance promissory note; treasury bills are government securities.",
+   "pid": null
+  },
+  {
+   "n": 67,
+   "label": "Jun 2019",
+   "q": "Which one is NOT true regarding the Market Stabilisation Scheme (MSS)?",
+   "o": [
+    "It absorbs surplus liquidity of an enduring nature arising out of large capital flows.",
+    "It absorbs surplus liquidity through sale of short-dated government securities and treasury bills.",
+    "Mobilised surplus liquidity is held in the MSS account with the Reserve Bank of India.",
+    "MSS account liquidity can be used for normal government expenditure of a capital nature."
+   ],
+   "a": 3,
+   "u": 7,
+   "e": "Under MSS (2004) the government issues T-bills/dated securities to soak up liquidity from capital inflows, and the money is kept in a separate MSS account with RBI. It is sterilised: it cannot be used for normal government expenditure.",
+   "pid": null
+  },
+  {
+   "n": 68,
+   "label": "Jun 2019",
+   "q": "Which of the following committees is related to investor protection?",
+   "o": [
+    "Bhagwati Committee",
+    "N.K. Mitra Committee",
+    "J.R. Varma Committee",
+    "L.C. Gupta Committee"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "The N.K. Mitra Committee (2001) reported on investor protection. Bhagwati – takeovers; J.R. Varma – risk containment in derivatives; L.C. Gupta – introduction of derivatives trading.",
+   "pid": null
+  },
+  {
+   "n": 69,
+   "label": "Jun 2019",
+   "q": "Which is the most appropriate mode of entry in international business for an enterprise with little experience of international markets?",
+   "o": [
+    "Acquisition",
+    "Strategic Alliance",
+    "Joint Venture",
+    "Exporting"
+   ],
+   "a": 1,
+   "u": 1,
+   "e": "A strategic alliance lets an inexperienced firm lean on a partner's local knowledge and networks while sharing risk. Note: most textbooks say exporting is the usual low-risk first step for a firm with little international experience, i.e. (4); the printed key says (2).",
+   "pid": null
+  },
+  {
+   "n": 70,
+   "label": "Jun 2019",
+   "q": "Amount unutilised in the Capital Gains Account Scheme for which exemption was claimed u/s 54 shall be treated as long-term capital gain if:",
+   "o": [
+    "2 years have expired from the date of transfer",
+    "2 years have expired from the date of deposit",
+    "3 years have expired from the date of transfer",
+    "3 years have expired from the date of deposit"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "Section 54 gives 2 years to buy or 3 years to construct a new house, counted from the date of transfer. Any amount left unused in the CGAS is taxed as LTCG of the year in which 3 years from the date of transfer expire.",
+   "pid": null
+  },
+  {
+   "n": 71,
+   "label": "Jun 2019",
+   "q": "Which of the following does NOT come under the definition of 'information' as per the Right to Information Act, 2005?",
+   "o": [
+    "Logbooks",
+    "Data material held in electronic form",
+    "File noting",
+    "Circular"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "Section 2(f) lists records, documents, memos, e-mails, opinions, advices, press releases, circulars, orders, logbooks, contracts, reports, papers, samples, models and electronic data. 'File notings' are not named in the definition (their inclusion was later settled by the CIC), so this is the expected answer.",
+   "pid": null
+  },
+  {
+   "n": 72,
+   "label": "Jun 2019",
+   "q": "A statement of changes in financial position typically would NOT disclose the effect of:",
+   "o": [
+    "Share capital issued to acquire productive facilities",
+    "Dividends on shares declared",
+    "Cash dividend declared but not yet paid",
+    "Purchase and retirement of treasury stock"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "On the working-capital concept, issuing shares directly in exchange for fixed assets involves no inflow or outflow of working capital, so a traditional funds flow statement does not show it. Declared dividends and buying back shares do use funds.",
+   "pid": null
+  },
+  {
+   "n": 73,
+   "label": "Jun 2019",
+   "q": "The retail supply chain does NOT include:",
+   "o": [
+    "Manufacturers",
+    "Retailers",
+    "Wholesalers",
+    "Regulators"
+   ],
+   "a": 3,
+   "u": 8,
+   "e": "The supply chain is the flow of goods from manufacturer through wholesaler/distributor to retailer and consumer. Regulators oversee the market but are not part of the chain.",
+   "pid": null
+  },
+  {
+   "n": 74,
+   "label": "Jun 2019",
+   "q": "Peter F. Drucker noted the relationship between selling and marketing in which of the following terms?",
+   "o": [
+    "Marketing is a subsidiary component of selling",
+    "The aim of marketing is to make selling superfluous",
+    "The aim of selling is to make marketing superfluous",
+    "Selling and marketing are essentially the same thing"
+   ],
+   "a": 1,
+   "u": 8,
+   "e": "Drucker: the aim of marketing is to know the customer so well that the product fits and sells itself, making selling superfluous.",
+   "pid": null
+  },
+  {
+   "n": 75,
+   "label": "Jun 2019",
+   "q": "A firm consumes 90,000 units of a certain item of raw material in its production process annually. It costs Rs. 3 per unit, the cost per purchase order is Rs. 300 and the inventory carrying cost is 20% per year. What is the EOQ?",
+   "o": [
+    "9470 units",
+    "9487 units",
+    "9480 units",
+    "9840 units"
+   ],
+   "a": 1,
+   "u": 4,
+   "e": "Carrying cost per unit = 20% × 3 = 0.60. EOQ = √(2 × 90,000 × 300 / 0.60) = √9,00,00,000 ≈ 9,487 units.",
+   "pid": null
+  },
+  {
+   "n": 76,
+   "label": "Jun 2019",
+   "q": "Match List-I with List-II:\nList I: (a) j = (X̄ − M) / σ | (b) j = (Q3 + Q1 − 2Me) / (Q3 − Q1) | (c) j = (P90 + P10 − 2P50) / (P90 − P10)\nList II: (i) Kelly's coefficient of skewness | (ii) Bowley's measure of skewness | (iii) Karl Pearson's coefficient of skewness",
+   "o": [
+    "a–iii, b–ii, c–i",
+    "a–iii, b–i, c–ii",
+    "a–i, b–ii, c–iii",
+    "a–ii, b–i, c–iii"
+   ],
+   "a": 0,
+   "u": 5,
+   "e": "Karl Pearson uses mean and mode/median with SD; Bowley uses quartiles and the median; Kelly uses the 10th and 90th percentiles with P50. (The book misprints the '+' signs in (b) and (c) as '−'.)",
+   "pid": null
+  },
+  {
+   "n": 77,
+   "label": "Jun 2019",
+   "q": "'Doctrine of Caveat Emptor' means:",
+   "o": [
+    "Buyer should make payment well in time",
+    "Buyer should beware of all aspects of buying",
+    "Buyer will be responsible for the whole payment",
+    "Buyer will not be responsible at any cost"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Caveat emptor = 'let the buyer beware' (s.16, Sale of Goods Act): the seller gives no implied guarantee of fitness, so the buyer must check the goods, subject to listed exceptions.",
+   "pid": null
+  },
+  {
+   "n": 78,
+   "label": "Jun 2019",
+   "q": "For a very large population the ratio between SE(X̄) and σ is 8:40. The sample size n will be:",
+   "o": [
+    "5",
+    "25",
+    "32",
+    "48"
+   ],
+   "a": 1,
+   "u": 5,
+   "e": "SE(X̄) = σ/√n, so SE/σ = 1/√n = 8/40 = 1/5. Hence √n = 5 and n = 25.",
+   "pid": null
+  },
+  {
+   "n": 79,
+   "label": "Jun 2019",
+   "q": "Return of income is submitted under which section of the Income-tax Act?",
+   "o": [
+    "Section 138(1)",
+    "Section 142(1)",
+    "Section 139(1)",
+    "Section 129(1)"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "Section 139(1) requires filing of the return of income by the due date. Section 142(1) is the AO's notice of inquiry before assessment.",
+   "pid": null
+  },
+  {
+   "n": 80,
+   "label": "Jun 2019",
+   "q": "The essence of the law of diminishing returns is:",
+   "o": [
+    "Inelastic production",
+    "Negative marginal production",
+    "Declining total production",
+    "Declining average production"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "The law says that as more of a variable input is added to fixed inputs, marginal product eventually falls; the key's option is the marginal-product one. Strictly, diminishing returns means falling (not necessarily negative) MP; negative MP is the stage where total product declines.",
+   "pid": null
+  },
+  {
+   "n": 81,
+   "label": "Jun 2019",
+   "q": "Which among the following is NOT true about BASEL (Basel Committee)?",
+   "o": [
+    "Initially it was named the Committee on Banking Regulations and Supervisory Practices",
+    "BASEL was established by the Central Bank Governors of fifteen countries",
+    "It was established by the end of 1974",
+    "Disturbances in international currency and banking markets were responsible for its establishment"
+   ],
+   "a": 1,
+   "u": 7,
+   "e": "The Basel Committee was set up at the end of 1974 by the central bank governors of the G10 countries (after the Herstatt Bank failure), first called the Committee on Banking Regulations and Supervisory Practices. It was not fifteen countries.",
+   "pid": null
+  },
+  {
+   "n": 82,
+   "label": "Jun 2019",
+   "q": "Following is the information for a house property:\nMunicipal value Rs. 4,50,000\nFair rental value Rs. 5,00,000\nStandard rent Rs. 4,80,000\nActual rent Rs. 4,20,000\nWhat is the gross annual value of the house property?",
+   "o": [
+    "Rs. 4,80,000",
+    "Rs. 5,00,000",
+    "Rs. 4,20,000",
+    "Rs. 4,50,000"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "Expected rent = higher of MV and FRV (5,00,000), capped at standard rent = 4,80,000. GAV = higher of expected rent (4,80,000) and actual rent (4,20,000) = Rs. 4,80,000.",
+   "pid": null
+  },
+  {
+   "n": 83,
+   "label": "Jun 2019",
+   "q": "Statement (I): Though closely related, job evaluation and performance appraisal are not the same.\nStatement (II): The purpose of job evaluation is to fix the remuneration and other relevant benefits.",
+   "o": [
+    "Both Statements (I) and (II) are correct",
+    "Both Statements (I) and (II) are incorrect",
+    "Statement (I) is correct but (II) is incorrect",
+    "Statement (II) is correct but (I) is incorrect"
+   ],
+   "a": 0,
+   "u": 6,
+   "e": "Job evaluation rates the job (its relative worth) to build a fair pay structure; performance appraisal rates the person doing the job. Both statements are true.",
+   "pid": null
+  },
+  {
+   "n": 84,
+   "label": "Jun 2019",
+   "q": "Under which of the following situations do economies of scale exist and persist?",
+   "o": [
+    "When the firm is too small and too specialized",
+    "When the firm's decision to hire inputs does not result in an increase in input costs",
+    "When the firm is too large and over-diversified",
+    "When the long-run cost of producing a unit falls as output increases"
+   ],
+   "a": 3,
+   "u": 3,
+   "e": "Economies of scale are defined by falling long-run average cost as output rises. Being too large and over-diversified leads to diseconomies.",
+   "pid": null
+  },
+  {
+   "n": 85,
+   "label": "Jun 2019",
+   "q": "The redressal mechanism for consumer disputes under Section 9 of the Consumer Protection Act envisages a:",
+   "o": [
+    "Single-tier system",
+    "Two-tier system",
+    "Three-tier system",
+    "Open system independent of hierarchy"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "Section 9 of the 1986 Act set up District Forums, State Commissions and the National Commission: a three-tier system. Now (FY 2025-26): the Consumer Protection Act, 2019 keeps three tiers as District, State and National Consumer Disputes Redressal Commissions.",
+   "pid": null
+  },
+  {
+   "n": 86,
+   "label": "Jun 2019",
+   "q": "In which of the following commodities, when a consumer spends so much on it, does the negative income effect overwhelm the positive substitution effect so that the demand curve is positively sloped?",
+   "o": [
+    "Inferior goods",
+    "Superior goods",
+    "Giffen goods",
+    "Normal goods"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "A Giffen good is a strongly inferior good taking a large share of the budget, so its negative income effect is bigger than the substitution effect and quantity demanded rises with price. All Giffen goods are inferior, but not all inferior goods are Giffen.",
+   "pid": null
+  },
+  {
+   "n": 87,
+   "label": "Jun 2019",
+   "q": "Statement (I): If the tax liability has been reduced within the legal framework, it is tax planning.\nStatement (II): If tax liability has been reduced to get the benefit of deductions available under the income tax law, it is called tax evasion.",
+   "o": [
+    "Both Statements (I) and (II) are correct",
+    "Statement (I) is correct but (II) is incorrect",
+    "Both Statements (I) and (II) are incorrect",
+    "Statement (II) is correct but (I) is incorrect"
+   ],
+   "a": 1,
+   "u": 10,
+   "e": "Using deductions and exemptions the law provides is legitimate tax planning. Tax evasion is illegal reduction through concealment or false claims, so (II) is wrong.",
+   "pid": null
+  },
+  {
+   "n": 88,
+   "label": "Jun 2019",
+   "q": "Which of the following characteristics are related to relationship marketing?\n(a) Product feature orientation\n(b) Product benefit orientation\n(c) Frequent consumer contact\n(d) High concern for quality\nChoose the correct option from the following:",
+   "o": [
+    "(b), (c) and (d)",
+    "(a), (b) and (c)",
+    "(a), (c) and (d)",
+    "(a), (b) and (d)"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "Compared with transaction marketing (focus on product features, little contact), relationship marketing focuses on benefits to the customer, frequent contact and high concern for quality.",
+   "pid": null
+  },
+  {
+   "n": 89,
+   "label": "Jun 2019",
+   "q": "Arrange the following in order of their manifestation:\n(a) Offer\n(b) Acceptance\n(c) Breach of contract\n(d) Contract\nChoose the correct option from the following:",
+   "o": [
+    "(a), (b), (c) and (d)",
+    "(a), (b), (d) and (c)",
+    "(b), (c), (a) and (d)",
+    "(a), (d), (c) and (b)"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "An offer, when accepted, becomes an agreement and (if enforceable) a contract; only an existing contract can then be breached.",
+   "pid": null
+  },
+  {
+   "n": 90,
+   "label": "Jun 2019",
+   "q": "What is the probability that the sum of outcomes on a pair of dice is equal to 8?",
+   "o": [
+    "6/36",
+    "5/36",
+    "4/36",
+    "3/36"
+   ],
+   "a": 1,
+   "u": 5,
+   "e": "Favourable outcomes: (2,6), (3,5), (4,4), (5,3), (6,2) = 5 out of 36, so P = 5/36.",
+   "pid": null
+  },
+  {
+   "n": 91,
+   "label": "Jun 2019",
+   "q": "Match List-I with List-II:\nList I: (a) Fiscal, monetary and industrial policies | (b) Social obligations towards several stakeholders | (c) Consumers, shareholders, suppliers, creditors etc. | (d) Moral principles that define right or wrong\nList II: (i) Social responsibilities | (ii) Stakeholders/interest groups | (iii) Business ethics | (iv) Economic policies",
+   "o": [
+    "a–iii, b–i, c–iv, d–ii",
+    "a–i, b–ii, c–iv, d–iii",
+    "a–ii, b–iv, c–iii, d–i",
+    "a–iv, b–i, c–ii, d–iii"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "Fiscal/monetary/industrial policies are economic policies; obligations to stakeholders are social responsibility; consumers, shareholders etc. are stakeholders; moral principles of right and wrong are business ethics.",
+   "pid": null
+  },
+  {
+   "n": 92,
+   "label": "Jun 2019",
+   "q": "Which of the following commodities is kept outside the purview of GST?",
+   "o": [
+    "Tobacco products",
+    "Petroleum products",
+    "Edible oils",
+    "Insurance products"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Crude, petrol, diesel, natural gas and ATF are within GST law but GST on them will apply only from a date the GST Council recommends, so they are still taxed by excise/VAT. Tobacco attracts GST plus other levies. Still true in FY 2025-26 (alcoholic liquor for human consumption is constitutionally outside GST).",
+   "pid": null
+  },
+  {
+   "n": 93,
+   "label": "Jun 2019",
+   "q": "Which of the following reflects the sum of perceived tangible and intangible benefits and costs to a customer?",
+   "o": [
+    "Customer satisfaction",
+    "Customer delight",
+    "Customer value",
+    "Customer expectation"
+   ],
+   "a": 0,
+   "u": 8,
+   "e": "Kotler defines customer (perceived) value as the difference between total perceived benefits (tangible and intangible) and total costs, while satisfaction compares performance with expectations. Note: by this definition the answer should be customer value (3); the printed key says (1).",
+   "pid": null
+  },
+  {
+   "n": 94,
+   "label": "Jun 2019",
+   "q": "Which of the following are the rights of a statutory auditor?\n(a) To receive remuneration\n(b) To attend Board of Directors' meetings\n(c) To attend the General Meeting\n(d) To visit the branch office\nChoose the correct answer:",
+   "o": [
+    "(a) and (b)",
+    "(a), (b) and (d)",
+    "(a), (c) and (d)",
+    "(a), (b), (c) and (d)"
+   ],
+   "a": 2,
+   "u": 2,
+   "e": "Under the Companies Act, 2013 the auditor has rights to remuneration, to attend general meetings (s.146) and to access branch offices and records (s.143(8)). There is no right to attend Board meetings.",
+   "pid": null
+  },
+  {
+   "n": 95,
+   "label": "Jun 2019",
+   "q": "Match List-I (Trade and finance institution) with List-II (Headquarters):\nList I: (a) WTO | (b) IMF | (c) FAO | (d) EU\nList II: (i) Brussels | (ii) Geneva | (iii) Washington | (iv) Rome",
+   "o": [
+    "a–ii, b–iii, c–iv, d–i",
+    "a–i, b–ii, c–iii, d–iv",
+    "a–iii, b–ii, c–i, d–iv",
+    "a–i, b–iii, c–ii, d–iv"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "WTO – Geneva; IMF – Washington DC; FAO – Rome; EU (Commission) – Brussels.",
+   "pid": null
+  },
+  {
+   "n": 96,
+   "label": "Jun 2019",
+   "q": "Which of the following is true about India's Foreign Trade Policy (Export-Import), 2015-2020?\n(a) Doubling the exports (both merchandise and services)\n(b) Achieve 3.5% share in global exports\n(c) Introduced two new schemes (MEIS and SEIS)\n(d) Introduced simplified Aayat-Niryat Form\nChoose the correct answer:",
+   "o": [
+    "(a) and (b) only",
+    "(a) and (c) only",
+    "(a), (b) and (c) only",
+    "All are correct"
+   ],
+   "a": 3,
+   "u": 1,
+   "e": "FTP 2015-20 aimed to raise exports to about USD 900 billion by 2019-20 (roughly doubling) and India's share in world exports to 3.5%; it introduced MEIS and SEIS and a simplified Aayat-Niryat form. Now (FY 2025-26): FTP 2023 (open-ended, from 1 April 2023) is in force; MEIS was replaced by RoDTEP in 2021 and SEIS has ended.",
+   "pid": null
+  },
+  {
+   "n": 97,
+   "label": "Jun 2019",
+   "q": "Match List-I (Theories of profit) with List-II (Economists):\nList I: (a) Risk theory of profit | (b) Innovation theory of profit | (c) Rent theory of profit | (d) Dynamic theory of profit\nList II: (i) Schumpeter | (ii) Walker | (iii) Hawley | (iv) Clark",
+   "o": [
+    "a–iii, b–iv, c–ii, d–i",
+    "a–iv, b–ii, c–iii, d–i",
+    "a–iii, b–i, c–ii, d–iv",
+    "a–iv, b–i, c–ii, d–iii"
+   ],
+   "a": 2,
+   "u": 3,
+   "e": "Hawley – profit is the reward for risk-bearing; Schumpeter – reward for innovation; Walker – profit as rent of ability; J.B. Clark – profit arises from dynamic changes.",
+   "pid": null
+  },
+  {
+   "n": 98,
+   "label": "Jun 2019",
+   "q": "Assertion (A): Reserve Bank of India is an important regulatory and administrative authority to execute FEMA provisions.\nReason (R): Being the monetary authority and custodian of foreign exchange, Reserve Bank of India enjoys the requisite expertise for FEMA administration.",
+   "o": [
+    "Both (A) and (R) are correct and (R) is the right explanation of (A)",
+    "Both (A) and (R) are correct but (R) is not the right explanation of (A)",
+    "Both (A) and (R) are incorrect",
+    "(A) is correct and (R) is not correct"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "RBI frames regulations and administers FEMA through authorised persons, with the Enforcement Directorate handling contraventions. It is given this role because, as monetary authority and custodian of forex reserves, it has the expertise, so R explains A.",
+   "pid": null
+  },
+  {
+   "n": 99,
+   "label": "Jun 2019",
+   "q": "Assertion (A): The U-shaped long-run average cost curve is based on the assumption that economies of scale prevail at small levels of production and diseconomies of scale prevail at larger levels of production.\nReason (R): Decreasing returns to scale arise primarily because as the scale of operation increases, it becomes ever more difficult to manage the firm effectively.",
+   "o": [
+    "Both (A) and (R) are correct and (R) is the right explanation of (A)",
+    "Both (A) and (R) are correct but (R) is not the right explanation of (A)",
+    "(A) is correct and (R) is not correct",
+    "Both (A) and (R) are incorrect"
+   ],
+   "a": 1,
+   "u": 3,
+   "e": "A is the standard explanation of the U-shaped LAC. R (managerial difficulty) is a true cause of diseconomies, but it explains only the rising part of the curve, not the whole U shape, so it is not the explanation of A.",
+   "pid": null
+  },
+  {
+   "n": 100,
+   "label": "Jun 2019",
+   "q": "Assertion (A): According to the Net Income (NI) approach, the capital structure decision is relevant in the valuation of the firm.\nReason (R): A firm can change its total value and its overall cost of capital by changing the degree of leverage in its capital structure.",
+   "o": [
+    "Both (A) and (R) are correct and (R) is the right explanation of (A)",
+    "Both (A) and (R) are correct but (R) is not the right explanation of (A)",
+    "Both (A) and (R) are incorrect",
+    "(A) is correct and (R) is not correct"
+   ],
+   "a": 0,
+   "u": 4,
+   "e": "Under the NI approach Kd and Ke stay constant, so using more cheap debt lowers the overall cost of capital and raises firm value. That is exactly why capital structure is relevant, so R explains A.",
+   "pid": null
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+1|10|The argument against taxing dividends is double taxation — profit is taxed in the company's hands, so taxing the dividend again taxes the same income twice. R explains A.
+2|2|Purchase consideration methods (amalgamation): lump-sum, net payment method, net assets method, share exchange (intrinsic value) method. "Gross receipts method" does not exist.
+3|8|Major gains in logistical efficiency in recent years have come from information technology — EDI, barcodes, RFID, ERP, GPS tracking.
+4|7|14-day intermediate T-bills were introduced in 1997 after the abolition of 91-day ad hoc T-bills (along with WMA introduction).
+5|5|b is true (positive skew = longer right tail) and c is true (Pearson's second coefficient = 3(Mean − Median)/SD). a describes kurtosis; if Mean < Mode the distribution is NEGATIVELY skewed.
+6|10|A company can only be Resident or Non-resident. The "not ordinarily resident" category applies only to individuals and HUFs.
+7|3|Robin Marris (1964) proposed maximisation of the firm's balanced growth rate subject to managerial and financial constraints. Baumol = sales maximisation; Williamson = managerial utility; Cyert & March = behavioural theory.
+8|7|Y.V. Reddy Committee → rationalisation of interest on small savings (2001); Rashid Jilani → revised method of lending replacing cash credit (1993); Kelkar → RRBs (1986); I.T. Vaz → working-capital lending norms (1995).
+9|8|Advertising → brochures & booklets; sales promotion → contests; word-of-mouth → blogs; personal selling → sales meetings (Kotler's platforms table).
+10|8|Porter's three generic strategies: overall cost leadership, differentiation and focus. Innovation is not one of them.
+11|3|Sweezy's kinked demand curve explains price rigidity in oligopoly (b), and a perfectly competitive firm is a price taker (c). A monopolist may earn losses in the short run; monopolistic firms earn super-normal profits in the short run.
+12|4|Net proceeds = 98 per debenture. Kd = [I(1 − t) + (RV − NP)/n × (1 − t)] ÷ [(RV + NP)/2] = [6 + 0.2 × 0.6]/99 = 6.12/99 ≈ 6.18%.
+13|4|Payback concentrates on cost recovery, not profitability (b), and NPV represents net addition to shareholders' wealth (c). Payback ignores cash flows after the payback period; ARR ignores time value of money.
+14|8|Cash rebates encourage purchases within a specific period (promotional pricing) — A is correct. R describes discriminatory (time-based) pricing; per the key, R is not correct in this context.
+15|10|E-filing steps: register on the portal → select the correct ITR form → fill and upload → verify (ITR-V/e-verification).
+16|1|A is a correct definition of globalisation. R is also true (countries create WTO-compatible non-tariff barriers) but it does not explain A.
+17|X|
+18|4|Transaction exposure arises in all foreign-currency contractual transactions (a); b describes translation (accounting) exposure — the key accepts it; economic exposure affects firm value (c). Operating exposure DOES affect future revenues and costs.
+19|4|Operating cycle of a manufacturer: raw material conversion → WIP conversion → finished goods conversion → receivables conversion (less creditors' deferral for net cycle).
+20|2|Physical verification of fixed assets is primarily the responsibility of MANAGEMENT; the auditor only verifies title, possession, valuation and disclosure.
+21|1|The Bretton Woods Agreement was signed in July 1944 by 44 nations, creating the IMF and IBRD.
+22|5|Median and mode are positional averages and are not capable of further algebraic treatment. AM, GM and HM are.
+23|5|Quota sampling is non-random (non-probability). Stratified, systematic and multi-stage sampling are random (probability) methods.
+24|5|Z-test → difference of two large-sample means (ii); ANOVA → more than two means, parametric (i); chi-square → association between attributes (iv); Kruskal–Wallis → more than two groups, non-parametric (iii).
+25|5|Sum of absolute deviations is minimum from the median, so it is greater from the mean (a ✔). In a symmetrical distribution MD = 4/5 SD (c ✔) and QD = 2/3 SD (so d ✘). SD is independent of origin but not of scale.
+26|10|A partner is assessed as an individual on his share of interest/salary/remuneration from the firm; the firm itself is assessed separately as a firm.
+27|9|Official key: Section 319 — dealing with amalgamation/absorption (power to acquire shares of shareholders dissenting from a scheme). Note: under the 2013 Act, compromises & amalgamations are in Sections 230–240.
+28|10|The ADEN (Double Taxation Relief) Rules, 1953 relate to relief from double taxation (with the then Aden colony).
+29|5|The FALSE statement: regression coefficients are independent of change of origin but NOT of scale. The other three are true properties.
+30|7|273-day T-bills were introduced in 1997 (and later discontinued), not 2006. 182-day (1986), 364-day (1992), 28-day? — the key marks option 4 as incorrect.
+31|10|TDS certificates: Form 16 → salary; Form 16A → non-salary; Form 16B → sale of property (194-IA); Form 16C → rent u/s 194-IB. So c and d are correct (b is also true, but the key picks c, d).
+32|3|Both statements are wrong: on a straight-line demand curve, elasticity differs at every point (∞ at the top, 0 at the bottom); on a rectangular hyperbola, elasticity is equal (unity) at every point.
+33|8|Kotler's market-logistics planning: decide the value proposition → select channel design & network strategy → develop operational excellence → implement with information systems.
+34|7|Cyber-attacks in mobile banking include backdoor attacks, denial of service and direct-access attacks. "Front door attack" is not a recognised category.
+35|4|CAPM: E(R) = Rf + β(Rm − Rf) = 6 + 1.5 × (10 − 6) = 12%.
+36|2|Qualified report → auditor's report (iii); examine valuation & disclosure → auditor's duty (i); access to records of company and subsidiaries → auditor's right (iv); misstatement in prospectus → auditor's liability (ii).
+37|4|Trade-off in logistics: spending more on faster transport lets the firm hold less inventory. R explains A.
+38|1|Size of market → macro environment; demographic environment → non-economic environment; export-oriented units → foreign trade policy; MNCs → globalisation of business.
+39|3|The cardinal utility approach assumes MU of MONEY is constant. Diminishing MU of money is therefore not its assumption.
+40|6|The informal communication network in an organisation is called the grapevine.
+41|1|Drivers of globalisation include mobility of people/labour and international financial flows (as per key). Exporting and assembly operations are modes of international business.
+42|9|Implied conditions (Sale of Goods Act): title (s.14a), description (s.15), sample, quality/fitness. Quiet possession and freedom from encumbrances are implied WARRANTIES.
+43|8|Kotler's 7Cs of website design: context, content, community, customisation, communication, connection, commerce. Community = how the site enables user-to-user communication.
+44|9|Under the CPA 1986, the District Forum had a President and two members (one a woman) — three members, not four.
+45|9|Transfer of ownership → contract of sale of goods; sale of goodwill after dissolution → dissolution of firm; buy-back → share capital of company; promissory note → negotiable instrument.
+46|6|CSR to consumers: supply goods at reasonable prices even in a seller's market, and provide a grievance redressal system. a relates to employees; c to owners.
+47|9|Chronology: preliminary expenses (pre-incorporation) → incorporation → issue of shares to promoters → IPO.
+48|9|Sec 125: the indemnity-holder is entitled to damages, costs and sums paid under compromise. Option 4 is not a listed right (as per key).
+49|2|Both are true: Ind AS are converged with IFRS with carve-outs, so financial statements under Ind AS are not fully IFRS-compliant. Key: R is not taken as explanation of A.
+50|3|MC cuts AC at its minimum because when MC < AC, AC falls and when MC > AC, AC rises. R explains A.
+51|5|If X + Y = constant for every observation, then whenever X rises Y falls by exactly the same amount — a perfect linear negative relationship, r = −1.
+52|X|
+53|10|TDS rates (then): horse-race winnings 194BB = 30% (a ✔); insurance commission 194D = 5% (10% earlier — key accepts b); rent on plant & machinery 194-I = 2%; rent on furniture = 10%.
+54|6|MBO fails due to easy goals, unrealistically difficult goals and lack of top-management support. Altering goals to meet changed circumstances is good practice, not a cause of failure.
+55|7|RBI served as central bank of Burma till April 1947 and of Pakistan till June 1948. It never acted as the central bank of Bangladesh (1972–75) — that statement is false.
+56|7|UTI 1964 → EXIM Bank 1982 (Jan) → NABARD 1982 (July) → NHB 1988. d, b, c, a.
+57|8|CRM-skilled companies develop programmes to attract and retain the right customers and meet the individual needs of valued customers.
+58|6|Theories of informal group formation: propinquity (proximity), balance/similarity theory, exchange theory and activity–interaction–sentiment (Homans). Displacement and need-for-achievement are not group-formation theories.
+59|1|Economic policies, economic planning and macro-economic scenario belong to the economic environment; socio-cultural factors are non-economic — the odd one.
+60|1|Incorporation and bankruptcy laws directly affect the creation and closure of business organisations (key). Others affect operations.
+61|9|Sec 141: an officer/employee of the company is disqualified; a person cannot be auditor of more than 20 companies (key treats d as disqualified). A practising CA and an LLP of CAs are qualified (the key's option 2 lists b, c, d).
+62|9|Sec 118 presumptions: consideration, date, time of acceptance, transfer before maturity, order of endorsements, stamp, holder in due course. "Absolute and good title" is not a presumption.
+63|7|NHB was set up on 9 July 1988 under the NHB Act 1987 as a wholly owned subsidiary of RBI (ownership moved to Government of India in 2019).
+64|6|Most organisations have line authority, staff authority and functional authority.
+65|1|WTO functions: implement and administer trade agreements, forum for negotiations, dispute settlement, trade policy reviews, cooperation with IMF/World Bank. Multilateral payments and monetary cooperation are IMF functions.
+66|4|Payout ratio = share of earnings distributed (a ✔); "bird-in-hand" argument is Gordon's (b ✔). MM says dividends are IRRELEVANT; Walter says dividends DO affect price.
+67|9|A cheque has three main parties — drawer, drawee (bank) and payee — plus holder/endorser. There is no acceptor for a cheque (as per key: drawer, payee, holder).
+68|3|Rent of ability → F.A. Walker; dynamic theory → J.B. Clark; risk theory → F.B. Hawley; innovation theory → Schumpeter.
+69|2|Management audit reviews organisational structure, responsibility centres and their performance. Checking depreciation methods is part of financial (statutory) audit.
+70|7|RBI's NBFC categories (then): Asset Finance Company, Investment Company, Loan Company (also IFC, CIC, NBFC-MFI, Factors). There is no "Foreign Trade Company" category.
+71|10|Sec 10(10BB)/10(10BC): compensation received on account of a disaster from Government/local authority is 100% exempt.
+72|5|The one-group before–after design has no control group, so it is an incomplete (pre-experimental) design. Factorial and Latin square are complete statistical designs.
+73|6|A quality circle is a problem-solving team of 8–10 employees from the same area meeting regularly to solve quality problems.
+74|10|India's DTAAs: Austria — comprehensive; Bahamas — Tax Information Exchange Agreement; Lebanon — limited agreement (shipping/air); Sri Lanka — comprehensive/limited multilateral (SAARC).
+75|8|Good web marketers attract prospects with emails, ads, discounts and contests and publicise schemes. Making customers give personal data mandatorily is bad practice.
+76|9|A warranty (s.12(3)) is collateral to the main purpose; on breach the buyer can only claim damages, not repudiate. Options 1–3 describe a condition.
+77|4|ARR = average income ÷ average investment; payback = investment ÷ annual cash inflow; NPV = PV inflows − PV outflows; PI = PV inflows ÷ PV outflows.
+78|9|Specific, ascertained and unascertained goods are classified by identification; future goods are classified by existence (vs existing goods) — the odd one out.
+79|1|FEMA s.2(n): foreign exchange includes deposits, drafts, traveller's cheques, LoCs, bills payable in foreign currency, and drafts/TCs drawn by banks outside India payable in Indian currency. The key marks option 4.
+80|10|Form 16 (salary TDS) is issued annually; Form 16A (non-salary TDS) quarterly. Form 16B and 16C are issued within 15 days of the due date of furnishing the challan-cum-statement.
+81|9|Sec 2(j): a contract which ceases to be enforceable by law becomes void. Unilateral, implied and express contracts are valid kinds of contracts.
+82|9|Sec 2(7): goods = every kind of movable property other than actionable claims and money, including stocks, shares, growing crops, grass and things attached to land agreed to be severed.
+83|5|Bayes' theorem uses: prior probabilities → conditional probabilities (likelihoods) → joint probabilities (prior × likelihood) → given that the event has occurred, posterior = joint/P(event). b, a, d, c.
+84|3|Ordinal equilibrium: draw the indifference map → draw the budget line → condition MRS = price ratio (equal slopes) → equilibrium at the point of tangency. b, a, d, c.
+85|6|Pay for time not worked → sick leave; services & perquisites → low-cost meals; protection programmes → pension; incentive pay → stock options; deferred pay → savings plan.
+86|6|A first-line supervisor assigns jobs, handles grievances, gives technical guidance and feeds strategic production information to management — all four.
+87|6|Typical selection sequence (Dessler): application blank → screening interview → tests → more interviews → reference checks → conditional offer → physical examination → hire.
+88|2|Methods to separate fixed & variable cost behaviour: high-low point, least-squares regression, scatter graph, and accounting/analytical (engineering) approach.
+89|6|Horns effect = rating someone lower overall because of one negative trait. Halo effect = rating higher because of one positive trait.
+90|4|Net Operating Income approach (Durand; base of MM): as leverage rises, cost of equity rises linearly so that WACC and firm value remain constant.
+91|7|Passage-based: Swadeshi Life was later renamed Bombay Life.
+92|7|Passage-based: provident fund business grew along with insurance in India.
+93|7|Passage-based: the paragraph is about the genesis (origin) of insurance in India.
+94|7|Passage-based: insurance business in India was first started by Europeans (Oriental Life, 1818, Calcutta).
+95|7|Passage-based: early insurers discriminated between Indian and European clients (Indians were charged higher premiums).
+96|8|Passage-based (Kotler's market definition): Pepsi's target market = everyone who drinks carbonated soft drinks (and competitors' drinks).
+97|8|Passage-based: a market-oriented definition for BPCL is "We supply energy" (customer need), not "we distribute oil products".
+98|8|Passage-based: a PRODUCT definition is narrow — "We make air conditioners". "We provide climate control" would be the market definition.
+99|8|Passage-based: Xerox — product definition "We make copying equipment"; market definition "We help improve office productivity".
+100|8|Good mission statements focus on a limited number of goals, stress major policies/values and competitive spheres, and take a long-term view. Having very limited words is not a characteristic (as per key).

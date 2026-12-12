@@ -1,0 +1,2527 @@
+{
+ "paper": 1,
+ "source": "Paper 1 unit-wise PYQ book (pyq10.pdf) — Unit IX People, Development & Environment; Unit X Higher Education System",
+ "passages": {},
+ "q": [
+  {
+   "n": 9001,
+   "label": "2026",
+   "q": "Arrange the following institutions/rules in a chronological order of their establishment/enactment:\nA. Zoological Survey of India\nB. Plastic Waste Management Rules\nC. Botanical Survey of India\nD. Battery Waste Management Rules\nE. Forest Survey of India\nChoose the correct answer from the options given below:",
+   "o": [
+    "A, C, E, D, B",
+    "C, A, E, B, D",
+    "D, B, A, C, E",
+    "B, A, C, E, D"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Order by year: Botanical Survey of India (1890), Zoological Survey of India (1916), Forest Survey of India (1981), Plastic Waste Management Rules (2016) and Battery Waste Management Rules (2022). So C, A, E, B, D.",
+   "pid": null
+  },
+  {
+   "n": 9002,
+   "label": "2026",
+   "q": "Which of the following is a secondary pollutant in the troposphere?",
+   "o": [
+    "Carbon monoxide",
+    "Sulphur dioxide",
+    "Ozone",
+    "Nitrogen dioxide"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "A secondary pollutant is not emitted directly but forms in the air. Ground-level ozone forms when NOx and VOCs react in sunlight (photochemical smog). CO, SO2 and NO2 come straight out of combustion, so they are primary pollutants.",
+   "pid": null
+  },
+  {
+   "n": 9003,
+   "label": "2026",
+   "q": "Which of the following Sustainable Development Goals (SDG) is concerned with protection, restoration and promotion of sustainable use of terrestrial ecosystems?",
+   "o": [
+    "SDG-1",
+    "SDG-5",
+    "SDG-10",
+    "SDG-15"
+   ],
+   "a": 3,
+   "u": 9,
+   "e": "SDG 15 'Life on Land' covers terrestrial ecosystems, forests, desertification, land degradation and biodiversity. SDG 1 is no poverty, SDG 5 gender equality and SDG 10 reduced inequalities.",
+   "pid": null
+  },
+  {
+   "n": 9004,
+   "label": "2026",
+   "q": "Biological Oxygen Demand (BOD) is a parameter to monitor the quality of water. It measures:",
+   "o": [
+    "Organic contamination of water",
+    "Inorganic contamination of water",
+    "pH of water",
+    "Salinity of water"
+   ],
+   "a": 0,
+   "u": 9,
+   "e": "BOD is the oxygen that microbes use to break down the biodegradable organic matter in water. A high BOD therefore signals heavy organic pollution such as sewage. pH, salinity and inorganic contaminants are measured by other tests.",
+   "pid": null
+  },
+  {
+   "n": 9005,
+   "label": "2026",
+   "q": "Match List I with List II:\n| List - I (Biotic Interactions) | List - II (Effect on Species)\n| A. Amensalism | I. One species is benefited, other is unaffected\n| B. Mutualism | II. One species is benefited, other is harmed\n| C. Commensalism | III. One species is harmed, other is unaffected\n| D. Parasitism | IV. Both are benefited\nChoose the correct answer from the options given below:",
+   "o": [
+    "a–i, b–i, c–ii, d–iv",
+    "a–i, b–iv, c–iii, d–ii",
+    "a–iii, b–iv, c–i, d–ii",
+    "a–i, b–ii, c–iii, d–iv"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "Amensalism: one is harmed and the other is unaffected (A-III). Mutualism: both benefit (B-IV). Commensalism: one benefits and the other is unaffected (C-I). Parasitism: one benefits at the other's cost (D-II).",
+   "pid": null
+  },
+  {
+   "n": 9006,
+   "label": "2026",
+   "q": "As we move across the Himalayan landscape, the physical and biological structure of the community changes. Arrange the following tree types found across the Altitude gradient of Himalayas from Foothill regions towards higher regions:\nA. Chir pine\nB. Silver fir\nC. Blue pine\nD. Deciduous forests\nE. Wet temperate forests\nChoose the correct answer from the options given below:",
+   "o": [
+    "E, A, D, B, C",
+    "B, D, E, A, C",
+    "E, D, C, A, B",
+    "D, E, A, C, B"
+   ],
+   "a": 3,
+   "u": 9,
+   "e": "Going up from the foothills you meet deciduous (sal) forests first, then wet temperate broad-leaved forests, then chir pine, then blue pine, and silver fir highest near the treeline. So D, E, A, C, B.",
+   "pid": null
+  },
+  {
+   "n": 9007,
+   "label": "2026",
+   "q": "India's ethanol blending programme aims to achieve which of the following key objectives?\nA. To promote India's energy security by reducing petroleum imports.\nB. To achieve a net reduction in greenhouse gas emissions from road transport.\nC. To promote ethanol imports on a large-scale from overseas markets.\nD. To strengthen the domestic rural agricultural economy.\nE. To facilitate waste-to-wealth conversion through bio-fuels.\nChoose the correct answer from the options given below:",
+   "o": [
+    "A, B and C Only",
+    "B, C and D Only",
+    "C, D and E Only",
+    "A, B, D and E Only"
+   ],
+   "a": 3,
+   "u": 9,
+   "e": "Ethanol blending aims to cut crude oil imports (energy security), lower vehicle emissions, raise farmers' incomes and turn surplus or waste biomass into fuel. It promotes domestic ethanol, not imports, so C is wrong.",
+   "pid": null
+  },
+  {
+   "n": 9008,
+   "label": "2026",
+   "q": "Which of the following is NOT a gaseous pollutant in the atmosphere?",
+   "o": [
+    "Tropospheric ozone",
+    "Sulphur dioxide",
+    "Atmospheric aerosols",
+    "Nitrogen dioxide"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "Atmospheric aerosols are tiny solid or liquid particles suspended in air, i.e. particulate matter, not gases. Ozone, SO2 and NO2 are all gaseous pollutants.",
+   "pid": null
+  },
+  {
+   "n": 9009,
+   "label": "2026",
+   "q": "Arrange the following International agreements/efforts pertaining to environmental protection in chronological order of their inception:\nA. Stockholm Conference (UNCHE)\nB. Paris Agreement\nC. Montreal Protocol\nD. Kyoto Protocol\nE. Earth Summit (UNCED)\nChoose the correct answer from the options given below:",
+   "o": [
+    "A, E, C, D, B",
+    "A, C, E, D, B",
+    "C, E, A, B, D",
+    "E, A, C, B, D"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Stockholm Conference 1972, Montreal Protocol 1987, Earth Summit (Rio) 1992, Kyoto Protocol 1997, Paris Agreement 2015. So A, C, E, D, B.",
+   "pid": null
+  },
+  {
+   "n": 9010,
+   "label": "2026",
+   "q": "Match the LIST-I (Environment related Acts in India) with\nLIST-II (Enactment Year):\n| LIST-I (Environmental Act) | LIST-II (Year of Enactment)\n| A. Forest Conservation Act | I. 1974\n| B. Wildlife (Protection) Act | II. 1980\n| C. Environment (Protection) Act | III. 1972\n| D. Water (Prevention and Control of Pollution) Act | IV. 1986\nChoose the correct match from the options below:",
+   "o": [
+    "a–ii, b–iii, c–iv, d–i",
+    "a–iv, b–iii, c–i, d–ii",
+    "a–ii, b–iv, c–i, d–iii",
+    "a–iii, b–ii, c–iv, d–i"
+   ],
+   "a": 0,
+   "u": 9,
+   "e": "Forest Conservation Act 1980 (A-II), Wildlife (Protection) Act 1972 (B-III), Environment (Protection) Act 1986 (C-IV), Water Act 1974 (D-I).",
+   "pid": null
+  },
+  {
+   "n": 9011,
+   "label": "2026",
+   "q": "In Earth's geological history, which of the following periods is characterized by large-scale swampy forests that produced major coal deposits?",
+   "o": [
+    "Cambrian period",
+    "Ordovician period",
+    "Silurian period",
+    "Carboniferous period"
+   ],
+   "a": 3,
+   "u": 9,
+   "e": "The Carboniferous period ('coal-bearing', about 359 to 299 million years ago) had vast swampy forests. Their buried plant matter became most of the world's coal. The Cambrian, Ordovician and Silurian came before large land forests existed.",
+   "pid": null
+  },
+  {
+   "n": 9012,
+   "label": "2026",
+   "q": "Which of the following gaseous emissions are commonly responsible for the formation of acid rain?",
+   "o": [
+    "N2O and CO2",
+    "NO2 and SO2",
+    "O3 and CO",
+    "CH4 and CO2"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Acid rain comes from SO2 and NOx (mainly NO2). In the air they turn into sulphuric acid and nitric acid, which fall with rain. CO2, CH4, N2O, CO and O3 are not the main acid-forming gases.",
+   "pid": null
+  },
+  {
+   "n": 9013,
+   "label": "2026",
+   "q": "Which of the following is NOT a requirement for a proper sanitary landfill site?",
+   "o": [
+    "The area should not be located in a geologically active or seismically unstable zone.",
+    "It should be located below the local water table to prevent runoff.",
+    "It should not be located close to dense residential communities.",
+    "It must be accessible to transport roads so that garbage can be delivered easily."
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "A sanitary landfill must be well above the water table so that leachate does not pollute groundwater. Placing it below the water table is wrong. The other three conditions (stable ground, away from homes, road access) are genuine requirements.",
+   "pid": null
+  },
+  {
+   "n": 9014,
+   "label": "2026",
+   "q": "Match the LIST-I (Zone) with LIST-II (Daytime sound limits in dB) according to the Noise Pollution (Regulation and Control) Rules, 2000:\n| LIST-I (Zone) | LIST-II (Daytime Sound Limit in dB)\n| A. Industrial | I. 50 dB\n| B. Commercial | II. 65 dB\n| C. Residential | III. 75 dB\n| D. Silence | IV. 55 dB\nChoose the correct match from the options below:",
+   "o": [
+    "a–iii, b–ii, c–iv, d–i",
+    "a–iii, b–iv, c–ii, d–i",
+    "a–i, b–iv, c–ii, d–iii",
+    "a–ii, b–ii, c–iv, d–iii"
+   ],
+   "a": 0,
+   "u": 9,
+   "e": "Noise Rules 2000 daytime limits: Industrial 75 dB (A-III), Commercial 65 dB (B-II), Residential 55 dB (C-IV), Silence zone 50 dB (D-I).",
+   "pid": null
+  },
+  {
+   "n": 9015,
+   "label": "2026",
+   "q": "Given below are two statements:\nAssertion A: Earth's atmosphere keeps the planet warm mainly by reflecting the incoming solar radiation.\nReason R: Greenhouse gases absorb longwave radiation emitted from the earth's surface.\nChoose the correct answer from the options given below:",
+   "o": [
+    "Both A and R are correct and R is the correct explanation of A",
+    "Both A and R are correct but R is NOT the correct explanation of A",
+    "A is correct but R is not correct",
+    "A is not correct but R is correct"
+   ],
+   "a": 3,
+   "u": 9,
+   "e": "The atmosphere keeps Earth warm by trapping outgoing heat, not by reflecting sunlight. Reflection actually cools the planet. So A is false. R is true: greenhouse gases absorb the longwave infrared radiation given off by the surface.",
+   "pid": null
+  },
+  {
+   "n": 9016,
+   "label": "2026",
+   "q": "Arrange the following states of India in the increasing order of their total installed capacity of grid-interactive renewable power as of August, 2025:\nA. Uttar Pradesh\nB. Gujarat\nC. Tamil Nadu\nD. Karnataka\nChoose the correct answer from the options given below:",
+   "o": [
+    "A, B, C, D",
+    "D, C, B, A",
+    "A, D, C, B",
+    "C, A, D, B"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "Among these four states, Uttar Pradesh has the least installed renewable capacity, then Karnataka, then Tamil Nadu, and Gujarat has the most. So A, D, C, B in increasing order.",
+   "pid": null
+  },
+  {
+   "n": 9017,
+   "label": "Dec 2024",
+   "q": "What is the correct sequence of stages in a nuclear power plant from beginning to end?\nA. Controlled chain reaction\nB. Slowing down of neutrons (Moderation)\nC. Fission by neutrons\nD. Heat emission\nE. Absorption of neutrons by radioactive nucleus\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "C, E, B, A, D",
+    "A, B, C, D, E",
+    "B, C, D, A, E",
+    "D, E, C, B, A"
+   ],
+   "a": 0,
+   "u": 9,
+   "e": "The official key gives C, E, B, A, D: fission releases neutrons, neutrons are absorbed by fissile nuclei, a moderator slows them so the chain continues, the chain reaction is kept under control, and the energy comes out as heat that drives the turbines.",
+   "pid": null
+  },
+  {
+   "n": 9018,
+   "label": "Dec 2024",
+   "q": "What is the correct sequence of risk assessment from the initial to the final stage?\nA. Exposure assessment\nB. Risk management\nC. Hazard identification\nD. Risk characterization\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "B, D, C, A",
+    "B, D, A, C",
+    "C, A, D, B",
+    "C, A, B, D"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "Standard risk assessment runs: hazard identification, then exposure assessment, then risk characterization (estimating the probability and size of harm). Risk management, i.e. deciding what to do about the risk, comes last. So C, A, D, B.",
+   "pid": null
+  },
+  {
+   "n": 9019,
+   "label": "Dec 2024",
+   "q": "What is the correct chronological order, from earliest to latest, of the enactment of the following Acts?\nA. Environment (Protection) Act\nB. Wildlife (Protection) Act\nC. Air (Prevention and Control of Pollution) Act\nD. Water (Prevention and Control of Pollution) Act\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "B, D, C, A",
+    "B, D, A, C",
+    "A, B, C, D",
+    "A, B, D, C"
+   ],
+   "a": 0,
+   "u": 9,
+   "e": "Wildlife (Protection) Act 1972, Water Act 1974, Air Act 1981, Environment (Protection) Act 1986. So B, D, C, A.",
+   "pid": null
+  },
+  {
+   "n": 9020,
+   "label": "Dec 2024",
+   "q": "Which of the following are correct regarding Polycyclic Aromatic Hydrocarbons (PAHs)?\nA. They are potent carcinogenic air pollutants.\nB. They are formed when a minimum of 10 benzene rings combine together.\nC. Formaldehyde is an example of PAH.\nD. They are formed from the combustion of fossil fuels.\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "A and B Only",
+    "B and C Only",
+    "C and D Only",
+    "A and D Only"
+   ],
+   "a": 3,
+   "u": 9,
+   "e": "PAHs are carcinogenic pollutants formed by incomplete burning of fossil fuels, wood and similar fuels (A and D). They have two or more fused benzene rings, not a minimum of 10. Formaldehyde is a simple aldehyde, not a PAH.",
+   "pid": null
+  },
+  {
+   "n": 9021,
+   "label": "Dec 2024",
+   "q": "For the determination of which water quality parameter is the Jar Test performed?",
+   "o": [
+    "pH",
+    "BOD",
+    "COD",
+    "Turbidity"
+   ],
+   "a": 3,
+   "u": 9,
+   "e": "In the jar test, different doses of coagulant (such as alum) are tried on water samples to find the dose that best removes turbidity. It is a coagulation test, not a way to measure pH, BOD or COD.",
+   "pid": null
+  },
+  {
+   "n": 9022,
+   "label": "2024 · Shift 2",
+   "q": "Which of the following are biogas?\n(A) Marsh Gas\n(B) Swamp Gas\n(C) Producer Gas\n(D) Compost Gas\n(E) Flue Gas\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "(A), (B) and (D) Only",
+    "(B), (C) and (E) Only",
+    "(A), (C) and (E) Only",
+    "(C), (D) and (E) Only"
+   ],
+   "a": 0,
+   "u": 9,
+   "e": "Biogas is mostly methane made by anaerobic breakdown of organic matter. Marsh gas, swamp gas and compost gas are all biogas. Producer gas is made by partly burning coal or biomass with air, and flue gas is combustion exhaust, so neither is biogas.",
+   "pid": null
+  },
+  {
+   "n": 9023,
+   "label": "2024 · Shift 2",
+   "q": "Which of the following are true about Pyrolysis?\n(A) It produces less air pollution than complete incineration.\n(B) It is done in the presence of oxygen.\n(C) Instead of oxidation a complex series of decomposition and other chemical reactions take place.\n(D) Pyrolysis many times generates useful materials.\n(E) Pyrolysis is a high temperature thermal process, an alternative to incineration.\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "(A), (B), (C) and (D) Only",
+    "(A), (C), (D) and (E) Only",
+    "(B), (C), (D) and (E) Only",
+    "(A), (B) and (E) Only"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Pyrolysis is high-temperature heating with little or no oxygen, so B is false. Without oxygen, materials decompose instead of oxidising (C). It pollutes less than incineration (A), often gives useful products like char, oil and syngas (D), and is an alternative to incineration (E).",
+   "pid": null
+  },
+  {
+   "n": 9024,
+   "label": "2024 · Shift 2",
+   "q": "In Kyoto protocol, how much target was fixed for the reduction of concentration of Green House Gases (GHGs) below 1990 level, during first commitment period 2008-12 by state parties?",
+   "o": [
+    "1.0%",
+    "5.2%",
+    "10.4%",
+    "20.0%"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Under the Kyoto Protocol, Annex I countries agreed to cut their GHG emissions by an average of 5.2% below 1990 levels during 2008–12.",
+   "pid": null
+  },
+  {
+   "n": 9025,
+   "label": "2024 · Shift 2",
+   "q": "Which one of the following is an example of natural climate forcing?",
+   "o": [
+    "Green House Gases",
+    "Volcanic erruptions",
+    "Land use changes",
+    "Tropospheric aerosols"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Natural forcings are climate drivers that do not come from human activity, such as volcanic eruptions and changes in solar output. Greenhouse gas build-up, land-use change and pollution aerosols are human (anthropogenic) forcings.",
+   "pid": null
+  },
+  {
+   "n": 9026,
+   "label": "2024 · Shift 2",
+   "q": "Which one of the following is considered to be the finest particulate matter?",
+   "o": [
+    "Fine mode particles",
+    "Neucleation mode particles",
+    "Aitken mode particles",
+    "Accumulation mode particles"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Nucleation-mode particles are the smallest (a few nanometres). They are newly formed from gases and are smaller than Aitken-mode and accumulation-mode particles. 'Fine mode' is a broad class that covers these sizes.",
+   "pid": null
+  },
+  {
+   "n": 9027,
+   "label": "Jun 2023 · Shift 2",
+   "q": "A decreasing dissolved oxygen (DO) level in a water body:\nA. Severely threatens the aquatic life\nB. Is mainly caused by the oxygen demanding wastes\nC. Indicates the presence of biodegradable organic substances\nD. Causes undesired taste and colour\nE. Makes it non-drinkable to human beings\nChoose the correct answer from the options given below:",
+   "o": [
+    "A, B, C, D Only",
+    "B, C, D, E only",
+    "A, C, D, E only",
+    "A, B, D, E only"
+   ],
+   "a": 0,
+   "u": 9,
+   "e": "Falling DO harms aquatic life (A). It is mainly caused by oxygen-demanding wastes (B) and so indicates biodegradable organic matter (C). Polluted, low-DO water also develops unpleasant taste, colour and odour (D). The official key is A, B, C, D.",
+   "pid": null
+  },
+  {
+   "n": 9028,
+   "label": "Jun 2023 · Shift 2",
+   "q": "Given below are two statements.\nStatement I: Acute health effects are caused due to prolonged exposure to a chemical.\nStatement II: chronic health effects occur when an individual is exposed for a very short period.\nIn the light of the above statements, choose the Correct Answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both statement I and statement II are false",
+    "Statement I is true but statement II is false",
+    "Statement I is false but statement II is true"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Both statements have the terms the wrong way round. Acute effects follow a short, intense exposure. Chronic effects follow prolonged, repeated exposure. So both are false.",
+   "pid": null
+  },
+  {
+   "n": 9029,
+   "label": "Jun 2023 · Shift 2",
+   "q": "Which of the following air pollutant cause acid rain?\nA. Nitric oxide\nB. Nitrogen dioxide\nC. Carbon monoxide\nD. Sulphur dioxide\nE. Methane\nChoose the most appropriate Answer from the options given below:",
+   "o": [
+    "A, B, C",
+    "A, B, D",
+    "B, C, D",
+    "C, D, E"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Acid rain comes from oxides of sulphur and nitrogen: nitric oxide, nitrogen dioxide and sulphur dioxide (A, B, D). CO and methane do not form strong acids in rain.",
+   "pid": null
+  },
+  {
+   "n": 9030,
+   "label": "Jun 2023 · Shift 2",
+   "q": "Given below are two statements.\nStatement I: integrated solid waste management is an approach, intended help/guide/ decisions about the generation of wastes, recycling of materials and ultimate disposal of waste residues.\nStatement II: sources reduction is not the part of integrated solid waste management.\nIn the light of the above statements, choose the Correct Answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both statement I and statement II are false",
+    "Statement I is true but statement II is false",
+    "Statement I is false but statement II is true"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "Statement I correctly describes integrated solid waste management. Statement II is false: source reduction is the top priority in the ISWM hierarchy, ahead of reuse, recycling, recovery and disposal.",
+   "pid": null
+  },
+  {
+   "n": 9031,
+   "label": "Jun 2023 · Shift 2",
+   "q": "green house gases absorb radiation energy mostly in which of the following region of solar spectrum?",
+   "o": [
+    "X- Ray",
+    "Ultraviolet",
+    "Infra-red",
+    "Visible"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "Greenhouse gases such as CO2, H2O and CH4 absorb mainly in the infrared region, the heat that Earth radiates. That is why they trap heat.",
+   "pid": null
+  },
+  {
+   "n": 9032,
+   "label": "Jun 2023 · Shift 1",
+   "q": "What is the full form of NBOD?",
+   "o": [
+    "Neutral Biochemical Oxygen Demand",
+    "Natural Biochemical Oxygen Demand",
+    "Normalised Biochemical Oxygen Demand",
+    "Nitrogenous Biochemical Oxygen Demand"
+   ],
+   "a": 3,
+   "u": 9,
+   "e": "NBOD is Nitrogenous BOD: the oxygen used by nitrifying bacteria to oxidise ammonia to nitrite and nitrate. Carbonaceous BOD (CBOD) is the part used to oxidise organic carbon.",
+   "pid": null
+  },
+  {
+   "n": 9033,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Ozone layer which protects us from harmful ultraviolet radiations is situated in",
+   "o": [
+    "Troposphere",
+    "Stratosphere",
+    "Mesosphere",
+    "Ionosphere"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "About 90% of atmospheric ozone sits in the stratosphere (roughly 15–35 km up). This layer absorbs harmful UV-B radiation.",
+   "pid": null
+  },
+  {
+   "n": 9034,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: Chlorine is one of the most commonly used and inexpensive chemical disinfectants for water.\nStatement II: Optimum Fluoride levels in drinking water help prevent cavities in children.\nIn the light of the above statements, choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement 1 is correct but Statement II is incorrect",
+    "Statement I is incorrect but Statement II is correct"
+   ],
+   "a": 0,
+   "u": 9,
+   "e": "Both are correct. Chlorination is the cheapest and most widely used way to disinfect water. Fluoride at optimum levels (around 1 mg/L) prevents dental caries, while excess causes fluorosis.",
+   "pid": null
+  },
+  {
+   "n": 9035,
+   "label": "Jun 2023 · Shift 1",
+   "q": "The latest amendment to Montreal protocol is?",
+   "o": [
+    "Kigali Amendment",
+    "Nairobi Amendment",
+    "Copenhagen Amendment",
+    "Bangkok Amendment"
+   ],
+   "a": 0,
+   "u": 9,
+   "e": "The Kigali Amendment (2016) is the latest amendment to the Montreal Protocol. It phases down HFCs, which are strong greenhouse gases. Earlier amendments were London (1990), Copenhagen (1992), Montreal (1997) and Beijing (1999).",
+   "pid": null
+  },
+  {
+   "n": 9036,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Soot Particles are\nA. are also called black carbon\nB. are mostly of coarse size range\nC. are toxic\nD. contribute in global warming\nE. can penetrate in to deeper parts of lungs\nChoose the Correct Answer from the options given below.",
+   "o": [
+    "A, B, C, D only",
+    "A, B, C. E only",
+    "A, C, D, E only",
+    "B, C, D, E only"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "Soot is black carbon (A). It is toxic (C), warms the climate by absorbing sunlight (D), and is fine enough (PM2.5 or smaller) to reach deep into the lungs (E). It is not mostly coarse, so B is wrong.",
+   "pid": null
+  },
+  {
+   "n": 9037,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Photo- electro- chemical decomposition of water is done to?",
+   "o": [
+    "To produce hydrogen",
+    "To remove pathogens from water",
+    "To remove metals from water",
+    "To remove oil and grease from water"
+   ],
+   "a": 0,
+   "u": 9,
+   "e": "Photo-electro-chemical (PEC) water splitting uses sunlight on a semiconductor electrode to split water into hydrogen and oxygen. It is a way to make clean hydrogen fuel.",
+   "pid": null
+  },
+  {
+   "n": 9038,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason (R).\nAssertion (A): Carbon monoxide (CO) has direct greenhouse effect.\nReason (R): Carbon monoxide in atmosphere can form carbon dioxide (CO2) and can also affect the concentration of methane (CH4).\nIn the light of the above statements, choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both (A) and R) are correct and (R) is the correct Explanation of (A).",
+    "Both (A) and R) are correct and (R) is NOT the correct Explanation of (A).",
+    "(A) is correct but (R) is not correct",
+    "(A) is not correct but (R) is correct"
+   ],
+   "a": 3,
+   "u": 9,
+   "e": "CO absorbs very little infrared, so it has no significant direct greenhouse effect and A is false. R is true: CO oxidises to CO2 and uses up OH radicals, which lets methane last longer. That makes CO an indirect greenhouse gas.",
+   "pid": null
+  },
+  {
+   "n": 9039,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Which of the following chemicals replaced chlorofluorocarbons (CFCs) after their phase out due to Montreal Protocol?",
+   "o": [
+    "Perfluorocarbons (PFCs)",
+    "Hydrochlorofluorocarbons (HCFCs)",
+    "Sulphur hexafluoride (SF6)",
+    "Halons"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "After CFCs were phased out, HCFCs were the main interim replacement because they deplete less ozone. They are now being phased out in turn, and HFCs are being phased down under the Kigali Amendment.",
+   "pid": null
+  },
+  {
+   "n": 9040,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: Millennium Development Goals were established during millennium summit of the United Nations in the year 2000.\nStatement II: sustainable development goals were adopted in the year 2015.\nIn light of the above statements, choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both statement I and statement II are correct.",
+    "Both statement I and statement II are incorrect.",
+    "Statement I is correct but statement II is incorrect.",
+    "Statement I is incorrect but statement II is correct."
+   ],
+   "a": 0,
+   "u": 9,
+   "e": "Both are correct. The MDGs came out of the UN Millennium Summit in 2000 (target year 2015). The 17 SDGs were adopted in September 2015 for 2016–2030.",
+   "pid": null
+  },
+  {
+   "n": 9041,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Which sector contributes maximum to the India’s total electricity production.",
+   "o": [
+    "Nuclear",
+    "Thermal",
+    "Renewable",
+    "Hydro"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Thermal (mainly coal) power generates the largest share of India's electricity, roughly three-quarters of generation. Renewables and hydro are growing but still smaller.",
+   "pid": null
+  },
+  {
+   "n": 9042,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Which of the following Volatile Organic Compounds are emitted from anthropogenic sources only?\nA. Isoprene\nB. Benzene\nC. Terpene\nD. Methane\nE. Toluene\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "A, B and C",
+    "B and E",
+    "A and C",
+    "C, D and E"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Benzene and toluene come from fuels, vehicles and industry, i.e. human sources only. Isoprene and terpenes are given off by plants, and methane has large natural sources (wetlands, termites) as well as human ones.",
+   "pid": null
+  },
+  {
+   "n": 9043,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Match List I with List II\nLIST I Risk assessment step LIST II Method\nA Hazard Identification\nI Determining the size and nature of the population that has been exposed to toxicants.\nB Dose response assessment II Estimation of the magnitude of the public health problems.\nC Exposure assessment\nIII Characterization the relationship between the dose received and the adverse health effect.\nD Risk Characterization\nIV Process of determining whether or not a particular chemical is linked to a particular health effect.\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "a–iv, b–iii, c–ii, d–i",
+    "a–iv, b–iii, c–i, d–ii",
+    "a–i, b–ii, c–iii, d–iv",
+    "a–i, b–ii, c–iv, d–iii"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Hazard identification asks whether the chemical is linked to the effect (A-IV). Dose-response relates dose to effect (B-III). Exposure assessment sizes the exposed population (C-I). Risk characterization estimates the public-health problem (D-II).",
+   "pid": null
+  },
+  {
+   "n": 9044,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: International Solar Alliance was launched on the side lines of COP 24.\nStatement II: ISA was launched by PM Modi and France President, Emanuel Macron.\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "o": [
+    "Both statement I and Statement II are correct",
+    "Both statement I and Statement II are incorrect",
+    "Statement I is correct but statement II is incorrect",
+    "Statement I is incorrect but statement II is correct"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Both are wrong. The International Solar Alliance was launched at COP 21 in Paris (2015), not COP 24. It was launched by PM Narendra Modi and French President François Hollande, not Emmanuel Macron.",
+   "pid": null
+  },
+  {
+   "n": 9045,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Meaning of Tsunami is?",
+   "o": [
+    "Oceanic Wave",
+    "Harbour wave",
+    "Coastal wave",
+    "Oceanic earthquake"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "'Tsunami' is Japanese: tsu means harbour and nami means wave, so it literally means 'harbour wave'.",
+   "pid": null
+  },
+  {
+   "n": 9046,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Give below are two statements:\nStatement I: Turbulent and rapidly flowing waters are generally depleted in oxygen.\nStatement II: Adding organic materials, such as sewage or paper pulp, to water stimulates activity and oxygen consumption by decomposers.\nIn the light of the above statements, choose the Correct Answer from the options given below:",
+   "o": [
+    "Both statement I and Statement II are correct",
+    "Both statement I and Statement II are incorrect",
+    "Statement I is correct but statement II is incorrect",
+    "Statement I is incorrect but statement II is correct"
+   ],
+   "a": 3,
+   "u": 9,
+   "e": "Statement I is false: turbulent, fast-flowing water mixes in air and is usually rich in oxygen. Statement II is true: organic wastes feed decomposers, and their respiration uses up dissolved oxygen.",
+   "pid": null
+  },
+  {
+   "n": 9047,
+   "label": "2022 · Shift 2",
+   "q": "Over the past 100 years, the estimated rise of global sea level is by 10-25 cm or more. Which of the following has maximum contribution in it?",
+   "o": [
+    "Thermal expansion of ocean waters",
+    "Glacier and ice-cap melting",
+    "Greenland icesheet thinning",
+    "Terrestrial water storage changes due to human activities"
+   ],
+   "a": 0,
+   "u": 9,
+   "e": "The official key gives thermal expansion of warming ocean water as the largest contributor to the 20th-century sea-level rise. Melting glaciers and ice caps came next, and the ice sheets contributed less.",
+   "pid": null
+  },
+  {
+   "n": 9048,
+   "label": "2022 · Shift 2",
+   "q": "Aeration process is efficiently used to remove",
+   "o": [
+    "Persistant organic pollutants",
+    "Volatile organic compounds",
+    "Metals",
+    "Inorganic ions"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Aeration (air stripping) brings water into contact with air. Volatile organic compounds and dissolved gases such as H2S and CO2 escape into the air. Metals, inorganic ions and persistent organics are not volatile enough to be removed this way.",
+   "pid": null
+  },
+  {
+   "n": 9049,
+   "label": "2022 · Shift 2",
+   "q": "What is the correct order of risk assessment due to exposure of some chemicals to the humans\nA. Dose response assessment\nB. Exposure assessment\nC. Risk characterization\nD. Hazard identification\nChoose the Correct Answer from the options given below",
+   "o": [
+    "A, B, C, D",
+    "D, B, C, A",
+    "C, D, A, B",
+    "D, A , B, C"
+   ],
+   "a": 3,
+   "u": 9,
+   "e": "Risk assessment order: hazard identification, then dose-response assessment, then exposure assessment, then risk characterization. So D, A, B, C.",
+   "pid": null
+  },
+  {
+   "n": 9050,
+   "label": "2022 · Shift 2",
+   "q": "National disaster management authority works under the aegis of?",
+   "o": [
+    "Ministry of Earth Sciences (MoES)",
+    "Ministry of Home Affairs (MHA)",
+    "Ministry of Environmental Forest and climate change (MoEFCC)",
+    "Department of Space-Indian Space Research Organisation (ISRO)"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "The NDMA was set up under the Disaster Management Act, 2005. It works under the Ministry of Home Affairs and is chaired by the Prime Minister.",
+   "pid": null
+  },
+  {
+   "n": 9051,
+   "label": "2022 · Shift 1",
+   "q": "Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason (R).\nAssertion (A): Geothermal fluids are rich in salts and other contaminants such as hydrogen sulphide and oxides of nitrogen.\nReason (R): They are re-injected into ground rather than being dumped to river or ponds.\nIn the light of the above statements, choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both (A) and R) are correct and (R) is the correct Explanation of (A).",
+    "Both (A) and R) are correct and (R) is NOT the correct Explanation of (A).",
+    "(A) is correct but (R) is not correct",
+    "(A) is not correct but (R) is correct"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Both are true. Geothermal fluids do carry salts, H2S and other contaminants, and they are re-injected underground. However, R describes how the fluids are disposed of; it does not explain why they are contaminated.",
+   "pid": null
+  },
+  {
+   "n": 9052,
+   "label": "2022 · Shift 1",
+   "q": "Which among the following is not a unit of measurement of surface ozone?",
+   "o": [
+    "Microgram per meter cube",
+    "Nanogram per meter cube",
+    "Dobson unit",
+    "Parts per million"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "Surface ozone is a concentration in air, measured in µg/m3, ng/m3 or ppm/ppb. The Dobson unit measures total column ozone (the whole overhead ozone layer), not surface ozone.",
+   "pid": null
+  },
+  {
+   "n": 9053,
+   "label": "2022 · Shift 1",
+   "q": "Match List I with List II.\nList I\nList II\nA Toxic Pollutant\nI Chlorine\nB Nontoxic pollutant\nII Protozoa\nC Macroscopic pollutant\nIII Benzene\nD Pathogenic pollutant\nIV Food Cans\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "a–iii, b–i, c–ii, d–iv",
+    "a–iii, b–i, c–iv, d–ii",
+    "a–ii, b–i, c–iv, d–iii",
+    "a–i, b–ii, c–iii, d–iv"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Benzene is toxic (A-III). Chlorine at normal use levels is treated as non-toxic (B-I). Food cans are macroscopic (visible) litter (C-IV). Protozoa are pathogens (D-II).",
+   "pid": null
+  },
+  {
+   "n": 9054,
+   "label": "2022 · Shift 1",
+   "q": "Match List I with List II.\nList I\nList II\nA Wind energy\nI Emissions of green house gases\nB Thermal energy\nII Loss of riparian vegetation\nC Hydroelectric energy\nIII Hazardous for birds and bats\nD Photovoltaic energy\nIV Production of toxic wastes\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "a–iii, b–ii, c–i, d–iv",
+    "a–iii, b–i, c–iv, d–ii",
+    "a–ii, b–i, c–iv, d–iii",
+    "a–iii, b–i, c–ii, d–iv"
+   ],
+   "a": 3,
+   "u": 9,
+   "e": "Wind turbines endanger birds and bats (A-III). Thermal power emits greenhouse gases (B-I). Dams flood and destroy riparian vegetation (C-II). Making and disposing of PV panels produces toxic wastes (D-IV).",
+   "pid": null
+  },
+  {
+   "n": 9055,
+   "label": "2021 · Shift 2",
+   "q": "Ozone layer to become ozone hole, the concentration of ozone should be",
+   "o": [
+    "< 220 Dobson unit",
+    "< 300 Dobson Unit",
+    "< 320 Dobson Unit",
+    "< 400 Dobson Unit"
+   ],
+   "a": 0,
+   "u": 9,
+   "e": "An area is called an 'ozone hole' when total column ozone falls below 220 Dobson units. The global normal is about 300 DU.",
+   "pid": null
+  },
+  {
+   "n": 9056,
+   "label": "2021 · Shift 2",
+   "q": "The Virus responsible for disease COVID-19 is",
+   "o": [
+    "SARS - Cov-2",
+    "TB - Cov-2",
+    "SARS - Cov-1",
+    "H2N2"
+   ],
+   "a": 0,
+   "u": 9,
+   "e": "COVID-19 is caused by SARS-CoV-2 (severe acute respiratory syndrome coronavirus 2). SARS-CoV-1 caused the 2003 SARS outbreak, and H2N2 is an influenza virus.",
+   "pid": null
+  },
+  {
+   "n": 9057,
+   "label": "2021 · Shift 2",
+   "q": "Match List I with List II (AQI Colour Code)\nLIST I (AQI Value)\nLIST II (Colour Code)\nA 0-50\nI Yellow\nB 101-200\nII Red\nC 201-300\nIII Green\nD 301-400\nIV Orange\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "a–iii, b–i, c–ii, d–iv",
+    "a–iii, b–i, c–iv, d–ii",
+    "a–ii, b–i, c–iii, d–iv",
+    "a–ii, b–i, c–iv, d–iii"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "India's AQI colours: 0–50 Good (green), 51–100 Satisfactory (light green), 101–200 Moderate (yellow), 201–300 Poor (orange), 301–400 Very Poor (red), 401–500 Severe (maroon). So A-III, B-I, C-IV, D-II.",
+   "pid": null
+  },
+  {
+   "n": 9058,
+   "label": "2021 · Shift 2",
+   "q": "The saltiness of the ocean water can be attributed to the minerals and salts deposited by the various rivers that flow into it. However, rivers are not saline because:",
+   "o": [
+    "Salts get precipitated at the bottom",
+    "Salts are absorbed by the plants into it",
+    "River water in replenished by the rain",
+    "Muds of the river neutralizes the salt"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "Rivers are constantly flushed by fresh rainwater and keep flowing to the sea, so dissolved salts never build up in them. In the ocean, evaporation removes water but leaves the salts behind.",
+   "pid": null
+  },
+  {
+   "n": 9059,
+   "label": "2021 · Shift 2",
+   "q": "India’s maximum energy comes from:",
+   "o": [
+    "Hydroelectric Power Plant",
+    "Nuclear Power Plant",
+    "Thermal Power Plant",
+    "Solar Power Plant"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "Most of India's power comes from thermal (coal, gas, oil) plants. Hydro, nuclear and solar each have a much smaller share.",
+   "pid": null
+  },
+  {
+   "n": 9060,
+   "label": "2021 · Shift 2",
+   "q": "Which of the following features are indicative of the negative social rather than physical aspects of environment?\n(A) Habitats in slums\n(B) Conflict and clashes in clashes in groups\n(C) Frustration and anxiety manifest in groups\n(D) Aggression and threats manifest in collective behaviour.\nChoose the most appropriate Answer from the options given below:",
+   "o": [
+    "(A) and (B) only",
+    "(B). and (C) only",
+    "(B) and (D only",
+    "(C) and (D) only"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "The question asks about social features of the environment. Conflicts between groups (B) and aggression and threats in collective behaviour (D) are social, group-level symptoms. Slums are a physical feature, and frustration and anxiety are mainly individual psychological states.",
+   "pid": null
+  },
+  {
+   "n": 9061,
+   "label": "2021 · Shift 1",
+   "q": "The waste component of waste categorized as ‘Trash’ consists of\n(A) Paper, Cardboard cartons\n(B) Animal wastes\n(C) Industrial process wastes\n(D) Vegetable wastes\n(E) Wood\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "(A) and (E) only",
+    "(A), (C) and (E) only",
+    "(A), (C), (D) and (E) only",
+    "(A), (B), (D) and (E) only"
+   ],
+   "a": 0,
+   "u": 9,
+   "e": "'Trash' is the dry, combustible but slow-to-decay part of waste, such as paper, cardboard and wood. Food and animal waste is 'garbage', and industrial process waste is a separate category.",
+   "pid": null
+  },
+  {
+   "n": 9062,
+   "label": "2021 · Shift 1",
+   "q": "Under Sustainable Development Goal 12- Sustainable Consumption and Production, one of the targets is to reduce per capita food waste at the retail and consumer levels by :",
+   "o": [
+    "3/4",
+    "1/2",
+    "1/3",
+    "1/4"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "SDG target 12.3: by 2030, halve per-capita global food waste at the retail and consumer levels and reduce food losses along production and supply chains.",
+   "pid": null
+  },
+  {
+   "n": 9063,
+   "label": "2021 · Shift 1",
+   "q": "Small hydro power potential in India is estimated approximately as",
+   "o": [
+    "60 MW",
+    "100 MW",
+    "10 GW",
+    "20 GW"
+   ],
+   "a": 3,
+   "u": 9,
+   "e": "MNRE estimates India's small hydro (up to 25 MW) potential at about 20–21 GW, so 20 GW is the right order of magnitude.",
+   "pid": null
+  },
+  {
+   "n": 9064,
+   "label": "2021 · Shift 1",
+   "q": "The global environmental issue of Ozone depletion is due to emission of:\n(A) Sulphur dioxide\n(B) Chlorinated hydrocarbons\n(C) Methane\n(D) Carbon dioxide\nChoose the most appropriate Answer from the options given below:",
+   "o": [
+    "(A) and (B) only",
+    "(B) only",
+    "(B) and (D) only",
+    "(A), (B) and (C) only"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Stratospheric ozone is destroyed by chlorine and bromine compounds such as CFCs, HCFCs and halons, i.e. chlorinated (halogenated) hydrocarbons. SO2, methane and CO2 are not the cause of ozone depletion.",
+   "pid": null
+  },
+  {
+   "n": 9065,
+   "label": "2021 · Shift 1",
+   "q": "Arrange the following fuels in decreasing order in terms of the amount of carbon dioxide emitted per unit of energy output from there combustion:\nA Natural gas\n(B Coal (lignite)\n(C) Gasoline (without ethanol)\n(D Propane\nChoose the Correct Answer from the options given below :",
+   "o": [
+    "(A) > (B > (D) > (C)",
+    "(B) > A) > C) > (D",
+    "(B) > (C > (D) > (A)",
+    "(D) > (B) > (C) > (A)"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "More carbon per unit of energy means more CO2. Coal (lignite) is highest, then gasoline, then propane, and natural gas (methane, the most hydrogen-rich) is lowest. So B > C > D > A.",
+   "pid": null
+  },
+  {
+   "n": 9066,
+   "label": "2021 · Shift 1",
+   "q": "The aims and objectives of which of the following have co-benefits with Sustainable Development Goals?\n(A) International Solar Alliance\n(B Montreal Protocol\n(C Paris Agreement\n(D) Convention on Biodiversity\n(E) National Action Plan on Climate Change\nChoose the most approp11.ate Answer from the options given below :",
+   "o": [
+    "(A), (B), (C). (E) only",
+    "(A) (C), (D) E) only",
+    "(A), (C). (E) only",
+    "(B), (C), (D) (E) only"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "The ISA (solar energy), Paris Agreement (climate), Convention on Biological Diversity and NAPCC all directly support SDGs on energy, climate and life on land or water. The official key leaves out the Montreal Protocol, an ozone treaty.",
+   "pid": null
+  },
+  {
+   "n": 9067,
+   "label": "2021 · Shift 1",
+   "q": "Given below are two statements :\nStatement I: Diesel Vehicles emit excessive amounts of oxides of nitrogen and fine particulate matter.\nStatement II : The diesel engines run with rich mixtures having high air to fuel ratio.\nIn the light of the above statements, choose the most appropriate Answer from the options given below :",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct but Statement II is incorrect",
+    "Statement I is incorrect but Statement II is correct"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "Statement I is true: diesel engines emit a lot of NOx and fine particles. Statement II is false: a high air-to-fuel ratio means a lean mixture, not a rich one. Diesels do run lean, so the statement contradicts itself.",
+   "pid": null
+  },
+  {
+   "n": 9068,
+   "label": "2021 · Shift 1",
+   "q": "In a city the noise levels represented by equivalent sound pressure level over 8 hours period were reported as 80 dB (A). What does ‘A\" refer to",
+   "o": [
+    "a type of amplifier used in the measurement",
+    "a type of microphone used in the measurement",
+    "the measurements of day time",
+    "a type of weighting used in the measurement"
+   ],
+   "a": 3,
+   "u": 9,
+   "e": "dB(A) means the sound level is A-weighted. A filter adjusts the measurement to match how the human ear responds to different frequencies.",
+   "pid": null
+  },
+  {
+   "n": 9069,
+   "label": "2021 · Shift 1",
+   "q": "Given below are two statements : One is labelled as Assertion (A) and the other is labelled as Reason (R):\nAssertion (A) : The problem of organic pollution in rivers is usually worse in hot summer months.\nReason (R) : Higher water temperatures exacerbate oxygen depletion\nIn the light of the above statements, choose the most approp1·iate Answer from the options given below:",
+   "o": [
+    "Both A) and (R) are correct and (R is the correct Explanation of (A)",
+    "Both A) and (R.) a1·e correct but (R) is NOT the correct Explanation of (A)",
+    "(A) is correct but (R) is not correct",
+    "(A) is not correct but (R) is correct"
+   ],
+   "a": 0,
+   "u": 9,
+   "e": "Both are true and R explains A. Warm water holds less dissolved oxygen, and microbes break down organic matter faster in heat, so oxygen runs out sooner and organic pollution is worse in summer.",
+   "pid": null
+  },
+  {
+   "n": 9070,
+   "label": "Dec 2021",
+   "q": "Montreal protocol was signed in order to address which of the following environmental issues?",
+   "o": [
+    "Tropospheric ozone pollution",
+    "Depletion of ozone in the stratosphere",
+    "Global warming",
+    "Acid rain"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "The Montreal Protocol (1987) controls substances that deplete the stratospheric ozone layer, such as CFCs and halons. Climate change is handled under the UNFCCC/Kyoto/Paris.",
+   "pid": null
+  },
+  {
+   "n": 9071,
+   "label": "Dec 2021",
+   "q": "Schistosomiasis, a common water contact disease, is spread by which of the following?",
+   "o": [
+    "Giardia",
+    "E.Coli",
+    "Cercaria",
+    "Amoeba"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "Schistosomiasis is caused by blood flukes. Their free-swimming larvae, cercariae, released from freshwater snails, get into the body through the skin of people in contact with infested water.",
+   "pid": null
+  },
+  {
+   "n": 9072,
+   "label": "Dec 2021",
+   "q": "Consider the following statements:\n(a) The Millennium Development Goals were to be achieved by 2015\n(b) The Sustainable Development Goals will guide United Nations Development Programme Policy until 2035\n(c) The Sustainable Development Goals came into effect in January 2016\nWhich of the above statements are correct?",
+   "o": [
+    "(a) and (b) only",
+    "(b) and (c) only",
+    "(a) and (c) only",
+    "(a), (b) and (c))"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "(a) is true: the MDGs ran to 2015. (c) is true: the SDGs took effect on 1 January 2016. (b) is false: the SDG agenda runs to 2030, not 2035.",
+   "pid": null
+  },
+  {
+   "n": 9073,
+   "label": "Dec 2021",
+   "q": "Consider the following statements regarding noise pollution:\n(a) Noise levels decrease as we move away from the source of noise\n(b) Materials with high surface/mass density act as good noise barriers\n(c) Sound pressure of 2µ Pa corresponds to a noise of zero decibel\nChoose the correct option fro1n those given below:",
+   "o": [
+    "(a) and (b) only",
+    "(b) and (c) only",
+    "(a) and (c) only",
+    "(a). (b) and (c)"
+   ],
+   "a": 0,
+   "u": 9,
+   "e": "(a) is true: noise falls with distance from the source. (b) is true: dense, heavy materials block sound well. (c) is false: 0 dB corresponds to 20 µPa, not 2 µPa.",
+   "pid": null
+  },
+  {
+   "n": 9074,
+   "label": "Dec 2021",
+   "q": "Consider the following statements:\n(a) Earth would be safer without greenhouse effect\n(b) Major contribution to the greenhouse effect comes from carbon dioxide\n(c) Earth’s climate was changing even before man appeared on earth\nWhich of the above statements are correct?",
+   "o": [
+    "(a) and (b) only",
+    "(b) and (c) only",
+    "(a) and (c) only",
+    "(a), (b) and (c))"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "(a) is false: without the natural greenhouse effect Earth would average about −18 °C. (b) is true: CO2 is the largest human contributor (water vapour is the largest natural one). (c) is true: climate changed naturally long before humans.",
+   "pid": null
+  },
+  {
+   "n": 9075,
+   "label": "Dec 2021",
+   "q": "Match the following environmental disasters with the words or phrases associated With them.\nLIST 1\nLIST 2\nA Bhopal gas tragedy\nI Dumping of hazardous substances\nB Chernobyl disaster\nII Peroxyacetyl nitrates\nC Love canal tragedy\nIII Nuclear accident\nD Los Angeles smog\nIV Methyl isocyanide\nChoose the correct option",
+   "o": [
+    "a–ii, b–iii, c–iv, d–i",
+    "a–iv, b–iii, c–i, d–ii",
+    "a–ii, b–i, c–iv, d–iii",
+    "a–iv, b–i, c–iii, d–ii"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Bhopal (1984) leaked methyl isocyanate (A-IV). Chernobyl (1986) was a nuclear accident (B-III). Love Canal was a toxic waste dump (C-I). Los Angeles photochemical smog contains peroxyacetyl nitrates (D-II).",
+   "pid": null
+  },
+  {
+   "n": 9076,
+   "label": "Dec 2021",
+   "q": "Which of the two following is the correct sequence of greenhouse gases according to their relative global warming potential in increasing order?",
+   "o": [
+    "Nitrous oxide, Methane, Carbon dioxide, Chlorofluorocarbons",
+    "Carbon dioxide, Methane, Nitrous oxide, Chlorofluorocarbons",
+    "Methane, Nitrous oxide, Carbon dioxide, Chlorofluorocarbons",
+    "Carbon dioxide, Nitrous oxide, Methane, Chlorofluorocarbons"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Approximate 100-year GWPs: CO2 = 1, methane about 28, nitrous oxide about 265, CFCs thousands. Increasing order: CO2, CH4, N2O, CFCs.",
+   "pid": null
+  },
+  {
+   "n": 9077,
+   "label": "Dec 2021",
+   "q": "Given below are two statements - one is labelled as Assertion (A) and the other is labelled as Reason (R):\nAssertion (A): Forests help in improving the air quality of a place.\nReasons (R): Some tree species emit volatile organic compounds (VOCs) such as isoprene which may contribute to formation of tropospheric ozone.\nIn the light of the above statements choose the correct option:",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct Explanation of (A)",
+    "Both (A) and (R) are true but (R) is not the correct Explanation of (A)",
+    "(A) is true, but (R) is false",
+    "(A) is false, but (R) is true"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Both are true. Forests do improve air quality by trapping dust and taking up pollutants. R is a separate fact: isoprene from some trees can help form ozone. R even works against A, so it does not explain it.",
+   "pid": null
+  },
+  {
+   "n": 9078,
+   "label": "Dec 2021",
+   "q": "Which of the following are features of Paris Agreement?\n(a) The agreement focuses on mitigation measures for environmental pollution\n(b) The agreement recognizes the principles of equity and common but differentiated responsibilities\n(c) Paris agreement pertains to 2020 climate actions\nSelect the Correct Answer:",
+   "o": [
+    "(a) and (b) only",
+    "(a), (b) and (c)",
+    "(b) and (c) only",
+    "(a) and (c) only"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "The Paris Agreement recognises equity and common but differentiated responsibilities (b) and covers climate action from 2020 onwards (c). It is about climate change, i.e. greenhouse gases, not general environmental pollution, so (a) is wrong.",
+   "pid": null
+  },
+  {
+   "n": 9079,
+   "label": "Dec 2021",
+   "q": "Which of the following is considered as a secondary air pollutant?",
+   "o": [
+    "Nitric oxide",
+    "Ozone",
+    "Sulphur dioxide",
+    "Carbon monoxide"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "Ozone in the lower atmosphere is a secondary pollutant made by sunlight-driven reactions of NOx and VOCs. NO, SO2 and CO are emitted directly.",
+   "pid": null
+  },
+  {
+   "n": 9080,
+   "label": "Dec 2021",
+   "q": "Indian government’s target for share of renewable energy in the total installed capacity of electric power in India by the year 2030 is :",
+   "o": [
+    "20%",
+    "30%",
+    "40%",
+    "50%"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "At the time of this question, India's target (INDC, 2015) was a 40% share of non-fossil sources in installed power capacity by 2030. India met it in 2021. Now: the updated NDC (2022) raises the target to 50% non-fossil capacity by 2030, alongside a goal of 500 GW of non-fossil capacity.",
+   "pid": null
+  },
+  {
+   "n": 9081,
+   "label": "Dec 2021",
+   "q": "Amongst the following which is better suited for dumping of nuclear waste?",
+   "o": [
+    "Salt mines",
+    "Deserts",
+    "Forests",
+    "Oceans"
+   ],
+   "a": 0,
+   "u": 9,
+   "e": "Deep geological salt formations are dry, stable and self-sealing, and they conduct heat well. That makes them good for isolating nuclear waste. Oceans, forests and deserts cannot contain it safely.",
+   "pid": null
+  },
+  {
+   "n": 9082,
+   "label": "Dec 2021",
+   "q": "The long-term effect of cutting down of trees in large areas of rain forests is",
+   "o": [
+    "Increased rain fall in those areas",
+    "Decreased rain fall in those areas",
+    "Increase in wind speeds in those areas",
+    "Increased rate of soil erosion in those areas"
+   ],
+   "a": 3,
+   "u": 9,
+   "e": "Without the trees and their roots, rain and wind strip away the topsoil, so soil erosion increases sharply. (Rainfall usually decreases too, but the official key picks erosion as the long-term effect.)",
+   "pid": null
+  },
+  {
+   "n": 9083,
+   "label": "2021",
+   "q": "Recent study showed that, River Ganga will not flow cleaner in the near future. Which of the following reasons is false?",
+   "o": [
+    "Thinning of flow, rate of the river",
+    "Failure of treatment plants",
+    "Climatic change",
+    "Increased sewage"
+   ],
+   "a": 2,
+   "u": 9,
+   "e": "Low flow (less dilution), failing sewage treatment plants and rising sewage are the direct reasons the Ganga stays polluted. The official key treats climate change as the 'false' reason because it is not cited as a direct cause.",
+   "pid": null
+  },
+  {
+   "n": 9084,
+   "label": "2021",
+   "q": "What is the long-term effect of cutting down larger areas of rain forests?",
+   "o": [
+    "Decreased carbon dioxide content in the air",
+    "Decreased flooding of low-lying land",
+    "Increased rainfall in these areas",
+    "Increased rate of soil erosion"
+   ],
+   "a": 3,
+   "u": 9,
+   "e": "Deforestation increases CO2, increases flooding and reduces rainfall, so options 1–3 are the reverse of what happens. Loss of tree cover exposes the soil, so erosion increases.",
+   "pid": null
+  },
+  {
+   "n": 9085,
+   "label": "2021",
+   "q": "Assertion (A): Environmental and social impact assessments never overlap with each other.\nReason (R): Environmental and social impact assessments are effectively opposite ends of the same spectrum.\nCode:",
+   "o": [
+    "Both (A) and (R) are true and (R) is the correct Explanation of (A).",
+    "Both (A) and (R) are true and (R) is not the correct Explanation of (A).",
+    "(A) is true, but (R) is false.",
+    "(A) is false, but (R) is true."
+   ],
+   "a": 3,
+   "u": 9,
+   "e": "A is false: environmental and social impact assessments overlap heavily (land, health, livelihoods) and are often combined as ESIA. The official key marks R as true, reading the two as parts of one continuum of impacts.",
+   "pid": null
+  },
+  {
+   "n": 9086,
+   "label": "2021",
+   "q": "Consider the following statements:\n(a) The radiation reflected back to the atmosphere is called albedo.\n(b) The atmosphere is essential in maintaining the heat balance of the body.\n(c) The heat and sunlight both pass through the atmosphere. Which of the statement(s) given above is/are correct?",
+   "o": [
+    "only (a)",
+    "(b) and (c)",
+    "(a) and (b)",
+    "(a) (b) and (c)"
+   ],
+   "a": 3,
+   "u": 9,
+   "e": "The official key accepts all three. Reflected solar radiation is described as albedo. The atmosphere maintains Earth's heat balance (here 'body' means the planet). Both sunlight and heat pass through the atmosphere.",
+   "pid": null
+  },
+  {
+   "n": 9087,
+   "label": "2021",
+   "q": "International Drinking Water Supply and Sanitation Decade (IDWSSD) was observed between:",
+   "o": [
+    "1991-2000",
+    "1981-1990",
+    "1971-1980",
+    "1965-1975"
+   ],
+   "a": 1,
+   "u": 9,
+   "e": "The UN declared 1981–1990 the International Drinking Water Supply and Sanitation Decade to expand safe water and sanitation.",
+   "pid": null
+  },
+  {
+   "n": 10001,
+   "label": "2026",
+   "q": "Select the correct statements regarding Indian Education Policy:\nA. Navodaya Vidyalayas were envisaged by the NPE 1986.\nB. NEP 2020 suggests opening of PM-Viksit Bharat Schools in each district by 2047.\nC. Operation Blackboard was launched to improve school infrastructure.\nD. NEP 2020 was written under the chairpersonship of a scientist K. Kasturirangan.\nE. Right of Children to Free and Compulsory Education Act, was given by Prime Minister Atal Behari Vajpayee.\nChoose the correct answer from the options given below:",
+   "o": [
+    "B, D and E Only",
+    "A and B Only",
+    "A, B, C, D and E",
+    "A, C and D Only"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "A is true: Navodaya Vidyalayas came from NPE 1986. C is true: Operation Blackboard (1987) improved school infrastructure. D is true: NEP 2020 was drafted under space scientist K. Kasturirangan. B is not in NEP. E is wrong: the RTE Act (2009) came under the Manmohan Singh government.",
+   "pid": null
+  },
+  {
+   "n": 10002,
+   "label": "2026",
+   "q": "A new central institute of higher education like a central university can be established by:",
+   "o": [
+    "The Parliament",
+    "The President of India",
+    "The legislative Assembly of the respective state",
+    "The UGC"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "A central university is created by an Act of Parliament. A state legislature creates state universities. The UGC and the President cannot set one up on their own.",
+   "pid": null
+  },
+  {
+   "n": 10003,
+   "label": "2026",
+   "q": "Match the LIST-I (Purpose) with LIST-II (Scheme):\nLIST-I (Purpose)\nLIST-II (Scheme)\nA. For disabled students\nI. DIKSHA\nB. Performance Assessment\nII. NISHTHA\nC. Digital Infrastructure\nIII. PARAKH\nD. In-service training for teachers\nIV. SAKSHAM\nChoose the correct answer:",
+   "o": [
+    "a–i, b–iii, c–iv, d–ii",
+    "a–ii, b–i, c–iii, d–iv",
+    "a–iii, b–ii, c–iv, d–i",
+    "a–iv, b–iii, c–i, d–ii"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "SAKSHAM supports differently-abled students (A-IV). PARAKH is the national performance assessment centre (B-III). DIKSHA is the digital infrastructure for teachers and learners (C-I). NISHTHA is in-service teacher training (D-II).",
+   "pid": null
+  },
+  {
+   "n": 10004,
+   "label": "2026",
+   "q": "Which one of the following is NOT a National Coordinator for Higher Education Courses on SWAYAM?",
+   "o": [
+    "Indira Gandhi National Open University (IGNOU)",
+    "Consortium for Educational Communication (CEC)",
+    "National Institute of Technical Teacher Training and Research (NITTTR)",
+    "National Institute for Open Schooling (NIOS)"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "SWAYAM's national coordinators for higher education include IGNOU, CEC (UG), NITTTR (teacher training), NPTEL, UGC, AICTE and IIM-B. NIOS coordinates school-level (Class 9–12) courses, not higher education.",
+   "pid": null
+  },
+  {
+   "n": 10005,
+   "label": "2026",
+   "q": "Assertion A: Education is the most important pillar of a civilized society. Reason R: Educational institutions do not represent values and ethics.",
+   "o": [
+    "Both A and R are correct and R explains A",
+    "Both A and R are correct but R does not explain A",
+    "A is true, R is false",
+    "A is false, R is true"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "A is true: education underpins a civilised society. R is false: educational institutions do represent and pass on values and ethics.",
+   "pid": null
+  },
+  {
+   "n": 10006,
+   "label": "2026",
+   "q": "Which one is NOT the role of Higher Education Institutions for promoting inclusive practices?",
+   "o": [
+    "To ensure a barrier-free admission process.",
+    "To ensure universal accessibility in infrastructure.",
+    "To make compulsory provisions for teacher training based on Universal Design of Learning (UDL).",
+    "To facilitate participation in corporate life."
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "Barrier-free admission, accessible infrastructure and inclusive participation in the institution's 'corporate' (collective campus) life are roles of an HEI. Making teacher training based on Universal Design of Learning compulsory is a regulatory or policy mandate, not an institution's role.",
+   "pid": null
+  },
+  {
+   "n": 10007,
+   "label": "2026",
+   "q": "Arrange in increasing order of entry eligibility:\nA. IITs\nB. Jan Shiksha Sansthan\nC. ITIs\nD. Polytechnics",
+   "o": [
+    "B, C, D, A",
+    "C, D, A, B",
+    "B, D, C, A",
+    "C, B, A, D"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "Entry level rises from Jan Shikshan Sansthan (non- or neo-literates) to ITI (after Class 8/10) to polytechnic (after Class 10) to IIT (after Class 12 plus JEE). So B, C, D, A.",
+   "pid": null
+  },
+  {
+   "n": 10008,
+   "label": "2026",
+   "q": "Arrange the following in chronological order:\nA. RPWD ACT\nB. RTE ACT\nC. RCI ACT\nD. PWD ACT\nE. SDG Adoption by India",
+   "o": [
+    "A, B, C, D, E",
+    "C, D, E, A, B",
+    "C, D, B, E, A",
+    "E, A, C, D, B"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "RCI Act 1992, PWD Act 1995, RTE Act 2009, SDG adoption 2015, RPWD Act 2016. So C, D, B, E, A.",
+   "pid": null
+  },
+  {
+   "n": 10009,
+   "label": "2026",
+   "q": "According to NEP 2020, what % of learners in school and higher education should have exposure to vocational education by 2025?",
+   "o": [
+    "30%",
+    "35%",
+    "40%",
+    "50%"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "NEP 2020 aims for at least 50% of learners in school and higher education to have exposure to vocational education by 2025.",
+   "pid": null
+  },
+  {
+   "n": 10010,
+   "label": "2026",
+   "q": "Match the LIST-I (University) with LIST-II (Association):\nLIST-I (University)\nLIST-II (Association)\nA. Takshshila\nI. Gopala of Pala dynasty\nB. Nalanda\nII. Vajrayana Buddhism\nC. Vikramshila\nIII. Chanakya\nD. Odantpuri\nIV. First residential university",
+   "o": [
+    "a–iii, b–iv, c–ii, d–i",
+    "a–iv, b–iii, c–i, d–ii",
+    "a–iii, b–i, c–ii, d–iv",
+    "a–i, b–ii, c–iv, d–iii"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "Takshashila is linked with Chanakya (A-III). Nalanda is seen as the first great residential university (B-IV). Vikramshila was a centre of Vajrayana Buddhism (C-II). Odantapuri was founded by Gopala of the Pala dynasty (D-I).",
+   "pid": null
+  },
+  {
+   "n": 10011,
+   "label": "2026",
+   "q": "Match LIST-I (Schedule of Reinforcement) with LIST-II (Example):\nLIST-I\nLIST-II\nA. Fixed ratio\nI. Reinforced after various time intervals\nB. Fixed interval\nII. Responses occur certain number of times\nC. Variable interval\nIII. Reinforcement after any number of responses\nD. Variable ratio\nIV. Reinforcement after set interval elapsed",
+   "o": [
+    "a–ii, b–iv, c–i, d–iii",
+    "a–iii, b–iv, c–ii, d–i",
+    "a–i, b–iii, c–ii, d–iv",
+    "a–iii, b–ii, c–i, d–iv"
+   ],
+   "a": 0,
+   "u": 1,
+   "e": "Fixed ratio: reward after a set number of responses (A-II). Fixed interval: after a set time (B-IV). Variable interval: after varying times (C-I). Variable ratio: after an unpredictable number of responses (D-III).",
+   "pid": null
+  },
+  {
+   "n": 10012,
+   "label": "2026",
+   "q": "The 'h-index' is used to gauge:",
+   "o": [
+    "Researcher productivity",
+    "University funding",
+    "Teaching quality",
+    "Student performance"
+   ],
+   "a": 0,
+   "u": 2,
+   "e": "The h-index (Hirsch) measures a researcher's productivity and citation impact together. An h-index of h means h papers each cited at least h times.",
+   "pid": null
+  },
+  {
+   "n": 10013,
+   "label": "Dec 2024",
+   "q": "What recommendations were made by UGC regarding quality assurance?\nA. Demolishing unprofitable colleges and universities\nB. Establishing a parallel accreditation agency for private universities\nC. Adopting total quality management practices\nD. Maintaining quality through innovation and creativity\nE. Establishing appropriate assessment and accreditation systems\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "A, B, C Only",
+    "B, C, D Only",
+    "C, D, E Only",
+    "A, D, E Only"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "UGC's quality push stresses total quality management, innovation and creativity, and proper assessment and accreditation systems (NAAC). Closing institutions or setting up a parallel accreditor for private universities are not among its recommendations.",
+   "pid": null
+  },
+  {
+   "n": 10014,
+   "label": "Dec 2024",
+   "q": "The Hunter Commission was the brainchild of whom?",
+   "o": [
+    "Lord Curzon",
+    "Lord Ripon",
+    "Lord Auckland",
+    "Lord Dufferin"
+   ],
+   "a": 1,
+   "u": 10,
+   "e": "The Indian Education Commission of 1882 (Hunter Commission) was appointed by Viceroy Lord Ripon and chaired by Sir William Hunter.",
+   "pid": null
+  },
+  {
+   "n": 10015,
+   "label": "Dec 2024",
+   "q": "Shri Dhanyakataka University attained a prestigious position during the lifetime of whom?",
+   "o": [
+    "Saint Nagarjuna",
+    "Saint Shankaracharya",
+    "Saint Ramanuja",
+    "Saint Prabhakara"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "Dhanyakataka (Amaravati, Andhra Pradesh) was a Buddhist learning centre linked with the Mahayana philosopher Acharya Nagarjuna, and it flourished in his lifetime.",
+   "pid": null
+  },
+  {
+   "n": 10016,
+   "label": "Dec 2024",
+   "q": "Match List I with List II:\nList I (Scholar) | List II (Field)\nA. Aryabhatta | I. Atomic theory\nB. Kanada | II. Surgery\nC. Sushruta | III. Alchemy\nD. Nagarjuna | IV. Astronomy\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–ii, b–iii, c–iv, d–i",
+    "a–iii, b–iv, c–i, d–ii",
+    "a–iv, b–i, c–ii, d–iii"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "Aryabhata: astronomy (A-IV). Kanada: atomic theory (B-I). Sushruta: surgery (C-II). Nagarjuna: alchemy and rasa-shastra (D-III).",
+   "pid": null
+  },
+  {
+   "n": 10017,
+   "label": "Dec 2024",
+   "q": "Identify the correct chronological order of the establishment of the following universities:\nA. SNDT Women's University\nB. Allahabad University\nC. Patna University\nD. Calcutta University\nE. Panjab University\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "A, B, C, D, E",
+    "B, C, E, D, A",
+    "C, D, B, A, E",
+    "D, E, B, C, A"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "Calcutta 1857, Panjab 1882, Allahabad 1887, Patna 1917, so option 4 (D, E, B, C, A) is the official key. Note: SNDT was founded by D.K. Karve in 1916, a year before Patna; it got statutory status only in 1951, which is presumably why the key puts it last.",
+   "pid": null
+  },
+  {
+   "n": 10018,
+   "label": "2024 · Shift 2",
+   "q": "Match List I with List II:\nList I (Commission/Committee) | List II (Chairperson)\n(A) University Education Commission (1948-49) | (I) D. S. Kothari\n(B) Sanskrit Commission | (II) K. L. Shrimali\n(C) Education Commission (1964-66) | (III) S. Radhakrishnan\n(D) Committee on Higher Education for Rural Areas (1954) | (IV) Suniti Kumar Chatterji\nChoose the correct answer from the options given below:",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–ii, b–iii, c–iv, d–i",
+    "a–iii, b–iv, c–i, d–ii",
+    "a–iv, b–i, c–ii, d–iii"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "University Education Commission 1948–49: S. Radhakrishnan (A-III). Sanskrit Commission 1956: Suniti Kumar Chatterji (B-IV). Education Commission 1964–66: D.S. Kothari (C-I). Committee on Higher Education for Rural Areas 1954: K.L. Shrimali (D-II).",
+   "pid": null
+  },
+  {
+   "n": 10019,
+   "label": "2024 · Shift 2",
+   "q": "Identify the public sector universities from the following that have the highest number of collaboration with foreign universities.\n(A) Indian Institute of Technology, Kanpur\n(B) Indian Institute of Science, Bengaluru\n(C) Pondicherry University, Pondicherry\n(D) North-Eastern Hill University, Shillong\n(E) Gujarat Vidyapeeth, Gujarat\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "(A), (B), (C) Only",
+    "(B), (C), (D) Only",
+    "(C), (D), (E) Only",
+    "(A), (D), (E) Only"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "The official key names IIT Kanpur, IISc Bengaluru and Pondicherry University as the public universities with the most foreign collaborations. NEHU and Gujarat Vidyapith have far fewer international MoUs.",
+   "pid": null
+  },
+  {
+   "n": 10020,
+   "label": "2024 · Shift 2",
+   "q": "The National Education Policy 2020 recommended moving towards.",
+   "o": [
+    "Suburban Universities",
+    "Single discipline Universities",
+    "Multi-disciplinary Universities",
+    "Specialised Universities"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "NEP 2020 calls for moving away from single-discipline institutions to large multidisciplinary universities and HEI clusters, with 3,000 or more students each.",
+   "pid": null
+  },
+  {
+   "n": 10021,
+   "label": "2024 · Shift 2",
+   "q": "The contents of Swayamprabha Channel-11 with the theme 'Social Sciences and Humanities' are provided by",
+   "o": [
+    "CEC, New Delhi",
+    "IGNOU, New Delhi",
+    "IIT, Delhi",
+    "IIT, Madras"
+   ],
+   "a": 1,
+   "u": 10,
+   "e": "The official key says IGNOU provides the content for SWAYAM Prabha channel 11 (social sciences and humanities). SWAYAM Prabha's 24x7 DTH education channels are run by different providers: CEC, IGNOU, NPTEL/IITs, NIOS and others.",
+   "pid": null
+  },
+  {
+   "n": 10022,
+   "label": "2024 · Shift 2",
+   "q": "The first foreign university to set up its campus at GIFT City, Gujarat, is:",
+   "o": [
+    "London University, Britain",
+    "Queen's University, Ireland",
+    "Deakin University, Australia",
+    "Moscow University, Russia"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "Deakin University (Australia) was the first foreign university to open a campus in GIFT City, Gujarat (2024). The University of Wollongong followed it.",
+   "pid": null
+  },
+  {
+   "n": 10023,
+   "label": "2024 · Shift 2",
+   "q": "Which of the following come under the category of stand-alone professional universities?\n(A) Universities of Journalism\n(B) Law Universities\n(C) Health Science Universities\n(D) Technical Universities\n(E) Homeopathy Universities\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "(A), (B), (C) Only",
+    "(A), (B), (D) Only",
+    "(C), (D), (E) Only",
+    "(B), (C), (D) Only"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "NEP 2020 lists stand-alone professional universities in law, health sciences and technical fields (and agriculture). It wants them to become multidisciplinary over time.",
+   "pid": null
+  },
+  {
+   "n": 10024,
+   "label": "Jun 2023 · Shift 2",
+   "q": "What were the recommendations of the Hunter Commission on higher education in India?\nA. The government should leave the management of higher education to Indians themselves.\nB. Government colleges should be established only where the demand existed.\nC. The government should provide grants to non-government colleges generously.\nD. Students should study the prescribed subjects without any option.\nE. There was no need for moral education in colleges.\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "A, B, C",
+    "B, C, D",
+    "C, D, E",
+    "A, D, E"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "The Hunter Commission (1882) wanted the government to withdraw gradually and leave higher education to Indian enterprise (A). It recommended opening government colleges only where needed (B) and giving liberal grants-in-aid to private colleges (C). It favoured choice of subjects and moral instruction, so D and E are wrong.",
+   "pid": null
+  },
+  {
+   "n": 10025,
+   "label": "Jun 2023 · Shift 2",
+   "q": "Who among the following thinkers observed that light and heat are only different forms of the same essential substance and also speaks of gravity as the cause of falling?",
+   "o": [
+    "Nagarjuna",
+    "Jivaka",
+    "Kanad",
+    "Ramanu"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "Kanada, founder of the Vaisheshika school, taught that light and heat are forms of the same substance (tejas). He also described gurutva (gravity) as the cause of falling.",
+   "pid": null
+  },
+  {
+   "n": 10026,
+   "label": "Jun 2023 · Shift 2",
+   "q": "The Asian scholar who like Aristotle supported the ethical concept of ‘Golden Mean’ as applied in communication, was?",
+   "o": [
+    "Ananda Coomaraswamy",
+    "Patanjali",
+    "Dao tsu (Lao Tzu)",
+    "Confucius"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "Confucius taught the 'Doctrine of the Mean' (moderation), the Eastern counterpart of Aristotle's Golden Mean. In media ethics it means avoiding extremes.",
+   "pid": null
+  },
+  {
+   "n": 10027,
+   "label": "Jun 2023 · Shift 2",
+   "q": "Which education commission suggested the development of some universities into 'senior universities'?",
+   "o": [
+    "Sargent commission",
+    "Radhakrishna commission",
+    "Mudaliar commission",
+    "Kothari commission"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "The official key gives the Kothari Commission (1964–66). It proposed developing a few 'major' or senior universities as centres of excellence with top staff and facilities.",
+   "pid": null
+  },
+  {
+   "n": 10028,
+   "label": "Jun 2023 · Shift 2",
+   "q": "The committee for evolution of the New Education Policy (2016) proposed the establishment of a council for?",
+   "o": [
+    "Private universities",
+    "Foreign universities",
+    "Educational innovations",
+    "Excellence in higher education"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "The T.S.R. Subramanian Committee (2016) on the new education policy proposed a council (and fund) for excellence in higher education to raise quality and research.",
+   "pid": null
+  },
+  {
+   "n": 10029,
+   "label": "Jun 2023 · Shift 2",
+   "q": "Given below are two statements:\nStatement I: Indira Gandhi National Open University (IGNOU) was setup by an act of Parliament (1965)\nStatement II: IGNOU adopted the strategy of using integrated multimedia instructions through Gyan Darshan and Gyanvani.\nIn the light of the above statements, choose the Correct Answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement II is true"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "Statement I is false: IGNOU was set up by an Act of Parliament in 1985, not 1965. Statement II is true: IGNOU uses integrated multimedia, including the Gyan Darshan TV channel and Gyan Vani FM radio.",
+   "pid": null
+  },
+  {
+   "n": 10030,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Match List I WITH List II\nLIST - 1\nLIST -2\nA Lord Ripon\nI Sarvapalli Radhakrishnan\nB Lord Curzon\nII Thomas Babington Macaulay\nC William Bentick\nIII W.W. Hunter\nd Government of India\nIV T. Raleigh\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "a–ii, b–iii, c–i, d–iv",
+    "a–i, b–ii, c–iv, d–iii",
+    "a–iii, b–iv, c–ii, d–i",
+    "a–iv, b–ii, c–iii, d–i"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "Ripon: Hunter Commission, 1882 (A-III). Curzon: Raleigh Commission, 1902 (B-IV). Bentinck: Macaulay's Minute, 1835 (C-II). Government of India after independence: Radhakrishnan Commission, 1948 (D-I).",
+   "pid": null
+  },
+  {
+   "n": 10031,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Given below are two statements: One is labelled as Assertion A and the other is labelled as Reason R.\nAssertion A: It is expected that a meaningful partnership will be formed between the states and the union Government in managing Education.\nReason R: Education is concurrent subject as per the constitutional amendment of 1976.\nIn the light of the above statements, choose the correct answer from the options given below:",
+   "o": [
+    "Both A and R are true and R is the correct Explanation of A",
+    "Both A and R are true but R IS not the correct Explanation of A",
+    "A is true but R is false",
+    "A is false but R is true"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "Both are true and R explains A. The 42nd Amendment (1976) moved education to the Concurrent List, so the Union and the states share responsibility, which needs a real partnership.",
+   "pid": null
+  },
+  {
+   "n": 10032,
+   "label": "Jun 2023 · Shift 1",
+   "q": "What are the important observations of Education Commission (Pre- Independence) 1882-83?\nA. There is a need to replace the dispatch of 1854.\nB. It is necessary to refashion the general working of Indian universities\nC. There is also a need for local governments to extend the facilities of general education.\nD. It is important to fund each college depending upon staff strength, maintenance expenses and locality requirements\nE. Special grants should be made available to improve the infrastructure of colleges.\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "A, B, C only",
+    "C, D only",
+    "C, D, E only",
+    "A, D. E only"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "The official key gives C, D and E: extending general education through local governments, grants based on staff, maintenance and local needs, and special infrastructure grants. Replacing the 1854 Despatch and recasting universities were not among the points it notes.",
+   "pid": null
+  },
+  {
+   "n": 10033,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: Curriculum at Taxila was varied and included technical sciences.\nStatement II: Curriculum of Nalanda excluded technical sciences.\nIn the light of the above statements, choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement II are incorrect",
+    "Statement I is correct but Statement II is incorrect",
+    "Statement I is incorrect but Statement II is correct"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "Both are taken as correct. Taxila's curriculum included technical and practical subjects such as medicine, surgery, archery and military science. Nalanda focused on Buddhist philosophy, logic, grammar and theology, and the official key treats it as excluding technical sciences.",
+   "pid": null
+  },
+  {
+   "n": 10034,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Raja Ram Mohan Roy was responsible for the establishment of",
+   "o": [
+    "Agra college, Agra",
+    "Hindu College, Kolkata",
+    "Banaras Sanskrit College, Banaras",
+    "Serampore College, Serampore"
+   ],
+   "a": 1,
+   "u": 10,
+   "e": "Raja Ram Mohan Roy, with David Hare and others, helped set up Hindu College, Calcutta (1817), which later became Presidency College.",
+   "pid": null
+  },
+  {
+   "n": 10035,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: NCERT is the main governing body at the tertiary level of education in India.\nStatement II: Tertiary education includes both higher education and vocational education and training in India.\nIn light of the above statements, choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both statement I and statement II are correct.",
+    "Both statement I and statement II are incorrect.",
+    "Statement I is correct but statement II is incorrect.",
+    "Statement I is incorrect but statement II is correct."
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "Statement I is false: NCERT deals with school education, while the UGC (and AICTE and others) regulate tertiary or higher education. Statement II is true: tertiary education covers both higher education and vocational education and training.",
+   "pid": null
+  },
+  {
+   "n": 10036,
+   "label": "Jun 2023 · Shift 1",
+   "q": "What is the full form of STRIDE?",
+   "o": [
+    "Scheme for Technical Review of Institutions Direct Establishment",
+    "Scheme for Trans-Disciplinary Research for India’s Developing Economy",
+    "Sensitization for Trans-Disciplinary Research for Information and Digital Education",
+    "School for Technological Research for Institutions Development and Entrepreneurship"
+   ],
+   "a": 1,
+   "u": 10,
+   "e": "STRIDE is the UGC 'Scheme for Trans-disciplinary Research for India's Developing Economy' (2019). It funds research relevant to society and the economy.",
+   "pid": null
+  },
+  {
+   "n": 10037,
+   "label": "Jun 2023 · Shift 1",
+   "q": "According to NEP, All higher education Institutions shall aim to become multidisciplinary institutions and shall aim to have larger student enrolment by the year?",
+   "o": [
+    "2040",
+    "2035",
+    "2025",
+    "2045"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "NEP 2020: all HEIs should aim to become large multidisciplinary institutions by 2040, with at least one such institution in or near every district by 2030.",
+   "pid": null
+  },
+  {
+   "n": 10038,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: in 1917 Engineering classes were started in the Hindu University, Banaras.\nStatement II: in 1917 Engineering colleges were established at Patna, Lahore and Karachi.\nIn light of the above statements, choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both statement I and statement II are correct.",
+    "Both statement I and statement II are incorrect.",
+    "Statement I is correct but statement II is incorrect.",
+    "Statement I is incorrect but statement II is correct."
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "The official key treats both as correct. Engineering classes began at Banaras Hindu University around 1917, and engineering colleges were opened in that period in places such as Patna, Lahore and Karachi.",
+   "pid": null
+  },
+  {
+   "n": 10039,
+   "label": "Jun 2023 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: In Ancient India only informal system of education was in existence.\nStatement II: In Ancient India the indigenous education was imparted at home, in temples, pathshalas and gurukuls.\nIn light of the above statements, choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both statement I and statement II are correct.",
+    "Both statement I and statement II are incorrect.",
+    "Statement I is correct but statement II is incorrect.",
+    "Statement I is incorrect but statement II is correct."
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "Statement I is false: ancient India also had formal institutions such as Takshashila and Nalanda. Statement II is true: education was given at home, in temples, pathshalas and gurukuls.",
+   "pid": null
+  },
+  {
+   "n": 10040,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Which among the following served as centers of learning and teaching during the ancient period in southern parts of India?\nA. Agraharas\nB. Ghatika\nC. Brahmapuri\nD. Maktabas\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "A and B only",
+    "A and C only",
+    "A, B,C and D",
+    "A, B and C"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "In south India, agraharas (Brahmin settlements), ghatikas (colleges attached to temples) and brahmapuris were centres of learning. Maktabs were Islamic primary schools from the medieval period, not ancient south India.",
+   "pid": null
+  },
+  {
+   "n": 10041,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Which commission of Education in India expressed the opinion that to avoid famine in the country, the production of Food must be doubled in the next 15 years and maintain an adequate growth thereafter?",
+   "o": [
+    "Kothari Commission",
+    "National Education Commission",
+    "Hartog Commission",
+    "University Education Commission"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "The Kothari Commission (1964–66) linked education to productivity. It warned that food production had to double within about 15 years to avoid famine, and pushed science-based agricultural education.",
+   "pid": null
+  },
+  {
+   "n": 10042,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Which of the following major initiatives have been taken by UGC, with a mission to address ethical practices in research and publications.\nA. Jeevan Kaushal\nB. Mulya Prawah\nC. GARP- Guidance Document on Good Academic and Research Practices\nD. CARE- Consortium for Academic Research and Ethics\nE. DIKSHA- Digital Infrastructure for knowledge sharing\nChoose the most appropriate Answer from the options given below:",
+   "o": [
+    "A.C and E only",
+    "A.B, C and D only",
+    "B, C and D only",
+    "B and E only"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "UGC's initiatives on research and publication ethics include Mulya Pravah (human values and professional ethics), the Good Academic Research Practices guidance, and CARE (Consortium for Academic and Research Ethics). Jeevan Kaushal is a life-skills curriculum, and DIKSHA is a school platform.",
+   "pid": null
+  },
+  {
+   "n": 10043,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: Central University is established under an act of Parliament.\nStatement II: The Prime Minister of India acts as the visitor of the Central University.\nIn the light of the above statements, choose the Correct Answer from the options given below:",
+   "o": [
+    "Both statement I and Statement II are correct",
+    "Both statement I and Statement II are incorrect",
+    "Statement I is correct but statement II is incorrect",
+    "Statement I is incorrect but statement II is correct"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "Statement I is true: a central university is created by an Act of Parliament. Statement II is false: the President of India, not the Prime Minister, is the Visitor of central universities.",
+   "pid": null
+  },
+  {
+   "n": 10044,
+   "label": "Mar 2023 · Shift 1",
+   "q": "Which of the following education commission of India noted that- “It is obvious that if higher education is not radically improved, our administration and technical progress, our intellectual standards and social advance, will all be most seriously handicapped?",
+   "o": [
+    "Kothari commission",
+    "Radhakrishnan commission",
+    "Hunter commission",
+    "None"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "The official key credits the Kothari Commission (1964–66) with this warning. Its report stressed that a radical improvement in higher education was vital for national development.",
+   "pid": null
+  },
+  {
+   "n": 10045,
+   "label": "2022 · Shift 2",
+   "q": "The National Knowledge Commission recommended the establishment of",
+   "o": [
+    "50 National Universities",
+    "50 technological universities",
+    "50 universities of science education",
+    "50 universities yoga and naturopathy"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "The National Knowledge Commission (2006–09, Sam Pitroda) recommended setting up up to 50 National Universities as models of excellence.",
+   "pid": null
+  },
+  {
+   "n": 10046,
+   "label": "2022 · Shift 2",
+   "q": "According to UGC, which of the following are objectives of community colleges?\nA. To provide skill-based education to the students of higher education.\nB. To make higher education relevant to the learner and communities.\nC. To provide vertical mobility for pursuers of higher education.\nD. To open vistas of employment.\nE. To train youngsters in traditional skill sectors\nChoose the Correct Answer from the options given below;",
+   "o": [
+    "A, B, C only",
+    "B. C, D only",
+    "C, D, E only",
+    "A, D. E only"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "UGC community colleges aim to give skill-based education (A), make higher education relevant to learners and communities (B), and allow vertical mobility into higher studies (C).",
+   "pid": null
+  },
+  {
+   "n": 10047,
+   "label": "2022 · Shift 2",
+   "q": "Given below are two statements\nStatement I: Skill based education is focused on the idea that it may be learned better if it is practised in real life.\nStatement II: Non- conventional higher education is totally based on the teaching- learning activities that are offered on campus with fixed- time classes.\nIn light of the above statements, choose the Correct Answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are true",
+    "Both Statement I and Statement II are false",
+    "Statement I is true but Statement II is false",
+    "Statement I is false but Statement Il, is true"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "Statement I is true: skill-based education is learned best by real-life practice. Statement II is false: non-conventional education (open or distance) is flexible and not tied to fixed-time, on-campus classes.",
+   "pid": null
+  },
+  {
+   "n": 10048,
+   "label": "2022 · Shift 2",
+   "q": "Which of the following ancient universities developed connection with the viharas?\nA. Nalanda\nB. Valabhi\nC. Takshashila\nD. Navadeep\nE. Odantapuri\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "A and C Only",
+    "A, C and D only",
+    "A, B, C and E only",
+    "A, B and C only"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "Nalanda, Valabhi, Odantapuri and (per the official key) Takshashila grew around or alongside Buddhist viharas (monasteries). Navadvipa was a later centre of Hindu Nyaya learning, not a vihara-based one.",
+   "pid": null
+  },
+  {
+   "n": 10049,
+   "label": "2022 · Shift 2",
+   "q": "Modern universities were established in India in 1857 at?",
+   "o": [
+    "Calcutta, Madras and Hyderabad",
+    "Calcutta, Madras and Bombay",
+    "Calcutta, Bombay and Hyderabad",
+    "Calcutta, Banaras and Hyderabad"
+   ],
+   "a": 1,
+   "u": 10,
+   "e": "In 1857 the first three modern universities were set up at Calcutta, Bombay and Madras, modelled on the University of London.",
+   "pid": null
+  },
+  {
+   "n": 10050,
+   "label": "2022 · Shift 2",
+   "q": "Which among the following is not related to the ranking of World Universities?",
+   "o": [
+    "Times Higher ranking",
+    "QS Ranking",
+    "Madrid ranking",
+    "Shanghai Ranking"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "Well-known world rankings are Times Higher Education, QS and Shanghai (ARWU). The official key treats 'Madrid ranking' as not a world university ranking.",
+   "pid": null
+  },
+  {
+   "n": 10051,
+   "label": "2022 · Shift 2",
+   "q": "Which among the following are related to the quality of research articles?\nA. Number of research articles\nB. Impact factor\nC. Citation index\nD. Frequency of their publication\nE. H-index\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "A, B, C",
+    "B, C, D, E",
+    "B, C, E",
+    "A, B, C, E"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "Research quality is judged by impact factor, citation index and h-index. The number of articles and how often they are published measure quantity, not quality.",
+   "pid": null
+  },
+  {
+   "n": 10052,
+   "label": "2022 · Shift 2",
+   "q": "Which of the following were important aspects of the Ninth Five Year Plan (1997-2002) pertaining to higher education in India?\nA. Improvement in quality and systemic efficiency\nB. Conferring autonomous status by UGC on selected colleges\nC. Encouraging research in higher education\nD. Vocationalisation of higher education\nE. Improvement of quality and relevance of technical education\nChoose the most appropriate Answer from the options given below:",
+   "o": [
+    "B, C, D, E",
+    "A, B, D, E",
+    "A, E",
+    "C, D"
+   ],
+   "a": 1,
+   "u": 10,
+   "e": "The Ninth Plan (1997–2002) aimed at quality and systemic efficiency, autonomy for selected colleges, vocationalisation, and better quality and relevance in technical education (A, B, D, E).",
+   "pid": null
+  },
+  {
+   "n": 10053,
+   "label": "2021 · Shift 2",
+   "q": "Match List I with List II\nLIST I\nLIST II\nA NAD\nI Reduce dependency on proprietary software in educational institutions.\nB NDL\nII Learn various free and open source software all by oneself\nC Spoken Tutorial\nIII Issuance, storage, access and verification of academic awards\nD FOSSEE\nIV Framework of virtual repository of learning resources\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "a–iii, b–iv, c–ii, d–i",
+    "a–iv, b–iii, c–i, d–ii",
+    "a–iv, b–iii, c–ii, d–i",
+    "a–ii, b–i, c–iii, d–iv"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "NAD handles issuing, storing and verifying academic awards (A-III). NDL (National Digital Library) is a virtual repository (B-IV). Spoken Tutorial is self-learning of free and open-source software (C-II). FOSSEE promotes FOSS to cut dependence on proprietary software (D-I).",
+   "pid": null
+  },
+  {
+   "n": 10054,
+   "label": "2021 · Shift 2",
+   "q": "For continuous professional development and self-improvement every teacher is supposed to at least devote how many hours every year.",
+   "o": [
+    "20 hrs",
+    "30 hrs",
+    "40 hrs",
+    "50 hrs"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "NEP 2020 expects every teacher to take part in at least 50 hours of continuous professional development (CPD) each year.",
+   "pid": null
+  },
+  {
+   "n": 10055,
+   "label": "2021 · Shift 2",
+   "q": "The central motivational goal as evident in personal success through demonstrating competence according to social standards takes the form of a basic value called,",
+   "o": [
+    "Self - direction value",
+    "Hedonistic value",
+    "Achievement value",
+    "Power value"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "In Schwartz's value theory, Achievement means personal success through showing competence by social standards. Power is about status and control, and Hedonism is about pleasure.",
+   "pid": null
+  },
+  {
+   "n": 10056,
+   "label": "2021 · Shift 2",
+   "q": "Match List I with List II\nLIST I\nLIST II\nA Stage I- Value collection\nI Provides predictability of human behaviour\nB Stage II- Value assessment\nII When there are gaps between practices and preached values\nC Stage III- Value clarification\nIII Helps the individual learn to choose and imbibe the values one cherishes\nD Stage IV- Value consolidation IV These are acquired from the members of the community\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "a–iv, b–iii, c–ii, d–i",
+    "a–i, b–ii, c–iii, d–iv",
+    "a–ii, b–i, c–iv, d–iii",
+    "a–iii, b–iv, c–i, d–ii"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "Values are first collected from the community (A-IV). Assessment exposes gaps between practised and preached values (B-II). Clarification helps one choose and adopt cherished values (C-III). Consolidated values make behaviour predictable (D-I).",
+   "pid": null
+  },
+  {
+   "n": 10057,
+   "label": "2021 · Shift 1",
+   "q": "Match List I with List II\nList I (Digital Initiatives in Higher Education)\nList II (Purpose)\n(A) SWAYAM\n(I) Online store and access of academic awards namely degrees, mark‐sheets etc.\n(B) SWAYAM PRABHA\n(II) Store and access personal e‐documents irrespective of physical location.\n(C) Digilocker\n(III) MOOCs for high‐quality education anywhere and anytime.\n(D) NAD\n(IV) Free DTH channel for high‐quality education.\nChoose the Correct Answer from the options given below :",
+   "o": [
+    "a–iii, b–iv, c–ii, d–i",
+    "a–iv, b–iii, c–i, d–ii",
+    "a–iv, b–iii, c–ii, d–i",
+    "a–ii, b–i, c–iii, d–iv"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "SWAYAM provides MOOCs (A-III). SWAYAM Prabha is a set of free DTH education channels (B-IV). DigiLocker stores personal e-documents (C-II). NAD is the online store of degrees and mark-sheets (D-I).",
+   "pid": null
+  },
+  {
+   "n": 10058,
+   "label": "2021 · Shift 1",
+   "q": "The NEP‐ 2020 proposes to prepare which of the curriculum frameworks?\n(A) National Curriculum Framework for School Education\n(B) National Curriculum Framework for Adult Education\n(C) National Curriculum Framework for Teacher Education\n(D) National Curriculum Framework for Technical Education\n(E) National Curriculum Framework for Vocational Education\nChoose the Correct Answer from the options given below :",
+   "o": [
+    "(A), (C), (E) only",
+    "(B), (C), (D) only",
+    "(A), (B), (C) only",
+    "(C), (D), (E) only"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "NEP 2020 asks for national curriculum frameworks for school education (NCFSE), adult education and teacher education (NCFTE), along with ECCE. Separate frameworks for technical or vocational education are not listed.",
+   "pid": null
+  },
+  {
+   "n": 10059,
+   "label": "2021 · Shift 1",
+   "q": "Which of the following values is related to self‐ transcendance?",
+   "o": [
+    "Security value",
+    "Value of Universalism",
+    "Value of freedom",
+    "Value of conformity"
+   ],
+   "a": 1,
+   "u": 10,
+   "e": "In Schwartz's model, Self-transcendence covers universalism and benevolence (concern for others and nature). Security and conformity belong to conservation, and freedom belongs to self-direction (openness).",
+   "pid": null
+  },
+  {
+   "n": 10060,
+   "label": "2021 · Shift 1",
+   "q": "NEP‐ 2020 proposes to establish which of the following new bodies?\n(A) SSSA\n(B) PARAKH\n(C) IITI\n(D) NITI\n(E) NTA\nChoose the Correct Answer from the options given below :",
+   "o": [
+    "(A), (C), (D) only",
+    "(B), (C), (E) only",
+    "(A), (B), (C) only",
+    "(B), (C), (D) only"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "NEP 2020 proposes a State School Standards Authority (SSSA), PARAKH (national assessment centre) and an Indian Institute of Translation and Interpretation (IITI). NITI Aayog and the NTA already existed.",
+   "pid": null
+  },
+  {
+   "n": 10061,
+   "label": "2021 · Shift 1",
+   "q": "Which of the following is an apex advisory and non-statutory body?",
+   "o": [
+    "NITI Aayog",
+    "NCTE",
+    "AICTE",
+    "MCI"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "NITI Aayog (2015) was set up by an executive resolution and is a non-statutory apex advisory 'think tank'. NCTE and AICTE are statutory bodies, as was MCI.",
+   "pid": null
+  },
+  {
+   "n": 10062,
+   "label": "2021 · Shift 1",
+   "q": "Who among the following was the first Chairman of UGC?",
+   "o": [
+    "Sh Humayun Kabir",
+    "Sh C.D. Deshmukh",
+    "Sh M. Moolgaokar",
+    "Moolchand Sharma"
+   ],
+   "a": 1,
+   "u": 10,
+   "e": "C.D. Deshmukh was the first Chairman of the UGC once it was formally set up (1953, statutory body in 1956).",
+   "pid": null
+  },
+  {
+   "n": 10063,
+   "label": "2021 · Shift 1",
+   "q": "Which of the following has been the main aim of education during Ancient India?",
+   "o": [
+    "Emancipation or liberation",
+    "Material development",
+    "Fulfilment of vocational needs",
+    "Inculcation of social values"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "In ancient India the highest aim of education was moksha: emancipation, self-realisation and liberation.",
+   "pid": null
+  },
+  {
+   "n": 10064,
+   "label": "2021 · Shift 1",
+   "q": "The open university system needs to be introduced in order to expand opportunity of access to higher education. It was emphasized by:",
+   "o": [
+    "The University Education Commission (1948-49)",
+    "The Education Commission 1964-66)",
+    "The National Policy on Education (1968)",
+    "The National Policy on Education (1986)"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "The official key gives NPE 1986. It stressed the open university system to widen access to higher education and led to IGNOU (1985).",
+   "pid": null
+  },
+  {
+   "n": 10065,
+   "label": "2021 · Shift 1",
+   "q": "Which of the following systems of Indian Philosophy are antithetical to the Vedas?\n(A) Purva Mimasa\n(B) Uttar Mimasa\n(C) Buddhism\n(D) Jainism\n(E) Charvaks\nChoose the Correct Answer from the options given below:",
+   "o": [
+    "(A), (B,), (C) only",
+    "(B), (C), (D) only",
+    "(C), (D), (E) only",
+    "(D), (E), (A) only"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "Buddhism, Jainism and Charvaka are nastika schools that reject the authority of the Vedas. Purva Mimamsa and Uttara Mimamsa (Vedanta) are orthodox, Veda-based schools.",
+   "pid": null
+  },
+  {
+   "n": 10066,
+   "label": "2021 · Shift 1",
+   "q": "Given below are two statements:\nStatement I: Institutional autonomy guarantees academic freedom.\nStatement II: Academic freedom is not possible without institutional autonomy.\nIn the light of the above statements. choose the most appropriate Answer from the options given below:",
+   "o": [
+    "Both Statement I and Statement II are correct",
+    "Both Statement I and Statement Il are incorrect",
+    "Statement I is correct but Statement II is incorrect.",
+    "Statement I is incorrect but Statement Il is correct."
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "The official key accepts Statement I: institutional autonomy guarantees academic freedom. It rejects Statement II, so academic freedom is treated as possible without full institutional autonomy.",
+   "pid": null
+  },
+  {
+   "n": 10067,
+   "label": "Dec 2021",
+   "q": "Identify the form of education having high potential for providing optimism, self- esteem and commitment to personal fulfilment, ethical judgement and social responsibility from the following:",
+   "o": [
+    "Formal education",
+    "Technical education",
+    "Moral education",
+    "Value education"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "Value education builds optimism, self-esteem, commitment to personal fulfilment, ethical judgement and social responsibility. It is broader than moral instruction.",
+   "pid": null
+  },
+  {
+   "n": 10068,
+   "label": "Dec 2021",
+   "q": "Choose the oriental learning institutes in India from the following:\n(a) Asiatic Society\n(b) Madras Sanskrit College\n(c) Tezpur University\n(d) Mythic Society\nChoose the correct option:",
+   "o": [
+    "(a), (b) and (d) only",
+    "(a). (b) and (c) only",
+    "(a), (c) and (d) only",
+    "(b). (c) and (d) only"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "The Asiatic Society (1784), Madras Sanskrit College (1906) and the Mythic Society, Bangalore (1909) promote oriental (Indological) learning. Tezpur University is a modern central university.",
+   "pid": null
+  },
+  {
+   "n": 10069,
+   "label": "Dec 2021",
+   "q": "Match the List-I containing name of the Commissions with List-II containing the recommendation of that commission.\nLIST I Commission\nLIST II Recommendation\nA Radhakrishnan Commission\nI Introduction of 3 years of secondary and 4 years of higher education\nB Mudaliar Commission\nII Restructuring curriculum for multi-disciplinary professional\nC Kothari Commission\nIII Integrating secondary and higher education\nD Sam Pitroda Commission\nIV Three years of degree and 4 years of honours degree courses\nChoose the correct option from those given below:",
+   "o": [
+    "a–i, b–ii, c–iii, d–iv",
+    "a–ii, b–iv, c–i, d–iii",
+    "a–iii, b–i, c–iv, d–ii",
+    "a–iv, b–iii, c–i, d–ii"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "The official key gives A-III, B-I, C-IV, D-II: Radhakrishnan with integrating secondary and higher education, Mudaliar with 3-year secondary plus 4-year higher education, Kothari with 3-year degree and honours courses, Pitroda (NKC) with restructuring the curriculum for multidisciplinary professional education.",
+   "pid": null
+  },
+  {
+   "n": 10070,
+   "label": "Dec 2021",
+   "q": "Match List-I with List-Il\nLIST I\nLIST II\nA SWAYAM\nI Integrated library management software\nB Spoken tutorial II Robotics competition\nC e-Granthalaya\nIII Promotes IT literacy through open source software\nD e-Yantra\nIV Personalized and adaptive learning\nChoose the correct option:",
+   "o": [
+    "a–i, b–iv, c–ii, d–iii",
+    "a–ii, b–i, c–iii, d–iv",
+    "a–iii, b–ii, c–iv, d–i",
+    "a–iv, b–iii, c–i, d–ii"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "SWAYAM offers personalised and adaptive learning (A-IV). Spoken Tutorial promotes IT literacy through open-source software (B-III). e-Granthalaya is library management software (C-I). e-Yantra runs robotics competitions (D-II).",
+   "pid": null
+  },
+  {
+   "n": 10071,
+   "label": "Dec 2021",
+   "q": "Generally, who is the visitor of central universities of India?",
+   "o": [
+    "Prime Minister of India",
+    "Minister of MHRD",
+    "President of India",
+    "UGC Chairman"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "The President of India is the Visitor of central universities. That is why central universities are created by Parliament.",
+   "pid": null
+  },
+  {
+   "n": 10072,
+   "label": "Dec 2021",
+   "q": "Which discipline has the highest percentage of enrolment in the higher education of India?",
+   "o": [
+    "Arts",
+    "Science",
+    "Commerce",
+    "Technology and Engineering"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "According to AISHE, Arts, Humanities and Social Sciences has the largest share of enrolment (about a third), ahead of science, commerce and engineering.",
+   "pid": null
+  },
+  {
+   "n": 10073,
+   "label": "Dec 2021",
+   "q": "Below are given two columns. Column - A presents the stream of courses and column – B presents the name of courses. Match the two columns\nColumn A\nColumn B\nA Professional\nI Engineering, architecture\nB Academic\nII Carpentering, sewing\nC Technical\nIII Medicine, law\nD Skill based\nIV Arts, commerce\nChoose your Answer from the options given below:",
+   "o": [
+    "a–iii, b–ii, c–i, d–iv",
+    "a–ii, b–iii, c–iv, d–i",
+    "a–i, b–ii, c–iii, d–iv",
+    "a–iii, b–iv, c–i, d–ii"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "Professional: medicine and law (A-III). Academic: arts and commerce (B-IV). Technical: engineering and architecture (C-I). Skill-based: carpentry and sewing (D-II).",
+   "pid": null
+  },
+  {
+   "n": 10074,
+   "label": "Dec 2021",
+   "q": "Which of the following statements explains the concept of gross enrolment ratio?",
+   "o": [
+    "Total number of students divided by the total population",
+    "Total number of enrolled students of a particular age group divided by total population of that age group",
+    "Total number of students divided by the total number of children not admitted to the institution",
+    "Total number of students not admitted to the institution divided by the total number children of that age-group"
+   ],
+   "a": 1,
+   "u": 10,
+   "e": "GER compares enrolment with the population of the official age group (18–23 for higher education). Note: strictly, GER counts all enrolled students whatever their age; counting only the age-group students is the Net Enrolment Ratio. Option 2 is the official key and the closest choice.",
+   "pid": null
+  },
+  {
+   "n": 10075,
+   "label": "2021",
+   "q": "Which one of the following is incorrectly matched between the proponent and the theory of education advocated by him?",
+   "o": [
+    "Plato – Naturalism",
+    "Rousseau - Naturalism",
+    "Plato – Idealism",
+    "Dewey – Pragmatism"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "Plato was an idealist, not a naturalist. Rousseau is the father of naturalism and Dewey is the leading pragmatist, so 'Plato – Naturalism' is the wrong pair.",
+   "pid": null
+  },
+  {
+   "n": 10076,
+   "label": "2021",
+   "q": "Which one of the following is known as fourth estate?",
+   "o": [
+    "Media",
+    "Judiciary",
+    "Office of the President of India",
+    "Parliament"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "The press or media is called the 'fourth estate' (or fourth pillar of democracy), alongside the legislature, executive and judiciary.",
+   "pid": null
+  },
+  {
+   "n": 10077,
+   "label": "2021",
+   "q": "The Washington Accord, an international agreement for engineering accreditation bodies, has Indian representation through:",
+   "o": [
+    "UGC",
+    "NAAC",
+    "Higher Education Council of India",
+    "NBA"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "India became a full (permanent) signatory to the Washington Accord in 2014 through the National Board of Accreditation (NBA), which accredits engineering programmes.",
+   "pid": null
+  },
+  {
+   "n": 10078,
+   "label": "2021",
+   "q": "In which year Secondary Education Commission was appointed under the chairmanship of Dr. A.L. Mudaliar?",
+   "o": [
+    "1950",
+    "1951",
+    "1952",
+    "1962"
+   ],
+   "a": 2,
+   "u": 10,
+   "e": "The Secondary Education Commission under Dr A. Lakshmanaswami Mudaliar was appointed in 1952 and reported in 1953.",
+   "pid": null
+  },
+  {
+   "n": 10079,
+   "label": "2021",
+   "q": "Which among the following envisaged a common educational structure like 10+2+3 as a Common core in the curricular programme?",
+   "o": [
+    "Kothari Commission",
+    "Sinha Committee",
+    "National Policy on Edu. (NPE), 1986",
+    "All India Council of Technical Education"
+   ],
+   "a": 0,
+   "u": 10,
+   "e": "The Kothari Commission (1964–66) recommended a uniform 10+2+3 structure across India. NPE 1968 accepted it and NPE 1986 carried it forward.",
+   "pid": null
+  },
+  {
+   "n": 10080,
+   "label": "2021",
+   "q": "Which scheme of Govt. of India was launched for the development of secondary education in public schools?",
+   "o": [
+    "Sarva Shiksha Abhiyan",
+    "Rashtriya Uchchatar Shiksha Abhiyan",
+    "Global initiative of Academic Network",
+    "Rashtriya Madhyamik Shiksha Abhiyan"
+   ],
+   "a": 3,
+   "u": 10,
+   "e": "Rashtriya Madhyamik Shiksha Abhiyan (2009) aimed to make good-quality secondary education widely available. SSA was for elementary education and RUSA for higher education. Now: RMSA and SSA were merged into Samagra Shiksha in 2018.",
+   "pid": null
+  },
+  {
+   "n": 10081,
+   "label": "2021",
+   "q": "The national education day is celebrated every year on:",
+   "o": [
+    "November 5",
+    "November 11",
+    "November 14",
+    "November 25"
+   ],
+   "a": 1,
+   "u": 10,
+   "e": "National Education Day is 11 November, the birth anniversary of Maulana Abul Kalam Azad, India's first Education Minister.",
+   "pid": null
+  }
+ ]
+}
